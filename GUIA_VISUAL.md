@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Pranchas de Referência Visual (`docs/design/` — 11 pranchas)
+## 1. Pranchas de Referência Visual (`docs/design/` — 15 pranchas · Cobertura 100%)
 
 ### Prioridade 1 — Fluxo Mobile-First (OBRIGATÓRIO começar por aqui)
 
@@ -17,10 +17,12 @@
 |---|---|---|---|
 | **01** | [`docs/design/01-design-system-tokens.png`](./docs/design/01-design-system-tokens.png) | Design System, tokens white-label, 6 cores BNCC, 4 faixas SAEB/SPAECE, tipografia e componentes | Etapa 2+ |
 | **09** | [`docs/design/09-mobile-aluno-entrada-navegacao.png`](./docs/design/09-mobile-aluno-entrada-navegacao.png) | **Mobile 1:** Login sem e-mail (LGPD) → Home (4 bimestres + 6 áreas) → Lista de Assuntos | Etapa 2–3 |
-| **10** | [`docs/design/10-mobile-aluno-estudo-questoes.png`](./docs/design/10-mobile-aluno-estudo-questoes.png) | **Mobile 2:** Teoria + SVG real (1 coluna) → Dicas rápidas → Questão `A–D` (Errou + motivo em 1 toque) | Etapa 3 |
-| **11** | [`docs/design/11-mobile-diagnostico-e-professor.png`](./docs/design/11-mobile-diagnostico-e-professor.png) | **Mobile 3:** Relatório Diagnóstico mobile → Alertas mobile do Professor → Mapa de Calor em cards (sem tabela quebrada) | Etapa 2–3 |
+| **12** | [`docs/design/12-mobile-materias-e-abertura.png`](./docs/design/12-mobile-materias-e-abertura.png) | **Mobile 2:** Aba `Matérias` → Clicou em `Matemática` (4 estados de assunto) → Abertura do Assunto | Etapa 3 |
+| **10** | [`docs/design/10-mobile-aluno-estudo-questoes.png`](./docs/design/10-mobile-aluno-estudo-questoes.png) | **Mobile 3:** Teoria + SVG real (1 coluna) → Dicas rápidas → Questão `A–D` (Errou + motivo em 1 toque) | Etapa 3 |
+| **13** | [`docs/design/13-mobile-tarefas-boletim-revisao.png`](./docs/design/13-mobile-tarefas-boletim-revisao.png) | **Mobile 4:** Aba `Tarefas` → Aba `Boletim` (evolução + conquistas) → Modo *"Refazer só os erros"* | Etapa 3 |
+| **11** | [`docs/design/11-mobile-diagnostico-e-professor.png`](./docs/design/11-mobile-diagnostico-e-professor.png) | **Mobile 5:** Relatório Diagnóstico mobile → Alertas mobile do Professor → Mapa de Calor em cards | Etapa 2–3 |
 
-### Prioridade 2 — Expansão Progressiva Desktop & Comparativos
+### Prioridade 2 — Gestão, White-Label & Expansão Progressiva Desktop
 
 | Prancha | Arquivo | Tela / Assunto coberto | Etapa |
 |---|---|---|---|
@@ -31,6 +33,8 @@
 | **06** | [`docs/design/06-relatorio-diagnostico.png`](./docs/design/06-relatorio-diagnostico.png) | Versão completa A4/PDF (`@media print`) do Relatório Diagnóstico + preview do WhatsApp para pais | Etapa 3 |
 | **07** | [`docs/design/07-painel-professor-mapa-calor.png`](./docs/design/07-painel-professor-mapa-calor.png) | Expansão Desktop do Painel Docente / Coordenação com tabela completa do Mapa de Calor BNCC | Etapa 2–3 |
 | **08** | [`docs/design/08-editor-delta-professor.png`](./docs/design/08-editor-delta-professor.png) | Editor *"Personalizar para minha escola"* no Desktop (delta JSON, upload WebP `≤ 150 KB` e preview) | Etapa 4 |
+| **14** | [`docs/design/14-professor-tarefas-e-alunos-csv.png`](./docs/design/14-professor-tarefas-e-alunos-csv.png) | `Tarefas da Turma` (mobile professor) + Gestão de Alunos, importação CSV sem e-mail e Cartão QR imprimível | Etapa 2 |
+| **15** | [`docs/design/15-coordenacao-whitelabel-e-superadmin.png`](./docs/design/15-coordenacao-whitelabel-e-superadmin.png) | `escola.html` (Coordenação White-Label + contraste WCAG) & `admin.html` (Super Admin + Backup `.json`) | Etapa 2 |
 
 ---
 
@@ -150,7 +154,45 @@ body {
 
 ---
 
-## 6. Checklist Visual para IAs antes de concluir qualquer Etapa
+## 6. Mapa Completo de Telas e Rotas (Anti-Alucinação)
+
+| Arquivo / Rota | Perfil | Prancha Mobile | Prancha Desktop | Códigos BNCC visíveis? |
+|---|---|---|---|---|
+| `index.html#/login` | Aluno / Entrada | `09` (tela 1) | `02` | **Não** |
+| `index.html#/inicio` | Aluno | `09` (tela 2) | `03` | **Não** |
+| `index.html#/materias` | Aluno | `12` (tela 1) | `03` (grid `3×2`) | **Não** |
+| `index.html#/materia/:area` | Aluno | `12` (tela 2) · `09` (tela 3) | lista expandida | **Não** |
+| `index.html#/assunto/:id` | Aluno | `12` (tela 3) | card central | **Não** |
+| `index.html#/assunto/:id/teoria` | Aluno | `10` (telas 1–2) | `04` | **Não** |
+| `index.html#/assunto/:id/questoes` | Aluno | `10` (tela 3) | `05` | **Não** |
+| `index.html#/assunto/:id/diagnostico` | Aluno | `11` (tela 1) | `06` (A4/PDF + WhatsApp) | **Não** |
+| `index.html#/assunto/:id/revisar-erros` | Aluno | `13` (tela 3) | `05` adaptado | **Não** |
+| `index.html#/tarefas` | Aluno | `13` (tela 1) | grid 2 colunas | **Não** |
+| `index.html#/boletim` | Aluno | `13` (tela 2) | `Chart.js` + cards | **Não** |
+| `professor.html#/alertas` | Professor | `11` (tela 2) | `07` (seção alertas) | Sim |
+| `professor.html#/calor` | Professor | `11` (tela 3, cards) | `07` (tabela) | Sim |
+| `professor.html#/tarefas` | Professor | `14` (esquerda) | lista + modal | Sim |
+| `professor.html#/alunos` | Prof / Coord. | cards com reset | `14` (direita, CSV + QR) | — |
+| `professor.html#/editar/:id` | Professor | resumo + texto rápido | `08` (completo + WebP) | Sim |
+| `escola.html` | Coordenação | 1 coluna | `15` (esquerda) | Sim (no calor) |
+| `admin.html` | `super_admin` | 1 coluna | `15` (direita) | — |
+
+---
+
+## 7. Estados de Interface Obrigatórios (Loading, Vazio, Offline, Erro)
+
+| Estado | Visual | Texto padrão em `pt-BR` (Aluno) |
+|---|---|---|
+| **Carregando (*Loading*)** | Skeleton cards em `#F3ECDD` com pulso leve (sem spinner travando tela inteira) | *"Preparando seus estudos…"* |
+| **Vazio — Tarefas** | Card com borda tracejada + ícone `check` verde | *"Tudo em dia por aqui! Você pode explorar qualquer matéria no seu ritmo."* |
+| **Vazio — Assunto em breve** | Card pontilhado com opacidade `0.78` | *"Em preparação para este bimestre — disponível em breve."* |
+| **Offline / Sem internet** | Banner discreto fixo no topo (`#FFF0C2`, borda `#9C6A00`) — nunca bloqueia leitura já baixada | *"Modo offline — seu progresso será salvo e enviado quando a internet voltar."* |
+| **Erro de rede / servidor** | Card acolhedor `#FFF5F3` (borda `#D64545`) com botão `Tentar novamente` (sem stacktrace ou código HTTP cru) | *"Ops! Não conseguimos carregar agora. Confira sua internet e tente de novo."* |
+| **Delta aplicado** | Selo amarelo discreto (`selo-escola`) no assunto/bloco editado | *"Personalizado pela escola"* |
+
+---
+
+## 8. Checklist Visual para IAs antes de concluir qualquer Etapa
 
 - [ ] **Mobile-First real:** CSS base escrito para `360px–430px`, expandindo **apenas** com `@media (min-width: 768px)` / `1024px`?
 - [ ] **Pranchas consultadas na ordem certa:** `01`, `09`, `10`, `11` (mobile) primeiro; `02`–`08` (desktop) como expansão?

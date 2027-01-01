@@ -12,7 +12,8 @@
 | 2 | `main` (`logo-f1`) | Aplicação dos ícones oficiais **F1 ("Hexágono 6 áreas BNCC")** — aluno e professor (`img/icon*.svg`, `192/512` e `apple-touch-icon` `180×180`) prontos para os manifests/HTMLs da Etapa 2 | Concluído |
 | 3 | `main` (`design-system`) | Criação do `GUIA_VISUAL.md` ("Caderno Vivo BNCC") e das 8 pranchas PNG iniciais (`01`–`08`) em `docs/design/` | Concluído |
 | 4 | `main` (`mobile-first`) | Reforço da arquitetura **Mobile-First real** (`@media min-width`, zona do polegar, bottom-nav aluno/professor) + 3 pranchas mobile dedicadas (`09`–`11`) | Concluído |
-| 5 | `main` (`linguagem-aluno`) | Remoção de códigos técnicos BNCC (`EF07MAxx`) e IDs internos da visão do aluno/pais, adotando `titulo_aluno` amigável (pranchas `01`, `03`–`06`, `09`–`11`); códigos mantidos só no painel docente | **Atual** |
+| 5 | `main` (`linguagem-aluno`) | Remoção de códigos técnicos BNCC (`EF07MAxx`) e IDs internos da visão do aluno/pais, adotando `titulo_aluno` amigável (pranchas `01`, `03`–`06`, `09`–`11`); códigos mantidos só no painel docente | Concluído |
+| 6 | `main` (`cobertura-100`) | Adicionadas pranchas **`12`–`15`** (`Matérias` → `Assunto` → `Abertura`, `Tarefas`, `Boletim`, `Refazer erros`, `CSV + QR`, `escola.html` e `admin.html`) + Mapa Completo de Rotas e Estados de UI em `GUIA_VISUAL.md` | **Atual** |
 
 ---
 
@@ -40,7 +41,7 @@
 | `RNF-01` | Custo fixo R$ 0 | Cloudflare Pages Free + Supabase Free + gráficos/PDF no cliente |
 | `RNF-02` | Baixo consumo (egress) | Base estática na Cloudflare Pages + deltas compactos + compressão WebP `<= 150 KB` |
 | `RNF-03` | Zero-build / PWA offline-first | HTML/CSS/JS vanilla + `sw.js` com `?v=` sincronizado |
-| `RNF-04` | Consistência visual para implementação por humanos e IAs | `GUIA_VISUAL.md` + 8 pranchas PNG em `docs/design/` verificadas por `scripts/validar.js` |
+| `RNF-04` | Consistência visual anti-alucinação para humanos e IAs | `GUIA_VISUAL.md` (Mapa de Rotas + Estados de UI) + **15 pranchas PNG** em `docs/design/` verificadas por `scripts/validar.js` |
 | `SEC-01` | Isolamento total entre escolas (multi-tenancy) | RLS em todas as tabelas usando funções `private.*` com `(select auth.uid())` |
 | `SEC-02` | LGPD de menores (11–14 anos) | Sem e-mail pessoal, CPF, endereço ou WhatsApp do aluno |
 | `SEC-03` | Proteção contra escalação de privilégio | Trigger `proteger_colunas_perfil()` + sign-up público desligado |
