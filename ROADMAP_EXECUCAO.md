@@ -12,7 +12,7 @@
 - [x] `conteudo/mapa-bncc.json` e exemplo completo `conteudo/exemplo/ef07-mat-b1-01.exemplo.json` (15 questões + SVG).
 - [x] `scripts/validar.js` executável e aprovado.
 - [x] Repositório privado `eduardo-matos-costa/promover-fund2` criado no GitHub.
-- [x] Guia visual completo (`GUIA_VISUAL.md`) e 8 pranchas PNG de referência (`docs/design/01-*.png` .. `08-*.png`) criados para orientar as IAs.
+- [x] Guia visual Mobile-First (`GUIA_VISUAL.md`) e **11 pranchas PNG** de referência (`docs/design/01-*.png` .. `11-*.png`, sendo `09`–`11` dedicadas ao fluxo celular).
 
 ---
 
@@ -30,7 +30,7 @@
 ---
 
 ## Etapa 2 — Shell White-Label + Painéis (`super_admin`, Coordenação e Professor)
-> **Referência visual obrigatória:** `GUIA_VISUAL.md` + pranchas `01`, `02`, `03` e `07` em `docs/design/`.
+> **Referência visual obrigatória (Mobile-First):** `GUIA_VISUAL.md` + pranchas mobile **`09`, `11`** e `01` primeiro; depois expansão desktop (`02`, `03`, `07`).
 
 **Entregas:**
 1. `index.html`, `escola.html` (Coordenação), `professor.html`, `admin.html`, `manifest.json` e `sw.js`.
@@ -43,7 +43,7 @@
 ---
 
 ## Etapa 3 — Motor do Aluno + 15 Questões + Relatório Diagnóstico
-> **Referência visual obrigatória:** `GUIA_VISUAL.md` + pranchas `04`, `05`, `06` e `07` em `docs/design/`.
+> **Referência visual obrigatória (Mobile-First):** `GUIA_VISUAL.md` + pranchas mobile **`10`, `11`** primeiro; depois expansão desktop/A4 (`04`, `05`, `06`, `07`).
 
 **Entregas:**
 1. Leitor de assunto mesclando `Base Oficial (Cloudflare)` + `Delta da Escola (Supabase)`.
@@ -86,7 +86,7 @@
 > Abra a pasta `promover-fund2` no Antigravity e envie:
 >
 > ```text
-> Leia AGENTS.md, agente.md, ESPECIFICACAO_CONTEUDO.md, BANCO_DE_DADOS.md, GUIA_VISUAL.md (e as 8 pranchas em docs/design/) e ROADMAP_EXECUCAO.md.
+> Leia AGENTS.md, agente.md, ESPECIFICACAO_CONTEUDO.md, BANCO_DE_DADOS.md, GUIA_VISUAL.md (Mobile-First: pranchas 09–11 + 01 primeiro, depois 02–08 em docs/design/) e ROADMAP_EXECUCAO.md.
 > Confirme que entendeu todas as regras inegociáveis (custo R$ 0, isolamento total de ciclo2, login sem e-mail para menores, delta por escola, 4 bimestres fixos, 15 questões A–D).
 > Vamos iniciar a Etapa 1 do ROADMAP_EXECUCAO.md: preparar as 5 Edge Functions (auth-aluno, admin-promover, gerenciar-escola, gerenciar-turma, salvar-delta) e me guiar passo a passo na criação do novo projeto Supabase Free e execução do supabase/schema.sql.
 > ```

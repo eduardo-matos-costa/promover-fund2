@@ -14,7 +14,7 @@ A própria **Promover** atua como **Escola #1** para validação com alunos pres
 2. Leia [`agente.md`](./agente.md) *(arquitetura, papéis e Relatório Diagnóstico)*.
 3. Leia [`ESPECIFICACAO_CONTEUDO.md`](./ESPECIFICACAO_CONTEUDO.md) *(formato BNCC, SVGs, 15 questões e deltas)*.
 4. Leia [`BANCO_DE_DADOS.md`](./BANCO_DE_DADOS.md) *(tabelas, RLS, Edge Functions e limites gratuitos)*.
-5. Consulte [`GUIA_VISUAL.md`](./GUIA_VISUAL.md) e as 8 pranchas em `docs/design/` *(tokens e referência visual exata)*.
+5. Consulte [`GUIA_VISUAL.md`](./GUIA_VISUAL.md) e as **11 pranchas** em `docs/design/` *(comece pelas Mobile-First **`09`–`11`** + `01`)*.
 6. Siga [`ROADMAP_EXECUCAO.md`](./ROADMAP_EXECUCAO.md) *(etapas 0 a 5 e prompts prontos)*.
 
 ## Validar a integridade do projeto
@@ -36,7 +36,7 @@ promover-fund2/
 ├── RASTREABILIDADE.md            # Requisitos (RF/RNF/SEC), ADRs e versões
 ├── README.md                     # Visão geral do projeto
 ├── docs/
-│   └── design/                   # 8 pranchas PNG de referência visual para IAs
+│   └── design/                   # 11 pranchas PNG (09–11 Mobile-First + 01–08)
 ├── .gitignore                    # Ignora segredos, caches e node_modules
 ├── css/                          # Estilos globais e variáveis white-label (Etapa 2+)
 ├── js/

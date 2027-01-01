@@ -39,8 +39,8 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
    - Códigos BNCC devem ser válidos no formato oficial (ex.: `EF07MA01`, `EF08CI04`).
    - SVGs didáticos: leves (`<= 25 KB`), sem `<script>`, sem handlers inline (`onload`, `onclick`) e sem links externos.
    - Imagens enviadas pelo professor: devem ser comprimidas no navegador para **WebP (`<= 150 KB`, largura máx. `1200 px`)** antes do upload.
-10. **Stack zero-build (HTML/CSS/JS vanilla + PWA):** sem framework obrigatório, sem `npm run build` para o site. Sempre que alterar CSS/JS, sincronize o mesmo `?v=<versao>` em todos os HTMLs e no `sw.js` (incluindo `CACHE`).
-11. **White-label preparado:** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.) seguindo **`GUIA_VISUAL.md`** e as 8 pranchas em **`docs/design/`**. Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com a **Promover** cadastrada como **Escola #1** (`slug = 'promover'`).
+10. **Stack zero-build + Mobile-First real (`360px–430px` primeiro):** HTML/CSS/JS vanilla sem framework obrigatório e sem `npm run build` para o site. Escreva o CSS base para **celular** (`360px–430px`, toque mín. `44×44 px`, bottom-nav de 4 abas, CTAs na zona do polegar) e expanda **apenas** com `@media (min-width: 768px)` e `@media (min-width: 1024px)`. Sempre que alterar CSS/JS, sincronize o mesmo `?v=<versao>` em todos os HTMLs e no `sw.js` (incluindo `CACHE`).
+11. **White-label preparado:** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.) seguindo **`GUIA_VISUAL.md`** e as **11 pranchas em `docs/design/`** (comece obrigatoriamente pelas Mobile-First **`09`, `10`, `11` + `01`**). Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com a **Promover** cadastrada como **Escola #1** (`slug = 'promover'`).
 12. **Validação obrigatória antes de qualquer commit:** rode `node scripts/validar.js` e confirme `"status": "OK"`.
 13. **Idioma:** toda interface, documentação, comentários de código e respostas devem ser em **Português do Brasil (`pt-BR`)**.
 
@@ -53,6 +53,7 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
 - Usar `auth.uid()` solto em policies RLS sem `(select auth.uid())` ou colocar funções `SECURITY DEFINER` no schema `public` → **proibido**; mantenha auxiliares no schema `private` com `set search_path = ''` e `revoke execute` de `PUBLIC`.
 - Misturar o `localStorage` de duas escolas/alunos no mesmo computador de laboratório escolar → **proibido**; isole as chaves por `<escola_slug>:<user_id>`.
 - Criar conteúdo com menos ou mais de 15 questões ou com alternativa `E` fora do contrato → o `scripts/validar.js` vai reprovar.
+- Escrever CSS desktop-first (`@media (max-width: ...)`) ou tabelas largas quebrando telas de `360px` → **proibido**; comece sempre pelo celular (`@media (min-width: ...)`) e renderize o Mapa de Calor em cards verticais no mobile.
 - Editar/mover arquivos de `ciclo2` (Promover ENEM) ao trabalhar aqui → **proibido**.
 
 ---

@@ -26,7 +26,7 @@ A própria **Promover** opera como **Escola #1 (`slug = 'promover'`)** para vali
 
 | Camada | Tecnologia | Custo | Papel |
 |---|---|---|---|
-| Front-end / PWA | HTML/CSS/JS vanilla (zero-build) + `sw.js` | R$ 0 | Interface responsiva (celular, tablet e computador de laboratório), offline-first |
+| Front-end / PWA | HTML/CSS/JS vanilla (zero-build, **Mobile-First real**) + `sw.js` | R$ 0 | Interface pensada primeiro para celular (`360px–430px`) e expandida para tablet/PC (`@media min-width`), offline-first |
 | Hospedagem + Conteúdo oficial | **Cloudflare Pages Free** | R$ 0 | Banda ilimitada para HTML/CSS/JS, logos estáticas e **todo o banco BNCC oficial** (`conteudo/ef06..ef09/*.json`) |
 | Banco + Auth + Storage + Functions | **Supabase Free** (região `sa-east-1` São Paulo) | R$ 0 | Multi-tenancy (`escola_id`), progresso dos alunos, diagnósticos e **deltas de edição** dos professores |
 | Gráficos | `Chart.js` local (`js/vendor/chart.umd.min.js`) | R$ 0 | Evolução por bimestre e barras por habilidade BNCC sem depender de CDN externo |

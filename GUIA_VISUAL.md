@@ -1,24 +1,36 @@
-# GUIA_VISUAL.md — Sistema Visual "Caderno Vivo BNCC" (`promover-fund2`)
+# GUIA_VISUAL.md — Sistema Visual Mobile-First "Caderno Vivo BNCC" (`promover-fund2`)
+
+> [!IMPORTANT]
+> **Estratégia obrigatória: MOBILE-FIRST REAL (`360px–430px` primeiro).**  
+> Alunos do 6º–9º ano e professores usam a plataforma majoritariamente pelo **celular**. Todo HTML/CSS deve nascer para **`360px–430px`** e crescer para tablet/desktop **exclusivamente com `@media (min-width: 768px)` e `@media (min-width: 1024px)`** — nunca escreva CSS desktop-first usando `max-width` para espremer o mobile.
 
 > **Público:** desenvolvedores e agentes de IA que forem construir as Etapas 2, 3 e 4 do **Promover Fundamental II (6º ao 9º ano · BNCC · Multi-Escola / White-Label)**.  
 > **Linguagem visual:** neo-editorial tátil ("Caderno Vivo BNCC") — papel quente pontilhado, bordas de `2px`, sombras deslocadas sólidas e marca-texto editorial. Herdada do DNA do *Promover ENEM*, calibrada para estudantes de **11 a 14 anos** (clara, moderna e acolhedora — sem infantilizar e sem cara de cursinho pré-vestibular).
 
 ---
 
-## 1. Pranchas de Referência Visual (`docs/design/`)
+## 1. Pranchas de Referência Visual (`docs/design/` — 11 pranchas)
 
-Consulte **obrigatoriamente** a prancha correspondente antes de escrever qualquer HTML ou CSS da etapa:
+### Prioridade 1 — Fluxo Mobile-First (OBRIGATÓRIO começar por aqui)
+
+| Prancha | Arquivo | Fluxo mobile coberto (`360px–430px`) | Etapa |
+|---|---|---|---|
+| **01** | [`docs/design/01-design-system-tokens.png`](./docs/design/01-design-system-tokens.png) | Design System, tokens white-label, 6 cores BNCC, 4 faixas SAEB/SPAECE, tipografia e componentes | Etapa 2+ |
+| **09** | [`docs/design/09-mobile-aluno-entrada-navegacao.png`](./docs/design/09-mobile-aluno-entrada-navegacao.png) | **Mobile 1:** Login sem e-mail (LGPD) → Home (4 bimestres + 6 áreas) → Lista de Assuntos | Etapa 2–3 |
+| **10** | [`docs/design/10-mobile-aluno-estudo-questoes.png`](./docs/design/10-mobile-aluno-estudo-questoes.png) | **Mobile 2:** Teoria + SVG real (1 coluna) → Dicas rápidas → Questão `A–D` (Errou + motivo em 1 toque) | Etapa 3 |
+| **11** | [`docs/design/11-mobile-diagnostico-e-professor.png`](./docs/design/11-mobile-diagnostico-e-professor.png) | **Mobile 3:** Relatório Diagnóstico mobile → Alertas mobile do Professor → Mapa de Calor em cards (sem tabela quebrada) | Etapa 2–3 |
+
+### Prioridade 2 — Expansão Progressiva Desktop & Comparativos
 
 | Prancha | Arquivo | Tela / Assunto coberto | Etapa |
 |---|---|---|---|
-| **01** | [`docs/design/01-design-system-tokens.png`](./docs/design/01-design-system-tokens.png) | Folha de Design System, tokens white-label, 6 cores BNCC, 4 faixas SAEB/SPAECE, tipografia e componentes | Etapa 2+ |
-| **02** | [`docs/design/02-login-e-whitelabel.png`](./docs/design/02-login-e-whitelabel.png) | Login sem e-mail (LGPD) da Escola #1 (`Promover`) + comparativo com 2 escolas parceiras (`exibir_promover: true/false`) | Etapa 2 |
-| **03** | [`docs/design/03-aluno-home-desktop-mobile.png`](./docs/design/03-aluno-home-desktop-mobile.png) | Home do Aluno (Desktop + Mobile com bottom-nav de 4 abas), 4 bimestres fixos e grid das 6 áreas BNCC | Etapa 2–3 |
-| **04** | [`docs/design/04-aluno-teoria-e-dicas.png`](./docs/design/04-aluno-teoria-e-dicas.png) | Tela de Estudo: teoria didática, ilustração SVG real (`ef07-mat-b1-01`), caixa *"Guarde isso!"* e Dicas rápidas | Etapa 3 |
-| **05** | [`docs/design/05-aluno-questoes-15.png`](./docs/design/05-aluno-questoes-15.png) | Motor das 15 questões (`A–D` fixas, 5/6/4): Desktop no estado *Errou + motivo* e Mobile no estado *Acertou* | Etapa 3 |
-| **06** | [`docs/design/06-relatorio-diagnostico.png`](./docs/design/06-relatorio-diagnostico.png) | Relatório Diagnóstico Final (6 blocos SAEB/SPAECE, pronto para `@media print` A4) + preview do resumo WhatsApp para pais | Etapa 3 |
-| **07** | [`docs/design/07-painel-professor-mapa-calor.png`](./docs/design/07-painel-professor-mapa-calor.png) | Painel Docente / Coordenação (`professor.html` / `escola.html`): barra escura, KPIs, Mapa de Calor BNCC e alunos em alerta | Etapa 2–3 |
-| **08** | [`docs/design/08-editor-delta-professor.png`](./docs/design/08-editor-delta-professor.png) | Editor *"Personalizar para minha escola"* (delta JSON, upload WebP `≤ 150 KB`, ocultar/editar/adicionar questão e preview) | Etapa 4 |
+| **02** | [`docs/design/02-login-e-whitelabel.png`](./docs/design/02-login-e-whitelabel.png) | Login Desktop Escola #1 (`Promover`) + comparativo com 2 escolas parceiras (`exibir_promover: true/false`) | Etapa 2 |
+| **03** | [`docs/design/03-aluno-home-desktop-mobile.png`](./docs/design/03-aluno-home-desktop-mobile.png) | Expansão Desktop + Mobile lado a lado da Home do Aluno (grid `3×2` no desktop) | Etapa 2–3 |
+| **04** | [`docs/design/04-aluno-teoria-e-dicas.png`](./docs/design/04-aluno-teoria-e-dicas.png) | Expansão Desktop da tela de Estudo (2 colunas: Teoria+SVG à esquerda, Dicas+CTA à direita) | Etapa 3 |
+| **05** | [`docs/design/05-aluno-questoes-15.png`](./docs/design/05-aluno-questoes-15.png) | Expansão Desktop (`Errou + motivo`) e Mobile (`Acertou`) do motor das 15 questões | Etapa 3 |
+| **06** | [`docs/design/06-relatorio-diagnostico.png`](./docs/design/06-relatorio-diagnostico.png) | Versão completa A4/PDF (`@media print`) do Relatório Diagnóstico + preview do WhatsApp para pais | Etapa 3 |
+| **07** | [`docs/design/07-painel-professor-mapa-calor.png`](./docs/design/07-painel-professor-mapa-calor.png) | Expansão Desktop do Painel Docente / Coordenação com tabela completa do Mapa de Calor BNCC | Etapa 2–3 |
+| **08** | [`docs/design/08-editor-delta-professor.png`](./docs/design/08-editor-delta-professor.png) | Editor *"Personalizar para minha escola"* no Desktop (delta JSON, upload WebP `≤ 150 KB` e preview) | Etapa 4 |
 
 ---
 
@@ -117,29 +129,39 @@ body {
 
 ---
 
-## 5. Responsividade, Toque e Navegação
+## 5. Responsividade Mobile-First (`min-width` obrigatório)
 
-- **Desktop (`>= 1024px`):**
-  - Aluno: topbar horizontal fixa (`Início`, `Matérias`, `Tarefas`, `Boletim`), `max-width: 1120px`, grid `3×2` para as 6 áreas BNCC.
-  - Professor / Gestão: topbar escura + sidebar fixa (`228px`) à esquerda.
-- **Tablet (`768px – 1023px`):**
-  - Grid de matérias `2×3`; tabelas do Mapa de Calor com rolagem horizontal suave (`overflow-x: auto`).
-- **Mobile (`<= 767px`, testado até `360px`):**
-  - Aluno: topbar compacta (`ícone + título + constância + série`) + **Bottom Nav fixa** com **4 abas** (`Início`, `Matérias`, `Tarefas`, `Boletim`).
-  - Seletor dos **4 bimestres fixos** em barra segmentada horizontal única (`1º Bim | 2º Bim | 3º Bim | 4º Bim`).
-  - Botões, alternativas `A–D` e chips de motivo de erro com **área de toque mínima de `44×44 px`**.
+> **Regra de ouro:** o CSS **base** (sem `@media`) é sempre para **celular (`360px–430px`)**. Tablet e Desktop entram apenas como **expansão progressiva** via `@media (min-width: ...)`. **Proibido** escrever layout Desktop-First com `@media (max-width: ...)` para espremer o mobile.
+
+- **Base Mobile (`360px–767px`, padrão — Pranchas `09`, `10`, `11`):**
+  - Coluna única em Login, Teoria + SVG, Dicas, Questões, Relatório Diagnóstico e Painel Docente.
+  - Botões principais **full-width** na **zona do polegar** (rodapé fixo ou base do card), área de toque mínima **`44×44 px`**.
+  - **Bottom Nav fixa** com **4 abas**:
+    - Aluno: `Início`, `Matérias`, `Tarefas`, `Boletim`.
+    - Professor: `Alertas`, `Calor`, `Tarefas`, `Editar`.
+  - Seletor dos **4 bimestres fixos** em barra segmentada única (`1º Bim | 2º Bim | 3º Bim | 4º Bim`).
+  - Grid `2×3` para as 6 áreas BNCC na Home do Aluno.
+  - **Mapa de Calor no celular:** **cards verticais por habilidade BNCC** (zero tabela horizontal quebrando a tela).
+- **Expansão Tablet (`@media (min-width: 768px)`):**
+  - Mais respiro lateral, alternativas `A–D` podem passar para grade `2×2`, tabelas do Mapa de Calor com rolagem horizontal suave (`overflow-x: auto`).
+- **Expansão Desktop (`@media (min-width: 1024px)` — Pranchas `02`–`08`):**
+  - Aluno: topbar horizontal fixa (`Início`, `Matérias`, `Tarefas`, `Boletim`), `max-width: 1120px`, grid `3×2` para as 6 áreas BNCC, Estudo em 2 colunas (Teoria+SVG / Dicas+CTA).
+  - Professor / Gestão: topbar escura + sidebar fixa (`228px`) à esquerda, Mapa de Calor em tabela completa e Editor Delta lado a lado.
 
 ---
 
 ## 6. Checklist Visual para IAs antes de concluir qualquer Etapa
 
-- [ ] A tela segue fielmente a prancha correspondente em `docs/design/`?
+- [ ] **Mobile-First real:** CSS base escrito para `360px–430px`, expandindo **apenas** com `@media (min-width: 768px)` / `1024px`?
+- [ ] **Pranchas consultadas na ordem certa:** `01`, `09`, `10`, `11` (mobile) primeiro; `02`–`08` (desktop) como expansão?
+- [ ] **Zona do polegar:** CTAs principais full-width e acessíveis, toque mínimo `44×44 px`, bottom-nav fixa de 4 abas no aluno e no professor?
+- [ ] **Sem tabela quebrada no mobile:** Mapa de Calor exibido em cards verticais em `< 768px`?
 - [ ] Todas as cores de marca usam variáveis `--escola-*` (zero `#1D2A44` ou `#FFD23F` hardcoded onde deveria adaptar ao white-label)?
 - [ ] Contraste WCAG AA (`>= 4.5:1`) preservado em botões, badges BNCC e células do Mapa de Calor?
 - [ ] Layout mobile verificado em `360px` sem sobreposição de texto ou overflow horizontal?
 - [ ] Alternativas das questões exibidas na ordem fixa **`A`, `B`, `C`, `D`** (nunca embaralhadas)?
 - [ ] Selo discreto *"Personalizado pela escola"* aparece apenas quando existe delta aplicado?
 - [ ] Rodapé *"Powered by Promover"* respeita a flag `exibir_promover`?
-- [ ] SVGs didáticos `<= 25 KB`, sem `<script>`, sem links externos e legíveis em fundo claro?
+- [ ] SVGs didáticos `<= 25 KB`, sem `<script>`, sem links externos e legíveis em `360px`?
 - [ ] Imagens de upload passam por compressão **WebP (`<= 150 KB`, máx. `1200 px`)**?
 - [ ] Relatório Diagnóstico imprime limpo em **1 folha A4** via `window.print()`?
