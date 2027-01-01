@@ -91,6 +91,7 @@ Crianças e adolescentes de 11–14 anos **não** precisam informar e-mail pesso
   - **Staff (`super_admin`, `coordenador`, `professor`)** entra com e-mail real normalmente.
 - **Isolamento em computadores compartilhados (laboratório):**
   - Chaves de `localStorage` **sempre** usam prefixo `<escola_slug>:<user_id>`.
+  - Tela de boas-vindas exibe troca rápida: *"Continuar como [Nome] · Não sou [Nome] / Trocar aluno"*.
   - Botão **Sair** limpa o estado da sessão atual para o próximo aluno não ver dados do colega.
 
 ---
@@ -105,6 +106,8 @@ Crianças e adolescentes de 11–14 anos **não** precisam informar e-mail pesso
   4. **15 questões comentadas** (`q01`..`q15`: 5 Básicas → 6 Intermediárias → 4 Desafio, alternativas `A–D` fixas, explicação imediata)
   5. **Relatório Diagnóstico Final** *(especificação completa abaixo)*
 - **Busca instantânea de assuntos (custo R$ 0 / offline):** acessível em **1 toque pela lupa `🔍` na topbar do `Início`** ou pela **barra fixa no topo de `Matérias`** (`#/buscar`). Pesquisa **100% no cliente** sobre `conteudo/mapa-bncc.json` (zero consultas ao Supabase), ignorando acentos/maiúsculas, varrendo os 4 bimestres da série do aluno e permitindo expandir para séries anteriores (`6º–9º ano`) para reforço de base — sem exibir códigos técnicos BNCC.
+- **Checkpoints & salvamento questão a questão:** a cada resposta nas 15 questões, salva automaticamente (nunca perde progresso se a internet cair ou o celular fechar) e celebra a passagem de nível (`5 Básicas ✓ → 6 Intermediárias → 4 Desafio`).
+- **Acessibilidade de leitura (`A- / A+`):** controle discreto de tamanho de fonte na tela de Teoria e Questões para facilitar leitura em celulares pequenos ou por alunos com dislexia.
 - **Motivação saudável (herdando os aprendizados do ENEM):** sem XP vazio, com constância semanal leve, medalhas por assunto/bimestre concluído e destaque positivo para superação de erros.
 
 ---

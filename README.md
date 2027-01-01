@@ -32,6 +32,8 @@ promover-fund2/
 ├── ESPECIFICACAO_CONTEUDO.md     # Contrato JSON BNCC + SVGs + 15 questões + Delta
 ├── BANCO_DE_DADOS.md             # Schema ER, RLS, Edge Functions e consumo Free
 ├── GUIA_VISUAL.md                # Sistema visual "Caderno Vivo BNCC" e tokens CSS
+├── CODEX_TRABALHO.md             # Trava de escopo segura para o OpenAI Codex (só conteúdo)
+├── PLANO_CONTEUDO_BNCC.md        # Grade curricular fechada (Lotes 1 e 2 · 72 assuntos)
 ├── ROADMAP_EXECUCAO.md           # Plano de execução (Etapas 0–5) e prompts prontos
 ├── RASTREABILIDADE.md            # Requisitos (RF/RNF/SEC), ADRs e versões
 ├── README.md                     # Visão geral do projeto

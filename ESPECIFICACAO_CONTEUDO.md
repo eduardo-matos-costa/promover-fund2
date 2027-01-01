@@ -52,7 +52,10 @@ Campos obrigatórios:
   - **6 Intermediárias** (`nivel: 2`) — `q06` a `q11`
   - **4 Desafio** (`nivel: 3`) — `q12` a `q15`
 - **Alternativas:** exatamente **`A`, `B`, `C`, `D`** (padrão adequado para Fundamental II). **Nunca embaralhe.**
-- **Gabarito (`correta`):** uma das chaves `'A' | 'B' | 'C' | 'D'`.
+- **Gabarito (`correta`):** uma das chaves `'A' | 'B' | 'C' | 'D'`, **equilibrado** (cada letra entre **2 e 6 vezes** nas 15 questões, sem alternativas duplicadas).
+- **SVG obrigatório:** pelo menos **1 bloco de teoria** deve trazer `svg` didático com `viewBox` explícito (`<= 25 KB`, fonte legível no celular).
+- **Busca offline (`temas_aluno`):** cada entrada em `conteudo/mapa-bncc.json` deve trazer `temas_aluno` com **2 ou mais termos cotidianos** (sem código BNCC) para alimentar `#/buscar`.
+- **Leitura mobile:** parágrafos curtos (2–4 linhas em telas de `360px`).
 - **Habilidade (`habilidade`):** deve pertencer à lista `habilidades_bncc` do próprio assunto.
 - **Comentário (`comentario`):** explicação clara, passo a passo e acolhedora (não apenas "a resposta é B").
 - **Enunciado (`enunciado`):** linguagem adequada a 11–14 anos, contextualizada no cotidiano quando possível, sem erros de `pt-BR`.

@@ -25,6 +25,7 @@
       "ordem": 1,
       "titulo": "Números inteiros, reta numérica e operações básicas",
       "habilidades_bncc": ["EF07MA01", "EF07MA02", "EF07MA04"],
+      "temas_aluno": ["Reta numérica", "Saldo e temperatura", "Regra dos sinais", "Números negativos", "Módulo"],
       "prereqs": [],
       "minutos": 20,
       "status": "exemplo",

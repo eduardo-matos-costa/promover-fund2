@@ -14,7 +14,8 @@
 | 4 | `main` (`mobile-first`) | Reforço da arquitetura **Mobile-First real** (`@media min-width`, zona do polegar, bottom-nav aluno/professor) + 3 pranchas mobile dedicadas (`09`–`11`) | Concluído |
 | 5 | `main` (`linguagem-aluno`) | Remoção de códigos técnicos BNCC (`EF07MAxx`) e IDs internos da visão do aluno/pais, adotando `titulo_aluno` amigável (pranchas `01`, `03`–`06`, `09`–`11`); códigos mantidos só no painel docente | Concluído |
 | 6 | `main` (`cobertura-100`) | Adicionadas pranchas **`12`–`15`** (`Matérias` → `Assunto` → `Abertura`, `Tarefas`, `Boletim`, `Refazer erros`, `CSV + QR`, `escola.html` e `admin.html`) + Mapa Completo de Rotas e Estados de UI em `GUIA_VISUAL.md` | Concluído |
-| 7 | `main` (`busca-assuntos`) | Adicionada busca instantânea de assuntos client-side/offline (lupa no `Início` em `03`/`09`, barra fixa em `Matérias` em `12` e nova prancha **`16-mobile-busca-assuntos.png`**) | **Atual** |
+| 7 | `main` (`busca-assuntos`) | Adicionada busca instantânea de assuntos client-side/offline (lupa no `Início` em `03`/`09`, barra fixa em `Matérias` em `12` e nova prancha **`16-mobile-busca-assuntos.png`**) | Concluído |
+| 8 | `main` (`codex-ready`) | Análise profunda de UX + preparação segura para o **OpenAI Codex**: `CODEX_TRABALHO.md`, `PLANO_CONTEUDO_BNCC.md` (72 assuntos), `temas_aluno`, 7 novas travas em `scripts/validar.js` (equilíbrio de gabarito, SVG obrigatório, anti-duplicação e anti-vazamento BNCC) | **Atual** |
 
 ---
 

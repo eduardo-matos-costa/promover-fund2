@@ -12,6 +12,8 @@ function fail(msg) {
 }
 
 const BNCC_RE = /^EF(0[6-9]|69|67|89)(LP|MA|CI|HI|GE|LI)\d{2}$/;
+const BNCC_TEXT_RE = /\bEF(0[6-9]|69|67|89)(LP|MA|CI|HI|GE|LI)\d{2}\b/i;
+const XSS_RE = /<script|<foreignObject|\bon[a-z]+\s*=/i;
 const ASSUNTO_ID_RE = /^ef0[6-9]-(por|mat|cie|his|geo|ing)-b[1-4]-\d{2}$/;
 const AREAS_VALIDAS = new Set(['por', 'mat', 'cie', 'his', 'geo', 'ing']);
 const SERIES_VALIDAS = new Set(['ef06', 'ef07', 'ef08', 'ef09']);
@@ -24,6 +26,8 @@ const obrigatorios = [
   'ESPECIFICACAO_CONTEUDO.md',
   'BANCO_DE_DADOS.md',
   'GUIA_VISUAL.md',
+  'CODEX_TRABALHO.md',
+  'PLANO_CONTEUDO_BNCC.md',
   'ROADMAP_EXECUCAO.md',
   'RASTREABILIDADE.md',
   'README.md',
@@ -127,6 +131,7 @@ if (mapa) {
   }
 
   const idsMapa = new Set();
+  const arquivosMapa = new Map();
   for (const a of (mapa.assuntos || [])) {
     totalAssuntosMapa++;
     if (!ASSUNTO_ID_RE.test(a.id)) fail('mapa-bncc.json: ID inválido ' + a.id);
@@ -139,10 +144,36 @@ if (mapa) {
     } else {
       a.habilidades_bncc.forEach((h) => { if (!BNCC_RE.test(h)) fail('mapa-bncc.json: código BNCC inválido ' + h + ' em ' + a.id); });
     }
-    if (a.arquivo && !fs.existsSync(path.join(root, a.arquivo))) {
-      fail('mapa-bncc.json: arquivo ausente ' + a.arquivo);
+    if (!Array.isArray(a.temas_aluno) || a.temas_aluno.length < 2) {
+      fail('mapa-bncc.json: temas_aluno deve ter >= 2 itens em ' + a.id);
+    } else {
+      a.temas_aluno.forEach((t) => {
+        if (typeof t !== 'string' || !t.trim()) fail('mapa-bncc.json: tema_aluno vazio em ' + a.id);
+        if (BNCC_TEXT_RE.test(String(t))) fail('mapa-bncc.json: código BNCC vazou em temas_aluno de ' + a.id);
+      });
+    }
+    if (a.arquivo) {
+      const norm = a.arquivo.replace(/\\/g, '/');
+      arquivosMapa.set(norm, a.id);
+      if (!fs.existsSync(path.join(root, a.arquivo))) {
+        fail('mapa-bncc.json: arquivo ausente ' + a.arquivo);
+      }
     }
   }
+
+  // Verificar sincronia de arquivos oficiais em conteudo/ef06..ef09/
+  assuntoFilesSyncCheck(arquivosMapa, idsMapa);
+}
+
+function assuntoFilesSyncCheck(arquivosMapa, idsMapa) {
+  ['ef06', 'ef07', 'ef08', 'ef09'].forEach((s) => {
+    walkFiles(path.join(root, 'conteudo', s), ['.json']).forEach((fp) => {
+      const rel = path.relative(root, fp).replace(/\\/g, '/');
+      if (!arquivosMapa.has(rel)) fail('Assunto fora do mapa-bncc.json: ' + rel);
+      const idBase = path.basename(fp, '.json');
+      if (!idsMapa.has(idBase)) fail('ID do assunto ausente em mapa-bncc.json: ' + rel);
+    });
+  });
 }
 
 // 5. Validar todos os arquivos de assunto em conteudo/**/*.json (exceto mapa-bncc.json)
@@ -164,6 +195,18 @@ assuntoFiles.forEach((fp) => {
   if (!AREAS_VALIDAS.has(doc.area)) fail(rel + ': area inválida ' + doc.area);
   if (![1, 2, 3, 4].includes(doc.bimestre)) fail(rel + ': bimestre inválido ' + doc.bimestre);
 
+  // Caminho oficial obrigatório para arquivos fora de conteudo/exemplo/
+  const relNorm = rel.replace(/\\/g, '/');
+  if (!relNorm.startsWith('conteudo/exemplo/')) {
+    const expectedPath = `conteudo/${doc.serie}/${doc.area}/${doc.id}.json`;
+    if (relNorm !== expectedPath) fail(rel + ': caminho oficial deve ser ' + expectedPath);
+  }
+
+  // Anti-vazamento BNCC no cabeçalho do aluno
+  if (BNCC_TEXT_RE.test(String(doc.titulo || '')) || BNCC_TEXT_RE.test(String(doc.subtitulo || ''))) {
+    fail(rel + ': código BNCC não pode aparecer em titulo/subtitulo visíveis ao aluno');
+  }
+
   const habs = new Set();
   if (!Array.isArray(doc.habilidades_bncc) || !doc.habilidades_bncc.length) {
     fail(rel + ': habilidades_bncc ausente');
@@ -173,30 +216,53 @@ assuntoFiles.forEach((fp) => {
       if (!h || typeof h.titulo_aluno !== 'string' || !h.titulo_aluno.trim() || h.titulo_aluno.trim().length > 40) {
         fail(rel + ': habilidade sem titulo_aluno válido (1..40 chars) ' + (h && h.codigo));
       }
+      if (BNCC_TEXT_RE.test(String(h && h.titulo_aluno || '')) || BNCC_TEXT_RE.test(String(h && h.descricao_aluno || ''))) {
+        fail(rel + ': código BNCC vazou em titulo_aluno/descricao_aluno de ' + (h && h.codigo));
+      }
       if (!h || !h.descricao_aluno) fail(rel + ': habilidade sem descricao_aluno ' + (h && h.codigo));
       if (h && h.codigo) habs.add(h.codigo);
     });
   }
 
+  let temSvg = false;
   if (!Array.isArray(doc.teoria) || doc.teoria.length < 3) fail(rel + ': teoria deve ter >= 3 blocos');
   (doc.teoria || []).forEach((t, i) => {
     if (!t.id || !t.titulo || !t.html || !t.guarde) fail(rel + ' teoria[' + i + ']: campo obrigatório ausente');
+    if (XSS_RE.test(String(t.html || '')) || XSS_RE.test(String(t.guarde || '')) || XSS_RE.test(String(t.titulo || ''))) {
+      fail(rel + ' teoria[' + i + ']: HTML/handler inseguro detectado');
+    }
+    if (BNCC_TEXT_RE.test(String(t.titulo || '')) || BNCC_TEXT_RE.test(String(t.html || '')) || BNCC_TEXT_RE.test(String(t.guarde || ''))) {
+      fail(rel + ' teoria[' + i + ']: código BNCC vazou em texto visível ao aluno');
+    }
     if (t.svg) {
+      temSvg = true;
       if (Buffer.byteLength(t.svg, 'utf8') > 25 * 1024) fail(rel + ' teoria[' + i + ']: svg > 25 KB');
+      if (!/\bviewBox\s*=/i.test(t.svg)) fail(rel + ' teoria[' + i + ']: svg sem viewBox explícito');
       const svgCheck = t.svg.replace(/xmlns\s*=\s*['"]http:\/\/www\.w3\.org\/2000\/svg['"]/gi, '');
       if (/<script|<foreignObject|\bon[a-z]+\s*=|https?:\/\//i.test(svgCheck)) {
         fail(rel + ' teoria[' + i + ']: svg com conteúdo inseguro/externo');
       }
     }
   });
+  if (!temSvg) fail(rel + ': assunto deve ter pelo menos 1 bloco de teoria com SVG didático');
 
   if (!Array.isArray(doc.dicas) || doc.dicas.length < 3) fail(rel + ': dicas deve ter >= 3 itens');
+  (doc.dicas || []).forEach((d, i) => {
+    if (!d || !d.titulo || !d.texto) fail(rel + ' dicas[' + i + ']: titulo/texto ausente');
+    if (XSS_RE.test(String(d && d.titulo || '')) || XSS_RE.test(String(d && d.texto || ''))) {
+      fail(rel + ' dicas[' + i + ']: HTML/handler inseguro detectado');
+    }
+    if (BNCC_TEXT_RE.test(String(d && d.titulo || '')) || BNCC_TEXT_RE.test(String(d && d.texto || ''))) {
+      fail(rel + ' dicas[' + i + ']: código BNCC vazou em dicas visíveis ao aluno');
+    }
+  });
 
   const qs = doc.questoes || [];
   if (!Array.isArray(qs) || qs.length !== 15) {
     fail(rel + ': esperado exatamente 15 questões, encontrado ' + qs.length);
   } else {
     const niveis = { 1: 0, 2: 0, 3: 0 };
+    const distGabarito = { A: 0, B: 0, C: 0, D: 0 };
     qs.forEach((q, idx) => {
       totalQuestoes++;
       const expectedId = 'q' + String(idx + 1).padStart(2, '0');
@@ -207,13 +273,30 @@ assuntoFiles.forEach((fp) => {
       const keys = Object.keys(q.alternativas || {});
       if (JSON.stringify(keys) !== JSON.stringify(ALTS_ESPERADAS)) {
         fail(rel + ' ' + q.id + ': alternativas devem ser exatamente A, B, C, D');
+      } else {
+        const normAlts = keys.map((k) => String(q.alternativas[k] || '').trim().toLowerCase());
+        if (normAlts.some((v) => !v)) fail(rel + ' ' + q.id + ': alternativa vazia');
+        if (new Set(normAlts).size !== 4) fail(rel + ' ' + q.id + ': alternativas duplicadas');
       }
       if (!ALTS_ESPERADAS.includes(q.correta)) fail(rel + ' ' + q.id + ': gabarito inválido');
-      if (!q.enunciado || !q.comentario) fail(rel + ' ' + q.id + ': enunciado/comentario ausente');
+      else distGabarito[q.correta]++;
+      const enun = String(q.enunciado || '').trim();
+      const com = String(q.comentario || '').trim();
+      if (enun.length < 15) fail(rel + ' ' + q.id + ': enunciado curto demais (< 15 chars)');
+      if (com.length < 30) fail(rel + ' ' + q.id + ': comentario curto demais (< 30 chars)');
+      if (XSS_RE.test(enun) || XSS_RE.test(com)) fail(rel + ' ' + q.id + ': HTML/handler inseguro em questão');
+      if (BNCC_TEXT_RE.test(enun) || BNCC_TEXT_RE.test(com)) {
+        fail(rel + ' ' + q.id + ': código BNCC vazou em enunciado/comentario visíveis ao aluno');
+      }
     });
     if (niveis[1] !== 5 || niveis[2] !== 6 || niveis[3] !== 4) {
       fail(rel + ': distribuição de níveis deve ser 5/6/4 (encontrado ' + niveis[1] + '/' + niveis[2] + '/' + niveis[3] + ')');
     }
+    ALTS_ESPERADAS.forEach((l) => {
+      if (distGabarito[l] < 2 || distGabarito[l] > 6) {
+        fail(rel + ': gabarito desequilibrado (letra ' + l + ' aparece ' + distGabarito[l] + 'x; esperado 2..6)');
+      }
+    });
   }
 });
 

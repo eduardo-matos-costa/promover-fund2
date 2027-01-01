@@ -16,7 +16,8 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
 4. **`BANCO_DE_DADOS.md`** — schema Postgres multi-tenant, RLS, Edge Functions e orçamento do Supabase Free.
 5. **`ROADMAP_EXECUCAO.md`** — etapas 0 a 5, critérios de pronto e ordem correta de construção.
 6. **`GUIA_VISUAL.md`** + pranchas em **`docs/design/*.png`** — tokens CSS white-label, design system e referências visuais obrigatórias de todas as telas.
-7. **`RASTREABILIDADE.md`** — requisitos (`RF`, `RNF`, `SEC`), decisões arquiteturais (`ADR`) e histórico de versões.
+7. **`PLANO_CONTEUDO_BNCC.md`** e **`CODEX_TRABALHO.md`** — grade curricular fechada (Lote 1 e Lote 2) e manual de escopo seguro para produção de conteúdo com o **OpenAI Codex**.
+8. **`RASTREABILIDADE.md`** — requisitos (`RF`, `RNF`, `SEC`), decisões arquiteturais (`ADR`) e histórico de versões.
 
 ---
 
