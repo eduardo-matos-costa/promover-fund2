@@ -23,10 +23,19 @@ const obrigatorios = [
   'agente.md',
   'ESPECIFICACAO_CONTEUDO.md',
   'BANCO_DE_DADOS.md',
+  'GUIA_VISUAL.md',
   'ROADMAP_EXECUCAO.md',
   'RASTREABILIDADE.md',
   'README.md',
   '.gitignore',
+  'docs/design/01-design-system-tokens.png',
+  'docs/design/02-login-e-whitelabel.png',
+  'docs/design/03-aluno-home-desktop-mobile.png',
+  'docs/design/04-aluno-teoria-e-dicas.png',
+  'docs/design/05-aluno-questoes-15.png',
+  'docs/design/06-relatorio-diagnostico.png',
+  'docs/design/07-painel-professor-mapa-calor.png',
+  'docs/design/08-editor-delta-professor.png',
   'js/config-cloud.example.js',
   'img/logo-promover-claro.svg',
   'img/logo-promover-escuro.svg',
@@ -73,6 +82,14 @@ walkFiles(path.join(root, 'img'), ['.svg']).forEach((fp) => {
   const svgCheck = svg.replace(/xmlns\s*=\s*['"]http:\/\/www\.w3\.org\/2000\/svg['"]/gi, '');
   if (/<script|<foreignObject|\bon[a-z]+\s*=|https?:\/\//i.test(svgCheck)) {
     fail('SVG com conteúdo inseguro/externo: ' + path.relative(root, fp));
+  }
+});
+
+// 3b. Validar peso máximo (2 MB) dos PNGs de referência visual em docs/design/
+walkFiles(path.join(root, 'docs', 'design'), ['.png']).forEach((fp) => {
+  const stat = fs.statSync(fp);
+  if (stat.size > 2 * 1024 * 1024) {
+    fail('Prancha PNG acima de 2 MB: ' + path.relative(root, fp) + ' (' + stat.size + ' B)');
   }
 });
 

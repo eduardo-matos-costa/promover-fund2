@@ -9,7 +9,8 @@
 | # | Versão | Resumo | Status |
 |---|---|---|---|
 | 1 | `v0.1.0-blueprint` | Estrutura inicial completa, governança anti-erro para humanos e IAs, `supabase/schema.sql` multi-tenant, `mapa-bncc.json`, exemplo completo `ef07-mat-b1-01` (15 questões + SVG) e `scripts/validar.js` | Base concluída |
-| 2 | `main` (`logo-f1`) | Aplicação dos ícones oficiais **F1 ("Hexágono 6 áreas BNCC")** — aluno e professor (`img/icon*.svg`, `192/512` e `apple-touch-icon` `180×180`) prontos para os manifests/HTMLs da Etapa 2 | **Atual** |
+| 2 | `main` (`logo-f1`) | Aplicação dos ícones oficiais **F1 ("Hexágono 6 áreas BNCC")** — aluno e professor (`img/icon*.svg`, `192/512` e `apple-touch-icon` `180×180`) prontos para os manifests/HTMLs da Etapa 2 | Concluído |
+| 3 | `main` (`design-system`) | Criação do `GUIA_VISUAL.md` ("Caderno Vivo BNCC") e das 8 pranchas PNG de referência em `docs/design/` para padronizar a implementação das Etapas 2–4 por humanos e IAs | **Atual** |
 
 ---
 
@@ -37,6 +38,7 @@
 | `RNF-01` | Custo fixo R$ 0 | Cloudflare Pages Free + Supabase Free + gráficos/PDF no cliente |
 | `RNF-02` | Baixo consumo (egress) | Base estática na Cloudflare Pages + deltas compactos + compressão WebP `<= 150 KB` |
 | `RNF-03` | Zero-build / PWA offline-first | HTML/CSS/JS vanilla + `sw.js` com `?v=` sincronizado |
+| `RNF-04` | Consistência visual para implementação por humanos e IAs | `GUIA_VISUAL.md` + 8 pranchas PNG em `docs/design/` verificadas por `scripts/validar.js` |
 | `SEC-01` | Isolamento total entre escolas (multi-tenancy) | RLS em todas as tabelas usando funções `private.*` com `(select auth.uid())` |
 | `SEC-02` | LGPD de menores (11–14 anos) | Sem e-mail pessoal, CPF, endereço ou WhatsApp do aluno |
 | `SEC-03` | Proteção contra escalação de privilégio | Trigger `proteger_colunas_perfil()` + sign-up público desligado |

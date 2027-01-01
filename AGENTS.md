@@ -15,7 +15,8 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
 3. **`ESPECIFICACAO_CONTEUDO.md`** — contrato JSON oficial dos assuntos BNCC, SVGs, 15 questões e deltas de edição do professor.
 4. **`BANCO_DE_DADOS.md`** — schema Postgres multi-tenant, RLS, Edge Functions e orçamento do Supabase Free.
 5. **`ROADMAP_EXECUCAO.md`** — etapas 0 a 5, critérios de pronto e ordem correta de construção.
-6. **`RASTREABILIDADE.md`** — requisitos (`RF`, `RNF`, `SEC`), decisões arquiteturais (`ADR`) e histórico de versões.
+6. **`GUIA_VISUAL.md`** + pranchas em **`docs/design/*.png`** — tokens CSS white-label, design system e referências visuais obrigatórias de todas as telas.
+7. **`RASTREABILIDADE.md`** — requisitos (`RF`, `RNF`, `SEC`), decisões arquiteturais (`ADR`) e histórico de versões.
 
 ---
 
@@ -39,7 +40,7 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
    - SVGs didáticos: leves (`<= 25 KB`), sem `<script>`, sem handlers inline (`onload`, `onclick`) e sem links externos.
    - Imagens enviadas pelo professor: devem ser comprimidas no navegador para **WebP (`<= 150 KB`, largura máx. `1200 px`)** antes do upload.
 10. **Stack zero-build (HTML/CSS/JS vanilla + PWA):** sem framework obrigatório, sem `npm run build` para o site. Sempre que alterar CSS/JS, sincronize o mesmo `?v=<versao>` em todos os HTMLs e no `sw.js` (incluindo `CACHE`).
-11. **White-label preparado:** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.). Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com a **Promover** cadastrada como **Escola #1** (`slug = 'promover'`).
+11. **White-label preparado:** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.) seguindo **`GUIA_VISUAL.md`** e as 8 pranchas em **`docs/design/`**. Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com a **Promover** cadastrada como **Escola #1** (`slug = 'promover'`).
 12. **Validação obrigatória antes de qualquer commit:** rode `node scripts/validar.js` e confirme `"status": "OK"`.
 13. **Idioma:** toda interface, documentação, comentários de código e respostas devem ser em **Português do Brasil (`pt-BR`)**.
 
