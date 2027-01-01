@@ -165,6 +165,9 @@ assuntoFiles.forEach((fp) => {
   } else {
     doc.habilidades_bncc.forEach((h) => {
       if (!h || !BNCC_RE.test(h.codigo)) fail(rel + ': código BNCC inválido ' + (h && h.codigo));
+      if (!h || typeof h.titulo_aluno !== 'string' || !h.titulo_aluno.trim() || h.titulo_aluno.trim().length > 40) {
+        fail(rel + ': habilidade sem titulo_aluno válido (1..40 chars) ' + (h && h.codigo));
+      }
       if (!h || !h.descricao_aluno) fail(rel + ': habilidade sem descricao_aluno ' + (h && h.codigo));
       if (h && h.codigo) habs.add(h.codigo);
     });

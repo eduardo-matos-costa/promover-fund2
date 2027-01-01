@@ -99,7 +99,7 @@ Crianças e adolescentes de 11–14 anos **não** precisam informar e-mail pesso
 
 - Cada assunto foi pensado para **15–25 minutos** (linguagem clara, direta e respeitosa para 11–14 anos — sem infantilizar e sem jargão de cursinho pré-vestibular).
 - Fluxo de cada assunto:
-  1. **Abertura** (o que vai aprender + habilidades BNCC em linguagem simples + pré-requisito)
+  1. **Abertura** (o que vai aprender + temas/objetivos em linguagem simples, **sem códigos BNCC técnicos** + pré-requisito)
   2. **Teoria didática** (blocos curtos + exemplos cotidianos + **ilustrações SVG** leves)
   3. **Dicas rápidas** ("atalhos e pegadinhas comuns")
   4. **15 questões comentadas** (`q01`..`q15`: 5 Básicas → 6 Intermediárias → 4 Desafio, alternativas `A–D` fixas, explicação imediata)
@@ -130,8 +130,9 @@ Como o usuário não tinha o modelo antigo em mãos, fica definida abaixo a espe
    - **Básicas** (`x/5`) — se `< 4/5`, dispara alerta prioritário de base.
    - **Intermediárias** (`x/6`)
    - **Desafio** (`x/4`)
-3. **Desempenho por Habilidade BNCC:**
-   - Barra horizontal por código (ex.: `EF07MA01 — 4/5 (80%)`, `EF07MA02 — 2/5 (40%)`, `EF07MA04 — 5/5 (100%)`), exibindo a **descrição amigável** da habilidade (nunca só o código seco).
+3. **Desempenho por Assunto / Habilidade:**
+   - **Visão do Aluno e dos Pais:** exibe apenas o **nome amigável** (`titulo_aluno` + `descricao_aluno`), ex.: **`Reta numérica — 4/5 (80%)`**, **`Saldo e temperatura — 2/5 (40%)`**, **`Regra dos sinais — 5/5 (100%)`** — **sem códigos técnicos `EF07MAxx`**.
+   - **Visão do Professor / Coordenação:** pode exibir o código oficial BNCC ao lado do nome amigável para planejamento pedagógico e Mapa de Calor.
 4. **Diagnóstico dos Erros (por que errou):**
    - Ao errar uma questão, o aluno (opcionalmente e em 1 toque) marca o motivo: `Faltou conteúdo`, `Interpretação`, `Desatenção / conta` ou `Pressa`.
    - O relatório consolida qual causa apareceu mais vezes para orientar a revisão em sala.
@@ -140,7 +141,7 @@ Como o usuário não tinha o modelo antigo em mãos, fica definida abaixo a espe
    - Lista as questões erradas com botão **Refazer só os erros**.
 6. **Ações do Relatório (custo R$ 0):**
    - **Baixar / Imprimir PDF** (CSS `@media print` limpo em 1 folha A4).
-   - **Copiar resumo para pais (WhatsApp):** gera um texto curto e acolhedor com nota, faixa, habilidade forte e habilidade para reforçar em casa (sem expor notas de outros alunos).
+   - **Copiar resumo para pais (WhatsApp):** gera um texto curto e acolhedor com nota, faixa, ponto forte e ponto para reforçar em casa (**sem códigos BNCC** e sem expor notas de outros alunos).
 
 ### 7.3 Visão agregada para Professor e Coordenação (Mapa de Calor BNCC)
 

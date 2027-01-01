@@ -41,8 +41,9 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
    - Imagens enviadas pelo professor: devem ser comprimidas no navegador para **WebP (`<= 150 KB`, largura máx. `1200 px`)** antes do upload.
 10. **Stack zero-build + Mobile-First real (`360px–430px` primeiro):** HTML/CSS/JS vanilla sem framework obrigatório e sem `npm run build` para o site. Escreva o CSS base para **celular** (`360px–430px`, toque mín. `44×44 px`, bottom-nav de 4 abas, CTAs na zona do polegar) e expanda **apenas** com `@media (min-width: 768px)` e `@media (min-width: 1024px)`. Sempre que alterar CSS/JS, sincronize o mesmo `?v=<versao>` em todos os HTMLs e no `sw.js` (incluindo `CACHE`).
 11. **White-label preparado:** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.) seguindo **`GUIA_VISUAL.md`** e as **11 pranchas em `docs/design/`** (comece obrigatoriamente pelas Mobile-First **`09`, `10`, `11` + `01`**). Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com a **Promover** cadastrada como **Escola #1** (`slug = 'promover'`).
-12. **Validação obrigatória antes de qualquer commit:** rode `node scripts/validar.js` e confirme `"status": "OK"`.
-13. **Idioma:** toda interface, documentação, comentários de código e respostas devem ser em **Português do Brasil (`pt-BR`)**.
+12. **Linguagem humana para alunos e pais:** **nunca** exiba códigos técnicos da BNCC (`EF07MA01`, `EF07MA02`…) nem IDs internos (`ef07-mat-b1-01`, `ef06-mat-b1-02`) nas telas do aluno ou no resumo WhatsApp para pais. Mostre sempre o nome amigável **`titulo_aluno`** e **`descricao_aluno`**. Códigos oficiais BNCC são **exclusivos** do painel do professor/coordenação e dos arquivos internos JSON.
+13. **Validação obrigatória antes de qualquer commit:** rode `node scripts/validar.js` e confirme `"status": "OK"`.
+14. **Idioma:** toda interface, documentação, comentários de código e respostas devem ser em **Português do Brasil (`pt-BR`)**.
 
 ---
 
@@ -54,6 +55,7 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
 - Misturar o `localStorage` de duas escolas/alunos no mesmo computador de laboratório escolar → **proibido**; isole as chaves por `<escola_slug>:<user_id>`.
 - Criar conteúdo com menos ou mais de 15 questões ou com alternativa `E` fora do contrato → o `scripts/validar.js` vai reprovar.
 - Escrever CSS desktop-first (`@media (max-width: ...)`) ou tabelas largas quebrando telas de `360px` → **proibido**; comece sempre pelo celular (`@media (min-width: ...)`) e renderize o Mapa de Calor em cards verticais no mobile.
+- Mostrar códigos BNCC (`EF07MA01`) ou IDs internos (`ef07-mat-b1-01`) para o aluno ou no resumo WhatsApp para pais → **proibido**; exiba sempre `titulo_aluno` / `descricao_aluno` (códigos ficam só para professor/coordenação).
 - Editar/mover arquivos de `ciclo2` (Promover ENEM) ao trabalhar aqui → **proibido**.
 
 ---

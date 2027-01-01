@@ -37,7 +37,7 @@ Campos obrigatórios:
 | `titulo` | `string` | Claro e direto (até 90 caracteres) |
 | `subtitulo` | `string` | Frase curta explicando o objetivo para o aluno |
 | `minutos` | `number` | Tempo estimado (recomendado `15–25`) |
-| `habilidades_bncc` | `array` | Lista de `{ codigo, descricao_aluno, descricao_oficial? }` |
+| `habilidades_bncc` | `array` | Lista de `{ codigo, titulo_aluno, descricao_aluno, descricao_oficial? }` — **`titulo_aluno` (2–4 palavras, máx. 40 chars)** e `descricao_aluno` são exibidos ao aluno e aos pais; `codigo` (`EF07MAxx`) é exclusivo do painel do professor/coordenação |
 | `prereqs` | `string[]` | IDs de assuntos anteriores (pode ser outra série!) |
 | `teoria` | `array` | Mínimo **3 blocos** `{ id, titulo, html, guarde, svg? }` |
 | `dicas` | `array` | Mínimo **3 dicas** `{ titulo, texto }` |

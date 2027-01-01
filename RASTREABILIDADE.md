@@ -11,7 +11,8 @@
 | 1 | `v0.1.0-blueprint` | Estrutura inicial completa, governança anti-erro para humanos e IAs, `supabase/schema.sql` multi-tenant, `mapa-bncc.json`, exemplo completo `ef07-mat-b1-01` (15 questões + SVG) e `scripts/validar.js` | Base concluída |
 | 2 | `main` (`logo-f1`) | Aplicação dos ícones oficiais **F1 ("Hexágono 6 áreas BNCC")** — aluno e professor (`img/icon*.svg`, `192/512` e `apple-touch-icon` `180×180`) prontos para os manifests/HTMLs da Etapa 2 | Concluído |
 | 3 | `main` (`design-system`) | Criação do `GUIA_VISUAL.md` ("Caderno Vivo BNCC") e das 8 pranchas PNG iniciais (`01`–`08`) em `docs/design/` | Concluído |
-| 4 | `main` (`mobile-first`) | Reforço da arquitetura **Mobile-First real** (`@media min-width`, zona do polegar, bottom-nav aluno/professor) + 3 pranchas mobile dedicadas (`09`–`11`) | **Atual** |
+| 4 | `main` (`mobile-first`) | Reforço da arquitetura **Mobile-First real** (`@media min-width`, zona do polegar, bottom-nav aluno/professor) + 3 pranchas mobile dedicadas (`09`–`11`) | Concluído |
+| 5 | `main` (`linguagem-aluno`) | Remoção de códigos técnicos BNCC (`EF07MAxx`) e IDs internos da visão do aluno/pais, adotando `titulo_aluno` amigável (pranchas `01`, `03`–`06`, `09`–`11`); códigos mantidos só no painel docente | **Atual** |
 
 ---
 
@@ -60,3 +61,4 @@
 | `ADR-06` | `exibir_promover = true` por padrão (co-branded) | Constrói autoridade da marca Promover enquanto a opção white-label pura fica pronta em 1 campo | Basta mudar para `false` por escola em contrato futuro |
 | `ADR-07` | 15 questões com alternativas `A–D` fixas (*append-only*) | Equilíbrio ideal para 11–14 anos e preserva índices em diagnósticos e deltas | Requer curadoria rigorosa na criação de cada lote |
 | `ADR-08` | **Mobile-First real** (`360px–430px` como CSS base + `@media min-width`) com pranchas mobile `09`–`11` | Alunos (11–14 anos) e professores acessam majoritariamente pelo celular; evita tabelas quebradas e garante zona do polegar | Exige construir primeiro as telas mobile e expandir progressivamente para desktop |
+| `ADR-09` | **Ocultar códigos BNCC na visão do aluno e dos pais** (`titulo_aluno` obrigatório) | Estudantes de 11–14 anos e famílias não entendem siglas como `EF07MA01`, mas compreendem *"Reta numérica"* e *"Saldo e temperatura"* | Códigos oficiais continuam obrigatórios no JSON e visíveis apenas para professor/coordenação |

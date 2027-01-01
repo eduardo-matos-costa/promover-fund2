@@ -10,14 +10,17 @@
   "habilidades_bncc": [
     {
       "codigo": "EF07MA01",
+      "titulo_aluno": "Reta numérica",
       "descricao_aluno": "Comparar, ordenar e localizar números inteiros (positivos, zero e negativos) na reta numérica."
     },
     {
       "codigo": "EF07MA02",
+      "titulo_aluno": "Saldo e temperatura",
       "descricao_aluno": "Resolver problemas do cotidiano envolvendo saldo, temperatura, altitude e variação de pontos com números inteiros."
     },
     {
       "codigo": "EF07MA04",
+      "titulo_aluno": "Regra dos sinais",
       "descricao_aluno": "Efetuar adição, subtração, multiplicação e divisão com números inteiros usando a regra dos sinais."
     }
   ],

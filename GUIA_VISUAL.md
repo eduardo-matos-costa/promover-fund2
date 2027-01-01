@@ -155,6 +155,7 @@ body {
 - [ ] **Mobile-First real:** CSS base escrito para `360px–430px`, expandindo **apenas** com `@media (min-width: 768px)` / `1024px`?
 - [ ] **Pranchas consultadas na ordem certa:** `01`, `09`, `10`, `11` (mobile) primeiro; `02`–`08` (desktop) como expansão?
 - [ ] **Zona do polegar:** CTAs principais full-width e acessíveis, toque mínimo `44×44 px`, bottom-nav fixa de 4 abas no aluno e no professor?
+- [ ] **Zero código BNCC na visão do aluno/pais:** telas do aluno e resumo WhatsApp usam apenas `titulo_aluno` / `descricao_aluno` (códigos `EF07MAxx` ficam restritos ao painel docente/coordenação)?
 - [ ] **Sem tabela quebrada no mobile:** Mapa de Calor exibido em cards verticais em `< 768px`?
 - [ ] Todas as cores de marca usam variáveis `--escola-*` (zero `#1D2A44` ou `#FFD23F` hardcoded onde deveria adaptar ao white-label)?
 - [ ] Contraste WCAG AA (`>= 4.5:1`) preservado em botões, badges BNCC e células do Mapa de Calor?
