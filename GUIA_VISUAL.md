@@ -9,18 +9,19 @@
 
 ---
 
-## 1. Pranchas de Referência Visual (`docs/design/` — 15 pranchas · Cobertura 100%)
+## 1. Pranchas de Referência Visual (`docs/design/` — 16 pranchas · Cobertura 100%)
 
 ### Prioridade 1 — Fluxo Mobile-First (OBRIGATÓRIO começar por aqui)
 
 | Prancha | Arquivo | Fluxo mobile coberto (`360px–430px`) | Etapa |
 |---|---|---|---|
 | **01** | [`docs/design/01-design-system-tokens.png`](./docs/design/01-design-system-tokens.png) | Design System, tokens white-label, 6 cores BNCC, 4 faixas SAEB/SPAECE, tipografia e componentes | Etapa 2+ |
-| **09** | [`docs/design/09-mobile-aluno-entrada-navegacao.png`](./docs/design/09-mobile-aluno-entrada-navegacao.png) | **Mobile 1:** Login sem e-mail (LGPD) → Home (4 bimestres + 6 áreas) → Lista de Assuntos | Etapa 2–3 |
-| **12** | [`docs/design/12-mobile-materias-e-abertura.png`](./docs/design/12-mobile-materias-e-abertura.png) | **Mobile 2:** Aba `Matérias` → Clicou em `Matemática` (4 estados de assunto) → Abertura do Assunto | Etapa 3 |
-| **10** | [`docs/design/10-mobile-aluno-estudo-questoes.png`](./docs/design/10-mobile-aluno-estudo-questoes.png) | **Mobile 3:** Teoria + SVG real (1 coluna) → Dicas rápidas → Questão `A–D` (Errou + motivo em 1 toque) | Etapa 3 |
-| **13** | [`docs/design/13-mobile-tarefas-boletim-revisao.png`](./docs/design/13-mobile-tarefas-boletim-revisao.png) | **Mobile 4:** Aba `Tarefas` → Aba `Boletim` (evolução + conquistas) → Modo *"Refazer só os erros"* | Etapa 3 |
-| **11** | [`docs/design/11-mobile-diagnostico-e-professor.png`](./docs/design/11-mobile-diagnostico-e-professor.png) | **Mobile 5:** Relatório Diagnóstico mobile → Alertas mobile do Professor → Mapa de Calor em cards | Etapa 2–3 |
+| **09** | [`docs/design/09-mobile-aluno-entrada-navegacao.png`](./docs/design/09-mobile-aluno-entrada-navegacao.png) | **Mobile 1:** Login sem e-mail (LGPD) → Home (4 bimestres + 6 áreas + lupa `🔍`) → Lista de Assuntos | Etapa 2–3 |
+| **12** | [`docs/design/12-mobile-materias-e-abertura.png`](./docs/design/12-mobile-materias-e-abertura.png) | **Mobile 2:** Aba `Matérias` (com barra de busca) → Clicou em `Matemática` (4 estados) → Abertura do Assunto | Etapa 3 |
+| **16** | [`docs/design/16-mobile-busca-assuntos.png`](./docs/design/16-mobile-busca-assuntos.png) | **Mobile 3:** Busca instantânea (`#/buscar`): aberta → resultados sem acento (`"frac"`) → sem resultados | Etapa 3 |
+| **10** | [`docs/design/10-mobile-aluno-estudo-questoes.png`](./docs/design/10-mobile-aluno-estudo-questoes.png) | **Mobile 4:** Teoria + SVG real (1 coluna) → Dicas rápidas → Questão `A–D` (Errou + motivo em 1 toque) | Etapa 3 |
+| **13** | [`docs/design/13-mobile-tarefas-boletim-revisao.png`](./docs/design/13-mobile-tarefas-boletim-revisao.png) | **Mobile 5:** Aba `Tarefas` → Aba `Boletim` (evolução + conquistas) → Modo *"Refazer só os erros"* | Etapa 3 |
+| **11** | [`docs/design/11-mobile-diagnostico-e-professor.png`](./docs/design/11-mobile-diagnostico-e-professor.png) | **Mobile 6:** Relatório Diagnóstico mobile → Alertas mobile do Professor → Mapa de Calor em cards | Etapa 2–3 |
 
 ### Prioridade 2 — Gestão, White-Label & Expansão Progressiva Desktop
 
@@ -160,7 +161,8 @@ body {
 |---|---|---|---|---|
 | `index.html#/login` | Aluno / Entrada | `09` (tela 1) | `02` | **Não** |
 | `index.html#/inicio` | Aluno | `09` (tela 2) | `03` | **Não** |
-| `index.html#/materias` | Aluno | `12` (tela 1) | `03` (grid `3×2`) | **Não** |
+| `index.html#/materias` | Aluno | `12` (tela 1, com barra de busca) | `03` (grid `3×2`) | **Não** |
+| `index.html#/buscar` | Aluno | `16` (lupa no Início / barra em Matérias) | modal/página central | **Não** |
 | `index.html#/materia/:area` | Aluno | `12` (tela 2) · `09` (tela 3) | lista expandida | **Não** |
 | `index.html#/assunto/:id` | Aluno | `12` (tela 3) | card central | **Não** |
 | `index.html#/assunto/:id/teoria` | Aluno | `10` (telas 1–2) | `04` | **Não** |
@@ -185,6 +187,7 @@ body {
 |---|---|---|
 | **Carregando (*Loading*)** | Skeleton cards em `#F3ECDD` com pulso leve (sem spinner travando tela inteira) | *"Preparando seus estudos…"* |
 | **Vazio — Tarefas** | Card com borda tracejada + ícone `check` verde | *"Tudo em dia por aqui! Você pode explorar qualquer matéria no seu ritmo."* |
+| **Vazio — Busca sem resultados** | Card central com lupa + botão `Buscar em todas as séries (6º–9º)` | *"Nenhum assunto encontrado no [X]º Ano para '[termo]'."* |
 | **Vazio — Assunto em breve** | Card pontilhado com opacidade `0.78` | *"Em preparação para este bimestre — disponível em breve."* |
 | **Offline / Sem internet** | Banner discreto fixo no topo (`#FFF0C2`, borda `#9C6A00`) — nunca bloqueia leitura já baixada | *"Modo offline — seu progresso será salvo e enviado quando a internet voltar."* |
 | **Erro de rede / servidor** | Card acolhedor `#FFF5F3` (borda `#D64545`) com botão `Tentar novamente` (sem stacktrace ou código HTTP cru) | *"Ops! Não conseguimos carregar agora. Confira sua internet e tente de novo."* |

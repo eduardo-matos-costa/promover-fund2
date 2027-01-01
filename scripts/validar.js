@@ -43,6 +43,7 @@ const obrigatorios = [
   'docs/design/13-mobile-tarefas-boletim-revisao.png',
   'docs/design/14-professor-tarefas-e-alunos-csv.png',
   'docs/design/15-coordenacao-whitelabel-e-superadmin.png',
+  'docs/design/16-mobile-busca-assuntos.png',
   'js/config-cloud.example.js',
   'img/logo-promover-claro.svg',
   'img/logo-promover-escuro.svg',

@@ -104,6 +104,7 @@ Crianças e adolescentes de 11–14 anos **não** precisam informar e-mail pesso
   3. **Dicas rápidas** ("atalhos e pegadinhas comuns")
   4. **15 questões comentadas** (`q01`..`q15`: 5 Básicas → 6 Intermediárias → 4 Desafio, alternativas `A–D` fixas, explicação imediata)
   5. **Relatório Diagnóstico Final** *(especificação completa abaixo)*
+- **Busca instantânea de assuntos (custo R$ 0 / offline):** acessível em **1 toque pela lupa `🔍` na topbar do `Início`** ou pela **barra fixa no topo de `Matérias`** (`#/buscar`). Pesquisa **100% no cliente** sobre `conteudo/mapa-bncc.json` (zero consultas ao Supabase), ignorando acentos/maiúsculas, varrendo os 4 bimestres da série do aluno e permitindo expandir para séries anteriores (`6º–9º ano`) para reforço de base — sem exibir códigos técnicos BNCC.
 - **Motivação saudável (herdando os aprendizados do ENEM):** sem XP vazio, com constância semanal leve, medalhas por assunto/bimestre concluído e destaque positivo para superação de erros.
 
 ---
