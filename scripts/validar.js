@@ -30,6 +30,14 @@ const obrigatorios = [
   'js/config-cloud.example.js',
   'img/logo-promover-claro.svg',
   'img/logo-promover-escuro.svg',
+  'img/icon.svg',
+  'img/icon-prof.svg',
+  'img/icon-192.png',
+  'img/icon-512.png',
+  'img/apple-touch-icon.png',
+  'img/icon-prof-192.png',
+  'img/icon-prof-512.png',
+  'img/apple-touch-icon-prof.png',
   'conteudo/mapa-bncc.json',
   'supabase/schema.sql'
 ];

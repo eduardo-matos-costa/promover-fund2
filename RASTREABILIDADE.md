@@ -8,7 +8,8 @@
 
 | # | Versão | Resumo | Status |
 |---|---|---|---|
-| 1 | `v0.1.0-blueprint` | Estrutura inicial completa, governança anti-erro para humanos e IAs, `supabase/schema.sql` multi-tenant, `mapa-bncc.json`, exemplo completo `ef07-mat-b1-01` (15 questões + SVG) e `scripts/validar.js` | **Atual (pronto para Etapa 1)** |
+| 1 | `v0.1.0-blueprint` | Estrutura inicial completa, governança anti-erro para humanos e IAs, `supabase/schema.sql` multi-tenant, `mapa-bncc.json`, exemplo completo `ef07-mat-b1-01` (15 questões + SVG) e `scripts/validar.js` | Base concluída |
+| 2 | `main` (`logo-f1`) | Aplicação dos ícones oficiais **F1 ("Hexágono 6 áreas BNCC")** — aluno e professor (`img/icon*.svg`, `192/512` e `apple-touch-icon` `180×180`) prontos para os manifests/HTMLs da Etapa 2 | **Atual** |
 
 ---
 

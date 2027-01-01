@@ -39,7 +39,9 @@ promover-fund2/
 │   └── config-cloud.example.js   # Modelo público de configuração Supabase
 ├── img/
 │   ├── logo-promover-claro.svg   # Marca-mãe Promover (clara)
-│   └── logo-promover-escuro.svg  # Marca-mãe Promover (escura)
+│   ├── logo-promover-escuro.svg  # Marca-mãe Promover (escura)
+│   ├── icon.svg / icon-*.png     # Ícone F1 Aluno (Hexágono 6 áreas BNCC)
+│   └── icon-prof.svg / *-prof*   # Ícone F1 Professor (com selo ✓)
 ├── conteudo/
 │   ├── mapa-bncc.json            # 6 áreas × 4 séries × 4 bimestres (Ceará)
 │   ├── exemplo/

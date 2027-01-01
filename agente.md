@@ -59,6 +59,9 @@ O maior risco do Supabase Free é estourar o tráfego (*egress*) servindo teoria
   - Começa **`true`** por padrão → exibe discretamente *"Powered by Promover"* no rodapé e na tela de login de escolas parceiras.
   - Futuramente pode virar `false` por escola em 1 campo do banco (white-label 100% puro), sem alterar código.
 - **Logo mãe da Promover:** salva em `img/logo-promover-claro.svg` e `img/logo-promover-escuro.svg`.
+- **Ícones oficiais da frente Fund. II (Opção F1 — "Hexágono 6 áreas BNCC"):**
+  - **Aluno:** `img/icon.svg`, `img/icon-192.png`, `img/icon-512.png` e `img/apple-touch-icon.png` (fundo `#FBF7EF`).
+  - **Professor / Gestão:** `img/icon-prof.svg`, `img/icon-prof-192.png`, `img/icon-prof-512.png` e `img/apple-touch-icon-prof.png` (fundo `#1D2A44` com selo `✓`).
 
 ---
 
