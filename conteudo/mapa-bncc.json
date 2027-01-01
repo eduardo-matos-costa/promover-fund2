@@ -1,0 +1,34 @@
+{
+  "versao": "0.1.0-blueprint",
+  "divisaoAno": "bimestre",
+  "bimestres": [1, 2, 3, 4],
+  "series": [
+    { "id": "ef06", "ano": 6, "nome": "6º ano" },
+    { "id": "ef07", "ano": 7, "nome": "7º ano" },
+    { "id": "ef08", "ano": 8, "nome": "8º ano" },
+    { "id": "ef09", "ano": 9, "nome": "9º ano" }
+  ],
+  "areas": [
+    { "id": "por", "nome": "Língua Portuguesa", "curto": "Português", "cor": "#E4572E", "sigla": "LP" },
+    { "id": "mat", "nome": "Matemática",        "curto": "Matemática", "cor": "#3D5A98", "sigla": "MA" },
+    { "id": "cie", "nome": "Ciências",          "curto": "Ciências",   "cor": "#2A9D8F", "sigla": "CI" },
+    { "id": "his", "nome": "História",          "curto": "História",   "cor": "#E8A33D", "sigla": "HI" },
+    { "id": "geo", "nome": "Geografia",         "curto": "Geografia",  "cor": "#B86B35", "sigla": "GE" },
+    { "id": "ing", "nome": "Língua Inglesa",    "curto": "Inglês",     "cor": "#8E5BB5", "sigla": "LI" }
+  ],
+  "assuntos": [
+    {
+      "id": "ef07-mat-b1-01",
+      "serie": "ef07",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Números inteiros, reta numérica e operações básicas",
+      "habilidades_bncc": ["EF07MA01", "EF07MA02", "EF07MA04"],
+      "prereqs": [],
+      "minutos": 20,
+      "status": "exemplo",
+      "arquivo": "conteudo/exemplo/ef07-mat-b1-01.exemplo.json"
+    }
+  ]
+}

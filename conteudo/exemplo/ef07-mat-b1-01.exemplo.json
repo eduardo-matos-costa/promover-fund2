@@ -1,0 +1,207 @@
+{
+  "versao": 1,
+  "id": "ef07-mat-b1-01",
+  "serie": "ef07",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Números inteiros, reta numérica e operações básicas",
+  "subtitulo": "Entenda números positivos e negativos no dia a dia e resolva contas sem errar o sinal.",
+  "minutos": 20,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07MA01",
+      "descricao_aluno": "Comparar, ordenar e localizar números inteiros (positivos, zero e negativos) na reta numérica."
+    },
+    {
+      "codigo": "EF07MA02",
+      "descricao_aluno": "Resolver problemas do cotidiano envolvendo saldo, temperatura, altitude e variação de pontos com números inteiros."
+    },
+    {
+      "codigo": "EF07MA04",
+      "descricao_aluno": "Efetuar adição, subtração, multiplicação e divisão com números inteiros usando a regra dos sinais."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O que são números inteiros?",
+      "html": "<p>No dia a dia, nem sempre o zero é o menor número possível. Quando a temperatura cai abaixo de 0 °C, quando um elevador desce para o subsolo (-1, -2) ou quando alguém fica devendo no banco, entram em cena os <strong>números inteiros negativos</strong>.</p><p>O conjunto dos números inteiros (representado por <strong>ℤ</strong>) junta os números negativos, o zero e os positivos: <strong>…, -3, -2, -1, 0, +1, +2, +3, …</strong></p>",
+      "guarde": "Quanto mais para a DIREITA na reta numérica, MAIOR é o número. Por isso, -2 é maior que -7!",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 120'><rect width='600' height='120' rx='14' fill='#FBF7EF' stroke='#1D2A44' stroke-width='2'/><line x1='40' y1='64' x2='560' y2='64' stroke='#1D2A44' stroke-width='3'/><polygon points='560,57 574,64 560,71' fill='#1D2A44'/><polygon points='40,57 26,64 40,71' fill='#1D2A44'/><g font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle'><line x1='90' y1='56' x2='90' y2='72' stroke='#D64545' stroke-width='3'/><text x='90' y='96' fill='#D64545'>-3</text><line x1='160' y1='56' x2='160' y2='72' stroke='#D64545' stroke-width='3'/><text x='160' y='96' fill='#D64545'>-2</text><line x1='230' y1='56' x2='230' y2='72' stroke='#D64545' stroke-width='3'/><text x='230' y='96' fill='#D64545'>-1</text><line x1='300' y1='52' x2='300' y2='76' stroke='#1D2A44' stroke-width='4'/><text x='300' y='96' fill='#1D2A44'>0</text><line x1='370' y1='56' x2='370' y2='72' stroke='#2BA36B' stroke-width='3'/><text x='370' y='96' fill='#2BA36B'>+1</text><line x1='440' y1='56' x2='440' y2='72' stroke='#2BA36B' stroke-width='3'/><text x='440' y='96' fill='#2BA36B'>+2</text><line x1='510' y1='56' x2='510' y2='72' stroke='#2BA36B' stroke-width='3'/><text x='510' y='96' fill='#2BA36B'>+3</text><text x='160' y='32' fill='#D64545' font-size='13'>menores (negativos)</text><text x='440' y='32' fill='#2BA36B' font-size='13'>maiores (positivos)</text></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Módulo (valor absoluto) e número oposto",
+      "html": "<p>O <strong>módulo</strong> (escrito com barras, como <strong>|-5|</strong>) é a distância do número até o zero. Como distância nunca é negativa, <strong>|-5| = 5</strong> e <strong>|+5| = 5</strong>.</p><p>Dois números com a mesma distância até o zero e sinais contrários são chamados de <strong>opostos</strong> ou <strong>simétricos</strong> (ex.: -8 e +8).</p>",
+      "guarde": "Módulo é sempre distância até o zero: sempre positivo (ou zero, no caso de |0| = 0)."
+    },
+    {
+      "id": "t3",
+      "titulo": "Operações e regra dos sinais sem decorar no susto",
+      "html": "<p><strong>Soma e subtração (pense em dinheiro!):</strong> positivo = tenho/ganhei; negativo = devo/gastei. Assim, <strong>(-8) + 13</strong> é dever 8 e pagar 13 → sobram <strong>+5</strong>. Já <strong>(-6) + (-9)</strong> é dever 6 e dever mais 9 → dívida total de <strong>-15</strong>.</p><p><strong>Multiplicação e divisão:</strong> sinais <strong>iguais</strong> dão resultado <strong>positivo (+)</strong>; sinais <strong>diferentes</strong> dão resultado <strong>negativo (-)</strong>. Ex.: (-4) × (-5) = +20 e (-24) ÷ 6 = -4.</p>",
+      "guarde": "Não confunda: (-6) + (-9) = -15 (soma de dívidas), mas (-6) × (-9) = +54 (multiplicação com sinais iguais)."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Use o elevador para somar e subtrair",
+      "texto": "Subir é somar (+); descer é subtrair (-). Se está no -2 e sobe 7 andares, para no +5."
+    },
+    {
+      "titulo": "Cuidado ao ordenar negativos",
+      "texto": "Em dívida, dever R$ 2 é melhor do que dever R$ 7. Por isso -2 > -7!"
+    },
+    {
+      "titulo": "Subtrair negativo vira soma",
+      "texto": "Dois sinais de menos juntos fora de multiplicação: 10 - (-4) = 10 + 4 = 14."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07MA01",
+      "enunciado": "Na madrugada, uma cidade registrou temperatura de -3 °C. Pela manhã, a temperatura subiu 5 °C. Qual temperatura foi marcada pela manhã?",
+      "alternativas": { "A": "-8 °C", "B": "2 °C", "C": "5 °C", "D": "8 °C" },
+      "correta": "B",
+      "comentario": "Saindo de -3 °C e subindo 5 °C: -3 + 5 = +2 °C."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07MA01",
+      "enunciado": "Um mergulhador está a -6 m em relação ao nível do mar, e um pequeno submarino está a -18 m. Comparando as duas posições, qual afirmação é correta?",
+      "alternativas": {
+        "A": "O mergulhador está mais fundo porque -6 é maior que -18.",
+        "B": "Os dois estão na mesma profundidade.",
+        "C": "O submarino está mais fundo, 12 m abaixo do mergulhador.",
+        "D": "O submarino está 24 m acima do mergulhador."
+      },
+      "correta": "C",
+      "comentario": "Como -18 < -6, o submarino está mais abaixo do nível do mar. A diferença é (-6) - (-18) = 12 m."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07MA01",
+      "enunciado": "Qual é o número oposto (simétrico) de -9?",
+      "alternativas": { "A": "+9", "B": "-9", "C": "0", "D": "+1" },
+      "correta": "A",
+      "comentario": "O oposto de um número tem a mesma distância até o zero e sinal contrário: o oposto de -9 é +9."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07MA01",
+      "enunciado": "Colocando os números -7, 3, -2, 0 e 5 em ordem crescente (do menor para o maior), obtemos:",
+      "alternativas": {
+        "A": "0, -2, 3, 5, -7",
+        "B": "-2, -7, 0, 3, 5",
+        "C": "5, 3, 0, -2, -7",
+        "D": "-7, -2, 0, 3, 5"
+      },
+      "correta": "D",
+      "comentario": "Na reta numérica, da esquerda para a direita: -7 vem antes de -2, depois 0, 3 e 5."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07MA02",
+      "enunciado": "O valor absoluto (módulo) de -14, indicado por |-14|, é igual a:",
+      "alternativas": { "A": "-14", "B": "14", "C": "0", "D": "7" },
+      "correta": "B",
+      "comentario": "Módulo é a distância do número até o zero. A distância de -14 até o zero é 14."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07MA04",
+      "enunciado": "Qual é o resultado de (-8) + 13?",
+      "alternativas": { "A": "-21", "B": "-5", "C": "5", "D": "21" },
+      "correta": "C",
+      "comentario": "Pensando em dinheiro: devo 8 e pago 13, então sobram +5."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07MA04",
+      "enunciado": "Calcule o valor da expressão (-6) + (-9):",
+      "alternativas": { "A": "-15", "B": "-3", "C": "3", "D": "15" },
+      "correta": "A",
+      "comentario": "São duas dívidas (sinais iguais na soma): 6 + 9 = 15, mantendo o sinal negativo → -15."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07MA04",
+      "enunciado": "Qual é o resultado de 7 - 12?",
+      "alternativas": { "A": "19", "B": "5", "C": "-19", "D": "-5" },
+      "correta": "D",
+      "comentario": "Você tem 7 e gasta 12: ainda fica devendo 5, logo 7 - 12 = -5."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07MA02",
+      "enunciado": "A conta de uma cantina estava com saldo de -R$ 40. Foi feito um depósito de R$ 65 e, depois, uma compra de R$ 30. Qual ficou sendo o novo saldo?",
+      "alternativas": { "A": "+R$ 5", "B": "-R$ 5", "C": "-R$ 15", "D": "+R$ 25" },
+      "correta": "B",
+      "comentario": "-40 + 65 = +25. Em seguida, 25 - 30 = -5 (saldo negativo de R$ 5)."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07MA04",
+      "enunciado": "Na multiplicação (-4) × (-5), o resultado correto é:",
+      "alternativas": { "A": "-20", "B": "-9", "C": "+20", "D": "+9" },
+      "correta": "C",
+      "comentario": "Multiplicando 4 × 5 = 20. Como os dois sinais são iguais (negativos), o resultado é positivo: +20."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07MA04",
+      "enunciado": "Quanto é (-24) ÷ 6?",
+      "alternativas": { "A": "-4", "B": "+4", "C": "-18", "D": "+18" },
+      "correta": "A",
+      "comentario": "Dividindo 24 ÷ 6 = 4. Como os sinais são diferentes (negativo dividido por positivo), o resultado é -4."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07MA04",
+      "enunciado": "Um elevador está no andar -2. Ele sobe 7 andares, desce 4 andares e depois desce mais 3 andares. Em que andar ele para?",
+      "alternativas": { "A": "+2", "B": "+1", "C": "-1", "D": "-2" },
+      "correta": "D",
+      "comentario": "-2 + 7 = 5 → 5 - 4 = 1 → 1 - 3 = -2. Ele volta exatamente ao andar -2."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07MA02",
+      "enunciado": "A temperatura máxima de uma cidade foi de 14 °C e a mínima foi de -6 °C no mesmo dia. Qual foi a amplitude térmica (diferença entre a máxima e a mínima)?",
+      "alternativas": { "A": "8 °C", "B": "20 °C", "C": "-20 °C", "D": "14 °C" },
+      "correta": "B",
+      "comentario": "Amplitude térmica = máxima - mínima = 14 - (-6) = 14 + 6 = 20 °C."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07MA04",
+      "enunciado": "Qual é o valor da expressão (-3)² - 4 × (-2)?",
+      "alternativas": { "A": "-17", "B": "1", "C": "17", "D": "-1" },
+      "correta": "C",
+      "comentario": "Primeiro potência e multiplicação: (-3)² = +9 e 4 × (-2) = -8. Depois 9 - (-8) = 9 + 8 = 17."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07MA02",
+      "enunciado": "Em um torneio escolar, cada vitória vale +3 pontos, cada empate vale 0 e cada derrota vale -2 pontos. Uma turma teve 3 vitórias, 2 empates e 4 derrotas. Qual foi a pontuação final?",
+      "alternativas": { "A": "+1 ponto", "B": "-1 ponto", "C": "+3 pontos", "D": "+17 pontos" },
+      "correta": "A",
+      "comentario": "Vitórias: 3 × (+3) = +9. Empates: 2 × 0 = 0. Derrotas: 4 × (-2) = -8. Total: 9 + 0 - 8 = +1 ponto."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+/* Validador permanente de QA — Promover Fundamental II (BNCC · Multi-Escola)
+   Uso: node scripts/validar.js */
+const fs = require('fs');
+const path = require('path');
+
+const root = path.resolve(__dirname, '..');
+const erros = [];
+function fail(msg) {
+  erros.push(msg);
+  console.error('ERRO:', msg);
+  process.exitCode = 1;
+}
+
+const BNCC_RE = /^EF(0[6-9]|69|67|89)(LP|MA|CI|HI|GE|LI)\d{2}$/;
+const ASSUNTO_ID_RE = /^ef0[6-9]-(por|mat|cie|his|geo|ing)-b[1-4]-\d{2}$/;
+const AREAS_VALIDAS = new Set(['por', 'mat', 'cie', 'his', 'geo', 'ing']);
+const SERIES_VALIDAS = new Set(['ef06', 'ef07', 'ef08', 'ef09']);
+const ALTS_ESPERADAS = ['A', 'B', 'C', 'D'];
+
+// 1. Documentos, logos e artefatos obrigatórios
+const obrigatorios = [
+  'AGENTS.md',
+  'agente.md',
+  'ESPECIFICACAO_CONTEUDO.md',
+  'BANCO_DE_DADOS.md',
+  'ROADMAP_EXECUCAO.md',
+  'RASTREABILIDADE.md',
+  'README.md',
+  '.gitignore',
+  'js/config-cloud.example.js',
+  'img/logo-promover-claro.svg',
+  'img/logo-promover-escuro.svg',
+  'conteudo/mapa-bncc.json',
+  'supabase/schema.sql'
+];
+obrigatorios.forEach((rel) => {
+  if (!fs.existsSync(path.join(root, rel))) fail('Arquivo obrigatório ausente: ' + rel);
+});
+
+// 2. Varredura básica contra vazamento de segredos em arquivos públicos
+const publicDirs = ['js', 'css', 'conteudo', 'img'];
+const checkSecret = (fp) => {
+  const txt = fs.readFileSync(fp, 'utf8');
+  if (/SUPABASE_SERVICE_ROLE_KEY|service_role\s*[:=]\s*['"]eyJ/i.test(txt)) {
+    fail('Possível segredo service_role em arquivo público: ' + path.relative(root, fp));
+  }
+};
+const walkFiles = (dir, exts) => {
+  const out = [];
+  if (!fs.existsSync(dir)) return out;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, ent.name);
+    if (ent.isDirectory()) out.push(...walkFiles(full, exts));
+    else if (!exts || exts.some((e) => ent.name.toLowerCase().endsWith(e))) out.push(full);
+  }
+  return out;
+};
+publicDirs.forEach((d) => walkFiles(path.join(root, d), ['.js', '.json', '.html', '.svg']).forEach(checkSecret));
+
+// 3. Validar segurança e tamanho de todos os SVGs em img/
+walkFiles(path.join(root, 'img'), ['.svg']).forEach((fp) => {
+  const stat = fs.statSync(fp);
+  if (stat.size > 25 * 1024) fail('SVG acima de 25 KB: ' + path.relative(root, fp) + ' (' + stat.size + ' B)');
+  const svg = fs.readFileSync(fp, 'utf8');
+  const svgCheck = svg.replace(/xmlns\s*=\s*['"]http:\/\/www\.w3\.org\/2000\/svg['"]/gi, '');
+  if (/<script|<foreignObject|\bon[a-z]+\s*=|https?:\/\//i.test(svgCheck)) {
+    fail('SVG com conteúdo inseguro/externo: ' + path.relative(root, fp));
+  }
+});
+
+// 4. Validar mapa-bncc.json
+let mapa = null;
+try {
+  mapa = JSON.parse(fs.readFileSync(path.join(root, 'conteudo/mapa-bncc.json'), 'utf8'));
+} catch (e) {
+  fail('mapa-bncc.json inválido: ' + e.message);
+}
+
+let totalAssuntosMapa = 0;
+let totalArquivosAssunto = 0;
+let totalQuestoes = 0;
+
+if (mapa) {
+  if (mapa.divisaoAno !== 'bimestre' || JSON.stringify(mapa.bimestres) !== '[1,2,3,4]') {
+    fail('mapa-bncc.json: divisaoAno deve ser "bimestre" com [1,2,3,4]');
+  }
+  const areasMapa = new Set((mapa.areas || []).map((a) => a.id));
+  if (areasMapa.size !== 6 || ![...AREAS_VALIDAS].every((x) => areasMapa.has(x))) {
+    fail('mapa-bncc.json: deve conter exatamente as 6 áreas (por, mat, cie, his, geo, ing)');
+  }
+  const seriesMapa = new Set((mapa.series || []).map((s) => s.id));
+  if (seriesMapa.size !== 4 || ![...SERIES_VALIDAS].every((x) => seriesMapa.has(x))) {
+    fail('mapa-bncc.json: deve conter exatamente as 4 séries (ef06..ef09)');
+  }
+
+  const idsMapa = new Set();
+  for (const a of (mapa.assuntos || [])) {
+    totalAssuntosMapa++;
+    if (!ASSUNTO_ID_RE.test(a.id)) fail('mapa-bncc.json: ID inválido ' + a.id);
+    if (idsMapa.has(a.id)) fail('mapa-bncc.json: ID duplicado ' + a.id);
+    idsMapa.add(a.id);
+    if (!SERIES_VALIDAS.has(a.serie) || !AREAS_VALIDAS.has(a.area)) fail('mapa-bncc.json: serie/area inválida em ' + a.id);
+    if (![1, 2, 3, 4].includes(a.bimestre)) fail('mapa-bncc.json: bimestre inválido em ' + a.id);
+    if (!Array.isArray(a.habilidades_bncc) || !a.habilidades_bncc.length) {
+      fail('mapa-bncc.json: sem habilidades_bncc em ' + a.id);
+    } else {
+      a.habilidades_bncc.forEach((h) => { if (!BNCC_RE.test(h)) fail('mapa-bncc.json: código BNCC inválido ' + h + ' em ' + a.id); });
+    }
+    if (a.arquivo && !fs.existsSync(path.join(root, a.arquivo))) {
+      fail('mapa-bncc.json: arquivo ausente ' + a.arquivo);
+    }
+  }
+}
+
+// 5. Validar todos os arquivos de assunto em conteudo/**/*.json (exceto mapa-bncc.json)
+const assuntoFiles = walkFiles(path.join(root, 'conteudo'), ['.json'])
+  .filter((fp) => path.basename(fp) !== 'mapa-bncc.json');
+
+assuntoFiles.forEach((fp) => {
+  const rel = path.relative(root, fp);
+  let doc;
+  try {
+    doc = JSON.parse(fs.readFileSync(fp, 'utf8'));
+  } catch (e) {
+    fail(rel + ': JSON inválido (' + e.message + ')');
+    return;
+  }
+  totalArquivosAssunto++;
+  if (!ASSUNTO_ID_RE.test(doc.id)) fail(rel + ': id inválido ' + doc.id);
+  if (!SERIES_VALIDAS.has(doc.serie)) fail(rel + ': serie inválida ' + doc.serie);
+  if (!AREAS_VALIDAS.has(doc.area)) fail(rel + ': area inválida ' + doc.area);
+  if (![1, 2, 3, 4].includes(doc.bimestre)) fail(rel + ': bimestre inválido ' + doc.bimestre);
+
+  const habs = new Set();
+  if (!Array.isArray(doc.habilidades_bncc) || !doc.habilidades_bncc.length) {
+    fail(rel + ': habilidades_bncc ausente');
+  } else {
+    doc.habilidades_bncc.forEach((h) => {
+      if (!h || !BNCC_RE.test(h.codigo)) fail(rel + ': código BNCC inválido ' + (h && h.codigo));
+      if (!h || !h.descricao_aluno) fail(rel + ': habilidade sem descricao_aluno ' + (h && h.codigo));
+      if (h && h.codigo) habs.add(h.codigo);
+    });
+  }
+
+  if (!Array.isArray(doc.teoria) || doc.teoria.length < 3) fail(rel + ': teoria deve ter >= 3 blocos');
+  (doc.teoria || []).forEach((t, i) => {
+    if (!t.id || !t.titulo || !t.html || !t.guarde) fail(rel + ' teoria[' + i + ']: campo obrigatório ausente');
+    if (t.svg) {
+      if (Buffer.byteLength(t.svg, 'utf8') > 25 * 1024) fail(rel + ' teoria[' + i + ']: svg > 25 KB');
+      const svgCheck = t.svg.replace(/xmlns\s*=\s*['"]http:\/\/www\.w3\.org\/2000\/svg['"]/gi, '');
+      if (/<script|<foreignObject|\bon[a-z]+\s*=|https?:\/\//i.test(svgCheck)) {
+        fail(rel + ' teoria[' + i + ']: svg com conteúdo inseguro/externo');
+      }
+    }
+  });
+
+  if (!Array.isArray(doc.dicas) || doc.dicas.length < 3) fail(rel + ': dicas deve ter >= 3 itens');
+
+  const qs = doc.questoes || [];
+  if (!Array.isArray(qs) || qs.length !== 15) {
+    fail(rel + ': esperado exatamente 15 questões, encontrado ' + qs.length);
+  } else {
+    const niveis = { 1: 0, 2: 0, 3: 0 };
+    qs.forEach((q, idx) => {
+      totalQuestoes++;
+      const expectedId = 'q' + String(idx + 1).padStart(2, '0');
+      if (q.id !== expectedId) fail(rel + ': esperado id ' + expectedId + ', encontrado ' + q.id);
+      if (![1, 2, 3].includes(q.nivel)) fail(rel + ' ' + q.id + ': nivel inválido');
+      else niveis[q.nivel]++;
+      if (!habs.has(q.habilidade)) fail(rel + ' ' + q.id + ': habilidade fora do assunto (' + q.habilidade + ')');
+      const keys = Object.keys(q.alternativas || {});
+      if (JSON.stringify(keys) !== JSON.stringify(ALTS_ESPERADAS)) {
+        fail(rel + ' ' + q.id + ': alternativas devem ser exatamente A, B, C, D');
+      }
+      if (!ALTS_ESPERADAS.includes(q.correta)) fail(rel + ' ' + q.id + ': gabarito inválido');
+      if (!q.enunciado || !q.comentario) fail(rel + ' ' + q.id + ': enunciado/comentario ausente');
+    });
+    if (niveis[1] !== 5 || niveis[2] !== 6 || niveis[3] !== 4) {
+      fail(rel + ': distribuição de níveis deve ser 5/6/4 (encontrado ' + niveis[1] + '/' + niveis[2] + '/' + niveis[3] + ')');
+    }
+  }
+});
+
+// 6. Checagem rápida de segurança no supabase/schema.sql
+const sqlPath = path.join(root, 'supabase/schema.sql');
+if (fs.existsSync(sqlPath)) {
+  const sql = fs.readFileSync(sqlPath, 'utf8');
+  if (!/enable row level security/i.test(sql)) fail('schema.sql sem ENABLE ROW LEVEL SECURITY');
+  if (!/create schema if not exists private/i.test(sql)) fail('schema.sql sem schema private');
+  if (/auth\.role\(\)/i.test(sql)) fail('schema.sql usa auth.role() depreciado');
+}
+
+console.log(JSON.stringify({
+  status: erros.length ? 'FAIL' : 'OK',
+  erros: erros.length,
+  totalAssuntosMapa,
+  totalArquivosAssunto,
+  totalQuestoes,
+  versao: mapa ? mapa.versao : null
+}, null, 2));

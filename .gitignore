@@ -1,0 +1,21 @@
+# Segredos e configuração local
+.env
+.env.*
+js/config-cloud.js
+
+# Dependências e builds temporários
+node_modules/
+dist/
+.tmp/
+*.log
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Cache local do Supabase CLI
+supabase/.branches/
+supabase/.temp/
