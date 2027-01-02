@@ -490,3 +490,72 @@ grant execute on function public.salvar_progresso_aluno(jsonb, text, integer) to
 insert into public.escolas (slug, nome, cor_primaria, cor_destaque, cor_fundo, exibir_promover, ativa)
 values ('promover', 'Promover', '#1D2A44', '#FFD23F', '#FBF7EF', true, true)
 on conflict (slug) do nothing;
+
+-- 9. Storage bucket escola-assets (Etapa 4)
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values (
+  'escola-assets',
+  'escola-assets',
+  true,
+  204800,
+  array['image/webp', 'image/png', 'image/jpeg', 'image/svg+xml']
+)
+on conflict (id) do update set
+  public = excluded.public,
+  file_size_limit = excluded.file_size_limit,
+  allowed_mime_types = excluded.allowed_mime_types;
+
+drop policy if exists escola_assets_select_membro on storage.objects;
+create policy escola_assets_select_membro on storage.objects
+  for select to authenticated
+  using (
+    bucket_id = 'escola-assets'
+    and (
+      (storage.foldername(name))[1] = (select private.minha_escola_id())::text
+      or (select private.eh_super_admin())
+    )
+  );
+
+drop policy if exists escola_assets_insert_staff on storage.objects;
+create policy escola_assets_insert_staff on storage.objects
+  for insert to authenticated
+  with check (
+    bucket_id = 'escola-assets'
+    and case
+      when (storage.foldername(name))[1] ~ '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+        then (select private.eh_staff_escola(((storage.foldername(name))[1])::uuid))
+      else false
+    end
+  );
+
+drop policy if exists escola_assets_update_staff on storage.objects;
+create policy escola_assets_update_staff on storage.objects
+  for update to authenticated
+  using (
+    bucket_id = 'escola-assets'
+    and case
+      when (storage.foldername(name))[1] ~ '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+        then (select private.eh_staff_escola(((storage.foldername(name))[1])::uuid))
+      else false
+    end
+  )
+  with check (
+    bucket_id = 'escola-assets'
+    and case
+      when (storage.foldername(name))[1] ~ '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+        then (select private.eh_staff_escola(((storage.foldername(name))[1])::uuid))
+      else false
+    end
+  );
+
+drop policy if exists escola_assets_delete_staff on storage.objects;
+create policy escola_assets_delete_staff on storage.objects
+  for delete to authenticated
+  using (
+    bucket_id = 'escola-assets'
+    and case
+      when (storage.foldername(name))[1] ~ '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+        then (select private.eh_staff_escola(((storage.foldername(name))[1])::uuid))
+      else false
+    end
+  );

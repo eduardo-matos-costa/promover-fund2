@@ -2,11 +2,11 @@
    REGRA CRÍTICA: NUNCA enviar sb_publishable_... no header Authorization.
    - Endpoints públicos: somente header `apikey: CONFIG_CLOUD.anonKey`.
    - Endpoints autenticados: `apikey: CONFIG_CLOUD.anonKey` + `Authorization: Bearer <access_token>`.
-   Versão: 0.3.0 */
+   Versão: 0.4.0 */
 (function () {
   'use strict';
 
-  const APP_VERSION = '0.3.0';
+  const APP_VERSION = '0.4.0';
   const SESSAO_KEYS = {
     aluno: 'pf2:sessao:aluno',
     staff: 'pf2:sessao:staff'
@@ -481,6 +481,73 @@
     return rest(`rpc/${fnName}`, { method: 'POST', body: params || {} }, tipo);
   }
 
+  // ===== Storage autenticado (Supabase Storage Free) =====
+  function encodeStoragePath(objectPath) {
+    return String(objectPath || '')
+      .split('/')
+      .filter(Boolean)
+      .map(encodeURIComponent)
+      .join('/');
+  }
+
+  async function uploadStorage(bucket, objectPath, blob, contentType, tipo, _retry) {
+    const cfg = assertConfig();
+    const sessao = await garantirSessaoValida(tipo);
+    if (!sessao || !sessao.access_token) {
+      const err = new Error('Sessão expirada. Faça login novamente.');
+      err.status = 401;
+      throw err;
+    }
+
+    const encodedPath = encodeStoragePath(objectPath);
+    const res = await fetch(`${cfg.url}/storage/v1/object/${encodeURIComponent(bucket)}/${encodedPath}`, {
+      method: 'POST',
+      headers: {
+        'apikey': cfg.anonKey,
+        'Authorization': `Bearer ${sessao.access_token}`,
+        'Content-Type': contentType || (blob && blob.type) || 'image/webp',
+        'x-upsert': 'true'
+      },
+      body: blob
+    });
+
+    if (res.status === 401 && !_retry) {
+      const renovada = await refreshSession(tipo);
+      if (renovada) return uploadStorage(bucket, objectPath, blob, contentType, tipo, true);
+    }
+
+    const data = await lerRespostaJson(res);
+    if (!res.ok) {
+      const err = new Error((data && (data.message || data.error)) || 'Não foi possível enviar a imagem agora.');
+      err.status = res.status;
+      throw err;
+    }
+    return { ok: true, key: `${bucket}/${objectPath}`, data };
+  }
+
+  async function deleteStorage(bucket, objectPath, tipo, _retry) {
+    const cfg = assertConfig();
+    const sessao = await garantirSessaoValida(tipo);
+    if (!sessao || !sessao.access_token) return { ok: false };
+
+    const encodedPath = encodeStoragePath(objectPath);
+    const res = await fetch(`${cfg.url}/storage/v1/object/${encodeURIComponent(bucket)}/${encodedPath}`, {
+      method: 'DELETE',
+      headers: {
+        'apikey': cfg.anonKey,
+        'Authorization': `Bearer ${sessao.access_token}`
+      }
+    });
+
+    if (res.status === 401 && !_retry) {
+      const renovada = await refreshSession(tipo);
+      if (renovada) return deleteStorage(bucket, objectPath, tipo, true);
+    }
+
+    if (res.status === 404) return { ok: true, notFound: true };
+    return { ok: res.ok, status: res.status };
+  }
+
   async function logout(tipo) {
     const sessao = getSessao(tipo);
     clearSessao(tipo);
@@ -538,6 +605,8 @@
     callFunction,
     rest,
     rpc,
+    uploadStorage,
+    deleteStorage,
     logout,
     carregarMapaBNCC,
     linkAcessoAluno

@@ -3,7 +3,7 @@
    ESTRATÉGIA OBRIGATÓRIA: MOBILE-FIRST REAL (360px–430px base).
    Expansão progressiva SOMENTE com @media (min-width: 768px) e (min-width: 1024px).
    Zero @media (max-width: ...). Zero CDNs externos.
-   Versão: 0.3.0
+   Versão: 0.4.0
    ============================================================================ */
 
 :root {
@@ -2182,6 +2182,172 @@ h3, .h3 {
   font-weight: 800;
 }
 
+/* ===== Etapa 4: Editor de Conteúdo por Delta (Prancha 08 + Mobile-First) ===== */
+.editor-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.editor-nav-col,
+.editor-work-col {
+  min-width: 0;
+}
+
+.editor-list-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1.5px solid rgba(29, 42, 68, 0.3);
+  border-radius: 12px;
+  background: var(--branco);
+  color: var(--escola-primaria);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.editor-list-btn:hover {
+  background: var(--papel2);
+}
+
+.editor-list-btn.ativo {
+  background: var(--warn-bg);
+  border: 2px solid var(--escola-primaria);
+  box-shadow: 2px 2px 0 var(--escola-primaria);
+}
+
+.editor-list-btn.editado {
+  border-color: #B57B00;
+}
+
+.editor-list-btn.oculta {
+  background: #FFF5F3;
+  border: 1.5px dashed var(--vermelho);
+  color: var(--no-fg);
+}
+
+.editor-list-btn.oculta .editor-list-txt {
+  text-decoration: line-through;
+  opacity: 0.85;
+}
+
+.editor-list-btn.propria {
+  background: #F1FAF5;
+  border-color: var(--verde);
+}
+
+.editor-list-txt {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.editor-list-btn .badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.upload-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 68px;
+  padding: 12px;
+  background: #F4F7FC;
+  border: 2px dashed rgba(61, 90, 152, 0.5);
+  border-radius: 14px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 0.86rem;
+}
+
+.upload-dropzone:hover {
+  background: #E9F0FA;
+}
+
+.upload-dropzone.desabilitado {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.img-extra-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: var(--escola-fundo);
+  border: 1.5px solid rgba(29, 42, 68, 0.2);
+  border-radius: 12px;
+}
+
+.img-extra-thumb {
+  width: 56px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1.5px solid var(--escola-primaria);
+  flex-shrink: 0;
+  background: #FFFFFF;
+}
+
+.alt-edit-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+.alt-edit-card {
+  border: 1.5px solid rgba(29, 42, 68, 0.3);
+  border-radius: 12px;
+  padding: 8px 10px;
+  background: var(--escola-fundo);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.alt-edit-card.gabarito {
+  background: var(--ok-bg);
+  border: 2px solid var(--verde);
+}
+
+.alt-edit-card input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ok-fg);
+}
+
+.orig-compare {
+  background: var(--escola-fundo);
+  border: 1.5px dashed rgba(29, 42, 68, 0.28);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.orig-compare summary {
+  cursor: pointer;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.editor-preview-box {
+  background: #F4F7FC;
+  border: 2px solid rgba(29, 42, 68, 0.25);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
 /* ============================================================================
    Expansão Progressiva — Tablet (@media min-width: 768px)
    ============================================================================ */
@@ -2281,6 +2447,10 @@ h3, .h3 {
   .diag-acoes-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .alt-edit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ============================================================================
@@ -2342,6 +2512,17 @@ h3, .h3 {
     grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
     align-items: start;
     gap: 20px;
+  }
+
+  .editor-grid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.35fr);
+    align-items: start;
+    gap: 20px;
+  }
+
+  .editor-nav-col {
+    position: sticky;
+    top: calc(var(--topbar-h) + 12px);
   }
 }
 

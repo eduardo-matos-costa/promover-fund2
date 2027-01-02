@@ -585,6 +585,7 @@
       <div class="staff-shell">
         <aside class="sidebar" aria-label="Menu da coordenação">
           ${abas.map((ab) => `<a href="#/${ab.id}" class="side-link ${state.aba === ab.id ? 'ativo' : ''}">${ab.label}</a>`).join('')}
+          <a href="professor.html?escola=${encodeURIComponent(escObj.slug)}#/editar" class="side-link">Editar Conteúdo (Delta)</a>
           <div class="sidebar-foot">
             <div><strong>LGPD:</strong> nenhum e-mail pessoal ou CPF de alunos é coletado.</div>
             ${isSuperAdmin() ? '<div class="mt-8"><a href="admin.html"><strong>← Super Admin</strong></a></div>' : ''}

@@ -1,13 +1,14 @@
 /* Painel do Professor (professor.html) — Pranchas 07, 11 e 14
    Alertas + Mapa de Calor BNCC (cards mobile / tabela desktop) + CRUD Tarefas + Alunos / Reset senha.
    Nota: códigos BNCC são permitidos neste painel docente, mas NUNCA no resumo WhatsApp para pais.
-   Versão: 0.3.0 */
+   Versão: 0.4.0 */
 (function () {
   'use strict';
 
   const API = window.PromoverAPI;
   const Theme = window.PromoverTheme;
   const QR = window.PromoverQR;
+  const Editor = window.PromoverEditorDelta;
   const esc = API.escapeHtml;
 
   const state = {
@@ -18,6 +19,7 @@
     areaFiltro: 'todas',
     bimestreFiltro: 1,
     aba: 'alertas',
+    editarAssuntoId: '',
     mapa: null,
     relatorio: null,
     buscaAluno: '',
@@ -31,9 +33,11 @@
   }
 
   function parseRota() {
-    const h = (window.location.hash || '').replace(/^#\/?/, '').split('/')[0];
-    if (['alertas', 'calor', 'tarefas', 'alunos', 'editar'].includes(h)) return h;
-    return 'alertas';
+    const parts = (window.location.hash || '').replace(/^#\/?/, '').split('/').filter(Boolean);
+    const h = parts[0] || '';
+    if (h === 'editar') return { aba: 'editar', assuntoId: parts[1] || '' };
+    if (['alertas', 'calor', 'tarefas', 'alunos'].includes(h)) return { aba: h, assuntoId: '' };
+    return { aba: 'alertas', assuntoId: '' };
   }
 
   function closeModal() {
@@ -282,9 +286,12 @@
         ` : ''}
 
         <section class="stack-sm">
-          <div class="row-between">
+          <div class="row-between" style="flex-wrap:wrap;">
             <h2 class="h2">Alunos em alerta (${(rel.alertas || []).length})</h2>
-            <span class="xs muted">Sem e-mail de menor</span>
+            <div class="row-wrap">
+              <span class="xs muted">Sem e-mail de menor</span>
+              <a href="#/alunos" class="btn btn-secundario btn-sm">Alunos &amp; Senhas</a>
+            </div>
           </div>
           <div class="stack">${cardsAlerta}</div>
         </section>
@@ -314,7 +321,10 @@
             <h2 class="h2">${base.length ? 'Nenhuma habilidade nesta área selecionada' : 'Mapa de Calor BNCC vazio por enquanto'}</h2>
             <p class="small muted mb-0">${base.length ? 'Troque o filtro de Área BNCC acima para ver as demais habilidades avaliadas.' : 'Assim que os alunos desta turma concluírem assuntos e diagnósticos, o percentual por habilidade BNCC aparecerá aqui.'}</p>
           </div>
-          <div class="card-info"><strong>Personalizar conteúdo (Delta):</strong> o editor de assuntos da escola será liberado na Etapa 4.</div>
+          <div class="card-info row-between" style="flex-wrap:wrap;">
+            <span><strong>Personalizar conteúdo (Delta):</strong> adapte textos, envie imagens WebP (≤ 150 KB) ou crie questões próprias para sua escola.</span>
+            <a href="#/editar" class="btn btn-primario btn-sm">Abrir Editor de Conteúdo →</a>
+          </div>
         </div>
       `;
     }
@@ -370,8 +380,9 @@
           </table>
         </div>
 
-        <div class="card-dashed small muted">
-          <strong>Personalizar conteúdo (Delta):</strong> ajustes de teoria, imagens WebP e questões por escola serão habilitados na Etapa 4 (<a href="#/editar">ver gancho</a>).
+        <div class="card-dashed row-between small" style="flex-wrap:wrap;">
+          <span class="muted"><strong>Personalizar conteúdo (Delta):</strong> adapte teoria, imagens WebP e questões só para sua escola.</span>
+          <a href="#/editar" class="btn btn-secundario btn-sm">Abrir Editor de Conteúdo →</a>
         </div>
       </div>
     `;
@@ -500,13 +511,11 @@
   }
 
   function renderEditar() {
-    return `
-      <div class="card stack">
-        <span class="badge selo-escola" style="align-self:flex-start;">Etapa 4 · Em breve</span>
-        <h2 class="h2">Personalizar conteúdo para minha escola (Delta)</h2>
-        <p class="small muted mb-0">Aqui o professor poderá editar blocos de teoria, adicionar imagens comprimidas em WebP (até 150 KB), ocultar/editar questões oficiais e criar questões próprias — salvando apenas a diferença em <code>conteudo_deltas</code> sem duplicar o assunto inteiro.</p>
-      </div>
-    `;
+    if (!Editor) {
+      return '<div class="erro-card">Módulo do editor não carregado. Recarregue a página.</div>';
+    }
+    const escObj = state.escola || (state.sessao && state.sessao.escola) || Theme.DEFAULT_ESCOLA;
+    return `<div id="editor-delta-root">${Editor.renderHtml(escObj.nome)}</div>`;
   }
 
   function renderApp() {
@@ -516,11 +525,13 @@
       { id: 'alertas', label: 'Alertas' },
       { id: 'calor', label: 'Calor' },
       { id: 'tarefas', label: 'Tarefas' },
-      { id: 'alunos', label: 'Alunos' }
+      { id: 'editar', label: 'Editar' }
     ];
 
     let conteudo = '';
-    if (!state.turmas.length && !state.carregando) {
+    if (state.aba === 'editar') {
+      conteudo = state.mapa ? renderEditar() : '<div class="skeleton skel-card"></div>';
+    } else if (!state.turmas.length && !state.carregando) {
       conteudo = renderSemTurmas();
     } else if (state.turmas.length) {
       let body = '';
@@ -528,7 +539,6 @@
       else if (state.aba === 'calor') body = renderCalor();
       else if (state.aba === 'tarefas') body = renderTarefas();
       else if (state.aba === 'alunos') body = renderAlunos();
-      else if (state.aba === 'editar') body = renderEditar();
       conteudo = renderFiltrosTopo() + body;
     } else {
       conteudo = '<div class="skeleton skel-card"></div>';
@@ -555,7 +565,7 @@
           <a href="#/calor" class="side-link ${state.aba === 'calor' ? 'ativo' : ''}">Mapa de Calor BNCC</a>
           <a href="#/tarefas" class="side-link ${state.aba === 'tarefas' ? 'ativo' : ''}">Tarefas da Turma</a>
           <a href="#/alunos" class="side-link ${state.aba === 'alunos' ? 'ativo' : ''}">Alunos & Senhas</a>
-          <a href="#/editar" class="side-link ${state.aba === 'editar' ? 'ativo' : ''}">Editar (Etapa 4)</a>
+          <a href="#/editar" class="side-link ${state.aba === 'editar' ? 'ativo' : ''}">Editar Conteúdo (Delta)</a>
           <div class="sidebar-foot">
             <strong>LGPD:</strong> resumo para pais nunca expõe notas de outros alunos nem códigos BNCC.
           </div>
@@ -590,6 +600,20 @@
 
     const btnPrintCalor = document.getElementById('btn-print-calor');
     if (btnPrintCalor) btnPrintCalor.addEventListener('click', () => window.print());
+
+    if (state.aba === 'editar' && Editor && state.mapa) {
+      const escObj = state.escola || (state.sessao && state.sessao.escola) || Theme.DEFAULT_ESCOLA;
+      const rootEd = document.getElementById('editor-delta-root');
+      if (rootEd) {
+        Editor.bindEvents(rootEd, {
+          escolaId: escObj.id,
+          escolaSlug: escObj.slug,
+          escolaNome: escObj.nome,
+          openModal,
+          closeModal
+        }, render);
+      }
+    }
 
     const inpBusca = document.getElementById('pf-busca-aluno');
     if (inpBusca) {
@@ -770,9 +794,25 @@
       return;
     }
 
-    state.aba = parseRota();
+    const rota = parseRota();
+    state.aba = rota.aba;
+    state.editarAssuntoId = rota.assuntoId;
     app.innerHTML = renderApp();
     bindEventos();
+
+    if (state.aba === 'editar' && Editor && state.mapa) {
+      const escObj = state.escola || (state.sessao && state.sessao.escola) || Theme.DEFAULT_ESCOLA;
+      if (escObj && escObj.id) {
+        Editor.inicializar({
+          escolaId: escObj.id,
+          assuntoId: state.editarAssuntoId,
+          mapa: state.mapa,
+          seriePadrao: state.turmas.length ? serieTurmaAtual() : 'ef07',
+          areaPadrao: state.areaFiltro,
+          bimestrePadrao: state.bimestreFiltro
+        }, render);
+      }
+    }
   }
 
   API.registrarSW();

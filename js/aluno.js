@@ -1,7 +1,7 @@
 /* Área do Aluno — Shell White-Label Mobile-First + Motor de Estudo (Etapa 3)
    REGRA INEGOCIÁVEL: ZERO códigos BNCC (EF07MA01) ou IDs internos (ef07-mat-b1-01)
    visíveis em qualquer tela do aluno ou no resumo WhatsApp para pais.
-   Versão: 0.3.0 */
+   Versão: 0.4.0 */
 (function () {
   'use strict';
 
@@ -234,7 +234,13 @@
 
   async function garantirAssuntoCarregado(assuntoId, forcar) {
     if (!assuntoId || !state.mapa) return;
-    if (!forcar && state.assuntoCarregado.id === assuntoId && (state.assuntoCarregado.doc || state.assuntoCarregado.carregando)) {
+    const versaoDelta = state.deltasMap.get(assuntoId) || 0;
+    const mesmoAssunto = state.assuntoCarregado.id === assuntoId;
+    const mesmaVersaoDelta = Number(state.assuntoCarregado.deltaVersao || 0) === Number(versaoDelta || 0);
+    if (!forcar && mesmoAssunto && state.assuntoCarregado.carregando) {
+      return;
+    }
+    if (!forcar && mesmoAssunto && state.assuntoCarregado.doc && mesmaVersaoDelta) {
       return;
     }
     const meta = buscarAssuntoPorId(assuntoId);
@@ -244,13 +250,12 @@
       return;
     }
 
-    state.assuntoCarregado = { id: assuntoId, doc: null, temDelta: false, deltaVersao: 0, carregando: true, erro: '' };
+    state.assuntoCarregado = { id: assuntoId, doc: null, temDelta: false, deltaVersao: versaoDelta, carregando: true, erro: '' };
     render();
 
     try {
       const escolaId = state.sessao && state.sessao.user ? state.sessao.user.escola_id : '';
       const escolaSlug = state.sessao && state.sessao.escola ? state.sessao.escola.slug : state.slug;
-      const versaoDelta = state.deltasMap.get(assuntoId) || 0;
       const res = await Estudo.carregarAssuntoComDelta(meta, escolaId, escolaSlug, versaoDelta);
       state.assuntoCarregado = {
         id: assuntoId,
