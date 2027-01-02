@@ -1,0 +1,284 @@
+{
+  "versao": 1,
+  "id": "ef06-mat-b1-03",
+  "serie": "ef06",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Múltiplos, divisores, divisibilidade e números primos",
+  "subtitulo": "Investigue quais grupos cabem sem sobras e quando dois eventos se repetem juntos.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06MA05",
+      "titulo_aluno": "Divisibilidade e números primos",
+      "descricao_aluno": "Testar divisões exatas e distinguir números primos de compostos."
+    },
+    {
+      "codigo": "EF06MA06",
+      "titulo_aluno": "Grupos e repetições",
+      "descricao_aluno": "Usar múltiplos e divisores para organizar grupos e comparar horários."
+    }
+  ],
+  "prereqs": [
+    "ef06-mat-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Duas leituras do mesmo produto",
+      "html": "<p>Ao contar de 6 em 6, você passa por 0, 6, 12, 18 e 24. Esses são os primeiros <strong>múltiplos</strong> naturais de 6.</p><p>Como 6 × 3 = 18, podemos dividir 18 por 6 sem sobra. Dizemos que 6 é divisor de 18.</p>",
+      "guarde": "Se 18 é múltiplo de 6, então 6 é divisor de 18."
+    },
+    {
+      "id": "t2",
+      "titulo": "Testes pelo final",
+      "html": "<p>Um número é divisível por 2 quando termina em 0, 2, 4, 6 ou 8. Para passar no teste de 5, deve terminar em 0 ou 5.</p><p>Para testar 4, veja se o número formado pelos dois últimos algarismos é múltiplo de 4. Para 8, use os três últimos.</p>",
+      "guarde": "Para 10, procure zero no final. Para 100, procure dois zeros finais."
+    },
+    {
+      "id": "t3",
+      "titulo": "Some os algarismos",
+      "html": "<p>Em 126, a soma é 1 + 2 + 6 = 9. Como 9 é múltiplo de 3 e de 9, o próprio 126 é divisível pelos dois.</p><p>Para testar 6, combine dois testes. O 126 é par e passa no teste de 3. Logo, é divisível por 6.</p>",
+      "guarde": "Para testar 3 ou 9, verifique se a soma é múltipla do divisor escolhido."
+    },
+    {
+      "id": "t4",
+      "titulo": "Um crivo até 30",
+      "html": "<p>Um <strong>primo</strong> tem exatamente dois divisores positivos, 1 e ele mesmo. Um natural maior que 1 com mais divisores é composto.</p><p>Deixe o 1 de lado. Mantenha 2, 3 e 5 e risque os múltiplos de cada um maiores que ele. Até 30, ficam só os primos em destaque.</p>",
+      "guarde": "O 1 tem apenas um divisor positivo. Ele não é primo nem composto.",
+      "svg": "<svg viewBox=\"0 0 320 209\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#182C46\"><rect x=\"7\" y=\"2\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#FFF3DB\"/><text x=\"30\" y=\"23\">1</text><rect x=\"59\" y=\"2\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"82\" y=\"23\">2</text><rect x=\"111\" y=\"2\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"134\" y=\"23\">3</text><rect x=\"163\" y=\"2\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"186\" y=\"23\">4</text><path d=\"M169 29l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"215\" y=\"2\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"238\" y=\"23\">5</text><rect x=\"267\" y=\"2\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"290\" y=\"23\">6</text><path d=\"M273 29l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"7\" y=\"37\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"30\" y=\"58\">7</text><rect x=\"59\" y=\"37\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"82\" y=\"58\">8</text><path d=\"M65 64l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"111\" y=\"37\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"134\" y=\"58\">9</text><path d=\"M117 64l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"163\" y=\"37\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"186\" y=\"58\">10</text><path d=\"M169 64l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"215\" y=\"37\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"238\" y=\"58\">11</text><rect x=\"267\" y=\"37\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"290\" y=\"58\">12</text><path d=\"M273 64l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"7\" y=\"72\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"30\" y=\"93\">13</text><rect x=\"59\" y=\"72\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"82\" y=\"93\">14</text><path d=\"M65 99l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"111\" y=\"72\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"134\" y=\"93\">15</text><path d=\"M117 99l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"163\" y=\"72\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"186\" y=\"93\">16</text><path d=\"M169 99l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"215\" y=\"72\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"238\" y=\"93\">17</text><rect x=\"267\" y=\"72\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"290\" y=\"93\">18</text><path d=\"M273 99l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"7\" y=\"107\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"30\" y=\"128\">19</text><rect x=\"59\" y=\"107\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"82\" y=\"128\">20</text><path d=\"M65 134l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"111\" y=\"107\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"134\" y=\"128\">21</text><path d=\"M117 134l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"163\" y=\"107\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"186\" y=\"128\">22</text><path d=\"M169 134l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"215\" y=\"107\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"238\" y=\"128\">23</text><rect x=\"267\" y=\"107\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"290\" y=\"128\">24</text><path d=\"M273 134l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"7\" y=\"142\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"30\" y=\"163\">25</text><path d=\"M13 169l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"59\" y=\"142\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"82\" y=\"163\">26</text><path d=\"M65 169l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"111\" y=\"142\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"134\" y=\"163\">27</text><path d=\"M117 169l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"163\" y=\"142\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"186\" y=\"163\">28</text><path d=\"M169 169l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><rect x=\"215\" y=\"142\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#99E6CD\"/><text x=\"238\" y=\"163\">29</text><rect x=\"267\" y=\"142\" width=\"46\" height=\"31\" rx=\"6\" fill=\"#E5EBF4\"/><text x=\"290\" y=\"163\">30</text><path d=\"M273 169l34 -24\" stroke=\"#9D382A\" stroke-width=\"2\"/><text x=\"160\" y=\"198\">Verde = primo   •   Riscado = composto</text></svg>"
+    },
+    {
+      "id": "t5",
+      "titulo": "Repetir ou repartir?",
+      "html": "<p>Dois sinais tocam juntos e se repetem a cada 4 e 6 minutos. Compare 4, 8, 12 com 6, 12. Eles voltam a coincidir em 12 minutos.</p><p>Para repartir 8 lápis e 12 canetas em kits iguais, busque divisores comuns. Dá para fazer 1, 2 ou 4 kits sem sobra.</p>",
+      "guarde": "Para repetições, liste múltiplos. Para repartir sem sobra, procure divisores."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça pares",
+      "texto": "Para listar os divisores de 12, anote 1 × 12, 2 × 6 e 3 × 4."
+    },
+    {
+      "titulo": "Preserve o primo",
+      "texto": "Ao riscar múltiplos de 3 no crivo, comece pelo 6. O próprio 3 tem só dois divisores positivos."
+    },
+    {
+      "titulo": "Separe a sobra",
+      "texto": "Se sempre restam três peças, retire três antes de procurar um múltiplo comum."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual número é múltiplo de 7?",
+      "alternativas": {
+        "A": "32",
+        "B": "34",
+        "C": "36",
+        "D": "35"
+      },
+      "correta": "D",
+      "comentario": "Calcule 7 × 4 = 28 e acrescente mais 7. Você chega a 35, que é 7 × 5."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual número divide 24 sem deixar resto?",
+      "alternativas": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "9"
+      },
+      "correta": "B",
+      "comentario": "Procure um produto que dê 24. Como 6 × 4 = 24, a divisão por 6 deixa resto zero."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual destes números é primo?",
+      "alternativas": {
+        "A": "15",
+        "B": "21",
+        "C": "17",
+        "D": "25"
+      },
+      "correta": "C",
+      "comentario": "Os pares de fatores de 15, 21 e 25 incluem 3 × 5, 3 × 7 e 5 × 5. Já 17 só admite 1 × 17 entre fatores positivos."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06MA05",
+      "enunciado": "Quantos divisores positivos tem o número 1?",
+      "alternativas": {
+        "A": "Um",
+        "B": "Dois",
+        "C": "Três",
+        "D": "Nenhum"
+      },
+      "correta": "A",
+      "comentario": "Só 1 × 1 resulta em 1 entre os naturais. O fator se repete, então contamos um único divisor."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06MA06",
+      "enunciado": "Qual quantidade de alunos permite formar equipes de 5 sem deixar ninguém de fora?",
+      "alternativas": {
+        "A": "32",
+        "B": "35",
+        "C": "38",
+        "D": "42"
+      },
+      "correta": "B",
+      "comentario": "Procure um total terminado em 0 ou 5. Com 35 alunos, formam-se 35 ÷ 5 = 7 equipes."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual número é divisível por 6?",
+      "alternativas": {
+        "A": "234",
+        "B": "235",
+        "C": "243",
+        "D": "244"
+      },
+      "correta": "A",
+      "comentario": "O número 234 é par e seus algarismos somam 9. Como 9 é múltiplo de 3, o número passa nos testes de 2 e de 3."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual é a lista completa dos divisores positivos de 18?",
+      "alternativas": {
+        "A": "1, 2, 3, 6, 8, 18",
+        "B": "1, 2, 3, 4, 9, 18",
+        "C": "1, 3, 6, 9, 12, 18",
+        "D": "1, 2, 3, 6, 9, 18"
+      },
+      "correta": "D",
+      "comentario": "Forme pares com produto 18. Os pares 1 × 18, 2 × 9 e 3 × 6 fornecem os seis divisores."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual número é divisível por 4, mas não por 8?",
+      "alternativas": {
+        "A": "120",
+        "B": "126",
+        "C": "132",
+        "D": "136"
+      },
+      "correta": "C",
+      "comentario": "Os dois últimos algarismos formam 32, múltiplo de 4. Já 132 fica entre 8 × 16 = 128 e 8 × 17 = 136."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06MA06",
+      "enunciado": "Entre 40 e 60, quantas garrafas podem encher tanto caixas de 6 quanto caixas de 8, sem sobras em cada opção?",
+      "alternativas": {
+        "A": "48",
+        "B": "42",
+        "C": "54",
+        "D": "56"
+      },
+      "correta": "A",
+      "comentario": "Os múltiplos de 8 nesse intervalo são 48 e 56. Só 48 também é múltiplo de 6, pois 6 × 8 = 48."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual algarismo deve substituir o quadrado em 4□2 para que o número seja divisível por 9?",
+      "alternativas": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "correta": "B",
+      "comentario": "Os algarismos conhecidos somam 6. Para chegar ao múltiplo de 9 possível, complete 6 + 3 = 9."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual número permanece como primo no crivo de 1 a 30?",
+      "alternativas": {
+        "A": "21",
+        "B": "25",
+        "C": "27",
+        "D": "29"
+      },
+      "correta": "D",
+      "comentario": "Elimine 21 e 27 por serem múltiplos de 3 e 25 por ser 5 × 5. O 29 escapa dos cortes por 2, 3 e 5."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06MA06",
+      "enunciado": "Dois ônibus saíram juntos às 7h. Um sai a cada 12 minutos e outro a cada 18. Quando voltam a sair juntos pela primeira vez?",
+      "alternativas": {
+        "A": "7h24",
+        "B": "7h30",
+        "C": "7h36",
+        "D": "7h54"
+      },
+      "correta": "C",
+      "comentario": "Conte os minutos até cada saída. Uma linha marca 12, 24 e 36. A outra marca 18 e 36. A primeira coincidência ocorre às 7h36."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06MA06",
+      "enunciado": "Com 36 mangas e 48 cajus, a turma quer montar o maior número de cestas idênticas sem sobras. Quantas mangas e quantos cajus vão em cada cesta?",
+      "alternativas": {
+        "A": "6 mangas e 8 cajus",
+        "B": "9 mangas e 12 cajus",
+        "C": "4 mangas e 3 cajus",
+        "D": "3 mangas e 4 cajus"
+      },
+      "correta": "D",
+      "comentario": "O número de cestas divide os dois totais e também a diferença de 12. Como 12 divide ambos, é o máximo. Divida 36 e 48 por 12 para obter 3 e 4."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06MA05",
+      "enunciado": "Qual número de três algarismos é divisível por 9 e por 10, mas não por 4?",
+      "alternativas": {
+        "A": "270",
+        "B": "360",
+        "C": "430",
+        "D": "540"
+      },
+      "correta": "A",
+      "comentario": "O 270 termina em zero e seus algarismos somam 9. Os dois últimos formam 70, que deixa resto 2 na divisão por 4."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06MA06",
+      "enunciado": "Há mais de 30 e menos de 60 contas de artesanato. Ao agrupá-las de 6 em 6 ou de 8 em 8, sempre sobram 2. Quantas contas há?",
+      "alternativas": {
+        "A": "42",
+        "B": "50",
+        "C": "54",
+        "D": "58"
+      },
+      "correta": "B",
+      "comentario": "Separe as duas que sobram. Restam mais de 28 e menos de 58 contas. O único múltiplo comum de 6 e 8 nessa faixa é 48. Devolva as duas e obtenha 50."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "versao": 1,
+  "id": "ef06-mat-b1-01",
+  "serie": "ef06",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Sistema de numeração decimal e números naturais",
+  "subtitulo": "Descubra quanto vale cada algarismo e compare números na reta.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06MA01",
+      "titulo_aluno": "Ordem dos números",
+      "descricao_aluno": "Ler, escrever e comparar números naturais e decimais na reta."
+    },
+    {
+      "codigo": "EF06MA02",
+      "titulo_aluno": "Valor de cada algarismo",
+      "descricao_aluno": "Compor e decompor números usando agrupamentos de dez."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "De dez em dez",
+      "html": "<p>Na contagem de livros, usamos os <strong>naturais</strong> 0, 1, 2, 3 e assim por diante. Zero indica uma estante vazia.</p><p>Dez unidades formam uma dezena. Dez dezenas formam uma centena. Dez centenas formam um milhar.</p>",
+      "guarde": "A cada casa à esquerda, o valor da posição fica dez vezes maior."
+    },
+    {
+      "id": "t2",
+      "titulo": "Onde entra o zero?",
+      "html": "<p>Leia 3.042 como três mil e quarenta e dois. O zero marca a ausência de centenas e mantém o 3 no milhar.</p><p>Em algarismos romanos, XX vale vinte porque cada X vale dez. Em 22, o primeiro 2 vale vinte e o outro vale dois.</p>",
+      "guarde": "Decompor é separar os valores das casas. Assim, 3.042 = 3.000 + 40 + 2.",
+      "svg": "<svg viewBox=\"0 0 320 109\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#182C46\"><rect x=\"1\" y=\"2\" width=\"78\" height=\"68\" rx=\"6\" fill=\"#FDE2B3\"/><text x=\"40\" y=\"25\">Milhar</text><text x=\"40\" y=\"55\">3</text><rect x=\"81\" y=\"2\" width=\"78\" height=\"68\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"120\" y=\"25\">Centena</text><text x=\"120\" y=\"55\">0</text><rect x=\"161\" y=\"2\" width=\"78\" height=\"68\" rx=\"6\" fill=\"#D8E6FF\"/><text x=\"200\" y=\"25\">Dezena</text><text x=\"200\" y=\"55\">4</text><rect x=\"241\" y=\"2\" width=\"78\" height=\"68\" rx=\"6\" fill=\"#F9D8DD\"/><text x=\"280\" y=\"25\">Unidade</text><text x=\"280\" y=\"55\">2</text><text x=\"160\" y=\"96\">3.000 + 0 + 40 + 2 = 3.042</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem fica à direita?",
+      "html": "<p>Compare 342 e 324 da esquerda para a direita. Os dois têm três centenas. Nas dezenas, 4 supera 2. Logo, 342 é maior.</p><p>Na reta crescente, os maiores ficam à direita. Entre 20 e 40, quatro intervalos iguais valem 5 cada.</p>",
+      "guarde": "Divida a distância pelo número de intervalos para descobrir o tamanho do passo."
+    },
+    {
+      "id": "t4",
+      "titulo": "Passos menores que um",
+      "html": "<p>Divida a unidade em dez partes iguais. Cada parte vale um décimo (0,1). Divida um décimo em dez e obtenha centésimos (0,01).</p><p>Em 2,4 temos quatro décimos depois das duas unidades. São 40 centésimos, então 2,4 = 2,40 e supera 2,35.</p>",
+      "guarde": "Zeros no fim da parte decimal não mudam o valor."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Leia em grupos",
+      "texto": "Separe os algarismos de três em três a partir da direita. Em 12.007, leia doze mil e sete."
+    },
+    {
+      "titulo": "Confira as casas",
+      "texto": "Comece pelas unidades à direita e siga para dezenas, centenas e milhares."
+    },
+    {
+      "titulo": "Conte os espaços",
+      "texto": "Cinco marcas seguidas delimitam quatro intervalos. Desenhe para conferir."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06MA02",
+      "enunciado": "Quanto vale o 6 em 4.632?",
+      "alternativas": {
+        "A": "6",
+        "B": "600",
+        "C": "60",
+        "D": "6.000"
+      },
+      "correta": "B",
+      "comentario": "Conte da direita para a esquerda. O 6 ocupa a terceira casa e representa seis centenas, ou 600."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06MA01",
+      "enunciado": "Como se escreve três mil e oito?",
+      "alternativas": {
+        "A": "3.800",
+        "B": "3.080",
+        "C": "3.880",
+        "D": "3.008"
+      },
+      "correta": "D",
+      "comentario": "Coloque o 3 no milhar e o 8 nas unidades. Preencha com zero as centenas e as dezenas."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06MA01",
+      "enunciado": "Qual é o próximo número natural depois de 999?",
+      "alternativas": {
+        "A": "1.000",
+        "B": "1.009",
+        "C": "1.090",
+        "D": "1.099"
+      },
+      "correta": "A",
+      "comentario": "Some uma unidade. As trocas de dez em dez formam uma nova unidade de milhar."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06MA02",
+      "enunciado": "Quantas unidades formam 14 dezenas?",
+      "alternativas": {
+        "A": "14",
+        "B": "104",
+        "C": "140",
+        "D": "1.400"
+      },
+      "correta": "C",
+      "comentario": "Cada dezena reúne dez unidades. Multiplique 14 por 10 e obtenha 140."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06MA01",
+      "enunciado": "Qual é a maior pontuação?",
+      "alternativas": {
+        "A": "2.099",
+        "B": "2.901",
+        "C": "2.190",
+        "D": "2.890"
+      },
+      "correta": "B",
+      "comentario": "Todos têm dois milhares. Só 2.901 tem nove centenas, por isso é o maior."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06MA02",
+      "enunciado": "Qual soma representa 50.407?",
+      "alternativas": {
+        "A": "5.000 + 400 + 7",
+        "B": "50.000 + 40 + 7",
+        "C": "50.000 + 400 + 70",
+        "D": "50.000 + 400 + 7"
+      },
+      "correta": "D",
+      "comentario": "O 5 vale cinquenta mil e o 4 vale quatrocentos. Acrescente as sete unidades e obtenha 50.407."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06MA01",
+      "enunciado": "Na reta, há cinco intervalos iguais de 120 a 170. Qual é a segunda marca após 120, rumo a 170?",
+      "alternativas": {
+        "A": "125",
+        "B": "130",
+        "C": "140",
+        "D": "150"
+      },
+      "correta": "C",
+      "comentario": "A distância é 170 − 120 = 50. Cada intervalo vale 50 ÷ 5 = 10. Avance duas vezes, passando por 130 até 140."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06MA02",
+      "enunciado": "Em 7.075, o valor do primeiro 7 corresponde a quantas vezes o valor do segundo?",
+      "alternativas": {
+        "A": "100 vezes",
+        "B": "10 vezes",
+        "C": "1.000 vezes",
+        "D": "70 vezes"
+      },
+      "correta": "A",
+      "comentario": "O primeiro 7 vale 7.000 e o segundo vale 70. Divida 7.000 por 70 para obter 100."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06MA01",
+      "enunciado": "Qual lista vai do menor comprimento ao maior, em metros?",
+      "alternativas": {
+        "A": "2,5 → 2,15 → 2,05",
+        "B": "2,15 → 2,05 → 2,5",
+        "C": "2,05 → 2,5 → 2,15",
+        "D": "2,05 → 2,15 → 2,5"
+      },
+      "correta": "D",
+      "comentario": "Escreva 2,5 como 2,50. Com a mesma parte inteira, compare 5, 15 e 50 centésimos nessa ordem."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06MA02",
+      "enunciado": "Na escrita romana, XXX vale 30. No nosso sistema, qual escrita mostra o 3 valendo 30?",
+      "alternativas": {
+        "A": "03",
+        "B": "30",
+        "C": "300",
+        "D": "3.000"
+      },
+      "correta": "B",
+      "comentario": "Cada X vale dez em XXX. Para representar três dezenas no sistema decimal, escreva 3 nas dezenas e 0 nas unidades."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06MA01",
+      "enunciado": "Qual número fica exatamente no meio entre 1.980 e 2.040?",
+      "alternativas": {
+        "A": "2.010",
+        "B": "2.000",
+        "C": "2.020",
+        "D": "2.030"
+      },
+      "correta": "A",
+      "comentario": "A distância é 60. Percorra metade dela a partir do menor número e obtenha 1.980 + 30 = 2.010."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06MA02",
+      "enunciado": "Um depósito tem 23 centenas, 14 dezenas e 8 unidades de lápis. Quantos lápis são?",
+      "alternativas": {
+        "A": "2.148",
+        "B": "2.348",
+        "C": "2.448",
+        "D": "3.708"
+      },
+      "correta": "C",
+      "comentario": "Troque as centenas por 2.300 unidades e as dezenas por 140. Agora some 2.300 + 140 + 8 = 2.448."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06MA01",
+      "enunciado": "Use 0, 3, 5 e 8 uma vez cada. Qual é o menor número de quatro algarismos maior que 5.300?",
+      "alternativas": {
+        "A": "5.083",
+        "B": "5.308",
+        "C": "5.380",
+        "D": "5.803"
+      },
+      "correta": "B",
+      "comentario": "Comece com 5. Para passar de 5.300, a menor centena possível é 3. Coloque 0 antes de 8 e forme 5.308."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06MA02",
+      "enunciado": "Em 6.284, troque entre si os algarismos das centenas e das dezenas. Quanto o número aumenta?",
+      "alternativas": {
+        "A": "540",
+        "B": "600",
+        "C": "660",
+        "D": "720"
+      },
+      "correta": "A",
+      "comentario": "A troca produz 6.824. Você ganha 600 nas centenas e perde 60 nas dezenas. O aumento é 600 − 60 = 540."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06MA01",
+      "enunciado": "De 3,4 a 3,5 há dez intervalos iguais na reta. Qual é a terceira marca à esquerda de 3,5?",
+      "alternativas": {
+        "A": "3,43",
+        "B": "3,46",
+        "C": "3,48",
+        "D": "3,47"
+      },
+      "correta": "D",
+      "comentario": "A distância é 0,10. Cada passo vale 0,01. Partindo de 3,50, passe por 3,49 e 3,48 até chegar a 3,47."
+    }
+  ]
+}

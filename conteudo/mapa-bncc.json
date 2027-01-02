@@ -18,6 +18,78 @@
   ],
   "assuntos": [
     {
+      "id": "ef06-mat-b1-01",
+      "serie": "ef06",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Sistema de numeração decimal e números naturais",
+      "habilidades_bncc": [
+        "EF06MA01",
+        "EF06MA02"
+      ],
+      "temas_aluno": [
+        "Números naturais",
+        "Valor posicional",
+        "Reta numérica",
+        "Dezenas e centenas",
+        "Números com vírgula"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/mat/ef06-mat-b1-01.json"
+    },
+    {
+      "id": "ef06-mat-b1-02",
+      "serie": "ef06",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Adição, subtração, multiplicação e divisão de naturais",
+      "habilidades_bncc": [
+        "EF06MA03"
+      ],
+      "temas_aluno": [
+        "Somar e diminuir",
+        "Tabuada",
+        "Divisão com resto",
+        "Troco",
+        "Grupos iguais"
+      ],
+      "prereqs": [
+        "ef06-mat-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/mat/ef06-mat-b1-02.json"
+    },
+    {
+      "id": "ef06-mat-b1-03",
+      "serie": "ef06",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Múltiplos, divisores, divisibilidade e números primos",
+      "habilidades_bncc": [
+        "EF06MA05",
+        "EF06MA06"
+      ],
+      "temas_aluno": [
+        "Múltiplos",
+        "Divisores",
+        "Números primos",
+        "Divisão sem sobra",
+        "Horários de ônibus"
+      ],
+      "prereqs": [
+        "ef06-mat-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/mat/ef06-mat-b1-03.json"
+    },
+    {
       "id": "ef07-mat-b1-01",
       "serie": "ef07",
       "area": "mat",

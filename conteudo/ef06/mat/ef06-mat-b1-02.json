@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef06-mat-b1-02",
+  "serie": "ef06",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Adição, subtração, multiplicação e divisão de naturais",
+  "subtitulo": "Escolha a operação, resolva o problema e confira o resultado.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06MA03",
+      "titulo_aluno": "Quatro operações",
+      "descricao_aluno": "Resolver problemas com números naturais e conferir os resultados por outro caminho."
+    }
+  ],
+  "prereqs": [
+    "ef06-mat-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Juntar e desfazer",
+      "html": "<p>A cantina tinha 18 sucos e recebeu 6. A <strong>adição</strong> reúne as quantidades. Agora são 18 + 6 = 24 sucos.</p><p>A subtração permite descobrir quanto chegou. Compare o total final com o inicial e obtenha 24 − 18 = 6.</p>",
+      "guarde": "Para descobrir quanto havia antes, tire do total o que chegou.",
+      "svg": "<svg viewBox=\"0 0 320 140\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#182C46\"><g transform=\"translate(0 0)\"><rect x=\"10\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#D8E6FF\"/><rect x=\"250\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"40\" y=\"41\">18</text><text x=\"280\" y=\"41\">24</text><text x=\"160\" y=\"21\">+ 6</text><text x=\"160\" y=\"62\">− 6</text><path d=\"M76 27H242l-7 -5m7 5 -7 5M244 40H78l7 -5m-7 5 7 5\" fill=\"none\" stroke=\"#234875\" stroke-width=\"2\"/></g><g transform=\"translate(0 70)\"><rect x=\"10\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#D8E6FF\"/><rect x=\"250\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"40\" y=\"41\">4</text><text x=\"280\" y=\"41\">24</text><text x=\"160\" y=\"21\">× 6</text><text x=\"160\" y=\"62\">÷ 6</text><path d=\"M76 27H242l-7 -5m7 5 -7 5M244 40H78l7 -5m-7 5 7 5\" fill=\"none\" stroke=\"#234875\" stroke-width=\"2\"/></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Quantos grupos cabem?",
+      "html": "<p>Quatro bandejas com 6 tapiocas cada rendem 4 × 6 = 24 tapiocas. A multiplicação reúne grupos iguais.</p><p>Se você conhece o total e o tamanho do grupo, divida. Para servir 24 tapiocas de 6 em 6, use 24 ÷ 6 = 4 bandejas.</p>",
+      "guarde": "Na divisão exata, multiplique o resultado pelo divisor para recuperar o total."
+    },
+    {
+      "id": "t3",
+      "titulo": "O que fazer com a sobra?",
+      "html": "<p>Com 26 tapiocas e espaço para 6 por bandeja, você enche 4 bandejas e sobram 2 tapiocas.</p><p>Para levar tudo de uma vez, use uma quinta bandeja. Se a pergunta pedir apenas bandejas cheias, conte 4.</p>",
+      "guarde": "Confira a divisão com 4 × 6 + 2 = 26. O resto deve ser menor que o divisor."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Complete uma dezena",
+      "texto": "Para somar 49 e 16, passe uma unidade de 16 para 49. Fica 50 + 15 = 65."
+    },
+    {
+      "titulo": "Separe os grupos",
+      "texto": "Calcule 12 × 8 somando 10 × 8 e 2 × 8. São 80 + 16 = 96."
+    },
+    {
+      "titulo": "Volte ao início",
+      "texto": "Se o problema pede a quantidade inicial, desfaça a última mudança primeiro."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06MA03",
+      "enunciado": "Na feira, Lia vendeu 38 cocos de manhã e 27 à tarde. Quantos vendeu ao todo?",
+      "alternativas": {
+        "A": "55",
+        "B": "61",
+        "C": "65",
+        "D": "75"
+      },
+      "correta": "C",
+      "comentario": "Junte 38 com 20 e obtenha 58. Some os outros 7 para chegar a 65 cocos."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06MA03",
+      "enunciado": "Um ônibus tem 46 assentos e 29 estão ocupados. Quantos estão livres?",
+      "alternativas": {
+        "A": "17",
+        "B": "23",
+        "C": "27",
+        "D": "75"
+      },
+      "correta": "A",
+      "comentario": "Tire 30 de 46 para obter 16. Como você tirou um a mais, devolva um e chegue a 17."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06MA03",
+      "enunciado": "Quanto custam 7 tapiocas de R$ 6 cada?",
+      "alternativas": {
+        "A": "R$ 13",
+        "B": "R$ 36",
+        "C": "R$ 48",
+        "D": "R$ 42"
+      },
+      "correta": "D",
+      "comentario": "São sete parcelas de seis reais. Calcule 5 × 6 + 2 × 6 = 30 + 12 = 42."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06MA03",
+      "enunciado": "Quatro turmas repartem igualmente 96 mudas. Quantas cada uma recebe?",
+      "alternativas": {
+        "A": "22",
+        "B": "24",
+        "C": "26",
+        "D": "28"
+      },
+      "correta": "B",
+      "comentario": "Divida 80 por 4 e depois 16 por 4. Cada turma recebe 20 + 4 = 24 mudas."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06MA03",
+      "enunciado": "Qual conta confere se 63 ÷ 9 = 7 está correto?",
+      "alternativas": {
+        "A": "7 × 9 = 63",
+        "B": "7 + 9 = 16",
+        "C": "9 − 7 = 2",
+        "D": "63 − 9 = 54"
+      },
+      "correta": "A",
+      "comentario": "Multiplique o tamanho de cada grupo pela quantidade de grupos. Como 7 × 9 recupera 63, a divisão está correta."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06MA03",
+      "enunciado": "De 125 ingressos, foram vendidos 48 pela manhã e 39 à tarde. Quantos restam?",
+      "alternativas": {
+        "A": "28",
+        "B": "32",
+        "C": "38",
+        "D": "48"
+      },
+      "correta": "C",
+      "comentario": "Some as vendas para obter 48 + 39 = 87. Tire esse total de 125 e sobram 38 ingressos."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06MA03",
+      "enunciado": "Com 157 cajus, quantos sacos de 12 dá para encher e quantos cajus sobram?",
+      "alternativas": {
+        "A": "12 sacos e 1 caju",
+        "B": "13 sacos e 1 caju",
+        "C": "12 sacos e 5 cajus",
+        "D": "13 sacos e 5 cajus"
+      },
+      "correta": "B",
+      "comentario": "Em 13 sacos cabem 13 × 12 = 156 cajus. Sobra 1 caju, insuficiente para encher outro saco."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06MA03",
+      "enunciado": "Para calcular 19 × 24 de cabeça, Rafa começou com 20 × 24. Qual é o próximo passo?",
+      "alternativas": {
+        "A": "Somar 19",
+        "B": "Tirar 19",
+        "C": "Somar 24",
+        "D": "Tirar 24"
+      },
+      "correta": "D",
+      "comentario": "Rafa contou um grupo de 24 a mais. Retire esse grupo e obtenha 480 − 24 = 456."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06MA03",
+      "enunciado": "Um time chegou a 214 pontos depois de ganhar 37. Quantos tinha antes?",
+      "alternativas": {
+        "A": "167",
+        "B": "173",
+        "C": "177",
+        "D": "251"
+      },
+      "correta": "C",
+      "comentario": "Desfaça o ganho em duas etapas. Tire 30 de 214 e depois 7 de 184, chegando a 177."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06MA03",
+      "enunciado": "Um barco leva até 8 passageiros por viagem. Quantas viagens são necessárias, no mínimo, para levar 53 passageiros?",
+      "alternativas": {
+        "A": "7",
+        "B": "6",
+        "C": "8",
+        "D": "9"
+      },
+      "correta": "A",
+      "comentario": "Seis viagens levam até 48 pessoas. Ainda faltam 5 passageiros, que cabem na sétima viagem."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06MA03",
+      "enunciado": "Há 18 livros em cada uma de 6 caixas. Os livros serão repartidos igualmente entre 9 salas. Quantos livros vão para cada sala?",
+      "alternativas": {
+        "A": "9",
+        "B": "12",
+        "C": "15",
+        "D": "18"
+      },
+      "correta": "B",
+      "comentario": "Primeiro conte os livros nas caixas, 6 × 18 = 108. Depois reparta os 108 livros entre 9 salas, dando 12 a cada uma."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06MA03",
+      "enunciado": "Para uma oficina, a escola comprou 8 kits iguais e pagou R$ 24 de frete. A conta total foi de R$ 216. Quanto custou cada kit sem frete?",
+      "alternativas": {
+        "A": "R$ 27",
+        "B": "R$ 30",
+        "C": "R$ 21",
+        "D": "R$ 24"
+      },
+      "correta": "D",
+      "comentario": "Desconte o frete uma única vez. Os kits custaram 216 − 24 = 192 reais. Divida 192 por 8 e obtenha 24 reais."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06MA03",
+      "enunciado": "Uma gráfica cobra R$ 18 fixos mais R$ 3 por cartaz. Com R$ 100, quantos cartazes dá para pedir, no máximo?",
+      "alternativas": {
+        "A": "27",
+        "B": "28",
+        "C": "32",
+        "D": "33"
+      },
+      "correta": "A",
+      "comentario": "Reserve 18 reais e sobram 82. Com 27 cartazes você gasta mais 81 reais. O real restante não paga outro cartaz."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06MA03",
+      "enunciado": "Depois de doar 36 bolas, uma escola repartiu as demais entre 7 turmas. Cada turma recebeu 12 e sobraram 4 na escola. Quantas bolas havia no início?",
+      "alternativas": {
+        "A": "116",
+        "B": "120",
+        "C": "128",
+        "D": "124"
+      },
+      "correta": "D",
+      "comentario": "As turmas receberam 7 × 12 = 84 bolas. Some as 4 que sobraram e as 36 doadas para recuperar 84 + 4 + 36 = 124."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06MA03",
+      "enunciado": "Para comprar 72 garrafas, a cantina pode escolher pacotes de 6 por R$ 15 ou de 8 por R$ 19. Quanto economiza escolhendo a opção mais barata e usando um só tipo de pacote?",
+      "alternativas": {
+        "A": "R$ 4",
+        "B": "R$ 6",
+        "C": "R$ 9",
+        "D": "R$ 12"
+      },
+      "correta": "C",
+      "comentario": "Com 12 pacotes de 6, o custo é 12 × 15 = 180 reais. Com 9 de 8, é 9 × 19 = 171 reais. A economia é 180 − 171 = 9 reais."
+    }
+  ]
+}
