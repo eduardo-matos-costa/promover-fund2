@@ -1,4 +1,5 @@
 {
+  "id": "./index.html",
   "name": "Promover Fundamental II",
   "short_name": "Promover F2",
   "description": "Plataforma de estudos BNCC (6º ao 9º ano) multi-escola, leve e offline-first.",
@@ -19,7 +20,13 @@
       "src": "img/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "img/icon.svg",

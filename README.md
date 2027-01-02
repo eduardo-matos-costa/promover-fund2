@@ -4,7 +4,7 @@ Plataforma web/PWA de apoio escolar para o **Ensino Fundamental II (6º ao 9º a
 
 A própria **Promover** atua como **Escola #1** para validação com alunos presenciais antes da adoção por escolas parceiras (cada escola usa sua própria logo, cores, turmas e personalizações de conteúdo).
 
-> **Estado atual:** `v0.1.0-blueprint` — toda a arquitetura, governança, schema SQL, contratos BNCC, exemplo completo (15 questões + SVG) e validador estão prontos para o início da implementação (Etapa 1).
+> **Estado atual:** `v1.0.0-piloto` (`?v=0.5.0`) — Etapas 0 a 5 implementadas e prontas para o piloto na Promover (Escola #1), com Lotes 1–2 aprovados (72 assuntos · 1º Bimestre) e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
 
 ---
 
@@ -15,13 +15,20 @@ A própria **Promover** atua como **Escola #1** para validação com alunos pres
 3. Leia [`ESPECIFICACAO_CONTEUDO.md`](./ESPECIFICACAO_CONTEUDO.md) *(formato BNCC, SVGs, 15 questões e deltas)*.
 4. Leia [`BANCO_DE_DADOS.md`](./BANCO_DE_DADOS.md) *(tabelas, RLS, Edge Functions e limites gratuitos)*.
 5. Consulte [`GUIA_VISUAL.md`](./GUIA_VISUAL.md) e as **16 pranchas** em `docs/design/` *(comece pelas Mobile-First **`09`–`13`, `16`** + `01`)*.
-6. Siga [`ROADMAP_EXECUCAO.md`](./ROADMAP_EXECUCAO.md) *(etapas 0 a 5 e prompts prontos)*.
+6. Para operação diária da escola e onboarding, use [`docs/MANUAL_ESCOLA.md`](./docs/MANUAL_ESCOLA.md).
+7. Siga [`ROADMAP_EXECUCAO.md`](./ROADMAP_EXECUCAO.md) *(etapas 0 a 5)*.
 
-## Validar a integridade do projeto
+## Validar e empacotar para Cloudflare Pages Free
 
 ```powershell
+# Validar contrato, conteúdo BNCC, segurança e sincronia ?v=
 node scripts/validar.js
+
+# Testar o build estático seguro (gera dist/ usando js/config-cloud.js local)
+node scripts/build-pages.js --local
 ```
+
+> Na Cloudflare Pages Free, configure `build_command = node scripts/build-pages.js`, `destination_dir = dist` e as variáveis públicas `SUPABASE_URL`, `SUPABASE_ANON_KEY` e `ESCOLA_PADRAO`. Nunca envie `service_role`.
 
 ## Estrutura de pastas
 
@@ -38,10 +45,14 @@ promover-fund2/
 ├── RASTREABILIDADE.md            # Requisitos (RF/RNF/SEC), ADRs e versões
 ├── README.md                     # Visão geral do projeto
 ├── docs/
+│   ├── MANUAL_ESCOLA.md          # Kit de onboarding para coordenação, professor e admin
 │   └── design/                   # 16 pranchas PNG (09–13, 16 Mobile-First + 14–15 Gestão + 01–08)
-├── .gitignore                    # Ignora segredos, caches e node_modules
-├── css/                          # Estilos globais e variáveis white-label (Etapa 2+)
-├── js/
+├── _headers                      # Cabeçalhos de segurança e cache da Cloudflare Pages Free
+├── index.html / professor.html / escola.html / admin.html
+├── manifest.json / manifest-prof.json / sw.js
+├── .gitignore                    # Ignora segredos, dist/, caches e node_modules
+├── css/                          # Estilos Mobile-First e variáveis white-label
+├── js/                           # Módulos client-side (zero libs externas)
 │   └── config-cloud.example.js   # Modelo público de configuração Supabase
 ├── img/
 │   ├── logo-promover-claro.svg   # Marca-mãe Promover (clara)
@@ -57,7 +68,8 @@ promover-fund2/
 │   ├── schema.sql                # Schema Postgres multi-tenant + RLS + RPC + Seed
 │   └── functions/                # Edge Functions (Etapa 1+)
 └── scripts/
-    └── validar.js                # Validador permanente de QA e contratos
+    ├── build-pages.js            # Empacotador seguro dist/ para Cloudflare Pages Free
+    └── validar.js                # Validador permanente de QA, contratos e versão ?v=
 ```
 
 ## Regra de ouro

@@ -16,68 +16,66 @@
 
 ---
 
-## Etapa 1 — Infraestrutura Supabase + Login sem E-mail *(próxima semana)*
+## Etapa 1 — Infraestrutura Supabase + Login sem E-mail *(CONCLUÍDA — `86c1c12`)*
 **Entregas:**
-1. Criar novo projeto **Supabase Free** (`sa-east-1` São Paulo) exclusivo para `promover-fund2`.
-2. Executar `supabase/schema.sql` no SQL Editor e confirmar seed da Escola #1 (`promover`).
-3. Desligar `Allow new users to sign up` em Authentication.
-4. Criar conta do `super_admin` (dono da Promover) e promover em `public.perfis`.
-5. Implementar e publicar as Edge Functions: `auth-aluno` (`verify_jwt: false`), `admin-promover`, `gerenciar-escola`, `gerenciar-turma` e `salvar-delta` (`verify_jwt: true`).
-6. Criar `js/config-cloud.js` (fora do Git) a partir de `js/config-cloud.example.js`.
+1. [x] Novo projeto **Supabase Free** (`sa-east-1` São Paulo, `yowucenrhmwscpfolwyq`) exclusivo para `promover-fund2`.
+2. [x] `supabase/schema.sql` executado com seed da Escola #1 (`promover`).
+3. [x] `Allow new users to sign up` desligado em Authentication.
+4. [x] Conta do `super_admin` criada e promovida em `public.perfis`.
+5. [x] 5 Edge Functions publicadas: `auth-aluno` (`verify_jwt: false`), `admin-promover`, `gerenciar-escola`, `gerenciar-turma` e `salvar-delta` (`verify_jwt: true`).
+6. [x] `js/config-cloud.js` local criado (fora do Git) a partir de `js/config-cloud.example.js`.
 
-**Critério de pronto:** login do aluno (`promover` + usuário + senha, sem e-mail) e login do `super_admin` testados ao vivo; advisors do Supabase sem alertas críticos de RLS.
+**Critério de pronto:** login do aluno (`promover` + usuário + senha, sem e-mail) e login do `super_admin` validados ao vivo; advisors sem alertas críticos (apenas `auth_leaked_password_protection`, exclusivo do plano Pro).
 
 ---
 
-## Etapa 2 — Shell White-Label + Painéis (`super_admin`, Coordenação e Professor)
+## Etapa 2 — Shell White-Label + Painéis (`super_admin`, Coordenação e Professor) *(CONCLUÍDA — `177673e`)*
 > **Referência visual obrigatória (Mobile-First):** `GUIA_VISUAL.md` + pranchas **`09`, `11`, `14`, `15`** e `01` primeiro; depois expansão desktop (`02`, `03`, `07`).
 
 **Entregas:**
-1. `index.html`, `escola.html` (Coordenação), `professor.html`, `admin.html`, `manifest.json` e `sw.js`.
-2. `css/style.css` com variáveis CSS white-label (`--escola-primaria`, `--escola-destaque`, `--escola-fundo`) e flag `exibir_promover`.
-3. Cadastro de turmas (`6º A`… `9º D`), professores e importação de alunos em lote (CSV) com geração de senhas iniciais.
-4. Atribuição de tarefas por bimestre/turma (`tarefas_turma`).
+1. [x] `index.html`, `escola.html` (Coordenação), `professor.html`, `admin.html`, `manifest.json`, `manifest-prof.json` e `sw.js`.
+2. [x] `css/style.css` com variáveis CSS white-label (`--escola-primaria`, `--escola-destaque`, `--escola-fundo`) e flag `exibir_promover`.
+3. [x] Cadastro de turmas (`6º A`… `9º D`), professores e importação de alunos em lote (CSV) com senhas iniciais e Cartões QR.
+4. [x] Atribuição de tarefas por bimestre/turma (`tarefas_turma`).
 
-**Critério de pronto:** cadastrar a Escola #1 (`Promover`), criar uma turma de teste e um aluno sem e-mail, entrar como aluno e ver a logo/cores aplicadas corretamente.
+**Critério de pronto:** Escola #1 (`Promover`) ativa, turmas/alunos sem e-mail e branding white-label validados.
 
 ---
 
-## Etapa 3 — Motor do Aluno + 15 Questões + Relatório Diagnóstico
+## Etapa 3 — Motor do Aluno + 15 Questões + Relatório Diagnóstico *(CONCLUÍDA — `f8c4522`)*
 > **Referência visual obrigatória (Mobile-First):** `GUIA_VISUAL.md` + pranchas mobile **`12`, `16`, `10`, `13`, `11`** primeiro; depois expansão desktop/A4 (`04`, `05`, `06`, `07`).
 
 **Entregas:**
-1. Leitor de assunto mesclando `Base Oficial (Cloudflare)` + `Delta da Escola (Supabase)`.
-2. Renderização segura de teoria + SVGs didáticos + Dicas rápidas + 15 questões (`A–D` fixas, motivo do erro opcional).
-3. **Relatório Diagnóstico Final** completo (4 faixas SAEB/SPAECE, raio-x 5/6/4, barras por habilidade BNCC, sugestão de pré-requisito inclusive de série anterior, impressão A4/PDF e resumo copiável para pais no WhatsApp).
-4. **Mapa de Calor BNCC** no painel do professor e da coordenação usando `diagnosticos_assuntos`.
-5. Sincronização otimista via `salvar_progresso_aluno` + cache local isolado por `<escola_slug>:<user_id>`.
+1. [x] Leitor de assunto mesclando `Base Oficial (Cloudflare)` + `Delta da Escola (Supabase)`.
+2. [x] Renderização segura de teoria + SVGs didáticos + Dicas rápidas + frações verticais `[[frac:NUM|DEN]]` + `questoes[].svg` + 15 questões (`A–D` fixas, motivo do erro opcional).
+3. [x] **Relatório Diagnóstico Final** completo (4 faixas SAEB/SPAECE, raio-x 5/6/4, barras amigáveis sem código BNCC, pré-requisito, impressão A4/PDF e resumo copiável para pais no WhatsApp).
+4. [x] **Mapa de Calor BNCC** no painel do professor e da coordenação usando `diagnosticos_assuntos`.
+5. [x] Sincronização otimista via `salvar_progresso_aluno` (`SECURITY INVOKER`) + cache local isolado por `<escola_slug>:<user_id>`.
 
-**Critério de pronto:** rodar o assunto exemplo `ef07-mat-b1-01` do início ao fim, gerar o Relatório Diagnóstico, validar persistência no Supabase e conferir o Mapa de Calor no painel do professor.
+**Critério de pronto:** fluxo completo validado ponta a ponta com persistência no Supabase e Mapa de Calor no painel do professor.
 
 ---
 
-## Etapa 4 — Editor do Professor (Delta + Upload WebP)
+## Etapa 4 — Editor do Professor (Delta + Upload WebP) *(CONCLUÍDA — `fd27f59`)*
 > **Referência visual obrigatória:** `GUIA_VISUAL.md` + prancha `08` em `docs/design/`.
 
 **Entregas:**
-1. Interface **"Personalizar para minha escola"** para professores/coordenadores:
-   - editar blocos de teoria (`teoria_patches`) e restaurar original;
-   - upload de imagem com compressão automática no navegador (`WebP <= 150 KB`, máx. `1200 px`);
-   - editar questão oficial (`questoes_editadas`), ocultar (`questoes_ocultas`) e adicionar questão própria (`c01`..`cXX`).
-2. Cache inteligente por `versao` do delta (zero egresso repetido).
-3. Bucket `escola-assets` no Supabase Storage com policies por `escola_id`.
+1. [x] Interface **"Personalizar para minha escola"** para professores/coordenadores (`teoria_patches`, restaurar original, upload WebP `<= 150 KB` / `1200 px`, `questoes_editadas`, `questoes_ocultas` e `questoes_adicionadas`).
+2. [x] Cache inteligente por `versao` do delta (zero egresso repetido).
+3. [x] Bucket `escola-assets` no Supabase Storage com policies RLS por `escola_id`.
 
-**Critério de pronto:** professor altera 1 questão e adiciona 1 imagem; aluno daquela escola vê a mudança imediatamente; uma segunda escola de teste continua vendo o conteúdo original intacto.
+**Critério de pronto:** professor altera teoria/questão e adiciona imagem; aluno vê imediatamente com isolamento multi-escola.
 
 ---
 
-## Etapa 5 — Produção de Conteúdo BNCC em Lotes + Piloto Promover
-**Ordem recomendada (6 áreas × 4 séries × 4 bimestres):**
-1. **Lote 1:** 1º Bimestre completo das 6 áreas (`por`, `mat`, `cie`, `his`, `geo`, `ing`) no 6º e 7º ano → validar no piloto presencial da Promover.
-2. **Lote 2:** 1º Bimestre completo do 8º e 9º ano.
-3. **Lotes 3–6:** 2º, 3º e 4º Bimestres (todas as 6 áreas × 4 séries).
-4. Publicação na **Cloudflare Pages Free** (repositório privado `promover-fund2`).
-5. Preparar onboarding da 1ª escola parceira (kit de boas-vindas, manual da coordenação e backup semanal).
+## Etapa 5 — Publicação Cloudflare Pages Free + Auditoria Pré-Piloto + Onboarding *(CONCLUÍDA — `v1.0.0-piloto` / `?v=0.5.0`)*
+**Entregas:**
+1. [x] **Lotes 1 e 2** (1º Bimestre · 6º–9º ano, 72 assuntos, 1.080 questões oficiais) aprovados e validados (`ccc7cec`). *(Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.)*
+2. [x] `_headers` (segurança + cache Cloudflare Pages) e empacotador seguro `scripts/build-pages.js` gerando `dist/` apenas com runtime público e `js/config-cloud.js` via variáveis de ambiente.
+3. [x] PWA refinado (`manifest.json`, `manifest-prof.json`, `sw.js` `v0.5.0`, ícones `F1` separados `any`/`maskable`), meta tags mobile e trava de sincronia `?v=` em `scripts/validar.js`.
+4. [x] Hardening `public.salvar_progresso_aluno` → `SECURITY INVOKER` + auditoria `get_advisors` (`performance`: 0 lints).
+5. [x] Kit de Onboarding em [`docs/MANUAL_ESCOLA.md`](./docs/MANUAL_ESCOLA.md) (coordenação, professor, CSV/QR, Editor Delta, backup semanal `.json` e lembrete de pausa 7 dias).
+6. [x] Auditoria E2E completa (`admin.html` → `escola.html` → `professor.html` → `index.html`) e publicação na **Cloudflare Pages Free** (`promover-fund2`).
 
 ---
 

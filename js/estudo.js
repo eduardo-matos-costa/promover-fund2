@@ -3,7 +3,7 @@
    REGRA INEGOCIÁVEL:
    - Alternativas A–D fixas (nunca embaralhar).
    - ZERO códigos BNCC ou IDs internos em qualquer texto exibido ao aluno/pais.
-   - Zero libs externas. Versão: 0.4.1 */
+   - Zero libs externas. Versão: 0.5.0 */
 (function () {
   'use strict';
 
@@ -390,6 +390,7 @@
         if (patch.correta !== undefined && ALTS_ORDER.includes(String(patch.correta))) q.correta = String(patch.correta);
         if (patch.habilidade !== undefined) q.habilidade = String(patch.habilidade);
         if ([1, 2, 3].includes(Number(patch.nivel))) q.nivel = Number(patch.nivel);
+        if (patch.svg !== undefined) q.svg = String(patch.svg);
         if (patch.alternativas && typeof patch.alternativas === 'object') {
           q.alternativas = normalizarAlternativas(Object.assign({}, q.alternativas, patch.alternativas));
         }
@@ -428,6 +429,7 @@
           alternativas: alts,
           correta,
           comentario: String(qRaw.comentario || ''),
+          svg: qRaw.svg ? String(qRaw.svg) : '',
           _custom: true
         });
         existentes.add(id);

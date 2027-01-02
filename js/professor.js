@@ -1,7 +1,7 @@
 /* Painel do Professor (professor.html) — Pranchas 07, 11 e 14
    Alertas + Mapa de Calor BNCC (cards mobile / tabela desktop) + CRUD Tarefas + Alunos / Reset senha.
    Nota: códigos BNCC são permitidos neste painel docente, mas NUNCA no resumo WhatsApp para pais.
-   Versão: 0.4.0 */
+   Versão: 0.5.0 */
 (function () {
   'use strict';
 

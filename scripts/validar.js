@@ -32,6 +32,12 @@ const obrigatorios = [
   'RASTREABILIDADE.md',
   'README.md',
   '.gitignore',
+  '_headers',
+  'manifest.json',
+  'manifest-prof.json',
+  'sw.js',
+  'scripts/build-pages.js',
+  'docs/MANUAL_ESCOLA.md',
   'docs/design/01-design-system-tokens.png',
   'docs/design/02-login-e-whitelabel.png',
   'docs/design/03-aluno-home-desktop-mobile.png',
@@ -85,6 +91,10 @@ const walkFiles = (dir, exts) => {
   return out;
 };
 publicDirs.forEach((d) => walkFiles(path.join(root, d), ['.js', '.json', '.html', '.svg']).forEach(checkSecret));
+['index.html', 'professor.html', 'escola.html', 'admin.html', 'sw.js', '_headers', 'scripts/build-pages.js'].forEach((rel) => {
+  const fp = path.join(root, rel);
+  if (fs.existsSync(fp)) checkSecret(fp);
+});
 
 // 3. Validar segurança e tamanho de todos os SVGs em img/
 walkFiles(path.join(root, 'img'), ['.svg']).forEach((fp) => {
@@ -351,6 +361,37 @@ if (fs.existsSync(sqlPath)) {
   if (!/enable row level security/i.test(sql)) fail('schema.sql sem ENABLE ROW LEVEL SECURITY');
   if (!/create schema if not exists private/i.test(sql)) fail('schema.sql sem schema private');
   if (/auth\.role\(\)/i.test(sql)) fail('schema.sql usa auth.role() depreciado');
+}
+
+// 7. Checagem de sincronia de versão (?v=) entre sw.js, js/api.js e HTMLs
+const swPath = path.join(root, 'sw.js');
+const apiPath = path.join(root, 'js/api.js');
+if (fs.existsSync(swPath) && fs.existsSync(apiPath)) {
+  const swTxt = fs.readFileSync(swPath, 'utf8');
+  const apiTxt = fs.readFileSync(apiPath, 'utf8');
+  const swVer = (swTxt.match(/const\s+VERSION\s*=\s*['"]([^'"]+)['"]/) || [])[1];
+  const swCache = (swTxt.match(/const\s+CACHE\s*=\s*['"]([^'"]+)['"]/) || [])[1];
+  const apiVer = (apiTxt.match(/const\s+APP_VERSION\s*=\s*['"]([^'"]+)['"]/) || [])[1];
+  if (!swVer) fail('sw.js: constante VERSION não encontrada');
+  if (swVer && swCache !== 'promover-fund2-v' + swVer) {
+    fail('sw.js: CACHE (' + swCache + ') dessincronizado de VERSION (' + swVer + ')');
+  }
+  if (swVer && apiVer !== swVer) {
+    fail('js/api.js: APP_VERSION (' + apiVer + ') dessincronizado de sw.js VERSION (' + swVer + ')');
+  }
+  if (swVer) {
+    ['index.html', 'professor.html', 'escola.html', 'admin.html', 'sw.js'].forEach((rel) => {
+      const fp = path.join(root, rel);
+      if (!fs.existsSync(fp)) return;
+      const txt = fs.readFileSync(fp, 'utf8');
+      const matches = [...txt.matchAll(/\?v=([0-9]+\.[0-9]+\.[0-9]+(?:-[a-z0-9.-]+)?)/gi)];
+      matches.forEach((m) => {
+        if (m[1] !== swVer) {
+          fail(rel + ': parâmetro ?v=' + m[1] + ' dessincronizado de VERSION ' + swVer);
+        }
+      });
+    });
+  }
 }
 
 console.log(JSON.stringify({

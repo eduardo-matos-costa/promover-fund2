@@ -1,7 +1,7 @@
 /* Área do Aluno — Shell White-Label Mobile-First + Motor de Estudo (Etapa 3)
    REGRA INEGOCIÁVEL: ZERO códigos BNCC (EF07MA01) ou IDs internos (ef07-mat-b1-01)
    visíveis em qualquer tela do aluno ou no resumo WhatsApp para pais.
-   Versão: 0.4.1 */
+   Versão: 0.5.0 */
 (function () {
   'use strict';
 

@@ -3,7 +3,7 @@
    - Comprime imagens no navegador para WebP (largura máx. 1200 px, <= 150 KB) antes do upload
      para Supabase Storage (escola-assets/<escola_id>/<assunto_id>/<arquivo>.webp).
    - Alternativas A–D fixas (nunca embaralhar). Preview do aluno sem códigos BNCC técnicos.
-   Versão: 0.4.1 */
+   Versão: 0.5.0 */
 (function () {
   'use strict';
 
@@ -331,6 +331,9 @@
         if (!BNCC_RE.test(String(patch.habilidade))) erros.push(`Questão ${qid}: habilidade BNCC inválida.`);
         diff.habilidade = String(patch.habilidade);
       }
+      if (patch.svg !== undefined && String(patch.svg) !== String(orig.svg || '')) {
+        diff.svg = String(patch.svg);
+      }
       if (patch.alternativas && typeof patch.alternativas === 'object') {
         const origAlts = normalizarAlternativas(orig.alternativas);
         const novoAlts = normalizarAlternativas(Object.assign({}, origAlts, patch.alternativas));
@@ -369,7 +372,9 @@
       if (!ALTS_ORDER.includes(correta)) erros.push(`Questão ${id}: selecione o gabarito (A–D).`);
       if (com.length < 15) erros.push(`Questão ${id}: comentário precisa ter ao menos 15 caracteres.`);
 
-      customOut.push({ id, nivel, habilidade: hab, enunciado: enun, alternativas: alts, correta, comentario: com });
+      const itemOut = { id, nivel, habilidade: hab, enunciado: enun, alternativas: alts, correta, comentario: com };
+      if (q.svg) itemOut.svg = String(q.svg);
+      customOut.push(itemOut);
     }
     if (customOut.length) out.questoes_adicionadas = customOut;
 

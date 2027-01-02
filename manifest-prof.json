@@ -1,4 +1,5 @@
 {
+  "id": "./professor.html",
   "name": "Promover Fundamental II — Painel Docente",
   "short_name": "Promover Prof",
   "description": "Gestão escolar, turmas, tarefas e mapa de calor BNCC.",
@@ -19,7 +20,13 @@
       "src": "img/icon-prof-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-prof-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "img/icon-prof.svg",

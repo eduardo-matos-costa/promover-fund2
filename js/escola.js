@@ -1,6 +1,6 @@
 /* Painel da Coordenação da Escola (escola.html) — Pranchas 14 e 15
    White-Label ao vivo + contraste WCAG + Turmas + Professores + Alunos CSV & Cartões QR.
-   Versão: 0.2.0 */
+   Versão: 0.5.0 */
 (function () {
   'use strict';
 

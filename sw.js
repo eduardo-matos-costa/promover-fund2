@@ -1,7 +1,7 @@
 /* Service Worker — Promover Fundamental II (BNCC · Multi-Escola)
    Mantenha VERSION e CACHE sincronizados com ?v= em todos os HTMLs. */
-const VERSION = '0.4.1';
-const CACHE = 'promover-fund2-v0.4.1';
+const VERSION = '0.5.0';
+const CACHE = 'promover-fund2-v0.5.0';
 
 const PRECACHE = [
   './',
@@ -11,19 +11,21 @@ const PRECACHE = [
   './admin.html',
   './manifest.json',
   './manifest-prof.json',
-  './css/style.css?v=0.4.1',
-  './js/theme.js?v=0.4.1',
-  './js/api.js?v=0.4.1',
-  './js/qr.js?v=0.4.1',
-  './js/estudo.js?v=0.4.1',
-  './js/editor-delta.js?v=0.4.1',
-  './js/aluno.js?v=0.4.1',
-  './js/admin.js?v=0.4.1',
-  './js/escola.js?v=0.4.1',
-  './js/professor.js?v=0.4.1',
+  './css/style.css?v=0.5.0',
+  './js/theme.js?v=0.5.0',
+  './js/api.js?v=0.5.0',
+  './js/qr.js?v=0.5.0',
+  './js/estudo.js?v=0.5.0',
+  './js/editor-delta.js?v=0.5.0',
+  './js/aluno.js?v=0.5.0',
+  './js/admin.js?v=0.5.0',
+  './js/escola.js?v=0.5.0',
+  './js/professor.js?v=0.5.0',
   './conteudo/mapa-bncc.json',
   './img/icon.svg',
+  './img/icon-192.png',
   './img/icon-prof.svg',
+  './img/icon-prof-192.png',
   './img/logo-promover-claro.svg',
   './img/logo-promover-escuro.svg'
 ];
@@ -49,7 +51,6 @@ function isNetworkOnly(url) {
   if (/supabase\.co$/i.test(url.hostname)) return true;
   const p = url.pathname;
   if (p.includes('/functions/v1/') || p.includes('/rest/v1/') || p.includes('/auth/v1/')) return true;
-  if (p.endsWith('/js/config-cloud.js')) return true;
   return false;
 }
 
