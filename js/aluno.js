@@ -1,7 +1,7 @@
 /* Área do Aluno — Shell White-Label Mobile-First + Motor de Estudo (Etapa 3)
    REGRA INEGOCIÁVEL: ZERO códigos BNCC (EF07MA01) ou IDs internos (ef07-mat-b1-01)
    visíveis em qualquer tela do aluno ou no resumo WhatsApp para pais.
-   Versão: 0.4.0 */
+   Versão: 0.4.1 */
 (function () {
   'use strict';
 
@@ -981,7 +981,7 @@
 
           <div class="guarde-box">
             <span class="guarde-pill">Guarde isso!</span>
-            <div>${esc(Estudo.limparTextoAluno(b.guarde || ''))}</div>
+            <div>${Estudo.renderTextoComFracoes(b.guarde || '')}</div>
           </div>
 
           <div class="row-between" style="flex-wrap:wrap;">
@@ -995,8 +995,8 @@
 
     const dicasHtml = dicas.map((d, i) => `
       <div class="dica-item">
-        <strong>${i + 1}. ${esc(Estudo.limparTextoAluno(d.titulo))}</strong>
-        <p>${esc(Estudo.limparTextoAluno(d.texto))}</p>
+        <strong>${i + 1}. ${Estudo.renderTextoComFracoes(d.titulo)}</strong>
+        <p>${Estudo.renderTextoComFracoes(d.texto)}</p>
       </div>
     `).join('');
 
@@ -1112,8 +1112,9 @@
     }).join('');
 
     // Alternativas fixas A, B, C, D — NUNCA embaralhar
+    const qSvgSeguro = q.svg ? Estudo.sanitizarSvg(q.svg) : '';
     const altsHtml = Estudo.ALTS_ORDER.map((letra) => {
-      const texto = Estudo.limparTextoAluno((q.alternativas && q.alternativas[letra]) || '');
+      const textoHtml = Estudo.renderTextoComFracoes((q.alternativas && q.alternativas[letra]) || '');
       let cls = '';
       let tag = '';
       if (resp) {
@@ -1130,7 +1131,7 @@
       return `
         <button type="button" class="alt-btn ${cls}" data-acao="responder-q" data-id="${esc(assuntoId)}" data-qid="${esc(q.id)}" data-letra="${letra}" ${resp ? 'disabled' : ''}>
           <span class="alt-letra">${letra}</span>
-          <span class="alt-texto">${esc(texto)}</span>
+          <span class="alt-texto">${textoHtml}</span>
           ${tag}
         </button>
       `;
@@ -1142,7 +1143,7 @@
         feedbackHtml = `
           <div class="feedback-box ok" role="status">
             <strong>★ Boa! Você acertou!</strong>
-            <div class="mt-4">${esc(Estudo.limparTextoAluno(q.comentario || ''))}</div>
+            <div class="mt-4">${Estudo.renderTextoComFracoes(q.comentario || '')}</div>
           </div>
         `;
       } else {
@@ -1150,7 +1151,7 @@
         feedbackHtml = `
           <div class="feedback-box erro" role="status">
             <strong>Entenda o passo a passo:</strong>
-            <div class="mt-4">${esc(Estudo.limparTextoAluno(q.comentario || ''))}</div>
+            <div class="mt-4">${Estudo.renderTextoComFracoes(q.comentario || '')}</div>
           </div>
           <div class="motivo-box">
             <div class="small"><strong>Por que você acha que errou?</strong> <span class="xs muted">(opcional · 1 toque)</span></div>
@@ -1207,7 +1208,8 @@
             <span class="xs muted"><strong>Alternativas fixas A–D</strong></span>
             ${q._editado || q._custom ? '<span class="badge selo-escola">Escola</span>' : ''}
           </div>
-          <p class="q-enunciado">${esc(Estudo.limparTextoAluno(q.enunciado))}</p>
+          <p class="q-enunciado">${Estudo.renderTextoComFracoes(q.enunciado)}</p>
+          ${qSvgSeguro ? `<div class="svg-box">${qSvgSeguro}</div>` : ''}
           <div class="alts-grid">${altsHtml}</div>
           ${feedbackHtml}
         </section>
@@ -1461,8 +1463,9 @@
       return `<span class="rev-seg ${cls}" aria-hidden="true"></span>`;
     }).join('');
 
+    const qRevSvgSeguro = q.svg ? Estudo.sanitizarSvg(q.svg) : '';
     const altsHtml = Estudo.ALTS_ORDER.map((letra) => {
-      const texto = Estudo.limparTextoAluno((q.alternativas && q.alternativas[letra]) || '');
+      const textoHtml = Estudo.renderTextoComFracoes((q.alternativas && q.alternativas[letra]) || '');
       let cls = '';
       let tag = '';
       if (r) {
@@ -1479,7 +1482,7 @@
       return `
         <button type="button" class="alt-btn ${cls}" data-acao="responder-revisao" data-id="${esc(assuntoId)}" data-qid="${esc(q.id)}" data-letra="${letra}" ${r ? 'disabled' : ''}>
           <span class="alt-letra">${letra}</span>
-          <span class="alt-texto">${esc(texto)}</span>
+          <span class="alt-texto">${textoHtml}</span>
           ${tag}
         </button>
       `;
@@ -1490,12 +1493,12 @@
       feedbackHtml = r.correta
         ? `
           <div class="superacao-banner" role="status">✓ Erro superado! Você acertou o que tinha errado antes.</div>
-          <div class="feedback-box ok"><strong>Explicação:</strong> ${esc(Estudo.limparTextoAluno(q.comentario || ''))}</div>
+          <div class="feedback-box ok"><strong>Explicação:</strong> ${Estudo.renderTextoComFracoes(q.comentario || '')}</div>
         `
         : `
           <div class="feedback-box erro" role="status">
             <strong>Quase lá! Veja a explicação com calma:</strong>
-            <div class="mt-4">${esc(Estudo.limparTextoAluno(q.comentario || ''))}</div>
+            <div class="mt-4">${Estudo.renderTextoComFracoes(q.comentario || '')}</div>
           </div>
         `;
     }
@@ -1516,7 +1519,8 @@
             ${habTitulo ? `<span class="chip chip-suave">${esc(habTitulo)}</span>` : ''}
             <span class="chip chip-suave">Tentativa 2</span>
           </div>
-          <p class="q-enunciado">${esc(Estudo.limparTextoAluno(q.enunciado))}</p>
+          <p class="q-enunciado">${Estudo.renderTextoComFracoes(q.enunciado)}</p>
+          ${qRevSvgSeguro ? `<div class="svg-box">${qRevSvgSeguro}</div>` : ''}
           <div class="alts-grid">${altsHtml}</div>
           ${feedbackHtml}
         </section>

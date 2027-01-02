@@ -3,7 +3,7 @@
    - Comprime imagens no navegador para WebP (largura máx. 1200 px, <= 150 KB) antes do upload
      para Supabase Storage (escola-assets/<escola_id>/<assunto_id>/<arquivo>.webp).
    - Alternativas A–D fixas (nunca embaralhar). Preview do aluno sem códigos BNCC técnicos.
-   Versão: 0.4.0 */
+   Versão: 0.4.1 */
 (function () {
   'use strict';
 
@@ -12,6 +12,8 @@
   const esc = API.escapeHtml;
 
   const ALTS_ORDER = ['A', 'B', 'C', 'D'];
+  const FRAC_RE = /\[\[frac:([^|\[\]]+)\|([^|\[\]]+)\]\]/g;
+  const FRAC_CLASSES_OK = new Set(['frac', 'frac-num', 'frac-den']);
   const BNCC_RE = /^EF(0[6-9]|69|67|89)(LP|MA|CI|HI|GE|LI)\d{2}$/;
   const XSS_RE = /<script|<\/script|<iframe|<object|<embed|<foreignObject|javascript:|data:text\/html|\bon[a-z]+\s*=/i;
   const MAX_IMG_WIDTH = 1200;
@@ -73,6 +75,15 @@
     return `${url}/storage/v1/object/public/${p}`;
   }
 
+  function renderFracoesTexto(rawStr) {
+    return esc(rawStr).replace(FRAC_RE, (_, num, den) => {
+      const n = String(num).trim();
+      const d = String(den).trim();
+      if (!n || !d) return `${n}/${d}`;
+      return `<span class="frac" role="math" aria-label="${n} sobre ${d}"><span class="frac-num">${n}</span><span class="frac-den">${d}</span></span>`;
+    });
+  }
+
   function sanitizarHtmlPreview(rawHtml) {
     const input = String(rawHtml ?? '');
     if (!input.trim()) return '';
@@ -92,15 +103,43 @@
           }
           for (const attr of Array.from(node.attributes)) {
             const n = attr.name.toLowerCase();
+            if (tag === 'SPAN' && n === 'class') {
+              const ok = String(attr.value || '').split(/\s+/).filter((c) => FRAC_CLASSES_OK.has(c));
+              if (ok.length) node.setAttribute('class', ok.join(' '));
+              else node.removeAttribute('class');
+              continue;
+            }
             if (n.startsWith('on') || !['colspan', 'rowspan'].includes(n)) node.removeAttribute(attr.name);
           }
           walk(node);
         }
       };
       walk(doc.body);
+      const expand = (parent) => {
+        for (const node of Array.from(parent.childNodes)) {
+          if (node.nodeType === Node.TEXT_NODE && (node.nodeValue || '').includes('[[frac:')) {
+            const val = node.nodeValue || '';
+            FRAC_RE.lastIndex = 0;
+            let last = 0, m;
+            const frag = doc.createDocumentFragment();
+            while ((m = FRAC_RE.exec(val)) !== null) {
+              if (m.index > last) frag.appendChild(doc.createTextNode(val.slice(last, m.index)));
+              const wrap = doc.createElement('span');
+              wrap.className = 'frac';
+              const sn = doc.createElement('span'); sn.className = 'frac-num'; sn.textContent = m[1].trim();
+              const sd = doc.createElement('span'); sd.className = 'frac-den'; sd.textContent = m[2].trim();
+              wrap.appendChild(sn); wrap.appendChild(sd); frag.appendChild(wrap);
+              last = m.index + m[0].length;
+            }
+            if (last < val.length) frag.appendChild(doc.createTextNode(val.slice(last)));
+            parent.replaceChild(frag, node);
+          } else if (node.nodeType === Node.ELEMENT_NODE) expand(node);
+        }
+      };
+      expand(doc.body);
       return doc.body.innerHTML;
     } catch {
-      return esc(input);
+      return renderFracoesTexto(input);
     }
   }
 
@@ -765,7 +804,7 @@
           }).join('')}
           <div class="guarde-box mt-8">
             <span class="guarde-pill">Guarde isso!</span>
-            <div id="ed-prev-t-guarde">${esc(guarde)}</div>
+            <div id="ed-prev-t-guarde">${renderFracoesTexto(guarde)}</div>
           </div>
         </div>
       </section>
@@ -859,7 +898,7 @@
             <span class="eyebrow">Preview: como o aluno da sua escola verá</span>
             ${editada ? '<span class="badge selo-escola">Personalizado pela escola</span>' : ''}
           </div>
-          <p class="small mt-4 mb-0" id="ed-prev-q-enun"><strong>${esc(enun)}</strong></p>
+          <p class="small mt-4 mb-0" id="ed-prev-q-enun"><strong>${renderFracoesTexto(enun)}</strong></p>
           <div class="xs muted mt-4">Outras escolas continuam vendo a questão original sem nenhuma alteração.</div>
         </div>
       </section>
@@ -932,7 +971,7 @@
             <span class="eyebrow">Preview: como o aluno da sua escola verá</span>
             <span class="badge selo-escola">Personalizado pela escola</span>
           </div>
-          <p class="small mt-4 mb-0" id="ed-prev-c-enun"><strong>${esc(q.enunciado || 'Digite o enunciado acima para visualizar…')}</strong></p>
+          <p class="small mt-4 mb-0" id="ed-prev-c-enun"><strong>${renderFracoesTexto(q.enunciado || 'Digite o enunciado acima para visualizar…')}</strong></p>
         </div>
       </section>
     `;
@@ -1173,7 +1212,7 @@
       if (inGua) inGua.addEventListener('input', () => {
         patchTeoria(bid, 'guarde', inGua.value);
         const p = root.querySelector('#ed-prev-t-guarde');
-        if (p) p.textContent = inGua.value;
+        if (p) p.innerHTML = renderFracoesTexto(inGua.value);
       });
 
       const rev = root.querySelector('[data-ed-acao="reverter-teoria"]');
@@ -1194,7 +1233,7 @@
       if (inEnun) inEnun.addEventListener('input', () => {
         patchQuestao(qid, 'enunciado', inEnun.value);
         const p = root.querySelector('#ed-prev-q-enun');
-        if (p) p.innerHTML = `<strong>${esc(inEnun.value)}</strong>`;
+        if (p) p.innerHTML = `<strong>${renderFracoesTexto(inEnun.value)}</strong>`;
       });
       if (inCom) inCom.addEventListener('input', () => patchQuestao(qid, 'comentario', inCom.value));
 
@@ -1242,7 +1281,7 @@
           q.enunciado = inEnun.value;
           ed.dirty = true;
           const p = root.querySelector('#ed-prev-c-enun');
-          if (p) p.innerHTML = `<strong>${esc(inEnun.value || 'Digite o enunciado acima para visualizar…')}</strong>`;
+          if (p) p.innerHTML = `<strong>${renderFracoesTexto(inEnun.value || 'Digite o enunciado acima para visualizar…')}</strong>`;
         });
         if (inCom) inCom.addEventListener('input', () => { q.comentario = inCom.value; ed.dirty = true; });
         root.querySelectorAll('[data-ed-c-alt]').forEach((inp) => {

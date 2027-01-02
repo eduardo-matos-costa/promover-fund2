@@ -2,11 +2,11 @@
    REGRA CRÍTICA: NUNCA enviar sb_publishable_... no header Authorization.
    - Endpoints públicos: somente header `apikey: CONFIG_CLOUD.anonKey`.
    - Endpoints autenticados: `apikey: CONFIG_CLOUD.anonKey` + `Authorization: Bearer <access_token>`.
-   Versão: 0.4.0 */
+   Versão: 0.4.1 */
 (function () {
   'use strict';
 
-  const APP_VERSION = '0.4.0';
+  const APP_VERSION = '0.4.1';
   const SESSAO_KEYS = {
     aluno: 'pf2:sessao:aluno',
     staff: 'pf2:sessao:staff'

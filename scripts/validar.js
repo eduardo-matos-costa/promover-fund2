@@ -116,6 +116,44 @@ try {
 let totalAssuntosMapa = 0;
 let totalArquivosAssunto = 0;
 let totalQuestoes = 0;
+let totalSvgs = 0;
+
+function validarSvg(svgStr, contexto) {
+  if (Buffer.byteLength(svgStr, 'utf8') > 25 * 1024) fail(contexto + ': svg > 25 KB');
+  if (!/\bviewBox\s*=/i.test(svgStr)) fail(contexto + ': svg sem viewBox explícito');
+  const svgCheck = svgStr.replace(/xmlns\s*=\s*['"]http:\/\/www\.w3\.org\/2000\/svg['"]/gi, '');
+  if (/<script|<foreignObject|\bon[a-z]+\s*=|https?:\/\//i.test(svgCheck)) {
+    fail(contexto + ': svg com conteúdo inseguro/externo');
+  }
+  if (BNCC_TEXT_RE.test(svgStr)) {
+    fail(contexto + ': código BNCC vazou dentro do SVG');
+  }
+  if (/\[\[frac:/i.test(svgStr)) {
+    fail(contexto + ': não use [[frac:...]] dentro de SVG (desenhe a fração vertical com <text> e <line>)');
+  }
+  totalSvgs++;
+}
+
+function validarFracoes(texto, contexto) {
+  const s = String(texto || '');
+  if (!s.includes('[[frac:')) return;
+  let pos = 0;
+  while (true) {
+    const start = s.indexOf('[[frac:', pos);
+    if (start === -1) break;
+    const end = s.indexOf(']]', start);
+    if (end === -1) {
+      fail(contexto + ': marcador [[frac:... sem fechamento ]] (use [[frac:NUM|DEN]])');
+      break;
+    }
+    const inner = s.slice(start + 7, end);
+    const parts = inner.split('|');
+    if (parts.length !== 2 || !parts[0].trim() || !parts[1].trim() || inner.includes('[[') || inner.includes(']]')) {
+      fail(contexto + ': fração malformada "[[frac:' + inner + ']]" (use [[frac:NUM|DEN]])');
+    }
+    pos = end + 2;
+  }
+}
 
 if (mapa) {
   if (mapa.divisaoAno !== 'bimestre' || JSON.stringify(mapa.bimestres) !== '[1,2,3,4]') {
@@ -224,7 +262,6 @@ assuntoFiles.forEach((fp) => {
     });
   }
 
-  let temSvg = false;
   if (!Array.isArray(doc.teoria) || doc.teoria.length < 3) fail(rel + ': teoria deve ter >= 3 blocos');
   (doc.teoria || []).forEach((t, i) => {
     if (!t.id || !t.titulo || !t.html || !t.guarde) fail(rel + ' teoria[' + i + ']: campo obrigatório ausente');
@@ -234,17 +271,12 @@ assuntoFiles.forEach((fp) => {
     if (BNCC_TEXT_RE.test(String(t.titulo || '')) || BNCC_TEXT_RE.test(String(t.html || '')) || BNCC_TEXT_RE.test(String(t.guarde || ''))) {
       fail(rel + ' teoria[' + i + ']: código BNCC vazou em texto visível ao aluno');
     }
+    validarFracoes(t.html, rel + ' teoria[' + i + '].html');
+    validarFracoes(t.guarde, rel + ' teoria[' + i + '].guarde');
     if (t.svg) {
-      temSvg = true;
-      if (Buffer.byteLength(t.svg, 'utf8') > 25 * 1024) fail(rel + ' teoria[' + i + ']: svg > 25 KB');
-      if (!/\bviewBox\s*=/i.test(t.svg)) fail(rel + ' teoria[' + i + ']: svg sem viewBox explícito');
-      const svgCheck = t.svg.replace(/xmlns\s*=\s*['"]http:\/\/www\.w3\.org\/2000\/svg['"]/gi, '');
-      if (/<script|<foreignObject|\bon[a-z]+\s*=|https?:\/\//i.test(svgCheck)) {
-        fail(rel + ' teoria[' + i + ']: svg com conteúdo inseguro/externo');
-      }
+      validarSvg(String(t.svg), rel + ' teoria[' + i + ']');
     }
   });
-  if (!temSvg) fail(rel + ': assunto deve ter pelo menos 1 bloco de teoria com SVG didático');
 
   if (!Array.isArray(doc.dicas) || doc.dicas.length < 3) fail(rel + ': dicas deve ter >= 3 itens');
   (doc.dicas || []).forEach((d, i) => {
@@ -255,6 +287,8 @@ assuntoFiles.forEach((fp) => {
     if (BNCC_TEXT_RE.test(String(d && d.titulo || '')) || BNCC_TEXT_RE.test(String(d && d.texto || ''))) {
       fail(rel + ' dicas[' + i + ']: código BNCC vazou em dicas visíveis ao aluno');
     }
+    validarFracoes(d && d.titulo, rel + ' dicas[' + i + '].titulo');
+    validarFracoes(d && d.texto, rel + ' dicas[' + i + '].texto');
   });
 
   const qs = doc.questoes || [];
@@ -288,6 +322,16 @@ assuntoFiles.forEach((fp) => {
       if (BNCC_TEXT_RE.test(enun) || BNCC_TEXT_RE.test(com)) {
         fail(rel + ' ' + q.id + ': código BNCC vazou em enunciado/comentario visíveis ao aluno');
       }
+      validarFracoes(enun, rel + ' ' + q.id + '.enunciado');
+      validarFracoes(com, rel + ' ' + q.id + '.comentario');
+      ALTS_ESPERADAS.forEach((k) => {
+        if (q.alternativas && q.alternativas[k] !== undefined) {
+          validarFracoes(q.alternativas[k], rel + ' ' + q.id + '.alternativas.' + k);
+        }
+      });
+      if (q.svg) {
+        validarSvg(String(q.svg), rel + ' ' + q.id);
+      }
     });
     if (niveis[1] !== 5 || niveis[2] !== 6 || niveis[3] !== 4) {
       fail(rel + ': distribuição de níveis deve ser 5/6/4 (encontrado ' + niveis[1] + '/' + niveis[2] + '/' + niveis[3] + ')');
@@ -315,5 +359,6 @@ console.log(JSON.stringify({
   totalAssuntosMapa,
   totalArquivosAssunto,
   totalQuestoes,
+  totalSvgs,
   versao: mapa ? mapa.versao : null
 }, null, 2));

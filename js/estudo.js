@@ -3,7 +3,7 @@
    REGRA INEGOCIÁVEL:
    - Alternativas A–D fixas (nunca embaralhar).
    - ZERO códigos BNCC ou IDs internos em qualquer texto exibido ao aluno/pais.
-   - Zero libs externas. Versão: 0.3.0 */
+   - Zero libs externas. Versão: 0.4.1 */
 (function () {
   'use strict';
 
@@ -12,6 +12,8 @@
 
   const BNCC_TEXT_RE = /\bEF(0[6-9]|69|67|89)(LP|MA|CI|HI|GE|LI)\d{2}\b/gi;
   const ASSUNTO_ID_TEXT_RE = /\bef0[6-9]-(por|mat|cie|his|geo|ing)-b[1-4]-\d{2}\b/gi;
+  const FRAC_RE = /\[\[frac:([^|\[\]]+)\|([^|\[\]]+)\]\]/g;
+  const FRAC_CLASSES_OK = new Set(['frac', 'frac-num', 'frac-den']);
   const ALTS_ORDER = ['A', 'B', 'C', 'D'];
   const FONT_ESCALAS = [90, 100, 112, 124];
 
@@ -80,7 +82,62 @@
       .trim();
   }
 
-  // ===== Sanitizador HTML (DOMParser whitelist) =====
+  function renderTextoComFracoes(rawStr) {
+    const escaped = API.escapeHtml(limparTextoAluno(rawStr));
+    return escaped.replace(FRAC_RE, (_, num, den) => {
+      const n = String(num).trim();
+      const d = String(den).trim();
+      if (!n || !d) return `${n}/${d}`;
+      return `<span class="frac" role="math" aria-label="${n} sobre ${d}"><span class="frac-num">${n}</span><span class="frac-den">${d}</span></span>`;
+    });
+  }
+
+  function fracoesParaTextoPuro(str) {
+    return String(str ?? '').replace(FRAC_RE, (_, num, den) => `${String(num).trim()}/${String(den).trim()}`);
+  }
+
+  function expandirFracoesEmNo(parent, doc) {
+    const filhos = Array.from(parent.childNodes);
+    for (const node of filhos) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const val = node.nodeValue || '';
+        if (!val.includes('[[frac:')) continue;
+        FRAC_RE.lastIndex = 0;
+        let lastIdx = 0;
+        let match;
+        const frag = doc.createDocumentFragment();
+        while ((match = FRAC_RE.exec(val)) !== null) {
+          if (match.index > lastIdx) {
+            frag.appendChild(doc.createTextNode(val.slice(lastIdx, match.index)));
+          }
+          const n = String(match[1]).trim();
+          const d = String(match[2]).trim();
+          const wrap = doc.createElement('span');
+          wrap.className = 'frac';
+          wrap.setAttribute('role', 'math');
+          wrap.setAttribute('aria-label', `${n} sobre ${d}`);
+          const sNum = doc.createElement('span');
+          sNum.className = 'frac-num';
+          sNum.textContent = n;
+          const sDen = doc.createElement('span');
+          sDen.className = 'frac-den';
+          sDen.textContent = d;
+          wrap.appendChild(sNum);
+          wrap.appendChild(sDen);
+          frag.appendChild(wrap);
+          lastIdx = match.index + match[0].length;
+        }
+        if (lastIdx < val.length) {
+          frag.appendChild(doc.createTextNode(val.slice(lastIdx)));
+        }
+        parent.replaceChild(frag, node);
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        expandirFracoesEmNo(node, doc);
+      }
+    }
+  }
+
+  // ===== Sanitizador HTML (DOMParser whitelist + frações verticais seguras) =====
   function sanitizarHtml(rawHtml) {
     const input = String(rawHtml ?? '');
     if (!input.trim()) return '';
@@ -88,7 +145,7 @@
     try {
       doc = new DOMParser().parseFromString(input, 'text/html');
     } catch {
-      return API.escapeHtml(input);
+      return renderTextoComFracoes(input);
     }
 
     function limparNo(parent) {
@@ -116,6 +173,12 @@
         for (const attr of attrs) {
           const name = attr.name.toLowerCase();
           const val = String(attr.value || '');
+          if (tag === 'SPAN' && name === 'class') {
+            const safeClasses = val.split(/\s+/).filter((c) => FRAC_CLASSES_OK.has(c));
+            if (safeClasses.length) node.setAttribute('class', safeClasses.join(' '));
+            else node.removeAttribute('class');
+            continue;
+          }
           if (name.startsWith('on') || !HTML_ATTRS_OK.has(name) || /javascript:|data:|https?:\/\//i.test(val)) {
             node.removeAttribute(attr.name);
           }
@@ -125,6 +188,7 @@
     }
 
     limparNo(doc.body);
+    expandirFracoesEmNo(doc.body, doc);
     return doc.body.innerHTML;
   }
 
@@ -1096,7 +1160,7 @@
       linhas.push('', 'Parabéns pelo excelente resultado! Qualquer dúvida, estamos à disposição!');
     }
 
-    return linhas.join('\n')
+    return fracoesParaTextoPuro(linhas.join('\n'))
       .replace(BNCC_TEXT_RE, '')
       .replace(ASSUNTO_ID_TEXT_RE, '');
   }
@@ -1111,6 +1175,7 @@
     NIVEIS_INFO,
     nomeSerie,
     limparTextoAluno,
+    renderTextoComFracoes,
     sanitizarHtml,
     sanitizarSvg,
     resolverImagemExtraUrl,

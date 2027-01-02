@@ -3,7 +3,7 @@
    ESTRATÉGIA OBRIGATÓRIA: MOBILE-FIRST REAL (360px–430px base).
    Expansão progressiva SOMENTE com @media (min-width: 768px) e (min-width: 1024px).
    Zero @media (max-width: ...). Zero CDNs externos.
-   Versão: 0.4.0
+   Versão: 0.4.1
    ============================================================================ */
 
 :root {
@@ -1631,6 +1631,37 @@ h3, .h3 {
   height: auto;
   display: block;
   margin: 0 auto;
+}
+
+/* Frações verticais didáticas — sintaxe [[frac:NUM|DEN]] (zero CDN) */
+.frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  line-height: 1.08;
+  margin: 0 0.14em;
+  padding: 0 0.06em;
+  font-size: 0.92em;
+  font-weight: 700;
+}
+
+.frac-num,
+.frac-den {
+  display: block;
+  padding: 0 0.22em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.frac-num {
+  border-bottom: 1.6px solid currentColor;
+  padding-bottom: 0.08em;
+}
+
+.frac-den {
+  padding-top: 0.08em;
 }
 
 .img-extra-fig {

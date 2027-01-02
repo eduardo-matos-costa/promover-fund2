@@ -1,5 +1,5 @@
 /* Tema White-Label, Contraste WCAG e Constantes Pedagógicas — Promover Fund. II
-   Zero dependências externas. Versão: 0.4.0 */
+   Zero dependências externas. Versão: 0.4.1 */
 (function () {
   'use strict';
 

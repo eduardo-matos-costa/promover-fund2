@@ -48,12 +48,17 @@ Campos obrigatórios:
 ## 3. Regras das 15 questões (`q01`..`q15`)
 
 - **Distribuição obrigatória de dificuldade:**
-  - **5 Básicas** (`nivel: 1`) — `q01` a `q05`
-  - **6 Intermediárias** (`nivel: 2`) — `q06` a `q11`
-  - **4 Desafio** (`nivel: 3`) — `q12` a `q15`
+  - **5 Básicas** (`nivel: 1`) — `q01` a `q05` (exigem **compreensão** do conteúdo)
+  - **6 Intermediárias** (`nivel: 2`) — `q06` a `q11` (exigem **interpretação e aplicação**)
+  - **4 Desafio** (`nivel: 3`) — `q12` a `q15` (exigem **raciocínio, comparação e análise**)
 - **Alternativas:** exatamente **`A`, `B`, `C`, `D`** (padrão adequado para Fundamental II). **Nunca embaralhe.**
+- **Qualidade pedagógica das alternativas (obrigatório):**
+  - Tamanhos, estruturas gramaticais e níveis de detalhamento equilibrados (nunca entregar a correta pelo comprimento ou por justificativa exclusiva).
+  - Distratores plausíveis baseados em **erros reais de aprendizagem** (zero alternativas absurdas/infantis ou eliminação superficial).
+  - Uma única resposta inequivocamente correta, todas dentro do contexto da pergunta. Detalhes e exemplos em [`CODEX_TRABALHO.md`](./CODEX_TRABALHO.md).
 - **Gabarito (`correta`):** uma das chaves `'A' | 'B' | 'C' | 'D'`, **equilibrado** (cada letra entre **2 e 6 vezes** nas 15 questões, sem alternativas duplicadas).
-- **SVG obrigatório:** pelo menos **1 bloco de teoria** deve trazer `svg` didático com `viewBox` explícito (`<= 25 KB`, fonte legível no celular).
+- **Frações na vertical (`[[frac:NUM|DEN]]`):** sempre que houver fração ou razão matemática em `teoria`, `guarde`, `dicas`, `enunciado`, `alternativas` ou `comentario`, use a sintaxe nativa **`[[frac:NUM|DEN]]`** (ex.: `[[frac:3|4]]`, `[[frac:x + 1|2]]`), em vez de frações horizontais (`3/4`).
+- **Ilustrações SVG sob necessidade pedagógica:** inclua **0, 1 ou mais SVGs** (`teoria[].svg` e, quando uma questão depender de figura, `questoes[].svg`) — somente onde ajudar de verdade a compreender o conteúdo (sem SVG decorativo forçado).
 - **Busca offline (`temas_aluno`):** cada entrada em `conteudo/mapa-bncc.json` deve trazer `temas_aluno` com **2 ou mais termos cotidianos** (sem código BNCC) para alimentar `#/buscar`.
 - **Leitura mobile:** parágrafos curtos (2–4 linhas em telas de `360px`).
 - **Habilidade (`habilidade`):** deve pertencer à lista `habilidades_bncc` do próprio assunto.
@@ -64,11 +69,12 @@ Campos obrigatórios:
 
 ## 4. Regras de ilustrações SVG didáticas
 
-- Podem ficar inline no campo `svg` do bloco de teoria (ou questão) **ou** em arquivo externo em `img/bncc/<assunto-id>/<nome>.svg`.
+- Podem ficar inline no campo `svg` do bloco de teoria (`teoria[].svg`) **ou** da questão (`questoes[].svg`) **ou** em arquivo externo em `img/bncc/<assunto-id>/<nome>.svg`.
 - **Tamanho máximo:** `<= 25 KB` por SVG.
-- **Segurança obrigatória:** proibido `<script>`, `<foreignObject>`, handlers inline (`onload`, `onclick`, `onerror`…) e referências a URLs externas (`http://`, `https://`).
-- **Legibilidade:** sempre usar `viewBox` explícito, texto legível em celular (`font-size >= 11px` no `viewBox`) e cores compatíveis com o fundo claro `#FFFFFF` / `#FBF7EF`.
-- **Preferência:** use SVGs para retas numéricas, frações, gráficos simples, ciclos de Ciências, linhas do tempo de História, mapas esquemáticos de Geografia e quadros de gramática/inglês.
+- **Segurança obrigatória:** proibido `<script>`, `<foreignObject>`, handlers inline (`onload`, `onclick`, `onerror`…), referências a URLs externas (`http://`, `https://`) e vazamento de códigos BNCC.
+- **Legibilidade:** sempre usar `viewBox` explícito, texto legível em celular (`font-size >= 13` no `viewBox`) e cores compatíveis com o fundo claro `#FFFFFF` / `#FBF7EF`.
+- **Frações dentro de SVGs:** desenhe sempre na **vertical** (`<text>` numerador + `<line>` horizontal + `<text>` denominador) — não use `[[frac:...]]` nem `3/4` horizontal dentro do SVG.
+- **Critério pedagógico:** use SVGs quando o visual for essencial ou claramente útil (frações, retas numéricas, ângulos, triângulos, gráficos, plano cartesiano, óptica, circuitos, sistemas do corpo, escalas/mapas, linhas do tempo). Quando o assunto for mais bem explicado por texto e tabela HTML, o SVG é opcional.
 
 ---
 
