@@ -4,7 +4,7 @@ Plataforma web/PWA de apoio escolar para o **Ensino Fundamental II (6º ao 9º a
 
 A própria **Promover** atua como **Escola #1** para validação com alunos presenciais antes da adoção por escolas parceiras (cada escola usa sua própria logo, cores, turmas e personalizações de conteúdo).
 
-> **Estado atual:** `v1.0.1` (`?v=0.5.1`) — Etapas 0 a 5 e Onda 1 (Hardening & Polimento) publicadas em https://promover-fund2.pages.dev, com Lotes 1–2 aprovados (72 assuntos · 1º Bimestre) e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
+> **Estado atual:** `v1.0.2` (`?v=0.5.2`) — Modelo **1 Repo-Base + N Instâncias Isoladas** (`ESCOLA_FIXA=true` · login de 2 campos) publicado em https://promover-fund2.pages.dev, com Lotes 1–2 aprovados e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
 
 ---
 
@@ -28,7 +28,7 @@ node scripts/validar.js
 node scripts/build-pages.js --local
 ```
 
-> Na Cloudflare Pages Free, configure `build_command = node scripts/build-pages.js`, `destination_dir = dist` e as variáveis públicas `SUPABASE_URL`, `SUPABASE_ANON_KEY` e `ESCOLA_PADRAO`. Nunca envie `service_role`.
+> Na Cloudflare Pages Free, configure `build_command = node scripts/build-pages.js`, `destination_dir = dist` e as variáveis públicas `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `ESCOLA_PADRAO` e `ESCOLA_FIXA=true` *(em instâncias dedicadas a 1 escola)*. Para subir uma nova escola isolada sem clonar o repositório, siga [`docs/PROVISIONAR_ESCOLA.md`](./docs/PROVISIONAR_ESCOLA.md). Nunca envie `service_role`.
 
 ## Estrutura de pastas
 
@@ -46,6 +46,7 @@ promover-fund2/
 ├── README.md                     # Visão geral do projeto
 ├── docs/
 │   ├── MANUAL_ESCOLA.md          # Kit de onboarding para coordenação, professor e admin
+│   ├── PROVISIONAR_ESCOLA.md     # Guia 1 Repo-Base + N Instâncias Isoladas (~10 min)
 │   └── design/                   # 16 pranchas PNG (09–13, 16 Mobile-First + 14–15 Gestão + 01–08)
 ├── _headers                      # Cabeçalhos de segurança e cache da Cloudflare Pages Free
 ├── index.html / professor.html / escola.html / admin.html
@@ -71,6 +72,7 @@ promover-fund2/
 │   └── keepalive-supabase.yml    # Ping automático a cada 4 dias (evita pausa 7 dias Free)
 └── scripts/
     ├── build-pages.js            # Empacotador seguro dist/ para Cloudflare Pages Free
+    ├── provisionar-escola.js     # Gerador de roteiro p/ nova instância isolada
     ├── restaurar-backup.js       # Validador (--dry-run) e restore de backup .json
     └── validar.js                # Validador permanente de QA, contratos e versão ?v=
 ```

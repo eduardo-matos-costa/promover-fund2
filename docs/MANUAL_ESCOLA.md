@@ -1,7 +1,7 @@
 # Manual da Escola — Promover Fundamental II (BNCC)
 
 > Guia prático e enxuto para **Coordenação**, **Professores** e **Super Admin Promover**.  
-> Versão: `v1.0.1` (`?v=0.5.1`) · Custo fixo: **R$ 0** (Cloudflare Pages Free + Supabase Free).
+> Versão: `v1.0.2` (`?v=0.5.2`) · Custo fixo: **R$ 0** (Cloudflare Pages Free + Supabase Free).
 
 ---
 
@@ -98,11 +98,8 @@ A base oficial BNCC é servida pela Cloudflare Pages Free (rápida e sem gastar 
 
 ## 5. Rotina Operacional Promover (`admin.html` · Custo Fixo R$ 0)
 
-### 5.1 Checklist de Onboarding de Nova Escola Parceira
-1. Em `admin.html`, criar a escola com `slug` curto (ex.: `colegio-sol`), cores da marca e `exibir_promover = true`.
-2. Criar o **1º Coordenador** com e-mail real e enviar a senha inicial por canal seguro.
-3. Passar o link `escola.html` e este manual para a coordenação configurar logo, turmas, professores e CSV dos alunos.
-4. Confirmar com um aluno de teste: login sem e-mail, cores/logo corretas e conclusão de 1 assunto até o Relatório Diagnóstico.
+### 5.1 Onboarding de Nova Escola Parceira Isolada
+Para criar uma nova instância física dedicada (Supabase da própria escola + novo projeto Cloudflare Pages apontando para o **mesmo repositório `promover-fund2`**, com `ESCOLA_FIXA=true` e login de 2 campos), siga o guia completo em [`docs/PROVISIONAR_ESCOLA.md`](./PROVISIONAR_ESCOLA.md).
 
 ### 5.2 Backup Semanal `.json` (Obrigatório)
 O plano **Supabase Free não faz backup automático**.

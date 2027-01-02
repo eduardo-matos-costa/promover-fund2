@@ -56,11 +56,13 @@ function extrairConfigLocal() {
   const urlMatch = txt.match(/\burl\s*:\s*['"]([^'"]+)['"]/);
   const keyMatch = txt.match(/\banonKey\s*:\s*['"]([^'"]+)['"]/);
   const escMatch = txt.match(/\bescolaPadrao\s*:\s*['"]([^'"]+)['"]/);
+  const fixaMatch = txt.match(/\bescolaFixa\s*:\s*(true|false)\b/);
   if (!urlMatch || !keyMatch) return null;
   return {
     url: urlMatch[1].trim(),
     anonKey: keyMatch[1].trim(),
-    escolaPadrao: escMatch ? escMatch[1].trim() : 'promover'
+    escolaPadrao: escMatch ? escMatch[1].trim() : 'promover',
+    escolaFixa: fixaMatch ? fixaMatch[1] === 'true' : undefined
   };
 }
 
@@ -95,17 +97,25 @@ function validarChavePublica(url, anonKey) {
 let url = String(process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
 let anonKey = String(process.env.SUPABASE_ANON_KEY || '').trim();
 let escolaPadrao = String(process.env.ESCOLA_PADRAO || '').trim();
+const envFixaRaw = String(process.env.ESCOLA_FIXA || '').trim().toLowerCase();
+let escolaFixa = envFixaRaw === 'true' || envFixaRaw === '1'
+  ? true
+  : (envFixaRaw === 'false' || envFixaRaw === '0' ? false : undefined);
 
-if ((!url || !anonKey) && isLocal) {
+if ((!url || !anonKey || escolaFixa === undefined) && isLocal) {
   const localCfg = extrairConfigLocal();
   if (localCfg) {
     url = url || localCfg.url.replace(/\/+$/, '');
     anonKey = anonKey || localCfg.anonKey;
     escolaPadrao = escolaPadrao || localCfg.escolaPadrao;
+    if (escolaFixa === undefined && localCfg.escolaFixa !== undefined) {
+      escolaFixa = localCfg.escolaFixa;
+    }
   }
 }
 
 escolaPadrao = escolaPadrao || 'promover';
+escolaFixa = Boolean(escolaFixa);
 validarChavePublica(url, anonKey);
 
 // 2. Recriar dist/
@@ -147,6 +157,7 @@ const configOut = [
   `  url: ${JSON.stringify(url)},`,
   `  anonKey: ${JSON.stringify(anonKey)},`,
   `  escolaPadrao: ${JSON.stringify(escolaPadrao)},`,
+  `  escolaFixa: ${escolaFixa},`,
   '  versaoSchema: 1',
   '};',
   ''
@@ -160,6 +171,7 @@ console.log(JSON.stringify({
   saida: 'dist/',
   modo: isLocal ? 'local' : 'env',
   escolaPadrao,
+  escolaFixa,
   arquivos: {
     raiz: rootFiles.length,
     css: cssCount,

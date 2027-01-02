@@ -1,7 +1,7 @@
 /* Área do Aluno — Shell White-Label Mobile-First + Motor de Estudo (Etapa 3)
    REGRA INEGOCIÁVEL: ZERO códigos BNCC (EF07MA01) ou IDs internos (ef07-mat-b1-01)
    visíveis em qualquer tela do aluno ou no resumo WhatsApp para pais.
-   Versão: 0.5.1 */
+   Versão: 0.5.2 */
 (function () {
   'use strict';
 
@@ -356,9 +356,15 @@
     ` : '';
 
     const tabAlunoAtiva = state.loginTab === 'aluno';
+    const escolaFixa = Theme.isEscolaFixa();
 
-    const formAluno = `
-      <form id="form-login-aluno" class="stack" novalidate>
+    const campoEscola = escolaFixa ? `
+        <input id="inp-slug" name="slug" type="hidden" value="${esc(state.slug)}">
+        <div class="row-between">
+          <span class="xs muted">Acesso exclusivo da escola</span>
+          <span id="branding-status">${badgeEscola || `<span class="badge badge-adeq">${esc(escObj.nome)}</span>`}</span>
+        </div>
+    ` : `
         <div class="field">
           <div class="row-between">
             <label class="label" for="inp-slug">1. Código da escola</label>
@@ -366,14 +372,19 @@
           </div>
           <input id="inp-slug" name="slug" class="input" type="text" autocomplete="organization" autocapitalize="none" spellcheck="false" value="${esc(state.slug)}" placeholder="ex.: promover" required>
         </div>
+    `;
+
+    const formAluno = `
+      <form id="form-login-aluno" class="stack" novalidate>
+        ${campoEscola}
 
         <div class="field">
-          <label class="label" for="inp-usuario">2. Usuário ou matrícula</label>
+          <label class="label" for="inp-usuario">${escolaFixa ? '1' : '2'}. Usuário ou matrícula</label>
           <input id="inp-usuario" name="usuario" class="input" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="ex.: ana.souza7a" required>
         </div>
 
         <div class="field">
-          <label class="label" for="inp-senha">3. Senha ou PIN</label>
+          <label class="label" for="inp-senha">${escolaFixa ? '2' : '3'}. Senha ou PIN</label>
           <div class="input-wrap">
             <input id="inp-senha" name="senha" class="input" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
             <button type="button" class="input-action" data-acao="toggle-senha" aria-label="Mostrar ou ocultar senha">Ver</button>

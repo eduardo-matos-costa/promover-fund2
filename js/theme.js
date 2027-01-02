@@ -1,5 +1,5 @@
 /* Tema White-Label, Contraste WCAG e Constantes Pedagógicas — Promover Fund. II
-   Zero dependências externas. Versão: 0.5.1 */
+   Zero dependências externas. Versão: 0.5.2 */
 (function () {
   'use strict';
 
@@ -126,10 +126,19 @@
     return luminanciaRelativa(hex) > 0.52 ? '#1D2A44' : '#FFFFFF';
   }
 
+  function isEscolaFixa() {
+    return Boolean(window.CONFIG_CLOUD && window.CONFIG_CLOUD.escolaFixa === true);
+  }
+
   function lerSlugUrl() {
     try {
+      const padrao = (window.CONFIG_CLOUD && window.CONFIG_CLOUD.escolaPadrao) || 'promover';
+      if (isEscolaFixa()) {
+        const fixo = String(padrao).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9-]/g, '');
+        return fixo || 'promover';
+      }
       const p = new URLSearchParams(window.location.search);
-      const raw = p.get('escola') || (window.CONFIG_CLOUD && window.CONFIG_CLOUD.escolaPadrao) || 'promover';
+      const raw = p.get('escola') || padrao;
       const clean = String(raw).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9-]/g, '');
       return clean || 'promover';
     } catch {
@@ -263,6 +272,7 @@
     contrasteWCAG,
     calcularTintaDestaque,
     calcularTintaPrimaria,
+    isEscolaFixa,
     lerSlugUrl,
     getCachedBranding,
     saveCachedBranding,

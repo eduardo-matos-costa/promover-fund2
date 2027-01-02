@@ -1,6 +1,6 @@
 /* Painel da Coordenação da Escola (escola.html) — Pranchas 14 e 15
    White-Label ao vivo + contraste WCAG + Turmas + Professores + Alunos CSV & Cartões QR.
-   Versão: 0.5.1 */
+   Versão: 0.5.2 */
 (function () {
   'use strict';
 
@@ -150,7 +150,7 @@
         <div class="qr-box">${qrSvg}</div>
         <div style="min-width:0; flex:1;">
           <div style="font-weight:800; font-size:0.94rem;">${esc(item.nome)}${turmaNome ? ` · ${esc(turmaNome)}` : ''}</div>
-          <div class="xs muted mt-4">Escola: <strong class="mono">${esc(slug)}</strong></div>
+          ${Theme.isEscolaFixa() ? '' : `<div class="xs muted mt-4">Escola: <strong class="mono">${esc(slug)}</strong></div>`}
           <div class="xs mt-4">Usuário: <strong class="mono">${esc(item.usuario_login)}</strong></div>
           ${(item.senha_inicial || item.senha_temporaria)
             ? `<div class="xs mt-4">Senha inicial: <span class="cred-pill">${esc(item.senha_inicial || item.senha_temporaria)}</span></div>`

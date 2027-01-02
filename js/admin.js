@@ -1,5 +1,5 @@
 /* Painel Super Admin Promover (admin.html) — Prancha 15
-   Versão: 0.5.1 */
+   Versão: 0.5.2 */
 (function () {
   'use strict';
 

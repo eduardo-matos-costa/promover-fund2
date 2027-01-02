@@ -2,11 +2,11 @@
    REGRA CRÍTICA: NUNCA enviar sb_publishable_... no header Authorization.
    - Endpoints públicos: somente header `apikey: CONFIG_CLOUD.anonKey`.
    - Endpoints autenticados: `apikey: CONFIG_CLOUD.anonKey` + `Authorization: Bearer <access_token>`.
-   Versão: 0.5.1 */
+   Versão: 0.5.2 */
 (function () {
   'use strict';
 
-  const APP_VERSION = '0.5.1';
+  const APP_VERSION = '0.5.2';
   const SESSAO_KEYS = {
     aluno: 'pf2:sessao:aluno',
     staff: 'pf2:sessao:staff'
@@ -803,6 +803,9 @@
 
   function linkAcessoAluno(slug) {
     const base = window.location.origin + window.location.pathname.replace(/[^/]*$/, '');
+    if (window.CONFIG_CLOUD && window.CONFIG_CLOUD.escolaFixa === true) {
+      return `${base}index.html`;
+    }
     return `${base}index.html?escola=${encodeURIComponent(normalizarSlug(slug || 'promover'))}`;
   }
 

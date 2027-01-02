@@ -13,9 +13,25 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      # Uma instância por linha no formato: <SUPABASE_URL>|<ESCOLA_SLUG>
+      INSTANCES: |
+        https://yowucenrhmwscpfolwyq.supabase.co|promover
     steps:
-      - name: Ping público de branding (Promover)
+      - name: Ping público de branding em todas as instâncias
         run: |
-          RESP=$(curl -fsS --max-time 20 "https://yowucenrhmwscpfolwyq.supabase.co/functions/v1/auth-aluno?escola=promover")
-          echo "$RESP" | grep -q '"ok":true'
-          echo "Keepalive OK: projeto Supabase ativo."
+          set -euo pipefail
+          FAILED=0
+          while IFS='|' read -r URL SLUG; do
+            URL="$(echo "$URL" | xargs)"
+            SLUG="$(echo "$SLUG" | xargs)"
+            [ -z "$URL" ] && continue
+            echo "Ping: $SLUG ($URL)"
+            if RESP="$(curl -fsS --max-time 20 "${URL}/functions/v1/auth-aluno?escola=${SLUG}")" && echo "$RESP" | grep -q '"ok":true'; then
+              echo "  OK: $SLUG ativo."
+            else
+              echo "  ERRO: falha no ping de $SLUG."
+              FAILED=1
+            fi
+          done <<< "$INSTANCES"
+          exit "$FAILED"
