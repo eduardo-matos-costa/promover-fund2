@@ -2,11 +2,11 @@
    REGRA CRÍTICA: NUNCA enviar sb_publishable_... no header Authorization.
    - Endpoints públicos: somente header `apikey: CONFIG_CLOUD.anonKey`.
    - Endpoints autenticados: `apikey: CONFIG_CLOUD.anonKey` + `Authorization: Bearer <access_token>`.
-   Versão: 0.2.0 */
+   Versão: 0.3.0 */
 (function () {
   'use strict';
 
-  const APP_VERSION = '0.2.0';
+  const APP_VERSION = '0.3.0';
   const SESSAO_KEYS = {
     aluno: 'pf2:sessao:aluno',
     staff: 'pf2:sessao:staff'
@@ -476,6 +476,11 @@
     return data;
   }
 
+  // ===== RPC autenticada via PostgREST =====
+  async function rpc(fnName, params, tipo) {
+    return rest(`rpc/${fnName}`, { method: 'POST', body: params || {} }, tipo);
+  }
+
   async function logout(tipo) {
     const sessao = getSessao(tipo);
     clearSessao(tipo);
@@ -532,6 +537,7 @@
     loginStaff,
     callFunction,
     rest,
+    rpc,
     logout,
     carregarMapaBNCC,
     linkAcessoAluno

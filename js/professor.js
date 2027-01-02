@@ -1,7 +1,7 @@
 /* Painel do Professor (professor.html) — Pranchas 07, 11 e 14
    Alertas + Mapa de Calor BNCC (cards mobile / tabela desktop) + CRUD Tarefas + Alunos / Reset senha.
    Nota: códigos BNCC são permitidos neste painel docente, mas NUNCA no resumo WhatsApp para pais.
-   Versão: 0.2.0 */
+   Versão: 0.3.0 */
 (function () {
   'use strict';
 
@@ -292,17 +292,27 @@
     `;
   }
 
+  function areaPorCodigoBNCC(codigo) {
+    const m = String(codigo || '').match(/^EF(?:0[6-9]|69|67|89)(LP|MA|CI|HI|GE|LI)\d{2}$/i);
+    if (!m) return '';
+    const map = { LP: 'por', MA: 'mat', CI: 'cie', HI: 'his', GE: 'geo', LI: 'ing' };
+    return map[m[1].toUpperCase()] || '';
+  }
+
   function renderCalor() {
     const rel = state.relatorio;
     if (!rel) return '<div class="skeleton skel-card"></div>';
-    const lista = rel.mapa_calor_bncc || [];
+    const base = rel.mapa_calor_bncc || [];
+    const lista = state.areaFiltro === 'todas'
+      ? base
+      : base.filter((h) => areaPorCodigoBNCC(h.codigo) === state.areaFiltro);
 
     if (!lista.length) {
       return `
         <div class="stack-lg">
           <div class="card-dashed text-center stack-sm">
-            <h2 class="h2">Mapa de Calor BNCC vazio por enquanto</h2>
-            <p class="small muted mb-0">Assim que os alunos desta turma concluírem assuntos e diagnósticos (Etapa 3), o percentual por habilidade BNCC aparecerá aqui.</p>
+            <h2 class="h2">${base.length ? 'Nenhuma habilidade nesta área selecionada' : 'Mapa de Calor BNCC vazio por enquanto'}</h2>
+            <p class="small muted mb-0">${base.length ? 'Troque o filtro de Área BNCC acima para ver as demais habilidades avaliadas.' : 'Assim que os alunos desta turma concluírem assuntos e diagnósticos, o percentual por habilidade BNCC aparecerá aqui.'}</p>
           </div>
           <div class="card-info"><strong>Personalizar conteúdo (Delta):</strong> o editor de assuntos da escola será liberado na Etapa 4.</div>
         </div>
