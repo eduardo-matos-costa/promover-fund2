@@ -1,0 +1,30 @@
+{
+  "name": "Promover Fundamental II — Painel Docente",
+  "short_name": "Promover Prof",
+  "description": "Gestão escolar, turmas, tarefas e mapa de calor BNCC.",
+  "start_url": "./professor.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1D2A44",
+  "theme_color": "#1D2A44",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "img/icon-prof-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-prof-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/icon-prof.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
