@@ -16,7 +16,7 @@ Substitua `<URL>` pelo endereço oficial da Cloudflare Pages (ex.: `https://prom
 | **Coordenação** | `<URL>/escola.html` | E-mail + Senha |
 | **Super Admin Promover** | `<URL>/admin.html` | E-mail + Senha |
 
-> **Escola #1 (Promover):** o parâmetro `?escola=promover` já é o padrão quando o aluno acessa a raiz `<URL>/`.
+> **Instância dedicada (`ESCOLA_FIXA=true`):** ao abrir `<URL>/`, a identidade da escola já é carregada automaticamente e o aluno digita apenas **Usuário e Senha (2 campos)**.
 
 ### Como instalar como aplicativo no celular
 - **Android (Chrome):** abra o endereço desejado → menu `⋮` → **Instalar aplicativo** (ou **Adicionar à tela inicial**).

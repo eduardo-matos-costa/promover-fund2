@@ -129,7 +129,7 @@ body {
 
 | Elemento | Muda por escola? | Regra |
 |---|---|---|
-| `--escola-primaria`, `--escola-destaque`, `--escola-fundo` | **Sim** | Carregadas de `public.escolas` via `?escola=<slug>` |
+| `--escola-primaria`, `--escola-destaque`, `--escola-fundo` | **Sim** | Carregadas de `public.escolas` pela instância (`ESCOLA_PADRAO` com `ESCOLA_FIXA=true`; `?escola=<slug>` no modo legado) |
 | Logo e nome exibido no cabeçalho/login/relatório | **Sim** | `logo_url` + `nome` da escola (fallback: Promover) |
 | Rodapé *"Powered by Promover"* | **Configurável** | Controlado por `exibir_promover` (`true` por padrão) |
 | `--escola-destaque-tinta` | **Automático** | Calcular luminância relativa de `--escola-destaque`: se `L > 0.52`, usar `#1D2A44`; senão, usar `#FFFFFF` |

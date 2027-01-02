@@ -1,5 +1,5 @@
 -- =============================================================================
--- Promover Fundamental II · BNCC · Multi-Escola (White-Label)
+-- Promover Fundamental II · BNCC · 1 Repo-Base + N Instâncias Isoladas (White-Label)
 -- Schema oficial PostgreSQL para Supabase Free (NOVO projeto separado de ciclo2)
 -- Versão: v0.1.0-blueprint
 -- =============================================================================
