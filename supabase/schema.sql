@@ -12,7 +12,7 @@
 -- - RPC com lock otimista FOR UPDATE para progresso dos alunos
 -- =============================================================================
 
-create extension if not exists pgcrypto;
+create extension if not exists pgcrypto with schema extensions;
 
 -- 1. Schema privado (não exposto pela Data API)
 create schema if not exists private;
@@ -128,13 +128,13 @@ create table if not exists public.diagnosticos_assuntos (
 -- 3. Índices obrigatórios (foreign keys + filtros de RLS e relatórios)
 create index if not exists idx_turmas_escola on public.turmas (escola_id, ano_letivo, serie);
 create index if not exists idx_perfis_escola_role on public.perfis (escola_id, role);
-create index if not exists idx_perfis_turma on public.perfis (turma_id) where turma_id is not null;
+create index if not exists idx_perfis_turma on public.perfis (turma_id);
 create index if not exists idx_turma_prof_professor on public.turma_professores (professor_id);
 create index if not exists idx_turma_prof_escola on public.turma_professores (escola_id);
-create index if not exists idx_deltas_escola on public.conteudo_deltas (escola_id, assunto_id);
-create index if not exists idx_deltas_atualizado_por on public.conteudo_deltas (atualizado_por) where atualizado_por is not null;
+create index if not exists idx_deltas_atualizado_por on public.conteudo_deltas (atualizado_por);
 create index if not exists idx_tarefas_turma on public.tarefas_turma (turma_id, bimestre);
 create index if not exists idx_tarefas_escola on public.tarefas_turma (escola_id);
+create index if not exists idx_tarefas_criado_por on public.tarefas_turma (criado_por);
 create index if not exists idx_progresso_escola on public.progresso_alunos (escola_id);
 create index if not exists idx_diag_escola_assunto on public.diagnosticos_assuntos (escola_id, assunto_id);
 create index if not exists idx_diag_turma_assunto on public.diagnosticos_assuntos (turma_id, assunto_id);
@@ -281,6 +281,8 @@ drop trigger if exists trg_deltas_updated on public.conteudo_deltas;
 create trigger trg_deltas_updated before update on public.conteudo_deltas
   for each row execute function public.tocar_updated_at();
 
+revoke execute on function public.proteger_colunas_perfil() from public, anon, authenticated;
+
 -- 6. Habilitar RLS em TODAS as tabelas expostas
 alter table public.escolas enable row level security;
 alter table public.turmas enable row level security;
@@ -306,10 +308,18 @@ create policy turmas_select_membro on public.turmas
   for select to authenticated
   using (escola_id = (select private.minha_escola_id()) or (select private.eh_super_admin()));
 
-create policy turmas_write_coord on public.turmas
-  for all to authenticated
+create policy turmas_insert_coord on public.turmas
+  for insert to authenticated
+  with check ((select private.eh_coord_escola(escola_id)));
+
+create policy turmas_update_coord on public.turmas
+  for update to authenticated
   using ((select private.eh_coord_escola(escola_id)))
   with check ((select private.eh_coord_escola(escola_id)));
+
+create policy turmas_delete_coord on public.turmas
+  for delete to authenticated
+  using ((select private.eh_coord_escola(escola_id)));
 
 -- perfis
 create policy perfis_select_escopo on public.perfis
@@ -333,30 +343,54 @@ create policy tp_select_escopo on public.turma_professores
     or (select private.eh_coord_escola(escola_id))
   );
 
-create policy tp_write_coord on public.turma_professores
-  for all to authenticated
+create policy tp_insert_coord on public.turma_professores
+  for insert to authenticated
+  with check ((select private.eh_coord_escola(escola_id)));
+
+create policy tp_update_coord on public.turma_professores
+  for update to authenticated
   using ((select private.eh_coord_escola(escola_id)))
   with check ((select private.eh_coord_escola(escola_id)));
+
+create policy tp_delete_coord on public.turma_professores
+  for delete to authenticated
+  using ((select private.eh_coord_escola(escola_id)));
 
 -- conteudo_deltas (leitura por membros da escola; escrita apenas staff da escola — preferencialmente via Edge salvar-delta)
 create policy deltas_select_escola on public.conteudo_deltas
   for select to authenticated
   using (escola_id = (select private.minha_escola_id()) or (select private.eh_super_admin()));
 
-create policy deltas_write_staff on public.conteudo_deltas
-  for all to authenticated
+create policy deltas_insert_staff on public.conteudo_deltas
+  for insert to authenticated
+  with check ((select private.eh_staff_escola(escola_id)));
+
+create policy deltas_update_staff on public.conteudo_deltas
+  for update to authenticated
   using ((select private.eh_staff_escola(escola_id)))
   with check ((select private.eh_staff_escola(escola_id)));
+
+create policy deltas_delete_staff on public.conteudo_deltas
+  for delete to authenticated
+  using ((select private.eh_staff_escola(escola_id)));
 
 -- tarefas_turma
 create policy tarefas_select_escola on public.tarefas_turma
   for select to authenticated
   using (escola_id = (select private.minha_escola_id()) or (select private.eh_super_admin()));
 
-create policy tarefas_write_staff on public.tarefas_turma
-  for all to authenticated
+create policy tarefas_insert_staff on public.tarefas_turma
+  for insert to authenticated
+  with check ((select private.eh_coord_escola(escola_id)) or (select private.professor_da_turma(turma_id)));
+
+create policy tarefas_update_staff on public.tarefas_turma
+  for update to authenticated
   using ((select private.eh_coord_escola(escola_id)) or (select private.professor_da_turma(turma_id)))
   with check ((select private.eh_coord_escola(escola_id)) or (select private.professor_da_turma(turma_id)));
+
+create policy tarefas_delete_staff on public.tarefas_turma
+  for delete to authenticated
+  using ((select private.eh_coord_escola(escola_id)) or (select private.professor_da_turma(turma_id)));
 
 -- progresso_alunos
 create policy progresso_select_proprio_ou_coord on public.progresso_alunos
