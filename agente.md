@@ -1,13 +1,13 @@
 # agente.md — Manual Técnico de Arquitetura (`promover-fund2`)
 
-> **Versão:** `v0.1.0-blueprint` · **Data:** 01/01/2027 · **Público:** desenvolvedores e agentes de IA.  
+> **Versão:** `v1.0.3` (`?v=0.5.3`) · **Data:** 02/01/2027 · **Público:** desenvolvedores e agentes de IA.  
 > Antes deste arquivo, leia [`AGENTS.md`](./AGENTS.md).
 
 ---
 
 ## 1. Visão do produto
 
-O **Promover Fundamental II (`promover-fund2`)** é uma plataforma web/PWA educacional **multi-escola (white-label)** para alunos do **6º ao 9º ano** (11–14 anos), alinhada integralmente à **BNCC**, organizada em **4 bimestres fixos** (padrão Ceará) e abrangendo **6 áreas desde o início**:
+O **Promover Fundamental II (`promover-fund2`)** é uma plataforma web/PWA educacional **white-label** para alunos do **6º ao 9º ano** (11–14 anos), alinhada integralmente à **BNCC**, organizada em **4 bimestres fixos** (padrão Ceará), abrangendo **6 áreas desde o início** e operada no modelo **1 Repo-Base + N Instâncias Isoladas (`ADR-11` · `ESCOLA_FIXA=true`)**:
 
 | Código | Área | Cor fixa | Sigla |
 |---|---|---|---|
@@ -27,8 +27,9 @@ A própria **Promover** opera como **Escola #1 (`slug = 'promover'`)** para vali
 | Camada | Tecnologia | Custo | Papel |
 |---|---|---|---|
 | Front-end / PWA | HTML/CSS/JS vanilla (zero-build, **Mobile-First real**) + `sw.js` | R$ 0 | Interface pensada primeiro para celular (`360px–430px`) e expandida para tablet/PC (`@media min-width`), offline-first |
-| Hospedagem + Conteúdo oficial | **Cloudflare Pages Free** | R$ 0 | Banda ilimitada para HTML/CSS/JS, logos estáticas e **todo o banco BNCC oficial** (`conteudo/ef06..ef09/*.json`) |
-| Banco + Auth + Storage + Functions | **Supabase Free** (região `sa-east-1` São Paulo) | R$ 0 | Multi-tenancy (`escola_id`), progresso dos alunos, diagnósticos e **deltas de edição** dos professores |
+| Hospedagem + Conteúdo oficial | **Cloudflare Pages Free** (`scripts/build-pages.js` → `dist/`) | R$ 0 | Banda ilimitada para HTML/CSS/JS, logos estáticas e **todo o banco BNCC oficial** (`conteudo/ef06..ef09/*.json`), isolando `docs/`, `scripts/` e `supabase/` |
+| Banco + Auth + Storage + Functions | **Supabase Free** (`sa-east-1`, 1 projeto por escola parceira) | R$ 0 | Isolamento físico por escola (cota cheia individual), progresso (`salvar_progresso_aluno` `SECURITY INVOKER`), diagnósticos e **deltas de edição** |
+| Keepalive anti-pausa | **GitHub Actions Free** (`.github/workflows/keepalive-supabase.yml`) | R$ 0 | Ping automático a cada 4 dias em todas as instâncias cadastradas em `INSTANCES` (evita pausa após 7 dias) |
 | Gráficos | `Chart.js` local (`js/vendor/chart.umd.min.js`) | R$ 0 | Evolução por bimestre e barras por habilidade BNCC sem depender de CDN externo |
 | Relatório para pais | Renderização no cliente (`window.print()` + texto WhatsApp) | R$ 0 | Zero custo de geração de PDF em servidor |
 
@@ -47,9 +48,11 @@ O maior risco do Supabase Free é estourar o tráfego (*egress*) servindo teoria
 
 ---
 
-## 3. Sistema White-Label (1 código, N escolas)
+## 3. Sistema White-Label (1 Repo-Base, N Instâncias Isoladas)
 
-- Identidade da escola é carregada via parâmetro `?escola=<slug>`, subdomínio futuro ou `window.CONFIG_CLOUD.escolaPadrao` (`'promover'`).
+- Cada escola parceira roda em **projeto Cloudflare Pages próprio** conectado ao **mesmo repositório `promover-fund2`** com `ESCOLA_PADRAO=<slug>` e `ESCOLA_FIXA=true` (`scripts/provisionar-escola.js` e `docs/PROVISIONAR_ESCOLA.md`).
+- No modo `ESCOLA_FIXA=false` (fallback legado), a identidade é carregada via `?escola=<slug>`.
+- A coordenação pode enviar a **logo diretamente em PNG/JPG/WebP** em `escola.html` (compressão automática no navegador para WebP `≤ 150 KB`, `512 px`, salva em `escola-assets/<escola_id>/logo.webp`).
 - Todas as cores de marca usam variáveis CSS dinâmicas:
   - `--escola-primaria` (padrão Promover: `#1D2A44`)
   - `--escola-destaque` (padrão Promover: `#FFD23F`)
@@ -80,10 +83,9 @@ O maior risco do Supabase Free é estourar o tráfego (*egress*) servindo teoria
 
 Crianças e adolescentes de 11–14 anos **não** precisam informar e-mail pessoal, CPF, endereço ou WhatsApp pessoal.
 
-- **Tela de login do aluno:** 3 campos simples:
-  1. **Código da escola** (ex.: `promover` — já pré-preenchido quando acessado pelo link/QR Code da escola)
-  2. **Usuário ou matrícula** (ex.: `ana.souza7a` ou `2027042`)
-  3. **Senha** (mín. 6 caracteres ou PIN alfanumérico criado pela escola)
+- **Tela de login do aluno:**
+  - **Modo padrão em instância dedicada (`ESCOLA_FIXA=true`):** apenas **2 campos** — **Usuário ou matrícula** + **Senha ou PIN** (com faixa discreta `.escola-fixa-banner` identificando a escola).
+  - **Modo multi-escola (`ESCOLA_FIXA=false`):** 3 campos (Código da escola + Usuário + Senha).
 - **Mapeamento interno (Edge Function `auth-aluno`):**
   - O servidor normaliza o usuário (`[a-z0-9._-]`) e gera o identificador sintético:
     `<usuario>@<slug>.aluno.promover.local`

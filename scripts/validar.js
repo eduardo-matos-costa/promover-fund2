@@ -37,7 +37,11 @@ const obrigatorios = [
   'manifest-prof.json',
   'sw.js',
   'scripts/build-pages.js',
+  'scripts/provisionar-escola.js',
+  'scripts/restaurar-backup.js',
+  '.github/workflows/keepalive-supabase.yml',
   'docs/MANUAL_ESCOLA.md',
+  'docs/PROVISIONAR_ESCOLA.md',
   'docs/design/01-design-system-tokens.png',
   'docs/design/02-login-e-whitelabel.png',
   'docs/design/03-aluno-home-desktop-mobile.png',
@@ -91,7 +95,7 @@ const walkFiles = (dir, exts) => {
   return out;
 };
 publicDirs.forEach((d) => walkFiles(path.join(root, d), ['.js', '.json', '.html', '.svg']).forEach(checkSecret));
-['index.html', 'professor.html', 'escola.html', 'admin.html', 'sw.js', '_headers', 'scripts/build-pages.js'].forEach((rel) => {
+['index.html', 'professor.html', 'escola.html', 'admin.html', 'sw.js', '_headers', 'scripts/build-pages.js', 'scripts/provisionar-escola.js', 'scripts/restaurar-backup.js'].forEach((rel) => {
   const fp = path.join(root, rel);
   if (fs.existsSync(fp)) checkSecret(fp);
 });

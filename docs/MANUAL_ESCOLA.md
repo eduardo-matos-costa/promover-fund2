@@ -1,7 +1,7 @@
 # Manual da Escola — Promover Fundamental II (BNCC)
 
 > Guia prático e enxuto para **Coordenação**, **Professores** e **Super Admin Promover**.  
-> Versão: `v1.0.2` (`?v=0.5.2`) · Custo fixo: **R$ 0** (Cloudflare Pages Free + Supabase Free).
+> Versão: `v1.0.3` (`?v=0.5.3`) · Custo fixo: **R$ 0** (Cloudflare Pages Free + Supabase Free).
 
 ---
 
@@ -11,7 +11,7 @@ Substitua `<URL>` pelo endereço oficial da Cloudflare Pages (ex.: `https://prom
 
 | Público | Endereço | Login |
 |---|---|---|
-| **Aluno** (6º ao 9º ano) | `<URL>/index.html?escola=<slug>` | Código da escola + Usuário/Matrícula + Senha (**sem e-mail**) |
+| **Aluno** (6º ao 9º ano) | `<URL>/` | **2 campos** em instância dedicada (`ESCOLA_FIXA=true`): Usuário/Matrícula + Senha (**sem e-mail**) *(modo legado multi-escola usa `?escola=<slug>` + código)* |
 | **Professor** | `<URL>/professor.html` | E-mail + Senha |
 | **Coordenação** | `<URL>/escola.html` | E-mail + Senha |
 | **Super Admin Promover** | `<URL>/admin.html` | E-mail + Senha |
@@ -48,7 +48,7 @@ Substitua `<URL>` pelo endereço oficial da Cloudflare Pages (ex.: `https://prom
    Pedro Henrique Lima;2027042
    ```
 3. O sistema cria as contas automaticamente com senhas iniciais curtas e exibe os **Cartões de Acesso com QR Code**.
-4. **Imprima ou recorte os Cartões QR:** ao escanear com a câmera do celular, o aluno cai direto em `index.html?escola=<slug>` com o código da escola já preenchido. Para alunos já cadastrados, use o botão **QR** no card ou **Cartões QR da turma**.
+4. **Imprima ou recorte os Cartões QR:** ao escanear com a câmera do celular, o aluno cai direto na tela de login (`index.html` limpo em `ESCOLA_FIXA=true`, sem linha redundante de código da escola). Para alunos já cadastrados, use o botão **QR** no card ou **Cartões QR da turma**.
 5. **Troca de senha pessoal:** coordenadores, professores e alunos podem clicar em **Senha / Alterar minha senha** a qualquer momento (um aviso aparece automaticamente quando o login foi feito com senha temporária).
 6. **Perfis arquivados:** ficam ocultos por padrão em `escola.html`; use **Mostrar arquivados** se precisar consultar.
 

@@ -1,6 +1,6 @@
 # RASTREABILIDADE.md — Requisitos, Segurança, Decisões e Versões (`promover-fund2`)
 
-> **Última atualização:** 02/01/2027 · **Versão atual:** `v1.0.2` (`?v=0.5.2`) · **Repositório:** `eduardo-matos-costa/promover-fund2` (`Public` temporário; fechar para `Private` antes de escolas parceiras)
+> **Última atualização:** 02/01/2027 · **Versão atual:** `v1.0.3` (`?v=0.5.3`) · **Repositório:** `eduardo-matos-costa/promover-fund2` (`Public` temporário; fechar para `Private` antes de escolas parceiras)
 
 ---
 
@@ -23,7 +23,8 @@
 | 13 | `v0.4.1` (`ccc7cec`) | Lotes 1 e 2 (72 assuntos · 1º Bimestre) aprovados, grade Lotes 3–8 fechada, frações verticais `[[frac:NUM|DEN]]` e `questoes[].svg` | Concluído |
 | 14 | `v1.0.0-piloto` (`?v=0.5.0`) | Etapa 5: `_headers`, `scripts/build-pages.js` → `dist/`, hardening `salvar_progresso_aluno` (`SECURITY INVOKER`), PWA refinado, `docs/MANUAL_ESCOLA.md`, auditoria E2E e deploy Cloudflare Pages Free | Concluído |
 | 15 | `v1.0.1` (`?v=0.5.1`) | Onda 1 Hardening: paginação `.range()` em `admin-promover` e `gerenciar-turma` (+ filtro de bimestre), fluxo **Alterar minha senha**, upload direto de logo WebP em `escola.html`, header `360px`, filtro `arquivado`, reimpressão de Cartões QR, keepalive anti-pausa 7 dias e `scripts/restaurar-backup.js` | Concluído |
-| 16 | `v1.0.2` (`?v=0.5.2`) | Modelo **1 Repo-Base + N Instâncias Isoladas**: modo `ESCOLA_FIXA` (login de 2 campos sem código da escola + URL/QR limpos), `scripts/provisionar-escola.js`, `docs/PROVISIONAR_ESCOLA.md` e keepalive multi-instância | **Atual** |
+| 16 | `v1.0.2` (`?v=0.5.2`) | Modelo **1 Repo-Base + N Instâncias Isoladas**: modo `ESCOLA_FIXA` (login de 2 campos sem código da escola + URL/QR limpos), `scripts/provisionar-escola.js`, `docs/PROVISIONAR_ESCOLA.md` e keepalive multi-instância | Concluído |
+| 17 | `v1.0.3` (`?v=0.5.3`) | Alinhamento total de UI, visual e docs ao modelo de instância dedicada (`admin.html`/`admin.js`, `.escola-fixa-banner`, preview WL com logo real, `escola.js`/`professor.js`, `AGENTS.md`, `agente.md`, `BANCO_DE_DADOS.md`, `GUIA_VISUAL.md`, `MANUAL_ESCOLA.md`, `README.md` e travas em `scripts/validar.js`) | **Atual** |
 
 ---
 
@@ -31,13 +32,13 @@
 
 | ID | Requisito | Onde é especificado / implementado | Critério de verificação |
 |---|---|---|---|
-| `RF-01` | Arquitetura multi-escola (white-label) com Escola #1 = Promover | `public.escolas`, `agente.md §3` | Duas escolas com logos/cores distintas no mesmo código |
+| `RF-01` | Arquitetura White-Label **1 Repo-Base + N Instâncias Isoladas** (`ESCOLA_FIXA=true`) com escola `promover` na instância #1 | `public.escolas`, `agente.md §3`, `docs/PROVISIONAR_ESCOLA.md` | Concluído (`v1.0.2`/`v1.0.3`) |
 | `RF-02` | Flag `exibir_promover` configurável por escola (`true` por padrão) | `public.escolas.exibir_promover` | Rodapé/login mostra *"Powered by Promover"* quando `true` |
 | `RF-03` | 6 áreas BNCC desde o início (Port, Mat, Ciên, Hist, Geog, Ing) × 4 séries (6º–9º) × 4 bimestres fixos (Ceará) | `conteudo/mapa-bncc.json`, `ESPECIFICACAO_CONTEUDO.md` | `node scripts/validar.js` |
 | `RF-04` | Conteúdo completo por assunto: teoria didática + SVGs + dicas + 15 questões (`A–D`, 5/6/4) | `conteudo/exemplo/ef07-mat-b1-01.exemplo.json`, `scripts/validar.js` | `node scripts/validar.js` |
 | `RF-05` | Relatório Diagnóstico Final (4 faixas SAEB/SPAECE, raio-x 5/6/4, barras BNCC, motivos de erro, pré-requisito, PDF/WhatsApp pais) | `agente.md §7`, `public.diagnosticos_assuntos` | Concluído (`v0.3.0`) · E2E Etapa 5 |
 | `RF-06` | Mapa de Calor BNCC por turma/escola para professor e coordenação | `public.diagnosticos_assuntos`, `BANCO_DE_DADOS.md` | Concluído (`v0.3.0`) · E2E Etapa 5 |
-| `RF-07` | Login sem e-mail para alunos (`escola_slug + usuario + senha`) | `agente.md §5`, Edge Function `auth-aluno` | Concluído (`v0.1.0`) · E2E Etapa 5 |
+| `RF-07` | Login sem e-mail para alunos (2 campos `usuario + senha` em `ESCOLA_FIXA=true`; 3 campos no modo legado) | `agente.md §5`, Edge Function `auth-aluno` | Concluído (`v1.0.2`) · validado ao vivo |
 | `RF-08` | Edição pelo professor por Delta (teoria, imagem WebP, editar/ocultar/adicionar questão + SVG) no escopo escola | `public.conteudo_deltas`, `ESPECIFICACAO_CONTEUDO.md §5`, Edge Function `salvar-delta` | Concluído (`v0.4.0`/`v0.5.0`) · E2E Etapa 5 |
 | `RF-09` | Tarefas da semana e visibilidade por turma sem duplicar conteúdo | `public.tarefas_turma` | Concluído (`v0.2.0`) · E2E Etapa 5 |
 | `RF-10` | Sincronização de progresso local-first com lock otimista | `public.progresso_alunos`, RPC `salvar_progresso_aluno` (`SECURITY INVOKER`) | Concluído (`v0.3.0`/`v0.5.0`) · E2E Etapa 5 |

@@ -4,7 +4,7 @@
 > **Estratégia obrigatória: MOBILE-FIRST REAL (`360px–430px` primeiro).**  
 > Alunos do 6º–9º ano e professores usam a plataforma majoritariamente pelo **celular**. Todo HTML/CSS deve nascer para **`360px–430px`** e crescer para tablet/desktop **exclusivamente com `@media (min-width: 768px)` e `@media (min-width: 1024px)`** — nunca escreva CSS desktop-first usando `max-width` para espremer o mobile.
 
-> **Público:** desenvolvedores e agentes de IA que forem construir as Etapas 2, 3 e 4 do **Promover Fundamental II (6º ao 9º ano · BNCC · Multi-Escola / White-Label)**.  
+> **Público:** desenvolvedores e agentes de IA que trabalham no **Promover Fundamental II (6º ao 9º ano · BNCC · 1 Repo-Base + N Instâncias Isoladas / White-Label)**.  
 > **Linguagem visual:** neo-editorial tátil ("Caderno Vivo BNCC") — papel quente pontilhado, bordas de `2px`, sombras deslocadas sólidas e marca-texto editorial. Herdada do DNA do *Promover ENEM*, calibrada para estudantes de **11 a 14 anos** (clara, moderna e acolhedora — sem infantilizar e sem cara de cursinho pré-vestibular).
 
 ---
@@ -47,6 +47,10 @@
 - **Diferenciação visual imediata:**
   - **Área do Aluno** usa barra superior clara (`--escola-fundo`) + ícone `icon.svg`.
   - **Painel Professor / Coordenação / Admin** usa barra superior escura (`--escola-primaria`) + ícone `icon-prof.svg` + menu lateral fixo no desktop.
+- **Padrões visuais adicionados na `v1.0.1`–`v1.0.3`:**
+  - **Login em instância dedicada (`ESCOLA_FIXA=true`):** substitui o campo visível *"Código da escola"* pela faixa `.escola-fixa-banner` (`--papel2`, borda tracejada, selo `✓ <Escola>`) e mantém apenas **2 campos** (`1. Usuário ou matrícula` e `2. Senha ou PIN`).
+  - **Headers mobile `360px`:** truncamento com reticências garantido no `.topbar-prof` e `.topbar-aluno` (gap mínimo sem encostar nos botões da direita).
+  - **Preview White-Label (`escola.html`):** exibe a **logo real da escola** (upload direto WebP `≤ 150 KB`) ao lado do nome na barra superior do preview ao vivo.
 
 ---
 

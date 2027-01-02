@@ -1,10 +1,10 @@
-# Promover Fundamental II · BNCC (Multi-Escola)
+# Promover Fundamental II · BNCC (White-Label · Instâncias Isoladas)
 
-Plataforma web/PWA de apoio escolar para o **Ensino Fundamental II (6º ao 9º ano)** alinhada à **BNCC**, projetada desde o dia 1 como **multi-escola (white-label)** para rodar com **custo fixo R$ 0** (**Cloudflare Pages Free + Supabase Free**).
+Plataforma web/PWA de apoio escolar para o **Ensino Fundamental II (6º ao 9º ano)** alinhada à **BNCC**, operada no modelo **1 Repo-Base + N Instâncias Isoladas** (`ESCOLA_FIXA=true`) para rodar com **custo fixo R$ 0** (**Cloudflare Pages Free + Supabase Free**).
 
-A própria **Promover** atua como **Escola #1** para validação com alunos presenciais antes da adoção por escolas parceiras (cada escola usa sua própria logo, cores, turmas e personalizações de conteúdo).
+A própria **Promover** atua como instância #1 (`promover`), e cada nova escola parceira recebe seu próprio projeto Supabase Free e projeto Cloudflare Pages conectado a **este mesmo repositório** — isolamento físico total (LGPD) com 1 único `git push` para atualizar todas.
 
-> **Estado atual:** `v1.0.2` (`?v=0.5.2`) — Modelo **1 Repo-Base + N Instâncias Isoladas** (`ESCOLA_FIXA=true` · login de 2 campos) publicado em https://promover-fund2.pages.dev, com Lotes 1–2 aprovados e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
+> **Estado atual:** `v1.0.3` (`?v=0.5.3`) — UI, visual e documentação 100% alinhados ao modelo **1 Repo-Base + N Instâncias Isoladas** em https://promover-fund2.pages.dev, com Lotes 1–2 aprovados e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
 
 ---
 

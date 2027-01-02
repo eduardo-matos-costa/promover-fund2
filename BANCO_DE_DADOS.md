@@ -1,7 +1,7 @@
 # BANCO_DE_DADOS.md — Schema Multi-Tenant, RLS, Edge Functions e Orçamento Free
 
 > O SQL oficial executável está em [`supabase/schema.sql`](./supabase/schema.sql).  
-> Este projeto exige um **NOVO projeto Supabase Free** (região `sa-east-1` — São Paulo), **100% separado** do Supabase de `ciclo2` (Promover ENEM).
+> **Modelo de operação (`ADR-11`):** o schema mantém `escola_id` + RLS como defesa em profundidade, mas cada escola parceira opera em **seu próprio projeto Supabase Free** (região `sa-east-1`, na conta da própria escola) — garantindo isolamento físico total (LGPD) e cota Free individual cheia (`500 MB` DB, `1 GB` Storage, `5 GB/mês` egress). Veja [`docs/PROVISIONAR_ESCOLA.md`](./docs/PROVISIONAR_ESCOLA.md).
 
 ---
 
@@ -103,15 +103,17 @@ Seguindo as boas práticas oficiais do Supabase Postgres:
 
 ---
 
-## 3. Contrato das 5 Edge Functions (a criar na Etapa 1)
+## 3. Contrato das 5 Edge Functions (em produção · `admin-promover` e `gerenciar-turma` v2)
 
 | Função | `verify_jwt` | Quem chama | Responsabilidade |
 |---|---|---|---|
-| `auth-aluno` | `false` *(pública)* | Tela de login do aluno | Recebe `{ escola_slug, usuario, senha }`, resolve `<usuario>@<slug>.aluno.promover.local`, verifica se a escola está `ativa` e autentica devolvendo sessão JWT |
-| `admin-promover` | `true` | Painel `super_admin` | Criar/editar/pausar escolas, trocar flag `exibir_promover`, criar primeiro `coordenador`, backup global `.json` |
-| `gerenciar-escola` | `true` | `coordenador` / `super_admin` | Editar branding (logo/cores), criar/arquivar turmas, vincular professores em `turma_professores`, cadastrar alunos em lote (sem e-mail) |
-| `gerenciar-turma` | `true` | `professor` / `coordenador` | Resetar senha de aluno (gera senha curta temporária), exportar relatório agregado da turma |
-| `salvar-delta` | `true` | `professor` / `coordenador` | Valida tamanho e estrutura do `delta_json`, confirma vínculo do usuário à `escola_id`, salva em `conteudo_deltas` incrementando `versao` |
+| `auth-aluno` | `false` *(pública)* | Tela de login do aluno / Keepalive | Recebe `{ escola_slug, usuario, senha }`, resolve `<usuario>@<slug>.aluno.promover.local`, verifica se a escola está `ativa` e autentica devolvendo sessão JWT. `GET ?escola=<slug>` devolve branding público. |
+| `admin-promover` | `true` | Painel `super_admin` | Gestão da escola/instância, flag `exibir_promover`, criar primeiro `coordenador`, `listar_escolas` e `backup_global` **paginados via `.range()`** (`selectAllPaginado`, até 50.000 linhas/tabela com flag `truncado`). |
+| `gerenciar-escola` | `true` | `coordenador` / `super_admin` | Editar branding (logo WebP/cores), criar/arquivar turmas, vincular professores em `turma_professores`, cadastrar alunos em lote (sem e-mail). |
+| `gerenciar-turma` | `true` | `professor` / `coordenador` | Resetar senha de aluno (senha curta temporária), `relatorio_turma` **paginado via `.range()`** com filtro opcional por `bimestre` (`1..4`). |
+| `salvar-delta` | `true` | `professor` / `coordenador` | Valida tamanho e estrutura do `delta_json`, confirma vínculo do usuário à `escola_id`, salva em `conteudo_deltas` incrementando `versao`. |
+
+> **Nota de segurança (`salvar_progresso_aluno`):** a RPC roda como **`SECURITY INVOKER`** (`set search_path = ''`), passando pelas mesmas policies RLS do aluno autenticado.
 
 > **Regra:** nenhuma Edge Function aceita `escola_id` vindo do corpo da requisição sem conferir se o usuário autenticado pertence àquela escola (exceto `super_admin`).
 
@@ -145,4 +147,4 @@ Limites do plano **Free** (sujeitos à política vigente do Supabase): **500 MB*
 1. Checar `versao` remota antes de baixar `estado_json` ou `delta_json` (padrão já validado no `ciclo2`).
 2. `tarefas_turma` e `conteudo_deltas` ficam em cache no `localStorage` por escola.
 3. Relatórios e gráficos dos professores usam `diagnosticos_assuntos` (números leves), nunca baixam `estado_json` de todos os alunos de uma vez.
-4. **Lembrete:** Supabase Free pausa após **7 dias sem uso** e **não tem backup automático** → o `super_admin` deve baixar o backup `.json` semanalmente.
+4. **Continuidade Free:** o workflow `.github/workflows/keepalive-supabase.yml` faz ping automático a cada **4 dias** nas instâncias listadas em `INSTANCES` (evita pausa de 7 dias), mas o `super_admin` deve baixar o backup `.json` semanalmente e validá-lo com `node scripts/restaurar-backup.js <arquivo>.json`.

@@ -1,7 +1,7 @@
 /* Painel do Professor (professor.html) — Pranchas 07, 11 e 14
    Alertas + Mapa de Calor BNCC (cards mobile / tabela desktop) + CRUD Tarefas + Alunos / Reset senha.
    Nota: códigos BNCC são permitidos neste painel docente, mas NUNCA no resumo WhatsApp para pais.
-   Versão: 0.5.2 */
+   Versão: 0.5.3 */
 (function () {
   'use strict';
 
@@ -164,6 +164,7 @@
   }
 
   function renderLogin() {
+    const escLogin = Theme.getCachedBranding(Theme.lerSlugUrl()) || Theme.DEFAULT_ESCOLA;
     const aviso = state.sessao && state.sessao.perfil && !temPermissao()
       ? `<div class="card-aviso"><strong>Esta conta é de aluno.</strong> Acesse <a href="index.html"><strong>Área do Aluno</strong></a>. <button type="button" class="btn btn-ghost btn-sm" data-acao="sair">Sair</button></div>`
       : '';
@@ -171,9 +172,9 @@
       <div class="login-shell">
         <header class="topbar-prof">
           <div class="row" style="min-width:0;">
-            ${Theme.renderLogoHtml(Theme.DEFAULT_ESCOLA, 'prof')}
+            ${Theme.renderLogoHtml(escLogin, 'prof')}
             <div style="min-width:0;">
-              <div class="brand-title">Promover · Painel Docente</div>
+              <div class="brand-title">${esc(escLogin.nome)} · Painel Docente</div>
               <div class="brand-sub">professor.html</div>
             </div>
           </div>
@@ -181,7 +182,7 @@
         </header>
         <main class="login-main">
           <div class="login-hero">
-            ${Theme.renderLogoHtml(Theme.DEFAULT_ESCOLA, 'prof', 'lg')}
+            ${Theme.renderLogoHtml(escLogin, 'prof', 'lg')}
             <h1>Painel do <span class="marca-texto">Professor</span></h1>
             <p class="small muted mb-0">Alertas, Mapa de Calor BNCC, tarefas e senhas da turma.</p>
           </div>
@@ -555,7 +556,7 @@
           </div>
         </div>
         <div class="row">
-          ${isCoord ? `<a href="escola.html?escola=${encodeURIComponent(escObj.slug)}" class="btn btn-topbar">Coord.</a>` : ''}
+          ${isCoord ? `<a href="${Theme.isEscolaFixa() ? 'escola.html' : `escola.html?escola=${encodeURIComponent(escObj.slug)}`}" class="btn btn-topbar">Coord.</a>` : ''}
           <button type="button" class="btn btn-topbar" data-acao="sair">Sair</button>
         </div>
       </header>

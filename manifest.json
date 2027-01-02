@@ -2,7 +2,7 @@
   "id": "./index.html",
   "name": "Promover Fundamental II",
   "short_name": "Promover F2",
-  "description": "Plataforma de estudos BNCC (6º ao 9º ano) multi-escola, leve e offline-first.",
+  "description": "Plataforma de estudos BNCC (6º ao 9º ano), leve e offline-first.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

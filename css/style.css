@@ -1034,6 +1034,18 @@ h3, .h3 {
   flex-shrink: 0;
 }
 
+/* Faixa de escola dedicada no login ESCOLA_FIXA=true */
+.escola-fixa-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--papel2);
+  border: 1.5px dashed var(--borda-traco);
+  border-radius: 12px;
+}
+
 .staff-shell {
   display: block;
   min-height: calc(100vh - var(--topbar-h));

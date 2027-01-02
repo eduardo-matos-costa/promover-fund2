@@ -1,6 +1,6 @@
 /* Painel da Coordenação da Escola (escola.html) — Pranchas 14 e 15
    White-Label ao vivo + contraste WCAG + Turmas + Professores + Alunos CSV & Cartões QR.
-   Versão: 0.5.2 */
+   Versão: 0.5.3 */
 (function () {
   'use strict';
 
@@ -300,7 +300,10 @@
             <div class="eyebrow mb-8">Preview ao vivo · Como o aluno vê</div>
             <div id="wl-preview-box" class="wl-preview" style="border-color:${prim};">
               <div class="wl-preview-top" style="background:${prim}; color:${primTinta};">
-                <span>${esc(d.nome || 'Escola')}</span>
+                <div class="row" style="min-width:0; gap:8px;">
+                  <span id="wl-preview-logo">${Theme.renderLogoHtml(Object.assign({}, state.escola || {}, d), 'aluno')}</span>
+                  <span id="wl-preview-nome" style="font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${esc(d.nome || 'Escola')}</span>
+                </div>
                 <span class="mono xs">7º A · 1º BIM</span>
               </div>
               <div class="wl-preview-body" style="background:${fundo}; color:${prim};">
@@ -586,11 +589,13 @@
       { id: 'alunos', label: 'Alunos / QR', short: 'Alunos' }
     ];
 
-    const seletorAdmin = isSuperAdmin() && state.escolasAdmin.length ? `
+    const fixa = Theme.isEscolaFixa();
+    const seletorAdmin = isSuperAdmin() && state.escolasAdmin.length && !(fixa && state.escolasAdmin.length <= 1) ? `
       <select id="adm-escola-sel" class="select" style="min-height:44px; max-width:200px; font-size:0.82rem; padding:4px 8px;">
         ${state.escolasAdmin.map((e) => `<option value="${esc(e.id)}" ${e.id === state.escolaId ? 'selected' : ''}>${esc(e.nome)}</option>`).join('')}
       </select>
     ` : '';
+    const hrefProf = fixa ? 'professor.html' : `professor.html?escola=${encodeURIComponent(escObj.slug)}`;
 
     let conteudo = '';
     if (state.carregando && !state.escola) {
@@ -606,12 +611,12 @@
           ${Theme.renderLogoHtml(escObj, 'prof')}
           <div style="min-width:0;">
             <div class="brand-title">${esc(escObj.nome)} · Coordenação</div>
-            <div class="brand-sub">?escola=${esc(escObj.slug)}</div>
+            <div class="brand-sub">${fixa ? 'Instância dedicada · White-Label' : `?escola=${esc(escObj.slug)}`}</div>
           </div>
         </div>
         <div class="row">
           ${seletorAdmin}
-          <a href="professor.html?escola=${encodeURIComponent(escObj.slug)}" class="btn btn-topbar" style="display:inline-flex;">Docente</a>
+          <a href="${hrefProf}" class="btn btn-topbar" style="display:inline-flex;">Docente</a>
           <button type="button" class="btn btn-topbar" data-acao="trocar-senha">Senha</button>
           <button type="button" class="btn btn-topbar" data-acao="sair">Sair</button>
         </div>
@@ -620,7 +625,7 @@
       <div class="staff-shell">
         <aside class="sidebar" aria-label="Menu da coordenação">
           ${abas.map((ab) => `<a href="#/${ab.id}" class="side-link ${state.aba === ab.id ? 'ativo' : ''}">${ab.label}</a>`).join('')}
-          <a href="professor.html?escola=${encodeURIComponent(escObj.slug)}#/editar" class="side-link">Editar Conteúdo (Delta)</a>
+          <a href="${hrefProf}#/editar" class="side-link">Editar Conteúdo (Delta)</a>
           <div class="sidebar-foot">
             <div><strong>LGPD:</strong> nenhum e-mail pessoal ou CPF de alunos é coletado.</div>
             ${isSuperAdmin() ? '<div class="mt-8"><a href="admin.html"><strong>← Super Admin</strong></a></div>' : ''}
@@ -667,7 +672,10 @@
       const btn = body.querySelector('.btn');
       top.style.background = prim;
       top.style.color = primTinta;
-      top.firstElementChild.textContent = d.nome || 'Escola';
+      const nomePrev = document.getElementById('wl-preview-nome');
+      if (nomePrev) nomePrev.textContent = d.nome || 'Escola';
+      const logoPrev = document.getElementById('wl-preview-logo');
+      if (logoPrev) logoPrev.innerHTML = Theme.renderLogoHtml(Object.assign({}, state.escola || {}, d), 'aluno');
       body.style.background = fundo;
       body.style.color = prim;
       btn.style.background = dest;
@@ -721,6 +729,7 @@
       });
       document.getElementById('wl-logo').addEventListener('input', (ev) => {
         state.wlDraft.logo_url = ev.target.value;
+        atualizarPreviewWL();
       });
       const logoFile = document.getElementById('wl-logo-file');
       if (logoFile) {

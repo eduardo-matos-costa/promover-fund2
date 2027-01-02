@@ -1,7 +1,7 @@
 /* Área do Aluno — Shell White-Label Mobile-First + Motor de Estudo (Etapa 3)
    REGRA INEGOCIÁVEL: ZERO códigos BNCC (EF07MA01) ou IDs internos (ef07-mat-b1-01)
    visíveis em qualquer tela do aluno ou no resumo WhatsApp para pais.
-   Versão: 0.5.2 */
+   Versão: 0.5.3 */
 (function () {
   'use strict';
 
@@ -360,8 +360,8 @@
 
     const campoEscola = escolaFixa ? `
         <input id="inp-slug" name="slug" type="hidden" value="${esc(state.slug)}">
-        <div class="row-between">
-          <span class="xs muted">Acesso exclusivo da escola</span>
+        <div class="escola-fixa-banner">
+          <span class="xs muted"><strong>Acesso exclusivo da escola</strong></span>
           <span id="branding-status">${badgeEscola || `<span class="badge badge-adeq">${esc(escObj.nome)}</span>`}</span>
         </div>
     ` : `
@@ -403,8 +403,8 @@
     const tabStaff = `
       <div class="login-switch-staff">
         <p class="small muted mb-0">Escolha o painel da equipe escolar para entrar com seu e-mail institucional:</p>
-        <a class="btn btn-escuro btn-block" href="professor.html?escola=${encodeURIComponent(state.slug)}">Painel do Professor →</a>
-        <a class="btn btn-secundario btn-block" href="escola.html?escola=${encodeURIComponent(state.slug)}">Coordenação da Escola →</a>
+        <a class="btn btn-escuro btn-block" href="${escolaFixa ? 'professor.html' : `professor.html?escola=${encodeURIComponent(state.slug)}`}">Painel do Professor →</a>
+        <a class="btn btn-secundario btn-block" href="${escolaFixa ? 'escola.html' : `escola.html?escola=${encodeURIComponent(state.slug)}`}">Coordenação da Escola →</a>
         <a class="btn btn-ghost btn-sm" href="admin.html">Administração Promover</a>
       </div>
     `;
@@ -1956,7 +1956,9 @@
 
         erroEl.classList.add('hidden');
         if (!slug || !usuario || !senha) {
-          erroEl.textContent = 'Preencha o código da escola, seu usuário e a senha.';
+          erroEl.textContent = Theme.isEscolaFixa()
+            ? 'Preencha seu usuário e sua senha.'
+            : 'Preencha o código da escola, seu usuário e a senha.';
           erroEl.classList.remove('hidden');
           return;
         }

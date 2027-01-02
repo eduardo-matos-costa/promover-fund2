@@ -1,5 +1,5 @@
 /* Painel Super Admin Promover (admin.html) — Prancha 15
-   Versão: 0.5.2 */
+   Versão: 0.5.3 */
 (function () {
   'use strict';
 
@@ -54,6 +54,7 @@
   }
 
   function renderLogin() {
+    const fixa = Theme.isEscolaFixa();
     const avisoPerfil = state.sessao && state.sessao.perfil && !isSuperAdmin()
       ? `<div class="card-aviso stack-sm">
           <strong>Você está conectado como ${esc(state.sessao.perfil.role)}.</strong>
@@ -72,7 +73,7 @@
             ${Theme.renderLogoHtml(Theme.DEFAULT_ESCOLA, 'prof')}
             <div style="min-width:0;">
               <div class="brand-title">Promover · Super Admin</div>
-              <div class="brand-sub">admin.html · Multi-Escola</div>
+              <div class="brand-sub">${fixa ? 'admin.html · Instância Dedicada' : 'admin.html · Multi-Escola'}</div>
             </div>
           </div>
           <a href="index.html" class="btn btn-topbar">Área do Aluno</a>
@@ -82,7 +83,7 @@
           <div class="login-hero">
             ${Theme.renderLogoHtml(Theme.DEFAULT_ESCOLA, 'prof', 'lg')}
             <h1>Painel <span class="marca-texto">Super Admin</span></h1>
-            <p class="small muted mb-0">Gestão de escolas parceiras, white-label e backup global.</p>
+            <p class="small muted mb-0">${fixa ? 'Gestão da escola, coordenação, identidade visual e backup global.' : 'Gestão de escolas parceiras, white-label e backup global.'}</p>
           </div>
 
           ${avisoPerfil}
@@ -107,7 +108,9 @@
   }
 
   function renderDashboard() {
+    const fixa = Theme.isEscolaFixa();
     const ativas = state.escolas.filter((e) => e.ativa).length;
+    const escolaUnica = state.escolas[0] || null;
     const totalAlunos = state.escolas.reduce((s, e) => s + Number((e.totais && e.totais.alunos) || 0), 0);
     const totalStaff = state.escolas.reduce((s, e) => s + Number((e.totais && (e.totais.professores + e.totais.coordenadores)) || 0), 0);
     const totalTurmas = state.escolas.reduce((s, e) => s + Number((e.totais && e.totais.turmas) || 0), 0);
@@ -135,7 +138,7 @@
             <div class="row-wrap">
               <button type="button" class="btn btn-secundario btn-sm" data-acao="editar-escola" data-id="${esc(escObj.id)}">Gerenciar</button>
               <button type="button" class="btn btn-secundario btn-sm" data-acao="novo-coord" data-id="${esc(escObj.id)}">+ Coordenador</button>
-              <a class="btn btn-escuro btn-sm" href="escola.html?escola=${encodeURIComponent(escObj.slug)}">Abrir Coord.</a>
+              <a class="btn btn-escuro btn-sm" href="${fixa ? 'escola.html' : `escola.html?escola=${encodeURIComponent(escObj.slug)}`}">Abrir Coord.</a>
             </div>
           </article>
         `;
@@ -151,7 +154,7 @@
           </div>
         </div>
         <div class="row">
-          <button type="button" class="btn btn-primario btn-sm" data-acao="nova-escola">+ Nova escola</button>
+          ${fixa ? '' : '<button type="button" class="btn btn-primario btn-sm" data-acao="nova-escola">+ Nova escola</button>'}
           <button type="button" class="btn btn-topbar" data-acao="trocar-senha">Senha</button>
           <button type="button" class="btn btn-topbar" data-acao="sair">Sair</button>
         </div>
@@ -161,9 +164,9 @@
         ${state.erro ? `<div class="erro-card">${esc(state.erro)}</div>` : ''}
 
         <section class="kpi-grid">
-          <div class="kpi-card" style="--kpi-cor:#3D5A98;">
-            <div class="kpi-val">${ativas}</div>
-            <div class="kpi-lbl">Escolas ativas</div>
+          <div class="kpi-card" style="--kpi-cor:${fixa ? ((escolaUnica && !escolaUnica.ativa) ? '#D64545' : '#2BA36B') : '#3D5A98'};">
+            <div class="kpi-val">${fixa ? (escolaUnica ? (escolaUnica.ativa ? 'Ativa' : 'Pausada') : '—') : ativas}</div>
+            <div class="kpi-lbl">${fixa ? 'Status' : 'Escolas ativas'}</div>
           </div>
           <div class="kpi-card" style="--kpi-cor:#2BA36B;">
             <div class="kpi-val">${totalAlunos}</div>
@@ -182,12 +185,13 @@
         <section class="card stack">
           <div class="row-between" style="flex-wrap:wrap;">
             <div>
-              <div class="eyebrow">public.escolas</div>
-              <h2 class="h2">Escolas cadastradas</h2>
+              <div class="eyebrow">${fixa ? 'Instância dedicada · ESCOLA_FIXA' : 'public.escolas'}</div>
+              <h2 class="h2">${fixa ? 'Escola desta instância' : 'Escolas cadastradas'}</h2>
             </div>
             <button type="button" class="btn btn-secundario btn-sm" data-acao="recarregar">Atualizar</button>
           </div>
           <div class="stack">${listaHtml}</div>
+          ${fixa ? `<div class="card-info small"><strong>Nova escola parceira?</strong> Seguindo o modelo <em>1 Repo-Base + N Instâncias Isoladas</em>, suba um projeto Supabase e Cloudflare Pages dedicado usando <span class="mono">docs/PROVISIONAR_ESCOLA.md</span>.</div>` : ''}
         </section>
 
         <section class="card-escuro stack-sm">
@@ -368,7 +372,10 @@
           senha: document.getElementById('co-senha').value.trim() || undefined
         }, 'staff');
         const c = res.coordenador;
-        const txt = `Acesso Coordenação — ${escola.nome}\nLink: ${window.location.origin}${window.location.pathname.replace(/[^/]*$/, '')}escola.html?escola=${escola.slug}\nE-mail: ${c.email}\nSenha inicial: ${c.senha_inicial}`;
+        const linkCoord = Theme.isEscolaFixa()
+          ? `${window.location.origin}${window.location.pathname.replace(/[^/]*$/, '')}escola.html`
+          : `${window.location.origin}${window.location.pathname.replace(/[^/]*$/, '')}escola.html?escola=${escola.slug}`;
+        const txt = `Acesso Coordenação — ${escola.nome}\nLink: ${linkCoord}\nE-mail: ${c.email}\nSenha inicial: ${c.senha_inicial}`;
         document.getElementById('form-coord').classList.add('hidden');
         resEl.classList.remove('hidden');
         resEl.innerHTML = `
@@ -470,7 +477,8 @@
         render();
       });
     });
-    app.querySelector('[data-acao="nova-escola"]').addEventListener('click', () => abrirModalEscola(null));
+    const btnNova = app.querySelector('[data-acao="nova-escola"]');
+    if (btnNova) btnNova.addEventListener('click', () => abrirModalEscola(null));
     app.querySelector('[data-acao="recarregar"]').addEventListener('click', carregarEscolas);
     const btnBackup = document.getElementById('btn-backup');
     if (btnBackup) btnBackup.addEventListener('click', baixarBackup);

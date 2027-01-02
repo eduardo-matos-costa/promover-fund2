@@ -1,7 +1,7 @@
 # AGENTS.md — Instruções Obrigatórias para Agentes de IA e Desenvolvedores
 
 > **PARE E LEIA ANTES DE EDITAR QUALQUER ARQUIVO.**  
-> Este é o repositório **`promover-fund2`** — a plataforma **Promover Fundamental II (6º ao 9º ano · BNCC · Multi-Escola / White-Label)**.  
+> Este é o repositório **`promover-fund2`** — a plataforma **Promover Fundamental II (6º ao 9º ano · BNCC · 1 Repo-Base + N Instâncias Isoladas / White-Label)**.  
 > Ele é **100% separado** do projeto **`ciclo2`** (Promover ENEM). Nunca misture código, chaves, banco Supabase ou deploy entre os dois.
 
 ---
@@ -16,8 +16,9 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
 4. **`BANCO_DE_DADOS.md`** — schema Postgres multi-tenant, RLS, Edge Functions e orçamento do Supabase Free.
 5. **`ROADMAP_EXECUCAO.md`** — etapas 0 a 5, critérios de pronto e ordem correta de construção.
 6. **`GUIA_VISUAL.md`** + pranchas em **`docs/design/*.png`** — tokens CSS white-label, design system e referências visuais obrigatórias de todas as telas.
-7. **`PLANO_CONTEUDO_BNCC.md`** e **`CODEX_TRABALHO.md`** — grade curricular fechada (Lote 1 e Lote 2) e manual de escopo seguro para produção de conteúdo com o **OpenAI Codex**.
-8. **`RASTREABILIDADE.md`** — requisitos (`RF`, `RNF`, `SEC`), decisões arquiteturais (`ADR`) e histórico de versões.
+7. **`PLANO_CONTEUDO_BNCC.md`** e **`CODEX_TRABALHO.md`** — grade curricular fechada (Lotes 1–8) e manual de escopo seguro para produção de conteúdo com o **OpenAI Codex**.
+8. **`docs/MANUAL_ESCOLA.md`** e **`docs/PROVISIONAR_ESCOLA.md`** — manual operacional da escola e roteiro de provisionamento de nova instância isolada (`ESCOLA_FIXA=true`).
+9. **`RASTREABILIDADE.md`** — requisitos (`RF`, `RNF`, `SEC`), decisões arquiteturais (`ADR`) e histórico de versões.
 
 ---
 
@@ -25,9 +26,9 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
 
 1. **Custo fixo R$ 0:** use **exclusivamente** **Cloudflare Pages Free** + **Supabase Free**. Não adicione planos pagos, cartão, add-ons, Vercel Hobby (proibido para uso comercial), Firebase ou troca de provedor sem aprovação explícita do dono do projeto.
 2. **Isolamento total de `ciclo2`:** este projeto terá seu **próprio projeto Supabase**, seu **próprio deploy Cloudflare Pages** e seu **próprio repositório privado no GitHub**. Nunca altere `ciclo2` ao trabalhar aqui.
-3. **Privacidade do repositório:** **nunca** altere a visibilidade do repositório no GitHub (deve permanecer `PRIVATE`).
-4. **Zero segredos no front-end e no Git:** `js/config-cloud.js` contém apenas `url` e `anonKey` públicas (e fica listado no `.gitignore` até a criação do projeto Supabase; use `js/config-cloud.example.js` como modelo). **`service_role` nunca entra em HTML, JS do cliente ou commits.**
-5. **LGPD de menores (11–14 anos):** **nunca** peça e-mail pessoal, CPF, endereço ou WhatsApp pessoal do aluno. O login do aluno é exclusivamente **`codigo_escola` + `usuario` (ou matrícula) + `senha`**.
+3. **Privacidade do repositório:** **nunca** altere a visibilidade do repositório no GitHub sem autorização explícita do dono do projeto (deve voltar a `PRIVATE` antes da entrada de escolas parceiras externas).
+4. **Zero segredos no front-end e no Git:** `js/config-cloud.js` contém apenas `url`, `anonKey` e `escolaFixa` públicos (e fica listado no `.gitignore`; em produção é gerado por `scripts/build-pages.js` via env vars). **`service_role` nunca entra em HTML, JS do cliente ou commits.**
+5. **LGPD de menores (11–14 anos):** **nunca** peça e-mail pessoal, CPF, endereço ou WhatsApp pessoal do aluno. Em instâncias dedicadas (`ESCOLA_FIXA=true`), o login do aluno tem apenas **2 campos (`usuario/matrícula + senha`)**; no modo multi-escola (`ESCOLA_FIXA=false`), exibe também `codigo_escola`.
 6. **Modelo Base Estática + Delta (otimização de egresso):**
    - Conteúdo oficial BNCC vive em `conteudo/ef06..ef09/*.json` (servido pela Cloudflare Pages Free, banda ilimitada).
    - Edições de professor (teoria, imagem, questão editada/adicionada/oculta) salvam **apenas a diferença** em `public.conteudo_deltas` no escopo **escola (`escola_id + assunto_id`)**. Nunca duplique o assunto inteiro no Supabase.
@@ -41,7 +42,7 @@ Antes de planejar, criar arquivos ou mexer em banco/conteúdo, leia nesta ordem:
    - SVGs didáticos: leves (`<= 25 KB`), sem `<script>`, sem handlers inline (`onload`, `onclick`) e sem links externos.
    - Imagens enviadas pelo professor: devem ser comprimidas no navegador para **WebP (`<= 150 KB`, largura máx. `1200 px`)** antes do upload.
 10. **Stack zero-build + Mobile-First real (`360px–430px` primeiro):** HTML/CSS/JS vanilla sem framework obrigatório e sem `npm run build` para o site. Escreva o CSS base para **celular** (`360px–430px`, toque mín. `44×44 px`, bottom-nav de 4 abas, CTAs na zona do polegar) e expanda **apenas** com `@media (min-width: 768px)` e `@media (min-width: 1024px)`. Sempre que alterar CSS/JS, sincronize o mesmo `?v=<versao>` em todos os HTMLs e no `sw.js` (incluindo `CACHE`).
-11. **White-label preparado:** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.) seguindo **`GUIA_VISUAL.md`** e as **16 pranchas em `docs/design/`** (comece obrigatoriamente pelas Mobile-First **`09`, `12`, `16`, `10`, `13`, `11` + `01`**). Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com a **Promover** cadastrada como **Escola #1** (`slug = 'promover'`).
+11. **White-label & Instância Isolada (`ADR-11`):** toda cor de marca deve usar variáveis CSS (`--escola-primaria`, `--escola-destaque`, etc.) seguindo **`GUIA_VISUAL.md`** e as **16 pranchas em `docs/design/`** (comece pelas Mobile-First **`09`, `12`, `16`, `10`, `13`, `11` + `01`**). Por padrão, `exibir_promover = true` (*"Powered by Promover"*), com upload direto de logo WebP (`≤ 150 KB`) em `escola.html`. Cada nova escola parceira usa **seu próprio Supabase Free + projeto Cloudflare Pages** apontando para este mesmo repositório com `ESCOLA_FIXA=true` (`docs/PROVISIONAR_ESCOLA.md`).
 12. **Linguagem humana para alunos e pais:** **nunca** exiba códigos técnicos da BNCC (`EF07MA01`, `EF07MA02`…) nem IDs internos (`ef07-mat-b1-01`, `ef06-mat-b1-02`) nas telas do aluno ou no resumo WhatsApp para pais. Mostre sempre o nome amigável **`titulo_aluno`** e **`descricao_aluno`**. Códigos oficiais BNCC são **exclusivos** do painel do professor/coordenação e dos arquivos internos JSON.
 13. **Validação obrigatória antes de qualquer commit:** rode `node scripts/validar.js` e confirme `"status": "OK"`.
 14. **Idioma:** toda interface, documentação, comentários de código e respostas devem ser em **Português do Brasil (`pt-BR`)**.
