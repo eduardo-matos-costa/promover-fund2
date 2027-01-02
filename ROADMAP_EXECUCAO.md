@@ -4,6 +4,18 @@
 
 ---
 
+## Pendências Ativas do Piloto Promover (Checklist do Dono)
+
+- [ ] **Limpeza física QA (30s):** rodar no SQL Editor do Supabase (`yowucenrhmwscpfolwyq`) `delete from auth.users where email in ('qa.admin.etapa5@promover.local', 'aluno.qa5@promover.aluno.promover.local');` *(contas já banidas e arquivadas)*.
+- [ ] **Professores reais (`escola.html`):** cadastrar os docentes da Promover e vincular às turmas criadas (`6º A`, `7º A`, `8º A`, `9º A` · 2027).
+- [ ] **Alunos reais via CSV sem e-mail (`escola.html`):** enviar/importar a lista das 4 turmas e imprimir/entregar os **Cartões QR**.
+- [ ] **Primeiras Tarefas da Semana (`professor.html`):** ativar os assuntos iniciais do 1º Bimestre em `6º A`–`9º A`.
+- [ ] **Rotina operacional Free:** testar o 1º **Backup Global `.json`** em `admin.html` (agendar toda sexta) e manter lembrete da pausa de 7 dias do Supabase Free.
+- [ ] **Revisão contínua do Codex (Lotes 3–8):** auditar visualmente (frações `[[frac:]]` + `questoes[].svg`) e commitar/publicar cada mini-lote fechado.
+- [ ] **Privacidade do GitHub:** alternar `eduardo-matos-costa/promover-fund2` de `Public` para `Private` antes de abrir para escolas parceiras externas.
+
+---
+
 ## Etapa 0 — Blueprint e Repositório Base *(CONCLUÍDA — `v0.1.0-blueprint`)*
 - [x] Estrutura de pastas criada e isolada de `ciclo2`.
 - [x] Marca-mãe Promover copiada para `img/`.
@@ -79,12 +91,9 @@
 
 ---
 
-## Prompt pronto para iniciar a Etapa 1 na próxima semana
+## Ondas Futuras (Pós-Piloto)
 
-> Abra a pasta `promover-fund2` no Antigravity e envie:
->
-> ```text
-> Leia AGENTS.md, agente.md, ESPECIFICACAO_CONTEUDO.md, BANCO_DE_DADOS.md, GUIA_VISUAL.md (Mobile-First: pranchas 09–13, 16 + 01 primeiro, depois 02–08, 14–15 em docs/design/) e ROADMAP_EXECUCAO.md.
-> Confirme que entendeu todas as regras inegociáveis (custo R$ 0, isolamento total de ciclo2, login sem e-mail para menores, delta por escola, 4 bimestres fixos, 15 questões A–D).
-> Vamos iniciar a Etapa 1 do ROADMAP_EXECUCAO.md: preparar as 5 Edge Functions (auth-aluno, admin-promover, gerenciar-escola, gerenciar-turma, salvar-delta) e me guiar passo a passo na criação do novo projeto Supabase Free e execução do supabase/schema.sql.
-> ```
+1. **`v1.0.1` — Hardening & Polimento Pré-Escala *(CONCLUÍDA — `?v=0.5.1`)*:** paginação `.range()` em `backup_global` e `relatorio_turma` (com filtro opcional de bimestre), fluxo **"Alterar minha senha"** (`precisa_trocar_senha`) em todos os painéis e aluno, upload direto de logo WebP em `escola.html`, ajuste do header `360px` (`professor.html`/`escola.html`), filtro de `arquivado`, reimpressão de Cartões QR, ping automático anti-pausa de 7 dias (`.github/workflows/keepalive-supabase.yml`) e script local `scripts/restaurar-backup.js`.
+2. **`v1.1` — Conteúdo 100% + Piloto Real Promover:** concluir Lotes 3–8 (288/288 assuntos · 4.320 questões) com o OpenAI Codex, validar 2–4 semanas com as 4 turmas reais (`6º A`–`9º A`), fechar o repositório para `Private` e conectar domínio próprio na Cloudflare Pages Free.
+3. **`v1.2` — Diferenciais "Fecha-Contrato" para Escolas Parceiras:** painel macro da coordenação comparando turmas e Top 5 habilidades BNCC críticas em PDF A4, Simulado Bimestral integrado (formato SAEB/SPAECE), Modo Projetor para sala de aula e monitor de cotas/backups no `admin.html`.
+4. **`v2.0` — Escala Comercial & Ecossistema Promover:** ponte pedagógica 9º ano → Promover ENEM (`ciclo2`, mantendo isolamento técnico total), escola Sandbox `demo` para apresentações comerciais ao vivo (White-Label instantâneo) e gatilho financeiro claro para eventual upgrade ao Supabase Pro.

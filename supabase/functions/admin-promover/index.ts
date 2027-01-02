@@ -13,6 +13,7 @@ import {
   normalizarSlug,
   requireCaller,
   sanitizarLogoUrl,
+  selectAllPaginado,
 } from '../_shared/common.ts';
 
 Deno.serve(async (req: Request) => {
@@ -34,23 +35,30 @@ Deno.serve(async (req: Request) => {
     const action = String(body.action ?? '');
 
     if (action === 'listar_escolas') {
-      const [{ data: escolas, error: eErr }, { data: turmas }, { data: perfis }] = await Promise.all([
+      const [{ data: escolas, error: eErr }, turmasRes, perfisRes] = await Promise.all([
         admin
           .from('escolas')
           .select('id, slug, nome, logo_url, cor_primaria, cor_destaque, cor_fundo, exibir_promover, whatsapp_contato, ativa, created_at, updated_at')
           .order('created_at', { ascending: true }),
-        admin.from('turmas').select('escola_id, ativa'),
-        admin.from('perfis').select('escola_id, role, status_acesso'),
+        selectAllPaginado<{ escola_id: string; ativa: boolean }>((from, to) =>
+          admin.from('turmas').select('escola_id, ativa').range(from, to)
+        ),
+        selectAllPaginado<{ escola_id: string; role: string; status_acesso: string }>((from, to) =>
+          admin.from('perfis').select('escola_id, role, status_acesso').range(from, to)
+        ),
       ]);
 
-      if (eErr) {
-        console.error('listar_escolas error:', eErr);
+      if (eErr || turmasRes.error || perfisRes.error) {
+        console.error('listar_escolas error:', eErr || turmasRes.error || perfisRes.error);
         return erroRes('Erro ao listar escolas.', 500, 'DB_ERROR');
       }
 
+      const turmas = turmasRes.data;
+      const perfis = perfisRes.data;
+
       const lista = (escolas ?? []).map((esc) => {
-        const ts = (turmas ?? []).filter((t) => t.escola_id === esc.id && t.ativa);
-        const ps = (perfis ?? []).filter((p) => p.escola_id === esc.id && p.status_acesso !== 'arquivado');
+        const ts = turmas.filter((t) => t.escola_id === esc.id && t.ativa);
+        const ps = perfis.filter((p) => p.escola_id === esc.id && p.status_acesso !== 'arquivado');
         return {
           ...esc,
           totais: {
@@ -225,19 +233,27 @@ Deno.serve(async (req: Request) => {
       ] as const;
 
       const dados: Record<string, unknown[]> = {};
+      const totaisPorTabela: Record<string, number> = {};
+      let truncado = false;
       for (const tabela of tabelas) {
-        const { data, error } = await admin.from(tabela).select('*');
-        if (error) {
-          console.error(`backup_global error (${tabela}):`, error);
+        const res = await selectAllPaginado((from, to) =>
+          admin.from(tabela).select('*').range(from, to)
+        );
+        if (res.error) {
+          console.error(`backup_global error (${tabela}):`, res.error);
           return erroRes(`Erro ao exportar tabela ${tabela}.`, 500, 'BACKUP_ERROR');
         }
-        dados[tabela] = data ?? [];
+        dados[tabela] = res.data;
+        totaisPorTabela[tabela] = res.data.length;
+        if (res.truncado) truncado = true;
       }
 
       return jsonRes({
         ok: true,
         versao_schema: 1,
         gerado_em: new Date().toISOString(),
+        truncado,
+        totais_por_tabela: totaisPorTabela,
         tabelas: dados,
       });
     }

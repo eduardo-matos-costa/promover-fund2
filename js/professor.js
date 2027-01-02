@@ -1,7 +1,7 @@
 /* Painel do Professor (professor.html) — Pranchas 07, 11 e 14
    Alertas + Mapa de Calor BNCC (cards mobile / tabela desktop) + CRUD Tarefas + Alunos / Reset senha.
    Nota: códigos BNCC são permitidos neste painel docente, mas NUNCA no resumo WhatsApp para pais.
-   Versão: 0.5.0 */
+   Versão: 0.5.1 */
 (function () {
   'use strict';
 
@@ -151,7 +151,8 @@
     try {
       const res = await API.callFunction('gerenciar-turma', {
         action: 'relatorio_turma',
-        turma_id: state.turmaId
+        turma_id: state.turmaId,
+        bimestre: state.bimestreFiltro
       }, 'staff');
       state.relatorio = res;
     } catch (err) {
@@ -171,7 +172,7 @@
         <header class="topbar-prof">
           <div class="row" style="min-width:0;">
             ${Theme.renderLogoHtml(Theme.DEFAULT_ESCOLA, 'prof')}
-            <div>
+            <div style="min-width:0;">
               <div class="brand-title">Promover · Painel Docente</div>
               <div class="brand-sub">professor.html</div>
             </div>
@@ -566,12 +567,19 @@
           <a href="#/tarefas" class="side-link ${state.aba === 'tarefas' ? 'ativo' : ''}">Tarefas da Turma</a>
           <a href="#/alunos" class="side-link ${state.aba === 'alunos' ? 'ativo' : ''}">Alunos & Senhas</a>
           <a href="#/editar" class="side-link ${state.aba === 'editar' ? 'ativo' : ''}">Editar Conteúdo (Delta)</a>
+          <button type="button" class="side-link" data-acao="trocar-senha" style="text-align:left; width:100%; border:0; background:transparent; cursor:pointer;">Alterar minha senha</button>
           <div class="sidebar-foot">
             <strong>LGPD:</strong> resumo para pais nunca expõe notas de outros alunos nem códigos BNCC.
           </div>
         </aside>
 
         <main class="staff-main">
+          ${state.sessao && state.sessao.perfil && state.sessao.perfil.precisa_trocar_senha ? `
+            <div class="card-aviso row-between nao-imprimir" style="flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+              <span class="small"><strong>Segurança:</strong> você entrou com uma senha temporária. Recomendamos trocar sua senha agora.</span>
+              <button type="button" class="btn btn-primario btn-sm" data-acao="trocar-senha">Alterar minha senha</button>
+            </div>
+          ` : ''}
           ${state.erro ? `<div class="erro-card nao-imprimir">${esc(state.erro)}</div>` : ''}
           ${conteudo}
         </main>
@@ -591,12 +599,19 @@
       render();
     }));
 
+    app.querySelectorAll('[data-acao="trocar-senha"]').forEach((b) => b.addEventListener('click', () => {
+      API.abrirModalTrocarSenha('staff', () => {
+        state.sessao = API.getSessao('staff');
+        render();
+      });
+    }));
+
     const selTurma = document.getElementById('sel-turma');
     if (selTurma) selTurma.addEventListener('change', async () => { state.turmaId = selTurma.value; await carregarRelatorioTurma(); });
     const selArea = document.getElementById('sel-area');
     if (selArea) selArea.addEventListener('change', () => { state.areaFiltro = selArea.value; render(); });
     const selBim = document.getElementById('sel-bim');
-    if (selBim) selBim.addEventListener('change', () => { state.bimestreFiltro = Number(selBim.value); render(); });
+    if (selBim) selBim.addEventListener('change', async () => { state.bimestreFiltro = Number(selBim.value); await carregarRelatorioTurma(); });
 
     const btnPrintCalor = document.getElementById('btn-print-calor');
     if (btnPrintCalor) btnPrintCalor.addEventListener('click', () => window.print());

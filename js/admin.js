@@ -1,5 +1,5 @@
 /* Painel Super Admin Promover (admin.html) — Prancha 15
-   Versão: 0.5.0 */
+   Versão: 0.5.1 */
 (function () {
   'use strict';
 
@@ -152,6 +152,7 @@
         </div>
         <div class="row">
           <button type="button" class="btn btn-primario btn-sm" data-acao="nova-escola">+ Nova escola</button>
+          <button type="button" class="btn btn-topbar" data-acao="trocar-senha">Senha</button>
           <button type="button" class="btn btn-topbar" data-acao="sair">Sair</button>
         </div>
       </header>
@@ -462,6 +463,12 @@
       state.sessao = null;
       state.escolas = [];
       render();
+    });
+    app.querySelector('[data-acao="trocar-senha"]').addEventListener('click', () => {
+      API.abrirModalTrocarSenha('staff', () => {
+        state.sessao = API.getSessao('staff');
+        render();
+      });
     });
     app.querySelector('[data-acao="nova-escola"]').addEventListener('click', () => abrirModalEscola(null));
     app.querySelector('[data-acao="recarregar"]').addEventListener('click', carregarEscolas);

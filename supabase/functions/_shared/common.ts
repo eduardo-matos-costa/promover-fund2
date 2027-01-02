@@ -232,3 +232,27 @@ export async function lerJsonBody(req: Request): Promise<Record<string, unknown>
     return null;
   }
 }
+
+export async function selectAllPaginado<T = Record<string, unknown>>(
+  queryFactory: (from: number, to: number) => PromiseLike<{ data: T[] | null; error: { message?: string; code?: string } | null }>,
+  pageSize = 1000,
+  maxPages = 50,
+): Promise<{ data: T[]; error: { message?: string; code?: string } | null; truncado: boolean }> {
+  const out: T[] = [];
+  let truncado = false;
+  for (let page = 0; page < maxPages; page++) {
+    const from = page * pageSize;
+    const to = from + pageSize - 1;
+    const { data, error } = await queryFactory(from, to);
+    if (error) return { data: [], error, truncado: false };
+    const batch = Array.isArray(data) ? data : [];
+    out.push(...batch);
+    if (batch.length < pageSize) {
+      return { data: out, error: null, truncado: false };
+    }
+    if (page === maxPages - 1) {
+      truncado = true;
+    }
+  }
+  return { data: out, error: null, truncado };
+}

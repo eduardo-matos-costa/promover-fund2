@@ -4,7 +4,7 @@ Plataforma web/PWA de apoio escolar para o **Ensino Fundamental II (6º ao 9º a
 
 A própria **Promover** atua como **Escola #1** para validação com alunos presenciais antes da adoção por escolas parceiras (cada escola usa sua própria logo, cores, turmas e personalizações de conteúdo).
 
-> **Estado atual:** `v1.0.0-piloto` (`?v=0.5.0`) — Etapas 0 a 5 implementadas e prontas para o piloto na Promover (Escola #1), com Lotes 1–2 aprovados (72 assuntos · 1º Bimestre) e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
+> **Estado atual:** `v1.0.1` (`?v=0.5.1`) — Etapas 0 a 5 e Onda 1 (Hardening & Polimento) publicadas em https://promover-fund2.pages.dev, com Lotes 1–2 aprovados (72 assuntos · 1º Bimestre) e Lotes 3–8 em produção contínua pelo OpenAI Codex em `conteudo/`.
 
 ---
 
@@ -67,8 +67,11 @@ promover-fund2/
 ├── supabase/
 │   ├── schema.sql                # Schema Postgres multi-tenant + RLS + RPC + Seed
 │   └── functions/                # Edge Functions (Etapa 1+)
+├── .github/workflows/
+│   └── keepalive-supabase.yml    # Ping automático a cada 4 dias (evita pausa 7 dias Free)
 └── scripts/
     ├── build-pages.js            # Empacotador seguro dist/ para Cloudflare Pages Free
+    ├── restaurar-backup.js       # Validador (--dry-run) e restore de backup .json
     └── validar.js                # Validador permanente de QA, contratos e versão ?v=
 ```
 

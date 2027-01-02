@@ -2,11 +2,11 @@
    REGRA CRÍTICA: NUNCA enviar sb_publishable_... no header Authorization.
    - Endpoints públicos: somente header `apikey: CONFIG_CLOUD.anonKey`.
    - Endpoints autenticados: `apikey: CONFIG_CLOUD.anonKey` + `Authorization: Bearer <access_token>`.
-   Versão: 0.5.0 */
+   Versão: 0.5.1 */
 (function () {
   'use strict';
 
-  const APP_VERSION = '0.5.0';
+  const APP_VERSION = '0.5.1';
   const SESSAO_KEYS = {
     aluno: 'pf2:sessao:aluno',
     staff: 'pf2:sessao:staff'
@@ -576,6 +576,231 @@
     return mapaCache;
   }
 
+  async function alterarPropriaSenha(novaSenha, tipo, _retry) {
+    const senha = String(novaSenha || '');
+    if (senha.length < 6 || senha.length > 128) {
+      throw new Error('A nova senha deve ter entre 6 e 128 caracteres.');
+    }
+    const cfg = assertConfig();
+    const sessao = await garantirSessaoValida(tipo);
+    if (!sessao || !sessao.access_token) {
+      const err = new Error('Sessão expirada. Faça login novamente.');
+      err.status = 401;
+      throw err;
+    }
+
+    const res = await fetch(`${cfg.url}/auth/v1/user`, {
+      method: 'PUT',
+      headers: {
+        'apikey': cfg.anonKey,
+        'Authorization': `Bearer ${sessao.access_token}`,
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ password: senha })
+    });
+
+    if (res.status === 401 && !_retry) {
+      const renovada = await refreshSession(tipo);
+      if (renovada) return alterarPropriaSenha(senha, tipo, true);
+    }
+
+    const data = await lerRespostaJson(res);
+    if (!res.ok) {
+      const msg = (data && (data.msg || data.message || data.error_description || data.error)) || 'Não foi possível alterar a senha agora.';
+      throw new Error(msg);
+    }
+
+    const uid = (sessao.perfil && sessao.perfil.user_id) || (sessao.user && sessao.user.id);
+    if (uid) {
+      try {
+        await rest(`perfis?user_id=eq.${encodeURIComponent(uid)}`, {
+          method: 'PATCH',
+          body: { precisa_trocar_senha: false }
+        }, tipo);
+      } catch {
+        // não bloqueia se a atualização da flag falhar
+      }
+    }
+
+    const atualizada = Object.assign({}, sessao);
+    if (atualizada.perfil) atualizada.perfil = Object.assign({}, atualizada.perfil, { precisa_trocar_senha: false });
+    if (atualizada.user) atualizada.user = Object.assign({}, atualizada.user, { precisa_trocar_senha: false });
+    setSessao(tipo, atualizada);
+    return { ok: true };
+  }
+
+  function abrirModalTrocarSenha(tipo, onSucesso) {
+    let root = document.getElementById('modal-root');
+    if (!root) {
+      root = document.createElement('div');
+      root.id = 'modal-root';
+      document.body.appendChild(root);
+    }
+    const fechar = () => { root.innerHTML = ''; };
+    root.innerHTML = `
+      <div class="modal-backdrop" id="modal-senha-bg">
+        <div class="modal-card stack" role="dialog" aria-modal="true" aria-labelledby="modal-senha-titulo">
+          <div class="row-between">
+            <h2 class="h2" id="modal-senha-titulo">Alterar minha senha</h2>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-fechar-senha" aria-label="Fechar">✕</button>
+          </div>
+          <p class="small muted mb-0">Escolha uma senha pessoal com pelo menos 6 caracteres.</p>
+          <form id="form-trocar-senha" class="stack" novalidate>
+            <div class="field">
+              <label class="label" for="ts-nova">Nova senha</label>
+              <input id="ts-nova" type="password" class="input" autocomplete="new-password" minlength="6" maxlength="128" required placeholder="Mínimo 6 caracteres">
+            </div>
+            <div class="field">
+              <label class="label" for="ts-confirma">Confirmar nova senha</label>
+              <input id="ts-confirma" type="password" class="input" autocomplete="new-password" minlength="6" maxlength="128" required placeholder="Repita a nova senha">
+            </div>
+            <div id="ts-erro" class="erro-card hidden" role="alert"></div>
+            <div class="row-between" style="gap:8px;">
+              <button type="button" class="btn btn-secundario" id="btn-cancelar-senha">Cancelar</button>
+              <button type="submit" class="btn btn-primario" id="btn-salvar-senha">Salvar nova senha</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    `;
+    document.getElementById('modal-senha-bg').addEventListener('click', (ev) => {
+      if (ev.target.id === 'modal-senha-bg') fechar();
+    });
+    document.getElementById('btn-fechar-senha').addEventListener('click', fechar);
+    document.getElementById('btn-cancelar-senha').addEventListener('click', fechar);
+
+    const form = document.getElementById('form-trocar-senha');
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const s1 = document.getElementById('ts-nova').value;
+      const s2 = document.getElementById('ts-confirma').value;
+      const errEl = document.getElementById('ts-erro');
+      const btn = document.getElementById('btn-salvar-senha');
+      errEl.classList.add('hidden');
+      if (s1.length < 6) {
+        errEl.textContent = 'A nova senha deve ter pelo menos 6 caracteres.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      if (s1 !== s2) {
+        errEl.textContent = 'As senhas não coincidem. Confira e tente novamente.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = 'Salvando...';
+      try {
+        await alterarPropriaSenha(s1, tipo);
+        fechar();
+        toast('Senha atualizada com sucesso!', 'ok');
+        if (typeof onSucesso === 'function') onSucesso();
+      } catch (err) {
+        errEl.textContent = (err && err.message) || 'Erro ao salvar a nova senha.';
+        errEl.classList.remove('hidden');
+        btn.disabled = false;
+        btn.textContent = 'Salvar nova senha';
+      }
+    });
+  }
+
+  function _carregarBitmap(file) {
+    if (typeof createImageBitmap === 'function') {
+      return createImageBitmap(file).then((bmp) => ({
+        source: bmp,
+        width: bmp.width,
+        height: bmp.height,
+        cleanup: () => { try { bmp.close(); } catch {} }
+      }));
+    }
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error('Não foi possível ler o arquivo de imagem.'));
+      reader.onload = () => {
+        const img = new Image();
+        img.onerror = () => reject(new Error('Arquivo de imagem inválido ou corrompido.'));
+        img.onload = () => resolve({
+          source: img,
+          width: img.naturalWidth || img.width,
+          height: img.naturalHeight || img.height,
+          cleanup: () => {}
+        });
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function _canvasParaWebP(canvas, quality) {
+    return new Promise((resolve, reject) => {
+      canvas.toBlob((blob) => {
+        if (!blob) reject(new Error('Seu navegador não conseguiu converter a imagem para WebP.'));
+        else resolve(blob);
+      }, 'image/webp', quality);
+    });
+  }
+
+  async function comprimirParaWebP(file, opts) {
+    const o = Object.assign({ maxLargura: 1200, maxBytes: 150 * 1024, preservarTransparencia: false }, opts || {});
+    const tiposAceitos = new Set(['image/jpeg', 'image/png', 'image/webp']);
+    if (!file || !tiposAceitos.has(String(file.type || '').toLowerCase())) {
+      throw new Error('Formato não suportado. Envie uma imagem JPG, PNG ou WebP.');
+    }
+
+    const loaded = await _carregarBitmap(file);
+    try {
+      let escala = loaded.width > o.maxLargura ? (o.maxLargura / loaded.width) : 1;
+      const qualidades = [0.82, 0.72, 0.62, 0.50, 0.40];
+      let blobFinal = null;
+      let largura = Math.max(1, Math.round(loaded.width * escala));
+      let altura = Math.max(1, Math.round(loaded.height * escala));
+
+      for (let tentativa = 0; tentativa < 3; tentativa++) {
+        largura = Math.max(1, Math.round(loaded.width * escala));
+        altura = Math.max(1, Math.round(loaded.height * escala));
+        const canvas = document.createElement('canvas');
+        canvas.width = largura;
+        canvas.height = altura;
+        const ctx = canvas.getContext('2d');
+        if (!o.preservarTransparencia) {
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillRect(0, 0, largura, altura);
+        } else {
+          ctx.clearRect(0, 0, largura, altura);
+        }
+        ctx.drawImage(loaded.source, 0, 0, largura, altura);
+
+        for (const q of qualidades) {
+          const blob = await _canvasParaWebP(canvas, q);
+          if (blob.type !== 'image/webp') {
+            throw new Error('Conversão para WebP indisponível neste navegador.');
+          }
+          blobFinal = blob;
+          if (blob.size <= o.maxBytes) {
+            return {
+              blob: blobFinal,
+              largura,
+              altura,
+              tamanhoKb: Math.max(1, Math.round(blobFinal.size / 1024))
+            };
+          }
+        }
+        escala *= 0.8;
+      }
+
+      if (!blobFinal || blobFinal.size > o.maxBytes) {
+        throw new Error(`A imagem ficou acima de ${Math.round(o.maxBytes / 1024)} KB mesmo após compressão.`);
+      }
+      return {
+        blob: blobFinal,
+        largura,
+        altura,
+        tamanhoKb: Math.max(1, Math.round(blobFinal.size / 1024))
+      };
+    } finally {
+      loaded.cleanup();
+    }
+  }
+
   function linkAcessoAluno(slug) {
     const base = window.location.origin + window.location.pathname.replace(/[^/]*$/, '');
     return `${base}index.html?escola=${encodeURIComponent(normalizarSlug(slug || 'promover'))}`;
@@ -607,6 +832,9 @@
     rpc,
     uploadStorage,
     deleteStorage,
+    alterarPropriaSenha,
+    abrirModalTrocarSenha,
+    comprimirParaWebP,
     logout,
     carregarMapaBNCC,
     linkAcessoAluno

@@ -1,6 +1,6 @@
 # RASTREABILIDADE.md — Requisitos, Segurança, Decisões e Versões (`promover-fund2`)
 
-> **Última atualização:** 02/01/2027 · **Versão atual:** `v1.0.0-piloto` (`?v=0.5.0`) · **Repositório:** `eduardo-matos-costa/promover-fund2` (`PRIVATE` requerido — ver alerta de auditoria)
+> **Última atualização:** 02/01/2027 · **Versão atual:** `v1.0.1` (`?v=0.5.1`) · **Repositório:** `eduardo-matos-costa/promover-fund2` (`Public` temporário; fechar para `Private` antes de escolas parceiras)
 
 ---
 
@@ -21,7 +21,8 @@
 | 11 | `v0.3.0` (`f8c4522`) | Etapa 3: motor do aluno, 15 questões, Relatório Diagnóstico, WhatsApp sem código BNCC e sync otimista | Concluído |
 | 12 | `v0.4.0` (`fd27f59`) | Etapa 4: Editor Delta do professor, upload WebP `<= 150 KB` e bucket `escola-assets` com policies RLS | Concluído |
 | 13 | `v0.4.1` (`ccc7cec`) | Lotes 1 e 2 (72 assuntos · 1º Bimestre) aprovados, grade Lotes 3–8 fechada, frações verticais `[[frac:NUM|DEN]]` e `questoes[].svg` | Concluído |
-| 14 | `v1.0.0-piloto` (`?v=0.5.0`) | Etapa 5: `_headers`, `scripts/build-pages.js` → `dist/`, hardening `salvar_progresso_aluno` (`SECURITY INVOKER`), PWA refinado, `docs/MANUAL_ESCOLA.md`, auditoria E2E e deploy Cloudflare Pages Free | **Atual** |
+| 14 | `v1.0.0-piloto` (`?v=0.5.0`) | Etapa 5: `_headers`, `scripts/build-pages.js` → `dist/`, hardening `salvar_progresso_aluno` (`SECURITY INVOKER`), PWA refinado, `docs/MANUAL_ESCOLA.md`, auditoria E2E e deploy Cloudflare Pages Free | Concluído |
+| 15 | `v1.0.1` (`?v=0.5.1`) | Onda 1 Hardening: paginação `.range()` em `admin-promover` e `gerenciar-turma` (+ filtro de bimestre), fluxo **Alterar minha senha**, upload direto de logo WebP em `escola.html`, header `360px`, filtro `arquivado`, reimpressão de Cartões QR, keepalive anti-pausa 7 dias e `scripts/restaurar-backup.js` | **Atual** |
 
 ---
 

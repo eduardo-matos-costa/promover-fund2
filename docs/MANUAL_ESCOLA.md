@@ -1,7 +1,7 @@
 # Manual da Escola — Promover Fundamental II (BNCC)
 
 > Guia prático e enxuto para **Coordenação**, **Professores** e **Super Admin Promover**.  
-> Versão: `v1.0.0-piloto` (`?v=0.5.0`) · Custo fixo: **R$ 0** (Cloudflare Pages Free + Supabase Free).
+> Versão: `v1.0.1` (`?v=0.5.1`) · Custo fixo: **R$ 0** (Cloudflare Pages Free + Supabase Free).
 
 ---
 
@@ -29,7 +29,7 @@ Substitua `<URL>` pelo endereço oficial da Cloudflare Pages (ex.: `https://prom
 
 ### 2.1 Identidade Visual (White-Label)
 1. Acesse a aba **White-Label**.
-2. Preencha nome da escola, URL da logo (HTTPS ou upload otimizado), cor primária, cor de destaque, cor de fundo e WhatsApp da secretaria.
+2. Preencha nome da escola, cores e WhatsApp da secretaria. Para a logo, clique em **Enviar logo (PNG/JPG/WebP)** (compressão automática WebP ≤ 150 KB em `escola-assets`) ou cole uma URL HTTPS.
 3. Confira o **indicador de contraste WCAG** no preview ao vivo antes de salvar (garante boa leitura em celulares sob sol/sala clara).
 4. O selo **"Powered by Promover"** permanece ativo por padrão (`exibir_promover = true`) e pode ser alterado apenas pelo `super_admin`.
 
@@ -48,7 +48,9 @@ Substitua `<URL>` pelo endereço oficial da Cloudflare Pages (ex.: `https://prom
    Pedro Henrique Lima;2027042
    ```
 3. O sistema cria as contas automaticamente com senhas iniciais curtas e exibe os **Cartões de Acesso com QR Code**.
-4. **Imprima ou recorte os Cartões QR:** ao escanear com a câmera do celular, o aluno cai direto em `index.html?escola=<slug>` com o código da escola já preenchido.
+4. **Imprima ou recorte os Cartões QR:** ao escanear com a câmera do celular, o aluno cai direto em `index.html?escola=<slug>` com o código da escola já preenchido. Para alunos já cadastrados, use o botão **QR** no card ou **Cartões QR da turma**.
+5. **Troca de senha pessoal:** coordenadores, professores e alunos podem clicar em **Senha / Alterar minha senha** a qualquer momento (um aviso aparece automaticamente quando o login foi feito com senha temporária).
+6. **Perfis arquivados:** ficam ocultos por padrão em `escola.html`; use **Mostrar arquivados** se precisar consultar.
 
 ### 2.4 Boas Práticas em Laboratório / Computador Compartilhado
 - O sistema isola os dados locais por `<escola_slug>:<user_id>`.
@@ -109,7 +111,8 @@ O plano **Supabase Free não faz backup automático**.
 
 ### 5.3 Lembrete de Pausa de 7 Dias do Supabase Free
 - Projetos no plano **Supabase Free** são **pausados automaticamente após 7 dias sem uso**.
-- **Como prevenir:** durante o período letivo o uso normal mantém o projeto ativo. Em férias escolares, abra `admin.html` (ou o painel do Supabase) ao menos **1 vez a cada 5 dias**.
+- **Como prevenir:** o repositório conta com um **ping automático via GitHub Actions** (`.github/workflows/keepalive-supabase.yml`) que chama o endpoint público de branding a cada **4 dias**, mantendo o projeto ativo mesmo nas férias. Ainda assim, vale abrir `admin.html` ao menos 1 vez por semana para o backup.
+- **Restauração de backup:** em caso de desastre, valide o arquivo com `node scripts/restaurar-backup.js backup.json` (modo simulação `--dry-run`) e siga as instruções do script para `--aplicar`.
 - **Se pausar:** acesse o dashboard do Supabase → selecione o projeto `promover-fund2` → clique em **Restore project** (nenhum dado é perdido se restaurado dentro do prazo do Supabase).
 
 ---

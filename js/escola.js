@@ -1,6 +1,6 @@
 /* Painel da Coordenação da Escola (escola.html) — Pranchas 14 e 15
    White-Label ao vivo + contraste WCAG + Turmas + Professores + Alunos CSV & Cartões QR.
-   Versão: 0.5.0 */
+   Versão: 0.5.1 */
 (function () {
   'use strict';
 
@@ -23,6 +23,8 @@
     filtroTurmas: 'ativas',
     turmaSelecionadaId: '',
     buscaAluno: '',
+    mostrarArquivados: false,
+    enviandoLogo: false,
     cartoesGerados: [],
     carregando: false,
     erro: '',
@@ -150,7 +152,9 @@
           <div style="font-weight:800; font-size:0.94rem;">${esc(item.nome)}${turmaNome ? ` · ${esc(turmaNome)}` : ''}</div>
           <div class="xs muted mt-4">Escola: <strong class="mono">${esc(slug)}</strong></div>
           <div class="xs mt-4">Usuário: <strong class="mono">${esc(item.usuario_login)}</strong></div>
-          <div class="xs mt-4">Senha inicial: <span class="cred-pill">${esc(item.senha_inicial || item.senha_temporaria)}</span></div>
+          ${(item.senha_inicial || item.senha_temporaria)
+            ? `<div class="xs mt-4">Senha inicial: <span class="cred-pill">${esc(item.senha_inicial || item.senha_temporaria)}</span></div>`
+            : `<div class="xs mt-4">Senha: <span class="muted">já definida (ou use "Nova senha")</span></div>`}
           <div class="xs muted mt-4">Sem e-mail ou WhatsApp · Aponte a câmera</div>
         </div>
       </div>
@@ -173,7 +177,7 @@
         <header class="topbar-prof">
           <div class="row" style="min-width:0;">
             ${Theme.renderLogoHtml(Theme.DEFAULT_ESCOLA, 'prof')}
-            <div>
+            <div style="min-width:0;">
               <div class="brand-title">Coordenação da Escola</div>
               <div class="brand-sub">escola.html · White-Label & Turmas</div>
             </div>
@@ -233,8 +237,15 @@
               <input id="wl-nome" class="input" type="text" required value="${esc(d.nome)}">
             </div>
             <div class="field">
-              <label class="label" for="wl-logo">URL da logo (https:// ou img/...)</label>
-              <input id="wl-logo" class="input" type="text" value="${esc(d.logo_url)}" placeholder="opcional">
+              <div class="row-between" style="flex-wrap:wrap; gap:6px;">
+                <label class="label" for="wl-logo">Logo da escola</label>
+                <label class="btn btn-secundario btn-sm" style="cursor:pointer;">
+                  ${state.enviandoLogo ? 'Enviando...' : 'Enviar logo (PNG/JPG/WebP)'}
+                  <input id="wl-logo-file" type="file" accept="image/png,image/jpeg,image/webp" class="sr-only" ${state.enviandoLogo ? 'disabled' : ''}>
+                </label>
+              </div>
+              <input id="wl-logo" class="input" type="text" value="${esc(d.logo_url)}" placeholder="https://... ou envie uma imagem acima">
+              <div class="xs muted">Compressão automática em WebP ≤ 150 KB (salva em <span class="mono">escola-assets</span>).</div>
             </div>
           </div>
 
@@ -371,6 +382,10 @@
           <button type="button" class="seg-btn ${state.filtroTurmas === 'arquivadas' ? 'ativo' : ''}" data-acao="filtro-turmas" data-val="arquivadas">Arquivadas (${state.turmas.filter((t) => !t.ativa).length})</button>
         </div>
 
+        <div class="row-between" style="flex-wrap:wrap;">
+          <span class="small muted">${profsVisiveis.length} membro(s) exibido(s)</span>
+          ${profsArquivados ? `<button type="button" class="btn btn-ghost btn-sm" data-acao="toggle-arquivados">${state.mostrarArquivados ? 'Ocultar arquivados' : `Mostrar arquivados (${profsArquivados})`}</button>` : ''}
+        </div>
         <div class="stack">${cards}</div>
       </div>
     `;
@@ -384,7 +399,12 @@
       ...Theme.AREAS_BNCC.map((a) => `<option value="${a.id}">${esc(a.nome)}</option>`)
     ].join('');
 
-    const cards = state.professores.length ? state.professores.map((p) => {
+    const profsArquivados = state.professores.filter((p) => p.status_acesso === 'arquivado').length;
+    const profsVisiveis = state.mostrarArquivados
+      ? state.professores
+      : state.professores.filter((p) => p.status_acesso !== 'arquivado');
+
+    const cards = profsVisiveis.length ? profsVisiveis.map((p) => {
       const vincs = state.vinculos.filter((v) => v.professor_id === p.user_id);
       const chips = vincs.length ? vincs.map((v) => {
         const t = state.turmas.find((x) => x.id === v.turma_id);
@@ -454,6 +474,10 @@
           </form>
         </section>
 
+        <div class="row-between" style="flex-wrap:wrap;">
+          <span class="small muted">${profsVisiveis.length} membro(s) exibido(s)</span>
+          ${profsArquivados ? `<button type="button" class="btn btn-ghost btn-sm" data-acao="toggle-arquivados">${state.mostrarArquivados ? 'Ocultar arquivados' : `Mostrar arquivados (${profsArquivados})`}</button>` : ''}
+        </div>
         <div class="stack">${cards}</div>
       </div>
     `;
@@ -463,8 +487,11 @@
     const turmasAtivas = state.turmas.filter((t) => t.ativa);
     const turmaAtual = turmasAtivas.find((t) => t.id === state.turmaSelecionadaId) || null;
     const busca = API.normalizarBusca(state.buscaAluno);
-    const alunosTurma = state.alunos
-      .filter((a) => !state.turmaSelecionadaId || a.turma_id === state.turmaSelecionadaId)
+    const alunosDaTurmaBase = state.alunos
+      .filter((a) => !state.turmaSelecionadaId || a.turma_id === state.turmaSelecionadaId);
+    const alunosArquivados = alunosDaTurmaBase.filter((a) => a.status_acesso === 'arquivado').length;
+    const alunosTurma = alunosDaTurmaBase
+      .filter((a) => state.mostrarArquivados || a.status_acesso !== 'arquivado')
       .filter((a) => !busca || API.normalizarBusca(`${a.nome} ${a.usuario_login || ''}`).includes(busca));
 
     const blocoCartoes = state.cartoesGerados.length ? `
@@ -495,6 +522,7 @@
           <div class="xs muted mono mt-4">usuário: ${esc(a.usuario_login || '—')}</div>
         </div>
         <div class="row-wrap">
+          <button type="button" class="btn btn-secundario btn-sm" data-acao="qr-aluno" data-id="${esc(a.user_id)}">QR</button>
           <button type="button" class="btn btn-secundario btn-sm" data-acao="resetar-senha" data-id="${esc(a.user_id)}">Nova senha</button>
           <button type="button" class="btn btn-secundario btn-sm" data-acao="status-user" data-id="${esc(a.user_id)}" data-status="${a.status_acesso === 'ativo' ? 'pausado' : 'ativo'}">${a.status_acesso === 'ativo' ? 'Pausar' : 'Reativar'}</button>
         </div>
@@ -533,9 +561,15 @@
         ${blocoCartoes}
 
         <section class="card stack nao-imprimir">
-          <div class="row-between" style="flex-wrap:wrap;">
-            <h2 class="h2">Lista da turma (${alunosTurma.length})</h2>
-            <input id="al-busca" class="input" type="search" placeholder="Buscar nome ou usuário..." value="${esc(state.buscaAluno)}" style="max-width:260px;">
+          <div class="row-between" style="flex-wrap:wrap; gap:8px;">
+            <div class="row-wrap">
+              <h2 class="h2">Lista da turma (${alunosTurma.length})</h2>
+              ${alunosArquivados ? `<button type="button" class="btn btn-ghost btn-sm" data-acao="toggle-arquivados">${state.mostrarArquivados ? 'Ocultar arquivados' : `Mostrar arquivados (${alunosArquivados})`}</button>` : ''}
+            </div>
+            <div class="row-wrap">
+              ${alunosTurma.length ? '<button type="button" class="btn btn-secundario btn-sm" data-acao="qr-turma">Cartões QR da turma</button>' : ''}
+              <input id="al-busca" class="input" type="search" placeholder="Buscar nome ou usuário..." value="${esc(state.buscaAluno)}" style="max-width:260px;">
+            </div>
           </div>
           <div class="stack">${listaHtml}</div>
         </section>
@@ -578,6 +612,7 @@
         <div class="row">
           ${seletorAdmin}
           <a href="professor.html?escola=${encodeURIComponent(escObj.slug)}" class="btn btn-topbar" style="display:inline-flex;">Docente</a>
+          <button type="button" class="btn btn-topbar" data-acao="trocar-senha">Senha</button>
           <button type="button" class="btn btn-topbar" data-acao="sair">Sair</button>
         </div>
       </header>
@@ -593,6 +628,12 @@
         </aside>
 
         <main class="staff-main">
+          ${state.sessao && state.sessao.perfil && state.sessao.perfil.precisa_trocar_senha ? `
+            <div class="card-aviso row-between nao-imprimir" style="flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+              <span class="small"><strong>Segurança:</strong> você entrou com uma senha temporária. Recomendamos trocar sua senha agora.</span>
+              <button type="button" class="btn btn-primario btn-sm" data-acao="trocar-senha">Alterar minha senha</button>
+            </div>
+          ` : ''}
           ${state.erro ? `<div class="erro-card nao-imprimir">${esc(state.erro)}</div>` : ''}
           ${conteudo}
         </main>
@@ -681,6 +722,40 @@
       document.getElementById('wl-logo').addEventListener('input', (ev) => {
         state.wlDraft.logo_url = ev.target.value;
       });
+      const logoFile = document.getElementById('wl-logo-file');
+      if (logoFile) {
+        logoFile.addEventListener('change', async () => {
+          const f = logoFile.files && logoFile.files[0];
+          if (!f) return;
+          const erroEl = document.getElementById('wl-erro');
+          if (erroEl) erroEl.classList.add('hidden');
+          state.enviandoLogo = true;
+          render();
+          try {
+            const comp = await API.comprimirParaWebP(f, { maxLargura: 512, maxBytes: 150 * 1024, preservarTransparencia: true });
+            const objPath = `${state.escolaId}/logo.webp`;
+            await API.uploadStorage('escola-assets', objPath, comp.blob, 'image/webp', 'staff');
+            const baseUrl = String((window.CONFIG_CLOUD && window.CONFIG_CLOUD.url) || '').replace(/\/+$/, '');
+            const logoUrl = `${baseUrl}/storage/v1/object/public/escola-assets/${objPath}?t=${Date.now()}`;
+            const res = await API.callFunction('gerenciar-escola', {
+              action: 'atualizar_branding',
+              escola_id: state.escolaId,
+              logo_url: logoUrl
+            }, 'staff');
+            state.escola = res.escola;
+            state.wlDraft.logo_url = res.escola.logo_url || logoUrl;
+            Theme.aplicarTemaEscola(state.escola);
+            API.toast(`Logo enviada (${comp.tamanhoKb} KB WebP) e aplicada!`, 'ok');
+          } catch (err) {
+            const msg = (err && err.message) || 'Erro ao enviar logo.';
+            API.toast(msg, 'erro');
+            if (erroEl) { erroEl.textContent = msg; erroEl.classList.remove('hidden'); }
+          } finally {
+            state.enviandoLogo = false;
+            render();
+          }
+        });
+      }
       document.getElementById('wl-whats').addEventListener('input', (ev) => {
         state.wlDraft.whatsapp_contato = ev.target.value;
       });
@@ -988,6 +1063,52 @@
         } catch (err) {
           API.toast((err && err.message) || 'Erro ao resetar senha.', 'erro');
         }
+      });
+    });
+
+    app.querySelectorAll('[data-acao="trocar-senha"]').forEach((b) => {
+      b.addEventListener('click', () => {
+        API.abrirModalTrocarSenha('staff', () => {
+          state.sessao = API.getSessao('staff');
+          render();
+        });
+      });
+    });
+
+    app.querySelectorAll('[data-acao="toggle-arquivados"]').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.mostrarArquivados = !state.mostrarArquivados;
+        render();
+      });
+    });
+
+    app.querySelectorAll('[data-acao="qr-aluno"]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const al = state.alunos.find((x) => x.user_id === b.dataset.id);
+        if (!al) return;
+        const turma = state.turmas.find((t) => t.id === al.turma_id);
+        openModal(`
+          <div class="stack">
+            <div class="row-between nao-imprimir"><h2 class="h2">Cartão QR do aluno</h2><button type="button" class="btn btn-ghost btn-sm" data-acao="fechar-modal">Fechar</button></div>
+            ${renderCartaoQR(al, turma ? turma.nome : '')}
+            <div class="row-wrap nao-imprimir">
+              <button type="button" class="btn btn-primario btn-sm" id="btn-prt-qr-ind">Imprimir cartão</button>
+              <button type="button" class="btn btn-secundario btn-sm" data-acao="fechar-modal">Fechar</button>
+            </div>
+          </div>
+        `);
+        document.getElementById('btn-prt-qr-ind').addEventListener('click', () => window.print());
+      });
+    });
+
+    app.querySelectorAll('[data-acao="qr-turma"]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const lista = state.alunos
+          .filter((a) => (!state.turmaSelecionadaId || a.turma_id === state.turmaSelecionadaId) && a.status_acesso !== 'arquivado');
+        if (!lista.length) return;
+        state.cartoesGerados = lista;
+        render();
+        API.toast(`${lista.length} cartão(ões) QR pronto(s) para impressão.`, 'ok');
       });
     });
 

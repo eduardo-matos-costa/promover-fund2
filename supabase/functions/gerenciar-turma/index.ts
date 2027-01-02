@@ -9,6 +9,7 @@ import {
   jsonRes,
   lerJsonBody,
   requireCaller,
+  selectAllPaginado,
 } from '../_shared/common.ts';
 
 async function verificarAcessoTurma(
@@ -126,28 +127,66 @@ Deno.serve(async (req: Request) => {
       const check = await verificarAcessoTurma(admin, perfil, turmaId);
       if ('response' in check) return check.response;
 
-      const [{ data: alunos }, { data: diags }, { data: tarefas }] = await Promise.all([
-        admin
-          .from('perfis')
-          .select('user_id, nome, usuario_login, status_acesso')
-          .eq('escola_id', check.escola_id)
-          .eq('turma_id', turmaId)
-          .eq('role', 'aluno')
-          .neq('status_acesso', 'arquivado')
-          .order('nome', { ascending: true }),
-        admin
-          .from('diagnosticos_assuntos')
-          .select('user_id, assunto_id, tentativa, acertos, total, faixa, por_nivel, por_habilidade, motivos_erro, concluido_em')
-          .eq('escola_id', check.escola_id)
-          .eq('turma_id', turmaId)
-          .order('concluido_em', { ascending: false }),
-        admin
-          .from('tarefas_turma')
-          .select('id, assunto_id, bimestre, titulo_extra, prazo, visivel')
-          .eq('escola_id', check.escola_id)
-          .eq('turma_id', turmaId)
-          .order('bimestre', { ascending: true }),
+      const bimRaw = body.bimestre !== undefined && body.bimestre !== null && body.bimestre !== ''
+        ? Number(body.bimestre)
+        : null;
+      const bimestre = bimRaw !== null && Number.isInteger(bimRaw) && bimRaw >= 1 && bimRaw <= 4
+        ? bimRaw
+        : null;
+
+      const [alunosRes, diagsRes, tarefasRes] = await Promise.all([
+        selectAllPaginado<{ user_id: string; nome: string; usuario_login: string | null; status_acesso: string }>((from, to) =>
+          admin
+            .from('perfis')
+            .select('user_id, nome, usuario_login, status_acesso')
+            .eq('escola_id', check.escola_id)
+            .eq('turma_id', turmaId)
+            .eq('role', 'aluno')
+            .neq('status_acesso', 'arquivado')
+            .order('nome', { ascending: true })
+            .range(from, to)
+        ),
+        selectAllPaginado<{
+          user_id: string;
+          assunto_id: string;
+          tentativa: number;
+          acertos: number;
+          total: number;
+          faixa: number;
+          por_nivel: Record<string, unknown>;
+          por_habilidade: Record<string, unknown>;
+          motivos_erro: Record<string, unknown>;
+          concluido_em: string;
+        }>((from, to) => {
+          let q = admin
+            .from('diagnosticos_assuntos')
+            .select('user_id, assunto_id, tentativa, acertos, total, faixa, por_nivel, por_habilidade, motivos_erro, concluido_em')
+            .eq('escola_id', check.escola_id)
+            .eq('turma_id', turmaId);
+          if (bimestre !== null) {
+            q = q.like('assunto_id', `%-b${bimestre}-%`);
+          }
+          return q.order('concluido_em', { ascending: false }).range(from, to);
+        }),
+        (() => {
+          let qt = admin
+            .from('tarefas_turma')
+            .select('id, assunto_id, bimestre, titulo_extra, prazo, visivel')
+            .eq('escola_id', check.escola_id)
+            .eq('turma_id', turmaId);
+          if (bimestre !== null) qt = qt.eq('bimestre', bimestre);
+          return qt.order('bimestre', { ascending: true });
+        })(),
       ]);
+
+      if (alunosRes.error || diagsRes.error || tarefasRes.error) {
+        console.error('relatorio_turma error:', alunosRes.error || diagsRes.error || tarefasRes.error);
+        return erroRes('Erro ao gerar relatório da turma.', 500, 'DB_ERROR');
+      }
+
+      const alunos = alunosRes.data;
+      const diags = diagsRes.data;
+      const tarefas = tarefasRes.data;
 
       // Mantém tentativa mais recente por (user_id, assunto_id)
       const ultimoDiag = new Map<string, typeof diags extends (infer T)[] | null ? T : never>();

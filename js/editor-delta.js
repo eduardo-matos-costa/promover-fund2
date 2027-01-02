@@ -3,7 +3,7 @@
    - Comprime imagens no navegador para WebP (largura máx. 1200 px, <= 150 KB) antes do upload
      para Supabase Storage (escola-assets/<escola_id>/<assunto_id>/<arquivo>.webp).
    - Alternativas A–D fixas (nunca embaralhar). Preview do aluno sem códigos BNCC técnicos.
-   Versão: 0.5.0 */
+   Versão: 0.5.1 */
 (function () {
   'use strict';
 

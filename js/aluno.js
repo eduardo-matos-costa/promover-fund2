@@ -1,7 +1,7 @@
 /* Área do Aluno — Shell White-Label Mobile-First + Motor de Estudo (Etapa 3)
    REGRA INEGOCIÁVEL: ZERO códigos BNCC (EF07MA01) ou IDs internos (ef07-mat-b1-01)
    visíveis em qualquer tela do aluno ou no resumo WhatsApp para pais.
-   Versão: 0.5.0 */
+   Versão: 0.5.1 */
 (function () {
   'use strict';
 
@@ -620,9 +620,16 @@
 
     const nomeAluno = primeiroNome(state.sessao && state.sessao.user && state.sessao.user.nome);
     const turmaNome = state.sessao && state.sessao.turma ? state.sessao.turma.nome : nomeSerie(serie);
+    const bannerSenha = state.sessao && state.sessao.user && state.sessao.user.precisa_trocar_senha ? `
+      <div class="card-aviso row-between" style="flex-wrap:wrap; gap:8px;">
+        <span class="small"><strong>Dica de segurança:</strong> você entrou com uma senha temporária. Que tal criar uma senha pessoal?</span>
+        <button type="button" class="btn btn-primario btn-sm" data-acao="trocar-senha">Criar minha senha</button>
+      </div>
+    ` : '';
 
     return `
       <div class="stack-lg">
+        ${bannerSenha}
         <div class="stack-sm">
           <div class="eyebrow">${esc(turmaNome)} · 4 bimestres fixos</div>
           <h1>Olá, <span class="marca-texto">${esc(nomeAluno)}!</span></h1>
@@ -1823,6 +1830,11 @@
             <div class="stack-sm">${concluidosLinks}</div>
           </section>
         ` : ''}
+
+        <section class="card row-between" style="flex-wrap:wrap; gap:8px;">
+          <div class="small muted">Sua conta · sem e-mail pessoal</div>
+          <button type="button" class="btn btn-secundario btn-sm" data-acao="trocar-senha">Alterar minha senha</button>
+        </section>
       </div>
     `;
   }
@@ -1979,6 +1991,15 @@
         irPara('login');
       });
     }
+
+    document.querySelectorAll('[data-acao="trocar-senha"]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        API.abrirModalTrocarSenha('aluno', () => {
+          state.sessao = API.getSessao('aluno');
+          render();
+        });
+      });
+    });
 
     const btnReload = document.querySelector('[data-acao="recarregar-dados"]');
     if (btnReload) btnReload.addEventListener('click', carregarDadosAluno);

@@ -1017,6 +1017,23 @@ h3, .h3 {
   flex-wrap: nowrap;
 }
 
+.topbar-aluno > .row:first-child,
+.topbar-prof > .row:first-child {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.topbar-aluno > .row:first-child > div,
+.topbar-prof > .row:first-child > div {
+  min-width: 0;
+}
+
+.topbar-aluno > .row:last-child:not(:first-child),
+.topbar-prof > .row:last-child:not(:first-child) {
+  flex-shrink: 0;
+}
+
 .staff-shell {
   display: block;
   min-height: calc(100vh - var(--topbar-h));

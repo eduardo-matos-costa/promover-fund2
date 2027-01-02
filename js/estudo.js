@@ -3,7 +3,7 @@
    REGRA INEGOCIÁVEL:
    - Alternativas A–D fixas (nunca embaralhar).
    - ZERO códigos BNCC ou IDs internos em qualquer texto exibido ao aluno/pais.
-   - Zero libs externas. Versão: 0.5.0 */
+   - Zero libs externas. Versão: 0.5.1 */
 (function () {
   'use strict';
 
