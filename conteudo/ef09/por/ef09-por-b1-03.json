@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-por-b1-03",
+  "serie": "ef09",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Concordância nominal, verbal e regência essencial",
+  "subtitulo": "Revise avisos da escola observando flexões e preposições.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09LP04",
+      "titulo_aluno": "Concordância na escrita",
+      "descricao_aluno": "Ajuste verbos e nomes na revisão de textos formais."
+    },
+    {
+      "codigo": "EF09LP07",
+      "titulo_aluno": "Regência e contexto",
+      "descricao_aluno": "Compare preposições da fala cotidiana e da escrita formal."
+    }
+  ],
+  "prereqs": [
+    "ef08-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quem orienta o verbo?",
+      "html": "<p>“Os livros da sala chegaram.” O núcleo do sujeito é livros. Mesmo com sala perto do verbo, o plural permanece.</p><p>Com sentido de existir, haver fica no singular. Compare “Havia vagas” e “Existiam vagas”. Fazer indicando tempo decorrido também fica no singular.</p>",
+      "guarde": "Localize o sujeito e verifique se o verbo é impessoal."
+    },
+    {
+      "id": "t2",
+      "titulo": "Palavras em conjunto",
+      "html": "<p>Em “as novas quadras cobertas”, artigo e adjetivos acompanham o feminino plural de quadras.</p><p>Compare “meia hora” e “elas ficaram meio cansadas”. Metade varia com o nome. Meio com sentido de um pouco fica invariável.</p>",
+      "guarde": "Descubra se a palavra caracteriza um nome ou modifica um adjetivo."
+    },
+    {
+      "id": "t3",
+      "titulo": "Qual preposição entra?",
+      "html": "<p>Na conversa, ouve-se “assisti o filme”. Na escrita formal tradicional, para ver um filme, prefira “assisti ao filme”. Quem obedece, obedece a algo ou alguém.</p><p>Nomes também pedem preposições, como em respeito a e necessidade de. Em “respeito à turma”, a preposição a se une ao artigo a.</p>",
+      "guarde": "Ajuste a linguagem à situação e respeite as variedades da fala.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Três revisões de concordância e regência em registros formais\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Revisão para um aviso formal</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Haviam vagas → Havia vagas</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Salas aberto → Salas abertas</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Assisti o jogo → Assisti ao jogo</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Isole o núcleo",
+      "texto": "Retire mentalmente o trecho entre o sujeito e o verbo."
+    },
+    {
+      "titulo": "Troque o verbo",
+      "texto": "Compare há projetos e existem projetos."
+    },
+    {
+      "titulo": "Teste o masculino",
+      "texto": "Se aparece “ao” quando você troca turma por grupo, confira se cabe à diante de turma."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09LP04",
+      "enunciado": "Complete “As meninas ___ cedo” com o passado de chegar.",
+      "alternativas": {
+        "A": "chegou",
+        "B": "chegaram",
+        "C": "chegaste",
+        "D": "cheguei"
+      },
+      "correta": "B",
+      "comentario": "O sujeito equivale a elas. Use a terceira pessoa do plural no passado."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09LP04",
+      "enunciado": "Complete “Duas salas foram ___”.",
+      "alternativas": {
+        "A": "pintadas",
+        "B": "pintados",
+        "C": "pintada",
+        "D": "pintado"
+      },
+      "correta": "A",
+      "comentario": "Salas é feminino plural. O particípio nessa construção acompanha as duas marcas."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09LP04",
+      "enunciado": "Na norma-padrão, complete “___ vagas no curso” com haver.",
+      "alternativas": {
+        "A": "Hão",
+        "B": "Havemos",
+        "C": "Haveis",
+        "D": "Há"
+      },
+      "correta": "D",
+      "comentario": "Haver significa existir nessa frase. Mantenha a terceira pessoa do singular."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09LP07",
+      "enunciado": "Qual forma completa “Gostamos ___ música” com a preposição exigida?",
+      "alternativas": {
+        "A": "em",
+        "B": "por",
+        "C": "de",
+        "D": "com"
+      },
+      "correta": "C",
+      "comentario": "Pergunte de que gostamos. O verbo gostar se liga ao complemento por de."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09LP07",
+      "enunciado": "Qual expressão segue a regência usual de necessidade?",
+      "alternativas": {
+        "A": "necessidade com apoio",
+        "B": "necessidade de apoio",
+        "C": "necessidade sob apoio",
+        "D": "necessidade em apoio"
+      },
+      "correta": "B",
+      "comentario": "O nome necessidade introduz aquilo de que se precisa com a preposição de."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09LP04",
+      "enunciado": "Complete “A lista de convidados ___ pronta”.",
+      "alternativas": {
+        "A": "estão",
+        "B": "está",
+        "C": "estamos",
+        "D": "estais"
+      },
+      "correta": "B",
+      "comentario": "O núcleo é lista, no singular. De convidados apenas especifica essa lista."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09LP04",
+      "enunciado": "Qual frase segue a norma-padrão para tempo decorrido?",
+      "alternativas": {
+        "A": "Fazem dois meses que cheguei.",
+        "B": "Faziam dois meses que cheguei ontem.",
+        "C": "Faz dois meses que cheguei.",
+        "D": "Fizeram dois meses que cheguei."
+      },
+      "correta": "C",
+      "comentario": "Fazer indicando tempo decorrido é impessoal. O plural de meses não altera o verbo."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09LP07",
+      "enunciado": "Como revisar “Assisti o jogo” em um relatório segundo a regência tradicional de ver?",
+      "alternativas": {
+        "A": "Assisti ao jogo.",
+        "B": "Assisti do jogo.",
+        "C": "Assisti no jogo.",
+        "D": "Assisti pelo jogo."
+      },
+      "correta": "A",
+      "comentario": "No sentido de ver, assistir pede a na construção formal tradicional. A preposição se une a o."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09LP04",
+      "enunciado": "Complete “As atletas estavam ___ cansadas”, indicando um pouco.",
+      "alternativas": {
+        "A": "meias",
+        "B": "meia",
+        "C": "meio",
+        "D": "meios"
+      },
+      "correta": "C",
+      "comentario": "Meio modifica cansadas e indica intensidade. Como advérbio, permanece invariável."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09LP07",
+      "enunciado": "Na escrita formal, complete “Obedecemos ___ regras da escola” com artigo definido.",
+      "alternativas": {
+        "A": "as",
+        "B": "à",
+        "C": "nas",
+        "D": "às"
+      },
+      "correta": "D",
+      "comentario": "Obedecer pede a. Some essa preposição ao artigo plural as e escreva às."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09LP04",
+      "enunciado": "Qual reescrita mantém o presente e a norma-padrão em “Há problemas”?",
+      "alternativas": {
+        "A": "Existe problemas.",
+        "B": "Existiam problemas.",
+        "C": "Hão problemas.",
+        "D": "Existem problemas."
+      },
+      "correta": "D",
+      "comentario": "Com existir, problemas é sujeito plural. Use existem para conservar o tempo presente."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09LP04",
+      "enunciado": "Revise “Haviam duas salas fechado” sem mudar o tempo verbal.",
+      "alternativas": {
+        "A": "Havia duas salas fechadas.",
+        "B": "Haviam duas salas fechadas.",
+        "C": "Havia duas salas fechado.",
+        "D": "Haverá duas salas fechadas."
+      },
+      "correta": "A",
+      "comentario": "Haver com sentido de existir fica no singular. Fechadas concorda com salas no feminino plural."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09LP07",
+      "enunciado": "Como adaptar “A gente assistiu a peça” a um relatório com nós e artigo definido, no passado?",
+      "alternativas": {
+        "A": "Nós assistimos à peça.",
+        "B": "Nós assistiu à peça.",
+        "C": "Nós assistimos a peça.",
+        "D": "Nós assistiram à peça."
+      },
+      "correta": "A",
+      "comentario": "Ajuste o verbo a nós. No sentido de ver, una a preposição a ao artigo a de peça."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09LP04",
+      "enunciado": "Qual opção completa “___ opções disponíveis, mas ___ pouca procura ontem” no passado, com existir e haver?",
+      "alternativas": {
+        "A": "Existia / houveram",
+        "B": "Existiam / houveram",
+        "C": "Existiam / houve",
+        "D": "Existe / havia"
+      },
+      "correta": "C",
+      "comentario": "Existir concorda com opções. Haver indicando existência fica no singular mesmo quando se troca o complemento."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09LP07",
+      "enunciado": "Um colega diz “cheguei na escola”. Como orientar a revisão para um comunicado formal tradicional?",
+      "alternativas": {
+        "A": "Dizer que “na” torna qualquer fala incompreensível.",
+        "B": "Sugerir “cheguei à escola” e explicar o registro.",
+        "C": "Exigir “cheguei da escola” para indicar destino.",
+        "D": "Retirar a preposição e escrever “cheguei escola”."
+      },
+      "correta": "B",
+      "comentario": "A tradição formal usa chegar a para destino. Com o artigo de escola surge à, enquanto na é corrente na conversa."
+    }
+  ]
+}

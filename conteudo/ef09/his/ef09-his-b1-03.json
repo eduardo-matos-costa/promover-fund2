@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef09-his-b1-03",
+  "serie": "ef09",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Era Vargas e industrialização brasileira",
+  "subtitulo": "Compare direitos, propaganda, controle político e mudanças na indústria brasileira.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09HI06",
+      "titulo_aluno": "Trabalhismo no Brasil",
+      "descricao_aluno": "Relacione políticas trabalhistas, mobilização social e poder durante a Era Vargas."
+    }
+  ],
+  "prereqs": [
+    "ef09-his-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Três fases no poder",
+      "html": "<p>Getúlio Vargas assumiu o Governo Provisório em 1930. Em 1934, uma nova Constituição entrou em vigor e a Assembleia Constituinte o elegeu indiretamente.</p><p>Em 1937, um golpe iniciou o Estado Novo. Vargas fechou o Congresso, concentrou poder e impôs censura. Essa ditadura terminou em 1945.</p>",
+      "guarde": "A primeira passagem de Vargas pelo poder teve regras políticas diferentes ao longo do tempo.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Fases do primeiro período Vargas e consolidação das leis trabalhistas\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">1930–1934 • Governo Provisório</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">1934–1937 • Governo Constitucional</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">1937–1945 • Estado Novo</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">1943 → CLT durante a ditadura</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Fábricas e direitos",
+      "html": "<p>O Estado ampliou a atuação na indústria de base. Criada em 1941, a Companhia Siderúrgica Nacional foi um passo para produzir aço em larga escala no país.</p><p>A Consolidação das Leis do Trabalho (CLT), de 1943, reuniu normas trabalhistas. Trabalhadores rurais e domésticos ficaram em geral fora da proteção original da CLT.</p>",
+      "guarde": "A expansão de direitos foi desigual e teve relação com reivindicações anteriores dos trabalhadores."
+    },
+    {
+      "id": "t3",
+      "titulo": "Trabalhismo e comunicação",
+      "html": "<p>O trabalhismo associou a defesa de direitos sociais à relação política entre Estado e trabalhadores. O governo regulou sindicatos e limitou sua autonomia.</p><p>Discursos pelo rádio apresentavam Vargas como protetor dos trabalhadores. Para entender como essa mensagem foi recebida, compare a propaganda com cartas e relatos de trabalhadores.</p>",
+      "guarde": "Direitos sociais, propaganda e restrições políticas coexistiram."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Ordene as fases",
+      "texto": "Use 1930, 1934 e 1937 como marcos iniciais."
+    },
+    {
+      "titulo": "Procure quem ficou de fora",
+      "texto": "Confira a ocupação antes de generalizar uma lei."
+    },
+    {
+      "titulo": "Compare vozes",
+      "texto": "Distinga o discurso oficial das experiências de trabalho."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09HI06",
+      "enunciado": "Quem assumiu o Governo Provisório brasileiro em 1930?",
+      "alternativas": {
+        "A": "Getúlio Vargas",
+        "B": "Pedro II",
+        "C": "Deodoro da Fonseca",
+        "D": "Washington Luís"
+      },
+      "correta": "A",
+      "comentario": "Washington Luís foi deposto em 1930. Vargas assumiu o governo que se formou em seguida."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09HI06",
+      "enunciado": "Qual fase começou em 1937?",
+      "alternativas": {
+        "A": "Governo Provisório",
+        "B": "Estado Novo",
+        "C": "Primeira República",
+        "D": "Governo Constitucional de 1934"
+      },
+      "correta": "B",
+      "comentario": "O golpe de 1937 iniciou o Estado Novo, marcado pela concentração de poder."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09HI06",
+      "enunciado": "O que significa CLT?",
+      "alternativas": {
+        "A": "Comissão Local dos Trabalhadores",
+        "B": "Conselho Legislativo de Transportes",
+        "C": "Consolidação das Leis do Trabalho",
+        "D": "Central de Ligas Trabalhistas"
+      },
+      "correta": "C",
+      "comentario": "A palavra consolidação indica a reunião de normas sobre relações de trabalho."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09HI06",
+      "enunciado": "Que meio levava discursos de Vargas a ouvintes distantes?",
+      "alternativas": {
+        "A": "Televisão digital",
+        "B": "Rádio",
+        "C": "Cinema sem som",
+        "D": "Correio eletrônico"
+      },
+      "correta": "B",
+      "comentario": "A fala podia ser transmitida pelo rádio e ouvida em várias localidades ao mesmo tempo."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09HI06",
+      "enunciado": "Que produto esteve no centro do projeto da Companhia Siderúrgica Nacional?",
+      "alternativas": {
+        "A": "Café",
+        "B": "Aço",
+        "C": "Açúcar",
+        "D": "Algodão"
+      },
+      "correta": "B",
+      "comentario": "A siderurgia transforma matérias-primas minerais em produtos como o aço, usado por outras indústrias."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09HI06",
+      "enunciado": "Como Vargas foi escolhido presidente em 1934?",
+      "alternativas": {
+        "A": "Por eleição indireta na Constituinte",
+        "B": "Por sucessão hereditária",
+        "C": "Por eleição direta de toda a população",
+        "D": "Por nomeação de um imperador"
+      },
+      "correta": "A",
+      "comentario": "Após a Constituição de 1934, a escolha coube aos constituintes. Por isso foi indireta."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09HI06",
+      "enunciado": "Qual ação indica o caráter ditatorial do Estado Novo?",
+      "alternativas": {
+        "A": "Realização de eleições livres regulares",
+        "B": "Ampliação da oposição parlamentar",
+        "C": "Garantia de imprensa sem censura",
+        "D": "Fechamento do Congresso"
+      },
+      "correta": "D",
+      "comentario": "O fechamento do Legislativo retirou um espaço de representação e concentrou decisões no Executivo."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09HI06",
+      "enunciado": "Por que a produção de aço é chamada de indústria de base?",
+      "alternativas": {
+        "A": "Depende apenas de oficinas domésticas.",
+        "B": "Atende apenas ao consumo de alimentos.",
+        "C": "Substitui todas as atividades agrícolas.",
+        "D": "Fornece material para outros setores."
+      },
+      "correta": "D",
+      "comentario": "O aço pode entrar em máquinas e construções. Sua produção sustenta várias cadeias industriais."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09HI06",
+      "enunciado": "Que grupo ficou em geral fora da cobertura original da CLT?",
+      "alternativas": {
+        "A": "Operários de fábricas privadas urbanas",
+        "B": "Empregados domésticos",
+        "C": "Vendedores empregados no comércio urbano",
+        "D": "Empregados de oficinas industriais urbanas"
+      },
+      "correta": "B",
+      "comentario": "A cobertura original tinha exclusões. O trabalho doméstico seguiu uma trajetória própria de reconhecimento de direitos."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09HI06",
+      "enunciado": "Que finalidade política podia ter uma cerimônia de anúncio de benefícios pelo rádio?",
+      "alternativas": {
+        "A": "Transferir a presidência aos sindicatos",
+        "B": "Encerrar as transmissões oficiais",
+        "C": "Associar direitos à imagem do governo",
+        "D": "Garantir crítica livre ao Estado Novo"
+      },
+      "correta": "C",
+      "comentario": "A cerimônia ligava a medida à voz do governante. Essa associação podia gerar apoio político."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09HI06",
+      "enunciado": "Um sindicato precisa de reconhecimento oficial para atuar no modelo do governo. O que isso sugere?",
+      "alternativas": {
+        "A": "Independência total diante do Estado",
+        "B": "Extinção de toda legislação social",
+        "C": "Fim de qualquer relação com o governo",
+        "D": "Limites à autonomia sindical"
+      },
+      "correta": "D",
+      "comentario": "Se a atuação depende de reconhecimento estatal, o governo tem meios de condicionar a organização."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09HI06",
+      "enunciado": "Como explicar a CLT de 1943 durante uma ditadura?",
+      "alternativas": {
+        "A": "Toda lei social exige eleições presidenciais diretas.",
+        "B": "A criação da CLT encerrou a censura no mesmo ano.",
+        "C": "A ditadura só começou depois da saída de Vargas.",
+        "D": "Direitos trabalhistas e liberdade política são dimensões distintas."
+      },
+      "correta": "D",
+      "comentario": "A CLT consolidou normas durante o Estado Novo. A ampliação de proteção social coexistiu com restrições políticas."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09HI06",
+      "enunciado": "Um cartaz atribui todos os direitos a Vargas. Qual fonte ajuda a investigar a participação dos trabalhadores antes de 1930?",
+      "alternativas": {
+        "A": "Pautas de greves anteriores ao governo Vargas",
+        "B": "Discursos oficiais de aniversário da CLT",
+        "C": "Balanço de produção de aço da década de 1940",
+        "D": "Cartazes da mesma campanha oficial"
+      },
+      "correta": "A",
+      "comentario": "Procure demandas documentadas antes do governo. Elas podem mostrar reivindicações que antecederam as leis."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09HI06",
+      "enunciado": "Uma operária urbana e um trabalhador rural relatam proteções diferentes em 1944. Qual hipótese merece verificação?",
+      "alternativas": {
+        "A": "A CLT foi promulgada apenas depois de 1945.",
+        "B": "Todo trabalhador rural recebeu as mesmas garantias.",
+        "C": "As regras alcançavam categorias de modo desigual.",
+        "D": "A indústria urbana ainda não existia no Brasil."
+      },
+      "correta": "C",
+      "comentario": "Compare ocupações e alcance original da CLT. As diferenças podem refletir limites legais e de aplicação."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09HI06",
+      "enunciado": "Como investigar se trabalhadores de uma cidade aceitaram a imagem de Vargas divulgada pelo rádio?",
+      "alternativas": {
+        "A": "Comparar discursos com cartas e relatos locais diversos",
+        "B": "Contar discursos e supor aceitação de toda a cidade",
+        "C": "Examinar apenas a potência das antenas de rádio",
+        "D": "Repetir a mensagem oficial como opinião dos ouvintes"
+      },
+      "correta": "A",
+      "comentario": "A emissão mostra o que o governo queria comunicar. Cartas e relatos ajudam a investigar interpretações dos ouvintes."
+    }
+  ]
+}

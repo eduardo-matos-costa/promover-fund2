@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-cie-b1-03",
+  "serie": "ef07",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Equilíbrio termodinâmico e combustíveis no cotidiano",
+  "subtitulo": "Compare uma bebida que esfria, uma geladeira ligada e um motor em funcionamento.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07CI04",
+      "titulo_aluno": "Equilíbrio e energia",
+      "descricao_aluno": "Distinguir equilíbrio térmico de situações em que há trocas contínuas de energia."
+    },
+    {
+      "codigo": "EF07CI05",
+      "titulo_aluno": "Combustíveis e sociedade",
+      "descricao_aluno": "Comparar fontes de energia e seus efeitos no trabalho e no ambiente."
+    }
+  ],
+  "prereqs": [
+    "ef07-cie-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quando o calor deixa de passar?",
+      "html": "<p>Uma colher fria mergulhada em água morna recebe energia enquanto a água esfria. Se o conjunto estiver isolado, ambos tendem à mesma temperatura.</p><p>Em equilíbrio térmico, não há troca líquida de calor entre os corpos. O equilíbrio termodinâmico completo exige também ausência de outras mudanças macroscópicas espontâneas, como uma expansão.</p>",
+      "guarde": "Temperaturas iguais indicam equilíbrio térmico entre os corpos em contato.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Dois corpos inicialmente a 60 e 20 graus Celsius atingem juntos 40 graus Celsius ao longo do tempo\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M50 10V138H330M50 76H310\" fill=\"none\" stroke=\"#617782\"/><path d=\"M50 26Q111 76 235 76\" fill=\"none\" stroke=\"#b43e20\" stroke-width=\"4\"/><path d=\"M50 126Q111 76 235 76\" fill=\"none\" stroke=\"#125ca0\" stroke-width=\"4\"/><path d=\"M235 76H317\" stroke=\"#087568\" stroke-width=\"5\"/><text x=\"23\" y=\"31\" text-anchor=\"middle\">60°</text><text x=\"23\" y=\"81\" text-anchor=\"middle\">40°</text><text x=\"23\" y=\"131\" text-anchor=\"middle\">20°</text><text x=\"180\" y=\"23\" text-anchor=\"middle\">Temperatura (°C)</text><text x=\"260\" y=\"62\" text-anchor=\"middle\">Equilíbrio</text><text x=\"260\" y=\"160\" text-anchor=\"middle\">Tempo →</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Temperatura estável com energia circulando",
+      "html": "<p>O interior de uma geladeira pode continuar frio mesmo recebendo energia do ambiente. Usando eletricidade, o aparelho retira energia do interior e a transfere para fora.</p><p>Na Terra, a temperatura média pode se manter aproximadamente estável por longos períodos quando a energia solar absorvida equilibra a energia emitida para o espaço.</p>",
+      "guarde": "Temperatura constante também pode resultar de entradas e saídas que se compensam."
+    },
+    {
+      "id": "t3",
+      "titulo": "O que move uma máquina?",
+      "html": "<p>Nas antigas locomotivas a vapor, a queima de carvão aquecia água. O vapor em expansão movia peças. Parte da energia era transferida ao ambiente.</p><p>Gasolina vem do petróleo, um recurso fóssil. Etanol pode vir da cana, que pode ser replantada. Para comparar impactos, considere também cultivo, transporte e emissões.</p>",
+      "guarde": "Avalie o caminho do combustível, desde a obtenção até o uso."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Compare leituras",
+      "texto": "Faça duas colunas de temperaturas e veja se a diferença diminui."
+    },
+    {
+      "titulo": "Siga a energia",
+      "texto": "Identifique a entrada, o trabalho realizado e a energia liberada para o ambiente."
+    },
+    {
+      "titulo": "Olhe além do motor",
+      "texto": "Pergunte como a produção do combustível afeta a terra e o trabalho local."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07CI04",
+      "enunciado": "Dois blocos em contato estão em equilíbrio térmico. Que grandeza é igual para ambos?",
+      "alternativas": {
+        "A": "Massa",
+        "B": "Volume",
+        "C": "Densidade",
+        "D": "Temperatura"
+      },
+      "correta": "D",
+      "comentario": "No equilíbrio térmico, a diferença de temperatura é zero. As massas e os volumes podem ser distintos."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07CI04",
+      "enunciado": "Uma colher a 20 °C entra em água a 50 °C. O que acontece inicialmente?",
+      "alternativas": {
+        "A": "A colher transfere calor para a água.",
+        "B": "A água e a colher congelam juntas.",
+        "C": "A colher recebe energia da água.",
+        "D": "A temperatura da colher cai abaixo de 20 °C."
+      },
+      "correta": "C",
+      "comentario": "Compare 50 °C com 20 °C. A água mais quente transfere energia à colher mais fria."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07CI05",
+      "enunciado": "Qual combustível é obtido do refino do petróleo?",
+      "alternativas": {
+        "A": "Etanol de cana",
+        "B": "Gasolina",
+        "C": "Lenha",
+        "D": "Biogás de resíduos"
+      },
+      "correta": "B",
+      "comentario": "O petróleo é uma mistura de origem fóssil. Entre os produtos de seu refino está a gasolina."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07CI05",
+      "enunciado": "Qual matéria-prima pode ser cultivada para produzir etanol no Brasil?",
+      "alternativas": {
+        "A": "Cana-de-açúcar",
+        "B": "Carvão mineral",
+        "C": "Minério de ferro",
+        "D": "Petróleo bruto"
+      },
+      "correta": "A",
+      "comentario": "A cana fornece açúcares. A fermentação desses açúcares permite produzir etanol."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07CI04",
+      "enunciado": "Numa locomotiva a vapor, o que empurrava os pistões?",
+      "alternativas": {
+        "A": "Vapor em expansão",
+        "B": "Carvão sólido no depósito",
+        "C": "Água fria do reservatório",
+        "D": "Cinza acumulada na fornalha"
+      },
+      "correta": "A",
+      "comentario": "A queima aquecia a água e gerava vapor. Ao se expandir, ele exercia força sobre os pistões."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07CI04",
+      "enunciado": "Uma sala permanece a 24 °C com o ar-condicionado funcionando e calor entrando pelas paredes. Como explicar a estabilidade?",
+      "alternativas": {
+        "A": "As paredes deixam de conduzir energia quando o aparelho liga.",
+        "B": "O lado de fora precisa estar exatamente a 24 °C.",
+        "C": "O aparelho retira energia na mesma taxa média em que ela entra.",
+        "D": "O aparelho transforma toda a energia recebida em frio."
+      },
+      "correta": "C",
+      "comentario": "Observe as duas transferências. Se a entrada e a retirada médias se compensam, a temperatura pode ficar estável."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07CI04",
+      "enunciado": "Dois corpos isolados do ambiente começaram a 60 °C e 20 °C. Depois marcaram 45 °C e 35 °C. Quanto diminuiu a diferença de temperatura?",
+      "alternativas": {
+        "A": "10 °C",
+        "B": "30 °C",
+        "C": "20 °C",
+        "D": "40 °C"
+      },
+      "correta": "B",
+      "comentario": "A diferença inicial era 40 °C e a nova é 10 °C. Subtraia 10 de 40 para achar a redução de 30 °C."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07CI05",
+      "enunciado": "Por que o etanol de cana é chamado de renovável?",
+      "alternativas": {
+        "A": "Sua queima não libera nenhum gás.",
+        "B": "Seu transporte dispensa energia.",
+        "C": "Sua produção não ocupa terras.",
+        "D": "A matéria-prima pode ser reposta por cultivo."
+      },
+      "correta": "D",
+      "comentario": "Renovável se refere à reposição da fonte em escala humana. A cana pode ser replantada, embora o cultivo tenha impactos."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07CI04",
+      "enunciado": "Por que a parte externa de uma geladeira pode aquecer enquanto o interior esfria?",
+      "alternativas": {
+        "A": "Ela impede que a energia saia para o ambiente externo.",
+        "B": "Ela armazena toda a energia elétrica no interior dos alimentos.",
+        "C": "Ela libera energia retirada de dentro e energia do funcionamento.",
+        "D": "Ela mantém as partes interna e externa em equilíbrio térmico."
+      },
+      "correta": "C",
+      "comentario": "A geladeira retira energia do compartimento frio usando eletricidade. Ambas contribuem para a energia liberada ao ambiente."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07CI05",
+      "enunciado": "Uma ferrovia a vapor passou a levar a produção de uma região até o porto. Qual mudança no trabalho está diretamente ligada à nova tecnologia?",
+      "alternativas": {
+        "A": "Desaparecimento imediato de todo trabalho agrícola",
+        "B": "Fim da necessidade de transportar mercadorias",
+        "C": "Substituição das estações por áreas de plantio",
+        "D": "Demanda por manutenção de caldeiras e trilhos"
+      },
+      "correta": "D",
+      "comentario": "A locomotiva e a via precisam de manutenção. A nova forma de transporte cria tarefas especializadas e altera outras ocupações."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07CI04",
+      "enunciado": "Se a Terra absorver mais energia do Sol do que emitir ao espaço por vários anos, qual é a tendência geral?",
+      "alternativas": {
+        "A": "Acumular energia e aquecer",
+        "B": "Perder energia e esfriar",
+        "C": "Manter o mesmo balanço de energia",
+        "D": "Parar de emitir energia ao espaço"
+      },
+      "correta": "A",
+      "comentario": "Compare entrada e saída. A parcela absorvida que não sai fica acumulada no sistema terrestre e favorece o aquecimento."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07CI04",
+      "enunciado": "Misturam-se massas iguais de água a 70 °C e 30 °C sem troca com o ambiente ou o recipiente. Sem mudança de estado, use a média para estimar a temperatura final.",
+      "alternativas": {
+        "A": "40 °C",
+        "B": "50 °C",
+        "C": "60 °C",
+        "D": "100 °C"
+      },
+      "correta": "B",
+      "comentario": "As duas porções têm a mesma massa e são da mesma substância. Some 70 e 30 e divida por dois para obter 50 °C."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07CI04",
+      "enunciado": "Um motor recebe 800 J de energia do combustível e realiza 240 J de trabalho útil. Sem acúmulo, quanta energia segue para outros destinos e qual a porcentagem útil?",
+      "alternativas": {
+        "A": "560 J e 30%",
+        "B": "560 J e 70%",
+        "C": "240 J e 30%",
+        "D": "1.040 J e 70%"
+      },
+      "correta": "A",
+      "comentario": "Subtraia 240 de 800 para achar 560 joules. Divida 240 por 800 e multiplique por 100 para achar 30% de aproveitamento."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07CI05",
+      "enunciado": "Uma cooperativa compara diesel e um biocombustível para o mesmo trajeto e carga. Que estudo permite comparar melhor os impactos ambientais?",
+      "alternativas": {
+        "A": "Comparar somente o preço por litro na semana da compra",
+        "B": "Medir apenas o tamanho dos tanques dos veículos",
+        "C": "Medir consumo e emissões na produção, no transporte e no uso",
+        "D": "Contar apenas quantos postos oferecem cada opção"
+      },
+      "correta": "C",
+      "comentario": "Fixar trajeto e carga torna o serviço comparável. Avaliar as etapas anteriores ao uso inclui impactos que o escapamento não mostra."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07CI04",
+      "enunciado": "Uma caixa isolada contém dois blocos em contato a 25 °C. Uma estufa permanece a 25 °C recebendo luz e perdendo calor. Qual conclusão distingue os casos?",
+      "alternativas": {
+        "A": "A estufa não troca energia e os blocos se aquecem mutuamente.",
+        "B": "Os blocos estão em equilíbrio térmico e a estufa mantém trocas.",
+        "C": "Ambos deixam de trocar energia porque a leitura é constante.",
+        "D": "Os blocos trocam calor líquido porque suas massas podem diferir."
+      },
+      "correta": "B",
+      "comentario": "Nos blocos, a igualdade das temperaturas elimina o fluxo líquido de calor entre eles. Na estufa, a entrada de energia pode compensar as perdas."
+    }
+  ]
+}

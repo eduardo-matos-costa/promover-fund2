@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef06-cie-b1-02",
+  "serie": "ef06",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Transformações físicas e químicas no dia a dia",
+  "subtitulo": "Compare o gelo que derrete com o pão que assa e investigue o que mudou.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06CI02",
+      "titulo_aluno": "Transformações dos materiais",
+      "descricao_aluno": "Usar evidências para identificar a formação de novas substâncias."
+    }
+  ],
+  "prereqs": [
+    "ef06-cie-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Mudou de forma",
+      "html": "<p>Um cubo de gelo derrete no copo. A água passa do estado sólido ao líquido e continua sendo água. Essa é uma transformação física.</p><p>Cortar papel também muda o material sem formar novas substâncias. Mesmo sem conseguir juntar as fibras como antes, a mudança é física.</p>",
+      "guarde": "Voltar à forma inicial nem sempre é possível em mudanças físicas.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Gelo e ferro em transformação\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"12\" y=\"35\" width=\"70\" height=\"48\" rx=\"8\" fill=\"#b9def3\"/><ellipse cx=\"278\" cy=\"65\" rx=\"53\" ry=\"19\" fill=\"#b9def3\"/><rect x=\"12\" y=\"117\" width=\"70\" height=\"23\" fill=\"#95a5ae\"/><rect x=\"226\" y=\"117\" width=\"104\" height=\"23\" fill=\"#bb6037\"/><text x=\"47\" y=\"24\" text-anchor=\"middle\">Gelo</text><text x=\"278\" y=\"24\" text-anchor=\"middle\">Água líquida</text><text x=\"150\" y=\"65\" text-anchor=\"middle\">fusão →</text><text x=\"47\" y=\"108\" text-anchor=\"middle\">Ferro</text><text x=\"278\" y=\"108\" text-anchor=\"middle\">Com ferrugem</text><text x=\"154\" y=\"134\" text-anchor=\"middle\">oxidação →</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Mudou de composição",
+      "html": "<p>Num portão de ferro exposto à umidade e ao oxigênio, forma-se ferrugem. Ela contém substâncias diferentes do ferro original.</p><p>Na fermentação do pão, leveduras transformam açúcares e liberam gás carbônico. O gás fica preso na massa e ajuda a fazê-la crescer.</p>",
+      "guarde": "Transformações químicas formam novas substâncias."
+    },
+    {
+      "id": "t3",
+      "titulo": "Pistas precisam de contexto",
+      "html": "<p>Bolhas podem indicar formação de gás numa reação. Também aparecem quando a água ferve e vira vapor.</p><p>Compare com uma situação conhecida. Pergunte de onde veio o gás e se o material já estava presente antes da mudança.</p>",
+      "guarde": "Uma pista isolada pode ter mais de uma explicação."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Descreva antes",
+      "texto": "Registre cor, cheiro percebido à distância e estado físico sem provar materiais."
+    },
+    {
+      "titulo": "Separe etapas",
+      "texto": "Ao ler sobre uma vela, distinga a cera que derrete da que queima."
+    },
+    {
+      "titulo": "Teste a explicação",
+      "texto": "Pense em outra causa possível para uma mudança de cor."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06CI02",
+      "enunciado": "O gelo derreteu. Qual substância forma o líquido?",
+      "alternativas": {
+        "A": "Oxigênio",
+        "B": "Hidrogênio",
+        "C": "Água",
+        "D": "Gás carbônico"
+      },
+      "correta": "C",
+      "comentario": "A fusão muda o estado físico. O gelo já era água no estado sólido."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06CI02",
+      "enunciado": "Qual mudança forma novas substâncias?",
+      "alternativas": {
+        "A": "Gelo derretendo",
+        "B": "Vidro quebrando",
+        "C": "Papel rasgando",
+        "D": "Ferro enferrujando"
+      },
+      "correta": "D",
+      "comentario": "O ferro reage com o oxigênio na presença de umidade. A ferrugem contém novos compostos."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06CI02",
+      "enunciado": "Que tipo de mudança ocorre ao amassar uma lata vazia?",
+      "alternativas": {
+        "A": "Física",
+        "B": "Fermentação",
+        "C": "Combustão",
+        "D": "Corrosão"
+      },
+      "correta": "A",
+      "comentario": "Compare o metal antes e depois. A forma mudou, mas amassar não cria outra substância."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06CI02",
+      "enunciado": "Qual gás ajuda a massa a crescer na fermentação do pão?",
+      "alternativas": {
+        "A": "Oxigênio",
+        "B": "Gás carbônico",
+        "C": "Hélio",
+        "D": "Nitrogênio"
+      },
+      "correta": "B",
+      "comentario": "Leveduras transformam açúcares. O gás carbônico produzido fica em bolhas na massa."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06CI02",
+      "enunciado": "Como se chama a passagem da água líquida para gelo?",
+      "alternativas": {
+        "A": "Fusão",
+        "B": "Vaporização",
+        "C": "Condensação",
+        "D": "Solidificação"
+      },
+      "correta": "D",
+      "comentario": "Identifique o estado final, sólido. A passagem de líquido para sólido é solidificação."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06CI02",
+      "enunciado": "Um copo gelado fica molhado por fora. De onde vêm as gotas em um copo sem vazamento?",
+      "alternativas": {
+        "A": "Do vidro que derreteu",
+        "B": "Do vapor de água do ar",
+        "C": "Do gelo que cruzou o vidro",
+        "D": "Do oxigênio que virou água"
+      },
+      "correta": "B",
+      "comentario": "O ar próximo ao copo esfria. Parte do vapor de água se condensa na superfície."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06CI02",
+      "enunciado": "Qual argumento explica por que quebrar um prato é uma mudança física?",
+      "alternativas": {
+        "A": "Os cacos voltam sozinhos à forma inicial.",
+        "B": "O impacto cria outra substância.",
+        "C": "Os cacos mantêm o material do prato.",
+        "D": "A quebra elimina parte da matéria."
+      },
+      "correta": "C",
+      "comentario": "Compare a composição, não a facilidade de reparo. Os pedaços ainda são do mesmo material."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06CI02",
+      "enunciado": "Na água pura em ebulição, do que são feitas principalmente as bolhas que sobem?",
+      "alternativas": {
+        "A": "Vapor de água",
+        "B": "Gás carbônico",
+        "C": "Gás hidrogênio",
+        "D": "Oxigênio puro"
+      },
+      "correta": "A",
+      "comentario": "Na ebulição, a água passa ao estado gasoso dentro do líquido. As bolhas levam esse vapor à superfície."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06CI02",
+      "enunciado": "Ao misturar vinagre e bicarbonato, identifica-se gás carbônico recém-formado. O que sustenta a classificação química?",
+      "alternativas": {
+        "A": "A produção de uma nova substância",
+        "B": "A presença de um líquido inicial",
+        "C": "O uso de um recipiente aberto",
+        "D": "A mistura de dois materiais"
+      },
+      "correta": "A",
+      "comentario": "A identificação do gás recém-formado mostra que houve reação. Só juntar materiais não bastaria."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06CI02",
+      "enunciado": "Qual par apresenta apenas mudanças físicas?",
+      "alternativas": {
+        "A": "Assar pão e moer café",
+        "B": "Queimar lenha e cortar papel",
+        "C": "Oxidar ferro e assar pão",
+        "D": "Moer café e derreter gelo"
+      },
+      "correta": "D",
+      "comentario": "Moer reduz o tamanho dos grãos. Derreter muda o estado da água. Nenhum desses processos exige formar novas substâncias."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06CI02",
+      "enunciado": "Uma maçã cortada escurece por reação com o oxigênio. Como classificar o corte e o escurecimento, nessa ordem?",
+      "alternativas": {
+        "A": "Químico e físico",
+        "B": "Ambos físicos",
+        "C": "Físico e químico",
+        "D": "Ambos químicos"
+      },
+      "correta": "C",
+      "comentario": "O corte separa partes da fruta. Depois, reações na superfície exposta geram compostos de cor escura."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06CI02",
+      "enunciado": "Uma vela apresenta cera líquida junto ao pavio e vapor de cera em combustão. Como interpretar essas duas regiões?",
+      "alternativas": {
+        "A": "Fusão química e queima física",
+        "B": "Fusão física e queima química",
+        "C": "Duas mudanças de estado",
+        "D": "Duas reações de combustão"
+      },
+      "correta": "B",
+      "comentario": "A cera líquida resulta de fusão. Já a queima do vapor consome oxigênio e forma novas substâncias."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06CI02",
+      "enunciado": "Duas massas iguais ficaram pelo mesmo tempo em local morno. Só uma recebeu leveduras e cresceu mais. Para que serve a outra?",
+      "alternativas": {
+        "A": "Comparar o efeito das leveduras",
+        "B": "Medir o efeito de outro forno",
+        "C": "Identificar a massa de cada gás",
+        "D": "Provar que calor impede crescimento"
+      },
+      "correta": "A",
+      "comentario": "Tempo e temperatura foram mantidos iguais. A diferença planejada foi a presença das leveduras."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06CI02",
+      "enunciado": "Água fervente e refrigerante recém-aberto apresentam bolhas. Por que isso não prova uma reação nos dois casos?",
+      "alternativas": {
+        "A": "Toda bolha contém apenas oxigênio.",
+        "B": "O gás sempre nasce de uma reação.",
+        "C": "A água se divide em dois gases ao ferver.",
+        "D": "Pode haver vapor ou gás já dissolvido."
+      },
+      "correta": "D",
+      "comentario": "Na água, há vaporização. No refrigerante, a queda de pressão facilita a saída do gás que já estava dissolvido."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06CI02",
+      "enunciado": "Um tecido ficou azul ao receber tinta. Outro escureceu ao queimar. Qual conclusão usa melhor as evidências?",
+      "alternativas": {
+        "A": "Toda alteração de cor comprova a formação de novos compostos.",
+        "B": "A queima apenas muda o tamanho e a disposição das fibras.",
+        "C": "A tinta pode só cobrir fibras, enquanto a queima forma produtos.",
+        "D": "O tecido tingido sempre passa pela mesma reação da queima."
+      },
+      "correta": "C",
+      "comentario": "A tinta pode transferir uma cor que já existia. Na combustão, o material reage e forma produtos, como gases."
+    }
+  ]
+}

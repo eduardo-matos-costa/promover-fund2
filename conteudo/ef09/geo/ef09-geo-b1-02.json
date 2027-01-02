@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-geo-b1-02",
+  "serie": "ef09",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Europa: diversidade, economia e União Europeia",
+  "subtitulo": "Separe continente, bloco econômico e moeda ao explorar a diversidade europeia.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09GE09",
+      "titulo_aluno": "Diversidade europeia",
+      "descricao_aluno": "Compare países e regiões em população, economia e ambiente."
+    },
+    {
+      "codigo": "EF09GE10",
+      "titulo_aluno": "Indústria e circulação",
+      "descricao_aluno": "Investigue efeitos das fábricas e dos transportes nas redes europeias."
+    }
+  ],
+  "prereqs": [
+    "ef08-geo-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Três mapas diferentes",
+      "html": "<p>A Europa é um continente com muitas línguas, tradições e trajetórias políticas. A União Europeia (UE) é um bloco de países com instituições compartilhadas.</p><p>A zona do euro reúne membros da UE que adotam a moeda comum. Em 2024, França e Alemanha usavam o euro. A Polônia integrava a UE e usava o złoty. A Noruega ficava fora da UE.</p>",
+      "guarde": "Sempre observe o ano do mapa e o que sua legenda representa.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Situação em 2024 de França, Polônia e Noruega em relação à União Europeia e ao euro\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Europa em 2024</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">França → UE e euro</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Polônia → UE e złoty</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Noruega → fora da UE</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Fábricas e redes urbanas",
+      "html": "<p>Em áreas como o Ruhr, na Alemanha, carvão, siderurgia e ferrovias favoreceram a concentração industrial e urbana. Rios e portos conectaram fábricas a mercados.</p><p>Mudanças tecnológicas e o fechamento de minas levaram à busca de novas atividades. Antigas fábricas ganharam usos culturais e de lazer.</p>",
+      "guarde": "A paisagem guarda marcas de diferentes fases da economia."
+    },
+    {
+      "id": "t3",
+      "titulo": "Desafios desiguais",
+      "html": "<p>Em várias regiões europeias, uma parcela crescente de idosos amplia a demanda por cuidados. Migrações também alteram o perfil da população e a vida cultural.</p><p>Uma cidade industrial pode reunir empregos qualificados e bairros expostos à poluição. Dados médios de renda não mostram quem suporta cada impacto.</p>",
+      "guarde": "Compare condições de trabalho, idade e qualidade ambiental em mais de uma escala."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confira a legenda",
+      "texto": "Use mapas distintos para território e instituições."
+    },
+    {
+      "titulo": "Siga a carga",
+      "texto": "Relacione minas, trilhos e portos."
+    },
+    {
+      "titulo": "Compare bairros",
+      "texto": "Verifique se as médias escondem desigualdades."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Qual nome indica um bloco político e econômico?",
+      "alternativas": {
+        "A": "União Europeia",
+        "B": "Europa",
+        "C": "Mar Mediterrâneo",
+        "D": "Península Ibérica"
+      },
+      "correta": "A",
+      "comentario": "A União Europeia reúne países e instituições. As outras expressões identificam espaços geográficos."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Que moeda França e Alemanha compartilhavam em 2024?",
+      "alternativas": {
+        "A": "Euro",
+        "B": "Libra esterlina",
+        "C": "Coroa norueguesa",
+        "D": "Złoty"
+      },
+      "correta": "A",
+      "comentario": "Localize os dois países na zona do euro. Ambos adotavam a moeda comum."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Qual país europeu citado estava fora da UE em 2024?",
+      "alternativas": {
+        "A": "Polônia",
+        "B": "França",
+        "C": "Alemanha",
+        "D": "Noruega"
+      },
+      "correta": "D",
+      "comentario": "A Noruega está na Europa, mas não integrava o bloco no ano indicado."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09GE10",
+      "enunciado": "Que recurso energético favoreceu a industrialização histórica do Ruhr?",
+      "alternativas": {
+        "A": "Carvão mineral",
+        "B": "Algodão",
+        "C": "Madeira tropical",
+        "D": "Cana-de-açúcar"
+      },
+      "correta": "A",
+      "comentario": "A extração de carvão fornecia combustível para atividades industriais da região."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09GE10",
+      "enunciado": "Qual via permitiu transportar grandes cargas por trens entre fábricas e portos?",
+      "alternativas": {
+        "A": "Rodovia",
+        "B": "Hidrovia",
+        "C": "Ciclovia",
+        "D": "Ferrovia"
+      },
+      "correta": "D",
+      "comentario": "Os trens circulam sobre trilhos. A ferrovia articulou áreas industriais e terminais portuários."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "O caso da Polônia em 2024 demonstra qual distinção?",
+      "alternativas": {
+        "A": "Todo país europeu usava a moeda comum.",
+        "B": "Usar o złoty impedia participação na UE.",
+        "C": "A Europa tinha apenas uma moeda em circulação.",
+        "D": "Integrar a UE não exigia já usar o euro."
+      },
+      "correta": "D",
+      "comentario": "A Polônia era membro e conservava moeda própria. Os grupos de países não coincidiam."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09GE10",
+      "enunciado": "Uma mina desativada vira museu. O que isso revela?",
+      "alternativas": {
+        "A": "Retomada da extração no mesmo local",
+        "B": "Novo uso de patrimônio industrial",
+        "C": "Ausência de história industrial na área",
+        "D": "Eliminação da memória do trabalho"
+      },
+      "correta": "B",
+      "comentario": "A estrutura antiga permanece, mas sua função muda. O museu pode preservar experiências do trabalho."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "Qual serviço tende a ganhar demanda quando aumenta o número de idosos que precisam de apoio diário?",
+      "alternativas": {
+        "A": "Creches para recém-nascidos",
+        "B": "Matrículas no ensino infantil",
+        "C": "Cuidados de longa duração",
+        "D": "Berçários em empresas"
+      },
+      "correta": "C",
+      "comentario": "Observe a necessidade descrita. A assistência continuada atende pessoas com dependência em tarefas diárias."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09GE10",
+      "enunciado": "Como uma ligação ferroviária entre regiões pode ampliar trocas culturais?",
+      "alternativas": {
+        "A": "Facilita viagens de artistas e públicos.",
+        "B": "Torna idênticos os idiomas das regiões.",
+        "C": "Impede a circulação de livros impressos.",
+        "D": "Restringe as apresentações às fábricas."
+      },
+      "correta": "A",
+      "comentario": "Artistas, espectadores e materiais podem circular pela rede. Isso permite novos contatos culturais."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "Uma cidade rica tem bairros junto a áreas poluídas. Que indicador esclarece a desigualdade ambiental?",
+      "alternativas": {
+        "A": "Renda média de todo o continente",
+        "B": "Exposição a poluentes por bairro",
+        "C": "Quantidade total de países na UE",
+        "D": "Cotação anual do euro"
+      },
+      "correta": "B",
+      "comentario": "A média geral esconde a distribuição. Compare a exposição nos lugares onde as pessoas vivem."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09GE10",
+      "enunciado": "Por que uma fábrica buscaria proximidade de porto e ferrovia?",
+      "alternativas": {
+        "A": "Para dispensar a entrada de matérias-primas",
+        "B": "Para impedir vendas em outras regiões",
+        "C": "Para evitar qualquer circulação de pessoas",
+        "D": "Para integrar transporte terrestre e marítimo"
+      },
+      "correta": "D",
+      "comentario": "Duas modalidades conectadas facilitam a chegada de insumos e a saída de produtos."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09GE09",
+      "enunciado": "Um mapa de 2024 pinta França e Alemanha, mas deixa Polônia e Noruega sem cor. Qual legenda é compatível com esses quatro casos?",
+      "alternativas": {
+        "A": "Todos os membros da UE",
+        "B": "Membros da zona do euro",
+        "C": "Todos os países europeus",
+        "D": "Países europeus fora da UE"
+      },
+      "correta": "B",
+      "comentario": "A Polônia pertencia ao bloco, mas não usava euro. A Noruega estava fora do bloco. França e Alemanha integravam a zona do euro."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09GE10",
+      "enunciado": "Uma região fecha minas e abre centros tecnológicos. Por que o desemprego pode persistir mesmo com vagas novas?",
+      "alternativas": {
+        "A": "Cada vaga nova atende qualquer trabalhador.",
+        "B": "Minas fechadas continuam contratando o mesmo pessoal.",
+        "C": "As funções podem exigir formação diferente.",
+        "D": "O setor tecnológico dispensa qualquer qualificação."
+      },
+      "correta": "C",
+      "comentario": "Compare habilidades exigidas e experiência anterior. A transição pode requerer formação e apoio à recolocação."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09GE09",
+      "enunciado": "A tem 2 milhões de habitantes e 20% de idosos. B tem 1 milhão e 30%. Como comparar?",
+      "alternativas": {
+        "A": "B tem mais idosos e A tem maior proporção.",
+        "B": "A tem mais idosos e B tem maior proporção.",
+        "C": "A tem mais idosos e maior proporção.",
+        "D": "B tem mais idosos e maior proporção."
+      },
+      "correta": "B",
+      "comentario": "Em A são 400 mil idosos e em B, 300 mil. A participação de 30% em B supera os 20% em A."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09GE10",
+      "enunciado": "Qual estudo avalia benefícios e custos de ampliar um porto industrial?",
+      "alternativas": {
+        "A": "Somar só as receitas das empresas exportadoras",
+        "B": "Registrar apenas os nomes das embarcações",
+        "C": "Cruzar empregos gerados, tráfego e qualidade do ar",
+        "D": "Comparar só a área construída dos depósitos"
+      },
+      "correta": "C",
+      "comentario": "Empregos mostram parte dos benefícios. Tráfego e ar ajudam a avaliar impactos sobre os moradores."
+    }
+  ]
+}

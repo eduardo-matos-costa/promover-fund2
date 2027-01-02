@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef06-ing-b1-01",
+  "serie": "ef06",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Cumprimentos, apresentações e informações pessoais",
+  "subtitulo": "Acompanhe uma conversa entre colegas e aprenda a apresentar uma personagem em inglês.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06LI01",
+      "titulo_aluno": "Primeiras conversas",
+      "descricao_aluno": "Escolher cumprimentos e respostas adequados a cada situação."
+    },
+    {
+      "codigo": "EF06LI02",
+      "titulo_aluno": "Conhecendo colegas",
+      "descricao_aluno": "Perguntar e responder sobre nome, idade, origem e preferências de personagens."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Cheguei à escola",
+      "html": "<p>“Hi!” e “Hello!” são maneiras de dizer “Oi!” e “Olá!”. De manhã, também vale “Good morning!”. À tarde, use “Good afternoon!”.</p><p>Ao chegar à noite, diga “Good evening!”. Para se despedir à noite ou antes de dormir, use “Good night!”.</p>",
+      "guarde": "Observe se a pessoa está chegando ou se despedindo."
+    },
+    {
+      "id": "t2",
+      "titulo": "Prazer em conhecer você",
+      "html": "<p>“What’s your name?” pergunta o nome. Lia pode responder “My name is Lia” ou “I’m Lia”. A forma I’m é a abreviação de I am.</p><p>“Nice to meet you!” significa “Prazer em conhecer você!”. Para retribuir, diga “Nice to meet you, too!”. Aqui, too quer dizer também.</p>",
+      "guarde": "Ao apresentar um colega, experimente “This is Leo”, que significa “Este é o Leo”.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Lia e Ben se apresentam e dizem que é um prazer se conhecer\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(5 3)\"><path d=\"M12 0H251Q263 0 263 12V28Q263 40 251 40H35l-25 10 8 -10Q0 40 0 28V12Q0 0 12 0\" fill=\"#bfece1\"/><text x=\"132\" y=\"26\" text-anchor=\"middle\">Lia: Hi! My name is Lia.</text></g><g transform=\"translate(70 58)\"><path d=\"M12 0H251Q263 0 263 12V28Q263 40 251 40H245l8 10 -25 -10Q0 40 0 28V12Q0 0 12 0\" fill=\"#ffebba\"/><text x=\"132\" y=\"26\" text-anchor=\"middle\">Ben: I’m Ben. Nice to meet you!</text></g><g transform=\"translate(5 113)\"><path d=\"M12 0H251Q263 0 263 12V28Q263 40 251 40H35l-25 10 8 -10Q0 40 0 28V12Q0 0 12 0\" fill=\"#bfece1\"/><text x=\"132\" y=\"26\" text-anchor=\"middle\">Lia: Nice to meet you, too!</text></g></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "De onde vem a personagem?",
+      "html": "<p>“Where are you from?” pergunta a origem. “I’m from Crato” significa “Sou do Crato”. Já “How old are you?” pergunta a idade. “I’m twelve” quer dizer “Tenho doze anos”.</p><p>Para perguntar sobre gostos, use “What do you like?”. Uma resposta possível é “I like music”, ou “Gosto de música”.</p>",
+      "guarde": "Em inglês, usamos I am para dizer a idade."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça uma dupla",
+      "texto": "Use nomes e perfis inventados para praticar os dois lados da conversa."
+    },
+    {
+      "titulo": "Escute a pista",
+      "texto": "Ao ouvir how old, procure uma idade na resposta."
+    },
+    {
+      "titulo": "Troque de turno",
+      "texto": "Depois de responder, use “And you?” para devolver a pergunta."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06LI01",
+      "enunciado": "Qual cumprimento menciona o período da manhã?",
+      "alternativas": {
+        "A": "Good afternoon!",
+        "B": "Good evening!",
+        "C": "Good morning!",
+        "D": "Good night!"
+      },
+      "correta": "C",
+      "comentario": "Morning significa manhã. A expressão Good morning corresponde a bom dia."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06LI02",
+      "enunciado": "Lia ouviu “What’s your name?”. Qual resposta apresenta seu nome?",
+      "alternativas": {
+        "A": "I’m Lia.",
+        "B": "I’m fine.",
+        "C": "I’m eleven.",
+        "D": "I’m here."
+      },
+      "correta": "A",
+      "comentario": "Name significa nome. Depois de I’m, Lia usa o próprio nome para se apresentar."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06LI01",
+      "enunciado": "Ao sair da escola, qual frase significa “Até amanhã”?",
+      "alternativas": {
+        "A": "Nice to meet you!",
+        "B": "See you tomorrow!",
+        "C": "Good morning!",
+        "D": "How are you?"
+      },
+      "correta": "B",
+      "comentario": "Tomorrow significa amanhã. See you indica que a pessoa espera reencontrar o colega."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06LI02",
+      "enunciado": "“I’m from Brazil.” Que informação Ben deu?",
+      "alternativas": {
+        "A": "Idade atual",
+        "B": "Matéria favorita",
+        "C": "Cidade onde mora",
+        "D": "País de origem"
+      },
+      "correta": "D",
+      "comentario": "From indica origem. Brazil identifica o país, sem dizer em qual cidade Ben mora."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06LI01",
+      "enunciado": "Em “Nice to meet you, too!”, qual palavra indica que o sentimento é recíproco?",
+      "alternativas": {
+        "A": "nice",
+        "B": "meet",
+        "C": "you",
+        "D": "too"
+      },
+      "correta": "D",
+      "comentario": "Compare a frase com o cumprimento inicial. A palavra acrescentada, too, significa também."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06LI02",
+      "enunciado": "Que pergunta combina com “I’m thirteen years old”?",
+      "alternativas": {
+        "A": "How old are you?",
+        "B": "How are you?",
+        "C": "Where are you from?",
+        "D": "What do you like?"
+      },
+      "correta": "A",
+      "comentario": "Thirteen years old indica treze anos. A pergunta sobre idade começa com How old."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06LI01",
+      "enunciado": "Ben entra em uma reunião às 19h e cumprimenta a turma. Qual expressão marca a chegada à noite?",
+      "alternativas": {
+        "A": "Good night!",
+        "B": "Good evening!",
+        "C": "See you later!",
+        "D": "Good afternoon!"
+      },
+      "correta": "B",
+      "comentario": "A situação é de chegada. Good evening abre a conversa à noite, enquanto Good night costuma encerrá-la."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06LI02",
+      "enunciado": "“Where are you from?” Como uma personagem do Ceará pode informar seu estado de origem?",
+      "alternativas": {
+        "A": "I’m in Ceará.",
+        "B": "I like Ceará.",
+        "C": "I’m from Ceará.",
+        "D": "I visit Ceará."
+      },
+      "correta": "C",
+      "comentario": "Procure a palavra from na pergunta e na resposta. In informa localização, que pode ser diferente da origem."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06LI01",
+      "enunciado": "Lia quer apresentar o colega Tom a Bia. O que ela diz?",
+      "alternativas": {
+        "A": "Bia, this is Tom.",
+        "B": "Bia, I’m Tom.",
+        "C": "Tom, I’m Bia.",
+        "D": "Bia, where is Tom?"
+      },
+      "correta": "A",
+      "comentario": "Lia se dirige a Bia e usa this is para apresentar outra pessoa. I’m apresentaria quem está falando."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06LI02",
+      "enunciado": "“Do you like soccer?” Qual resposta confirma o gosto pelo esporte citado?",
+      "alternativas": {
+        "A": "No, I prefer tennis.",
+        "B": "Yes, I love music.",
+        "C": "No, I don’t like it.",
+        "D": "Yes, I love soccer."
+      },
+      "correta": "D",
+      "comentario": "Soccer é futebol. Procure uma resposta afirmativa que mantenha o assunto e expresse gosto pelo esporte."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06LI01",
+      "enunciado": "“I’m fine, thanks. And you?” O que a pessoa faz depois de dizer que está bem?",
+      "alternativas": {
+        "A": "Pede o nome do colega.",
+        "B": "Pergunta como o colega está.",
+        "C": "Apresenta outro estudante.",
+        "D": "Informa de onde veio."
+      },
+      "correta": "B",
+      "comentario": "And you significa E você. A expressão retoma a pergunta sobre como a pessoa está."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06LI02",
+      "enunciado": "Nina diz “I’m from Recife, but I live in Sobral”. Como responder por Nina a “Where are you from?” e depois a “Where do you live?”",
+      "alternativas": {
+        "A": "I’m from Sobral. I live in Recife.",
+        "B": "I’m from Recife. I live in Recife.",
+        "C": "I’m from Recife. I live in Sobral.",
+        "D": "I’m from Sobral. I live in Sobral."
+      },
+      "correta": "C",
+      "comentario": "From introduz Recife como origem. Depois de but, a expressão live in indica Sobral como residência atual."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06LI01",
+      "enunciado": "Complete a conversa entre novos colegas. “Hi, I’m Leo.” “___” “Nice to meet you, too, Eva!”",
+      "alternativas": {
+        "A": "Hi, I’m Leo. Nice to meet you!",
+        "B": "Hi, I’m Eva. Nice to meet you!",
+        "C": "Bye, Eva. See you tomorrow!",
+        "D": "Hi, I’m Eva. How old are you?"
+      },
+      "correta": "B",
+      "comentario": "A fala final chama a colega de Eva. O uso de too mostra que ela já disse Nice to meet you."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06LI02",
+      "enunciado": "“Tom is twelve. His sister Mia is fourteen. They’re from Natal.” Mia responde por si mesma sobre idade e origem. O que ela diz?",
+      "alternativas": {
+        "A": "I’m fourteen. I’m from Natal.",
+        "B": "I’m twelve. I’m from Natal.",
+        "C": "I’m fourteen. I’m from Tom.",
+        "D": "I’m twelve. I’m from Mia."
+      },
+      "correta": "A",
+      "comentario": "Localize a idade ligada a Mia, fourteen. They inclui os dois irmãos, então Natal é a origem de ambos."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06LI02",
+      "enunciado": "Depois de “I’m from Fortaleza”, Jo diz “Me too! But I’m eleven, and you’re twelve”. Qual conclusão combina com o diálogo?",
+      "alternativas": {
+        "A": "A origem, e ambos têm onze anos.",
+        "B": "A origem, e Jo é mais velho.",
+        "C": "A origem, e Jo é mais novo.",
+        "D": "A origem, e ambos têm doze anos."
+      },
+      "correta": "C",
+      "comentario": "Me too retoma a origem em Fortaleza. Jo diz I’m eleven, onze anos, enquanto o colega tem doze."
+    }
+  ]
+}

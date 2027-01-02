@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef06-ing-b1-03",
+  "serie": "ef06",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Vocabulário escolar, números e dias da semana",
+  "subtitulo": "Leia avisos em inglês para descobrir o que levar e quando participar de cada atividade.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06LI07",
+      "titulo_aluno": "Leitura de avisos",
+      "descricao_aluno": "Usar títulos, formato e palavras conhecidas para identificar a finalidade de textos escolares."
+    },
+    {
+      "codigo": "EF06LI16",
+      "titulo_aluno": "Rotina escolar",
+      "descricao_aluno": "Reconhecer materiais, quantidades e dias da semana em inglês."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Dentro da mochila",
+      "html": "<p>Backpack é mochila. Na lista “one book, two notebooks, three pencils”, há um livro, dois cadernos e três lápis.</p><p>Um estojo, pencil case, pode guardar uma borracha, eraser, e uma régua, ruler. Observe como pencil ganha outro sentido quando faz parte de pencil case.</p>",
+      "guarde": "Leia a expressão inteira antes de traduzir cada palavra."
+    },
+    {
+      "id": "t2",
+      "titulo": "Um número pode mudar a lista",
+      "html": "<p>Compare thirteen (13) e thirty (30), fourteen (14) e forty (40), fifteen (15) e fifty (50). Repare na diferença entre os finais teen e ty.</p><p>Nos números de 21 a 29, junte twenty à unidade com hífen. Por exemplo, twenty-one significa 21 e twenty-six significa 26.</p>",
+      "guarde": "No plural regular, acrescente s ao nome do material, como em two books."
+    },
+    {
+      "id": "t3",
+      "titulo": "Qual é o plano da semana?",
+      "html": "<p>Monday, Tuesday, Wednesday, Thursday e Friday são segunda, terça, quarta, quinta e sexta-feira. Saturday é sábado e Sunday é domingo.</p><p>Um timetable organiza horários. Um aviso com “Bring your notebook on Friday” pede que você leve o caderno na sexta-feira.</p>",
+      "guarde": "Em inglês, os dias da semana começam com letra maiúscula. Use on antes do dia em frases como “Art is on Monday”.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Agenda da mochila com livro na segunda, régua na quarta e dois lápis na sexta\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M41 57V42Q61 19 81 42V57\" fill=\"none\" stroke=\"#2d586c\" stroke-width=\"8\"/><rect x=\"12\" y=\"47\" width=\"98\" height=\"111\" rx=\"25\" fill=\"#277478\"/><rect x=\"21\" y=\"96\" width=\"80\" height=\"47\" rx=\"9\" fill=\"#ffdfa1\"/><text x=\"61\" y=\"23\" text-anchor=\"middle\">Backpack</text><text x=\"61\" y=\"125\" text-anchor=\"middle\">School</text><text x=\"223\" y=\"21\" text-anchor=\"middle\">Monday</text><rect x=\"118\" y=\"26\" width=\"214\" height=\"27\" rx=\"7\" fill=\"#d5eee9\"/><text x=\"223\" y=\"45\" text-anchor=\"middle\">one book</text><text x=\"223\" y=\"75\" text-anchor=\"middle\">Wednesday</text><rect x=\"118\" y=\"80\" width=\"214\" height=\"27\" rx=\"7\" fill=\"#d5eee9\"/><text x=\"223\" y=\"99\" text-anchor=\"middle\">one ruler</text><text x=\"223\" y=\"129\" text-anchor=\"middle\">Friday</text><rect x=\"118\" y=\"134\" width=\"214\" height=\"27\" rx=\"7\" fill=\"#d5eee9\"/><text x=\"223\" y=\"153\" text-anchor=\"middle\">two pencils</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Agrupe as palavras",
+      "texto": "Em two pencil cases, conte dois estojos, não dois lápis."
+    },
+    {
+      "titulo": "Confira o final",
+      "texto": "Destaque teen em sixteen e ty em sixty antes de escolher entre 16 e 60."
+    },
+    {
+      "titulo": "Leia o título",
+      "texto": "Procure pistas como School timetable antes de examinar as linhas de um quadro."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06LI16",
+      "enunciado": "Qual objeto é um notebook em uma lista de materiais de papelaria em inglês?",
+      "alternativas": {
+        "A": "Estojo",
+        "B": "Caderno",
+        "C": "Apontador",
+        "D": "Lápis"
+      },
+      "correta": "B",
+      "comentario": "Nessa lista, notebook é o caderno usado para anotações. Book sozinho significa livro."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06LI16",
+      "enunciado": "Qual dia corresponde a Friday?",
+      "alternativas": {
+        "A": "Quinta-feira",
+        "B": "Segunda-feira",
+        "C": "Terça-feira",
+        "D": "Sexta-feira"
+      },
+      "correta": "D",
+      "comentario": "Recite a sequência a partir de Monday. Friday é o quinto dia nessa sequência, a sexta-feira."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06LI16",
+      "enunciado": "Quantos lápis há em “three pencils”?",
+      "alternativas": {
+        "A": "3",
+        "B": "2",
+        "C": "13",
+        "D": "30"
+      },
+      "correta": "A",
+      "comentario": "Three representa três. A palavra pencils informa quais objetos estão sendo contados."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06LI16",
+      "enunciado": "Qual palavra indica uma régua?",
+      "alternativas": {
+        "A": "Eraser",
+        "B": "Book",
+        "C": "Ruler",
+        "D": "Backpack"
+      },
+      "correta": "C",
+      "comentario": "A régua usada para medir é ruler. Eraser é a borracha usada para apagar."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06LI07",
+      "enunciado": "Um quadro tem o título “School timetable” e colunas com dias e horas. Para que serve?",
+      "alternativas": {
+        "A": "Consultar horários de aulas",
+        "B": "Escolher um lanche da cantina",
+        "C": "Comparar preços de livros",
+        "D": "Encontrar objetos perdidos"
+      },
+      "correta": "A",
+      "comentario": "Timetable indica uma grade de horários. As colunas com dias e horas confirmam essa função."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06LI16",
+      "enunciado": "“Bring your pencil case.” O que deve ser levado?",
+      "alternativas": {
+        "A": "O lápis",
+        "B": "O estojo",
+        "C": "O caderno",
+        "D": "O livro"
+      },
+      "correta": "B",
+      "comentario": "Leia pencil case como uma expressão. Ela nomeia o recipiente em que se guardam os lápis."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06LI16",
+      "enunciado": "A lista pede “fourteen rulers”. Quantas réguas são necessárias?",
+      "alternativas": {
+        "A": "40",
+        "B": "4",
+        "C": "44",
+        "D": "14"
+      },
+      "correta": "D",
+      "comentario": "O final teen em fourteen indica 14. Compare com forty, que vale 40."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06LI07",
+      "enunciado": "“Lost and Found — Blue backpack — Ask at the school office.” Que problema esse aviso ajuda a resolver?",
+      "alternativas": {
+        "A": "Comprar uma mochila nova",
+        "B": "Agendar uma visita à escola",
+        "C": "Consultar o horário da biblioteca",
+        "D": "Recuperar uma mochila perdida"
+      },
+      "correta": "D",
+      "comentario": "Lost and Found indica achados e perdidos. O aviso descreve a mochila e orienta a procurar a secretaria."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06LI16",
+      "enunciado": "O clube se reúne no dia seguinte a Wednesday. Qual é esse dia?",
+      "alternativas": {
+        "A": "Tuesday",
+        "B": "Saturday",
+        "C": "Thursday",
+        "D": "Monday"
+      },
+      "correta": "C",
+      "comentario": "Wednesday é quarta-feira. Avance um dia na sequência para chegar a Thursday, quinta-feira."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06LI07",
+      "enunciado": "“Art class • Tuesday • Bring two pencils.” Uma colega quer saber o que pôr na mochila. Que trecho responde à dúvida?",
+      "alternativas": {
+        "A": "Art class",
+        "B": "Bring two pencils",
+        "C": "Tuesday",
+        "D": "Art class • Tuesday"
+      },
+      "correta": "B",
+      "comentario": "Procure o pedido iniciado por Bring, que significa leve ou traga. O restante indica dois lápis."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06LI16",
+      "enunciado": "Uma caixa contém “twenty-one erasers”. Depois de retirar uma borracha, quantas restam em inglês?",
+      "alternativas": {
+        "A": "Twelve",
+        "B": "Twenty-two",
+        "C": "Twenty",
+        "D": "Thirty"
+      },
+      "correta": "C",
+      "comentario": "Twenty-one vale 21. Retire uma unidade para obter 20, escrito twenty."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06LI07",
+      "enunciado": "“Science club — New day! Thursday, not Tuesday. Same time, 3 p.m.” O que mudou?",
+      "alternativas": {
+        "A": "O dia passou de terça para quinta.",
+        "B": "O dia passou de quinta para terça.",
+        "C": "A hora passou das três para as cinco.",
+        "D": "A hora passou das cinco para as três."
+      },
+      "correta": "A",
+      "comentario": "New day anuncia mudança de dia. Not Tuesday exclui terça e Same time confirma que o horário continua igual."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06LI16",
+      "enunciado": "Cada uma de seis equipes recebe “two books and three pencils”. Qual lista atende às seis equipes sem sobras?",
+      "alternativas": {
+        "A": "Eighteen books and twelve pencils",
+        "B": "Twelve books and eighteen pencils",
+        "C": "Eight books and nine pencils",
+        "D": "Twelve books and sixteen pencils"
+      },
+      "correta": "B",
+      "comentario": "Multiplique 6 por 2 para obter 12 livros e 6 por 3 para obter 18 lápis. Leia doze como twelve e dezoito como eighteen."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06LI07",
+      "enunciado": "Um cartaz diz “Book fair • Friday • 9 a.m.”. Outro informa “Book fair update • Same day • New time: 10 a.m.”. Qual anotação reúne os dados atuais?",
+      "alternativas": {
+        "A": "Friday, 10 a.m.",
+        "B": "Friday, 9 a.m.",
+        "C": "Thursday, 10 a.m.",
+        "D": "Thursday, 9 a.m."
+      },
+      "correta": "A",
+      "comentario": "Update indica uma atualização. Preserve Friday por causa de Same day e substitua o horário antigo por 10 a.m."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06LI07",
+      "enunciado": "Leia “Monday: bring a ruler. Wednesday: bring a notebook. Friday: bring both.” O que separar para a sexta-feira?",
+      "alternativas": {
+        "A": "Um livro e uma régua",
+        "B": "Um caderno e um lápis",
+        "C": "Duas réguas e um livro",
+        "D": "Uma régua e um caderno"
+      },
+      "correta": "D",
+      "comentario": "Both significa ambos. Retome os dois itens anteriores, ruler e notebook, para montar a lista de sexta."
+    }
+  ]
+}

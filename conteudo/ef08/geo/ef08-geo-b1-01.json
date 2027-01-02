@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef08-geo-b1-01",
+  "serie": "ef08",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "População mundial: crescimento, pirâmides e migrações",
+  "subtitulo": "Leia formas de gráficos e descubra por que muda o número de moradores.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08GE01",
+      "titulo_aluno": "Caminhos humanos",
+      "descricao_aluno": "Relacione deslocamentos a condições naturais e históricas."
+    },
+    {
+      "codigo": "EF08GE03",
+      "titulo_aluno": "Mudanças na população",
+      "descricao_aluno": "Interprete idades, nascimentos, mortes e migrações."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Caminhos pelo mundo",
+      "html": "<p>Grupos humanos saíram da África em diferentes épocas e alcançaram outros continentes. Água, relevo e clima influenciaram rotas e ocupações.</p><p>Em períodos mais recentes, guerras, redes familiares e empregos motivaram deslocamentos. O tráfico atlântico forçou milhões de africanos a cruzar o oceano.</p>",
+      "guarde": "Investigue as condições da viagem antes de supor que houve escolha."
+    },
+    {
+      "id": "t2",
+      "titulo": "Entradas e saídas",
+      "html": "<p>Quem chega para morar é imigrante no destino e emigrante na origem. Entradas menos saídas dão o <strong>saldo migratório</strong>.</p><p>Nascimentos menos mortes dão o crescimento natural. Se nascem 80, morrem 50 e o saldo migratório é −10, a população cresce 20.</p>",
+      "guarde": "Some crescimento natural e saldo migratório no mesmo período."
+    },
+    {
+      "id": "t3",
+      "titulo": "Uma fotografia das idades",
+      "html": "<p>Na pirâmide etária, a base representa os mais jovens. Os lados costumam separar a população por sexo. Barras maiores indicam mais pessoas ou maior participação, conforme a escala.</p><p>Uma base proporcionalmente estreita pode indicar menos nascimentos recentes. Um topo mais largo em proporção sugere maior presença de idosos.</p>",
+      "guarde": "Confira se a escala mostra pessoas ou porcentagens.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Dois perfis em porcentagens com grupos jovens embaixo e idosos acima\" font-family=\"Arial\" font-size=\"14\" fill=\"#133744\"><text x=\"75\" y=\"22\" text-anchor=\"middle\">Mais jovem</text><rect x=\"65.08\" y=\"33\" width=\"19.84\" height=\"34\" fill=\"#9ddcd6\"/><text x=\"75\" y=\"55\" text-anchor=\"middle\">8%</text><rect x=\"8.040000000000006\" y=\"77\" width=\"133.92\" height=\"34\" fill=\"#9ddcd6\"/><text x=\"75\" y=\"99\" text-anchor=\"middle\">54%</text><rect x=\"27.880000000000003\" y=\"121\" width=\"94.24\" height=\"34\" fill=\"#9ddcd6\"/><text x=\"75\" y=\"143\" text-anchor=\"middle\">38%</text><text x=\"265\" y=\"22\" text-anchor=\"middle\">Mais envelhecido</text><rect x=\"232.76\" y=\"33\" width=\"64.48\" height=\"34\" fill=\"#9ddcd6\"/><text x=\"265\" y=\"55\" text-anchor=\"middle\">26%</text><rect x=\"193.07999999999998\" y=\"77\" width=\"143.84\" height=\"34\" fill=\"#9ddcd6\"/><text x=\"265\" y=\"99\" text-anchor=\"middle\">58%</text><rect x=\"245.16\" y=\"121\" width=\"39.68\" height=\"34\" fill=\"#9ddcd6\"/><text x=\"265\" y=\"143\" text-anchor=\"middle\">16%</text><text x=\"170\" y=\"55\" text-anchor=\"middle\">65+</text><text x=\"170\" y=\"99\" text-anchor=\"middle\">15–64</text><text x=\"170\" y=\"143\" text-anchor=\"middle\">0–14</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marque o lugar",
+      "texto": "Defina o território antes de contar entradas."
+    },
+    {
+      "titulo": "Desenhe setas",
+      "texto": "Faça uma seta saindo e outra chegando."
+    },
+    {
+      "titulo": "Cheque a legenda",
+      "texto": "Compare faixas com os mesmos limites de idade."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08GE01",
+      "enunciado": "De qual continente partiram grandes dispersões antigas de humanos modernos?",
+      "alternativas": {
+        "A": "Europa",
+        "B": "América",
+        "C": "Oceania",
+        "D": "África"
+      },
+      "correta": "D",
+      "comentario": "A origem africana dos humanos modernos ajuda a entender rotas posteriores para outros continentes."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08GE03",
+      "enunciado": "Quem chega a outro país para morar é visto pelo destino como quê?",
+      "alternativas": {
+        "A": "Imigrante",
+        "B": "Emigrante",
+        "C": "Turista",
+        "D": "Visitante temporário"
+      },
+      "correta": "A",
+      "comentario": "Use o destino como referência. A pessoa entra para estabelecer residência."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08GE03",
+      "enunciado": "Que grupo aparece na base da pirâmide etária convencional?",
+      "alternativas": {
+        "A": "Mais idosos",
+        "B": "Somente adultos",
+        "C": "Somente migrantes",
+        "D": "Mais jovens"
+      },
+      "correta": "D",
+      "comentario": "Leia de baixo para cima. As idades menores aparecem na base."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08GE03",
+      "enunciado": "Que diferença mede o crescimento natural?",
+      "alternativas": {
+        "A": "Entradas menos saídas",
+        "B": "Nascimentos menos mortes",
+        "C": "Mortes menos entradas",
+        "D": "Saídas menos nascimentos"
+      },
+      "correta": "B",
+      "comentario": "Conte os nascimentos e retire os óbitos. A migração entra em outra parcela."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08GE01",
+      "enunciado": "Qual fator físico pode favorecer povoamentos em regiões secas?",
+      "alternativas": {
+        "A": "Oferta de emprego",
+        "B": "Rede familiar",
+        "C": "Água disponível",
+        "D": "Acordo de comércio"
+      },
+      "correta": "C",
+      "comentario": "A pergunta pede uma condição natural. A água favorece consumo e cultivo."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08GE03",
+      "enunciado": "Em um ano chegaram 320 pessoas e saíram 470. Qual o saldo migratório?",
+      "alternativas": {
+        "A": "150",
+        "B": "−150",
+        "C": "790",
+        "D": "−790"
+      },
+      "correta": "B",
+      "comentario": "Faça entradas menos saídas. O saldo é negativo porque saíram mais pessoas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08GE01",
+      "enunciado": "Que deslocamento foi forçado pelo tráfico atlântico?",
+      "alternativas": {
+        "A": "Travessia de africanos escravizados",
+        "B": "Viagem de férias de comerciantes",
+        "C": "Intercâmbio escolar entre países",
+        "D": "Mudança voluntária para estudar"
+      },
+      "correta": "A",
+      "comentario": "A captura e o transporte sob violência retiravam a liberdade de decidir sobre a viagem."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08GE03",
+      "enunciado": "Uma cidade teve 700 nascimentos e 550 mortes. Sem migrações, como variou?",
+      "alternativas": {
+        "A": "Diminuiu 150",
+        "B": "Cresceu 1 250",
+        "C": "Cresceu 150",
+        "D": "Diminuiu 550"
+      },
+      "correta": "C",
+      "comentario": "Retire 550 de 700. Como não há fluxo migratório, o saldo natural é a variação total."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08GE01",
+      "enunciado": "Uma família sai de Sobral e vai morar em Fortaleza para ficar perto dos avós. Que fator orienta essa migração interna?",
+      "alternativas": {
+        "A": "Rede de parentesco",
+        "B": "Barreira montanhosa",
+        "C": "Conflito internacional",
+        "D": "Expansão de fronteira"
+      },
+      "correta": "A",
+      "comentario": "A mudança ocorre dentro do Brasil. A proximidade desejada dos avós revela o vínculo familiar."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08GE03",
+      "enunciado": "A parcela com 65 anos ou mais passou de 8% a 14%. Qual conclusão é segura?",
+      "alternativas": {
+        "A": "Dobrou a quantidade de idosos.",
+        "B": "Aumentou a participação de idosos.",
+        "C": "Caiu o número total de moradores.",
+        "D": "A migração deixou de existir."
+      },
+      "correta": "B",
+      "comentario": "As porcentagens indicam participação. Para conhecer quantidades absolutas, faltam os totais."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08GE01",
+      "enunciado": "Por que duas regiões de clima semelhante podem ter ocupações diferentes?",
+      "alternativas": {
+        "A": "Tiveram redes de transporte distintas.",
+        "B": "O clima determina sozinho a ocupação.",
+        "C": "A mesma temperatura iguala os empregos.",
+        "D": "O relevo anula decisões econômicas."
+      },
+      "correta": "A",
+      "comentario": "Considere a história de cada lugar. Vias de circulação podem atrair atividades e moradores."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08GE03",
+      "enunciado": "Numa cidade com 5 000 pessoas, nasceram 90, morreram 40, chegaram 30 e saíram 100. Qual o novo total?",
+      "alternativas": {
+        "A": "5 020",
+        "B": "4 980",
+        "C": "5 120",
+        "D": "4 930"
+      },
+      "correta": "B",
+      "comentario": "Some 50 de saldo natural e −70 de migração. A perda líquida é de 20 pessoas."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08GE03",
+      "enunciado": "Em A, 20% de 10 mil habitantes são jovens. Em B, são 15% de 20 mil. Onde há mais jovens e qual a diferença?",
+      "alternativas": {
+        "A": "A, mil a mais",
+        "B": "B, dois mil a mais",
+        "C": "B, mil a mais",
+        "D": "A, quinhentos a mais"
+      },
+      "correta": "C",
+      "comentario": "Calcule 0,20 × 10 000 = 2 000 e 0,15 × 20 000 = 3 000. Compare as quantidades."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08GE03",
+      "enunciado": "Uma região cresceu 300 pessoas apesar de 100 mortes a mais que nascimentos. Qual foi o saldo migratório?",
+      "alternativas": {
+        "A": "+200",
+        "B": "−400",
+        "C": "−200",
+        "D": "+400"
+      },
+      "correta": "D",
+      "comentario": "O saldo natural foi −100. Para terminar com +300, a migração precisa compensar 100 e acrescentar 300."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08GE03",
+      "enunciado": "A faixa de 20 a 29 anos aumentou perto de uma universidade nova. Como testar a hipótese de atração de estudantes?",
+      "alternativas": {
+        "A": "Contar nascimentos apenas no ano atual",
+        "B": "Somar moradores sem separar idades",
+        "C": "Comparar apenas o tamanho dos prédios",
+        "D": "Cruzar origem, idade e motivo da mudança"
+      },
+      "correta": "D",
+      "comentario": "A idade identifica o grupo. Origem e motivo ajudam a distinguir chegada para estudo de outros fatores."
+    }
+  ]
+}

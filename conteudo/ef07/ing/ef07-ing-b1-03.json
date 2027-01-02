@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-ing-b1-03",
+  "serie": "ef07",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Conectores temporais e compreensão de textos narrativos",
+  "subtitulo": "Use conectores e pronomes para reconstruir a sequência de uma história em inglês.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07LI07",
+      "titulo_aluno": "Fio da narrativa",
+      "descricao_aluno": "Relacionar partes do texto para identificar a sequência e o sentido da história."
+    },
+    {
+      "codigo": "EF07LI18",
+      "titulo_aluno": "Pronomes em contexto",
+      "descricao_aluno": "Distinguir quem pratica uma ação de quem ou do que é retomado como objeto."
+    }
+  ],
+  "prereqs": [
+    "ef07-ing-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma história em quatro passos",
+      "html": "<p>“First, we packed our bags. Then, we walked to the beach. After that, we played volleyball. Finally, we went home.”</p><p>Primeiro, arrumamos as bolsas. Depois, fomos a pé à praia. Em seguida, jogamos vôlei. Por fim, voltamos para casa.</p>",
+      "guarde": "First abre a sequência. Then e after that dão continuidade. Finally indica o último passo.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Sequência da ida à praia com First, Then, After that e Finally\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M16 20V148\" stroke=\"#126554\" stroke-width=\"3\"/><circle cx=\"16\" cy=\"20\" r=\"7\" fill=\"#197664\"/><text x=\"73\" y=\"26\" text-anchor=\"middle\">First</text><text x=\"232\" y=\"26\" text-anchor=\"middle\">packed our bags</text><circle cx=\"16\" cy=\"62\" r=\"7\" fill=\"#197664\"/><text x=\"73\" y=\"68\" text-anchor=\"middle\">Then</text><text x=\"232\" y=\"68\" text-anchor=\"middle\">walked to the beach</text><circle cx=\"16\" cy=\"104\" r=\"7\" fill=\"#197664\"/><text x=\"73\" y=\"110\" text-anchor=\"middle\">After that</text><text x=\"232\" y=\"110\" text-anchor=\"middle\">played volleyball</text><circle cx=\"16\" cy=\"146\" r=\"7\" fill=\"#197664\"/><text x=\"73\" y=\"152\" text-anchor=\"middle\">Finally</text><text x=\"232\" y=\"152\" text-anchor=\"middle\">went home</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "A primeira frase conta o começo?",
+      "html": "<p>“Before I left, I called Leo.” Antes de sair, liguei para Leo. A saída aparece primeiro no texto, mas a ligação aconteceu antes.</p><p>“After I called Leo, I left.” A ordem das palavras mudou, mas a ligação ainda veio antes da saída. While liga ações que se sobrepõem no tempo.</p>",
+      "guarde": "Marque as ações e use before, after ou while para relacioná-las."
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem encontrou quem?",
+      "html": "<p>“Lia saw Tom. She called him.” She retoma Lia, que ligou. Him retoma Tom, que recebeu a ligação. Se Tom ligou para Lia, diga “He called her”.</p><p>Em “We found the keys and put them in a bag”, we indica quem agiu. Them retoma as chaves. Para uma só chave, use it.</p>",
+      "guarde": "Compare os pares I/me, he/him, she/her, we/us e they/them. O primeiro funciona como sujeito e o segundo como objeto. You e it mantêm a forma."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Desenhe uma linha",
+      "texto": "Coloque cada ação em um papel e organize os papéis pela ordem dos fatos."
+    },
+    {
+      "titulo": "Faça a troca",
+      "texto": "Substitua o pronome pelo nome e veja se o sentido se mantém."
+    },
+    {
+      "titulo": "Procure simultaneidade",
+      "texto": "Ao ler while, procure duas ações que aconteceram ao mesmo tempo."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07LI07",
+      "enunciado": "Que palavra costuma abrir uma sequência de ações?",
+      "alternativas": {
+        "A": "Finally",
+        "B": "Yesterday",
+        "C": "Meanwhile",
+        "D": "First"
+      },
+      "correta": "D",
+      "comentario": "First significa primeiro. Ela situa a ação inicial em uma sequência ordenada."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07LI07",
+      "enunciado": "“Finally, we went home.” O que finally indica nessa frase?",
+      "alternativas": {
+        "A": "Ação inicial",
+        "B": "Lugar da viagem",
+        "C": "Última etapa",
+        "D": "Pessoa que voltou"
+      },
+      "correta": "C",
+      "comentario": "Finally significa por fim. A volta para casa encerra a sequência."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07LI07",
+      "enunciado": "“After lunch, we played.” Quando ocorreu a brincadeira?",
+      "alternativas": {
+        "A": "Depois do almoço",
+        "B": "Antes do almoço",
+        "C": "Durante o almoço",
+        "D": "No lugar do almoço"
+      },
+      "correta": "A",
+      "comentario": "After significa depois de. O almoço é a referência para localizar a brincadeira."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07LI18",
+      "enunciado": "“Bia found a coin. She kept it.” O que it retoma?",
+      "alternativas": {
+        "A": "Bia",
+        "B": "A moeda",
+        "C": "A bolsa",
+        "D": "O caminho"
+      },
+      "correta": "B",
+      "comentario": "A coin significa uma moeda. It substitui esse objeto singular na frase seguinte."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07LI18",
+      "enunciado": "“Tom saw Lia. He waved.” Quem acenou?",
+      "alternativas": {
+        "A": "Lia",
+        "B": "Tom",
+        "C": "Os dois",
+        "D": "O narrador"
+      },
+      "correta": "B",
+      "comentario": "He retoma Tom no relato. A ação de acenar está ligada a esse sujeito."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07LI07",
+      "enunciado": "“Before Nina opened the box, she read the note.” O que Nina fez primeiro?",
+      "alternativas": {
+        "A": "Abriu a caixa",
+        "B": "Escreveu o bilhete",
+        "C": "Leu o bilhete",
+        "D": "Fechou a caixa"
+      },
+      "correta": "C",
+      "comentario": "Before indica que a leitura ocorreu antes da abertura. A primeira ação citada não foi a primeira realizada."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07LI18",
+      "enunciado": "“My friends arrived. I greeted ___.” Qual pronome retoma os amigos?",
+      "alternativas": {
+        "A": "them",
+        "B": "they",
+        "C": "we",
+        "D": "he"
+      },
+      "correta": "A",
+      "comentario": "My friends está no plural e recebe o cumprimento. Use them como objeto de greeted."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07LI07",
+      "enunciado": "“While I was reading, Ana was drawing.” Como as ações se relacionam?",
+      "alternativas": {
+        "A": "O desenho terminou antes da leitura.",
+        "B": "A leitura começou depois de o desenho terminar.",
+        "C": "As ações ocorreram em dias diferentes.",
+        "D": "Aconteceram ao mesmo tempo."
+      },
+      "correta": "D",
+      "comentario": "While significa enquanto. As duas atividades estavam em andamento em um intervalo comum."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07LI18",
+      "enunciado": "“Rui called me. Then I called him.” Quem recebeu a segunda ligação?",
+      "alternativas": {
+        "A": "Rui",
+        "B": "O narrador",
+        "C": "Um grupo de amigos",
+        "D": "Uma colega de Rui"
+      },
+      "correta": "A",
+      "comentario": "Na segunda frase, I indica quem ligou. Him recupera Rui como destinatário da ligação."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07LI07",
+      "enunciado": "“First we washed the fruit. Then we cut it. Finally we made juice.” Qual foi a etapa intermediária?",
+      "alternativas": {
+        "A": "Lavar a fruta",
+        "B": "Preparar o suco",
+        "C": "Cortar a fruta",
+        "D": "Comprar a fruta"
+      },
+      "correta": "C",
+      "comentario": "Localize then entre first e finally. O verbo cut indica que a fruta foi cortada."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07LI18",
+      "enunciado": "“Ana and I waited outside. The teacher saw ___.” Qual pronome inclui Ana e quem narra?",
+      "alternativas": {
+        "A": "we",
+        "B": "us",
+        "C": "her",
+        "D": "them"
+      },
+      "correta": "B",
+      "comentario": "Ana and I corresponde a we como sujeito. Depois de saw, o grupo recebe a ação e vira us."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07LI07",
+      "enunciado": "“After we ate, we left. Before we ate, we washed our hands.” Qual é a ordem dos fatos?",
+      "alternativas": {
+        "A": "Comer, sair, lavar as mãos",
+        "B": "Sair, lavar as mãos, comer",
+        "C": "Lavar as mãos, sair, comer",
+        "D": "Lavar as mãos, comer, sair"
+      },
+      "correta": "D",
+      "comentario": "Use a refeição como referência. Before coloca a lavagem antes dela e after situa a saída depois."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07LI18",
+      "enunciado": "“Leo gave Bia a map. She showed it to us.” Quem mostrou o quê e a quem?",
+      "alternativas": {
+        "A": "Leo mostrou o mapa apenas a Bia.",
+        "B": "Bia mostrou o mapa ao grupo do narrador.",
+        "C": "Bia mostrou o grupo ao dono do mapa.",
+        "D": "O narrador mostrou o mapa a Leo."
+      },
+      "correta": "B",
+      "comentario": "She retoma Bia e it retoma map. To us indica que o grupo de quem narra viu o mapa."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07LI07",
+      "enunciado": "“Finally, we found the dog. Earlier, we had searched the park. First, we asked the neighbors.” Qual é a ordem cronológica?",
+      "alternativas": {
+        "A": "Perguntar aos vizinhos, procurar no parque, encontrar o cão",
+        "B": "Encontrar o cão, procurar no parque, perguntar aos vizinhos",
+        "C": "Procurar no parque, encontrar o cão, perguntar aos vizinhos",
+        "D": "Perguntar aos vizinhos, encontrar o cão, procurar no parque"
+      },
+      "correta": "A",
+      "comentario": "First marca a pergunta inicial. Earlier leva a busca para antes do encontro e finally confirma o desfecho."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07LI18",
+      "enunciado": "“The girls saw Ben and called him. He helped them.” Qual versão troca os pronomes por nomes sem alterar os papéis?",
+      "alternativas": {
+        "A": "Ben called the girls. The girls helped Ben.",
+        "B": "The girls called Ben. The girls helped Ben.",
+        "C": "The girls called Ben. Ben helped the girls.",
+        "D": "Ben called the girls. Ben helped the girls."
+      },
+      "correta": "C",
+      "comentario": "Him e He retomam Ben em posições diferentes. Them retoma as meninas, que receberam a ajuda."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "versao": 1,
+  "id": "ef06-geo-b1-02",
+  "serie": "ef06",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Orientação, pontos cardeais e coordenadas geográficas",
+  "subtitulo": "Use a rosa dos ventos, as coordenadas e a escala para planejar um caminho.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06GE08",
+      "titulo_aluno": "Distâncias no mapa",
+      "descricao_aluno": "Usar referências de direção e medir distâncias com escalas gráficas e numéricas."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Para onde fica?",
+      "html": "<p>Localize a seta do norte. Com o norte para cima, o sul fica abaixo, o leste à direita e o oeste à esquerda.</p><p>Entre norte e leste fica o nordeste. Os outros pontos colaterais são sudeste, sudoeste e noroeste. Ao girar o papel, acompanhe a seta.</p>",
+      "guarde": "A direção depende da orientação do mapa."
+    },
+    {
+      "id": "t2",
+      "titulo": "Um endereço em graus",
+      "html": "<p>A latitude mede a distância angular ao Equador, de 0° a 90° para norte ou sul. A longitude parte do meridiano de Greenwich e vai até 180° para leste ou oeste.</p><p>Leia 4° S, 38° O assim: quatro graus ao sul do Equador e 38 graus a oeste de Greenwich.</p>",
+      "guarde": "Leia primeiro a latitude e depois a longitude nesta atividade.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Rosa dos ventos com oito direções e grade com um ponto a 4 graus sul e 38 graus oeste\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M76 30V138M23 84H129M39 47L113 121M39 121L113 47\" stroke=\"#287570\" stroke-width=\"2\"/><path d=\"M76 28L68 83H84Z\" fill=\"#b33e25\"/><text x=\"76\" y=\"24\" text-anchor=\"middle\">N</text><text x=\"121.96194077712559\" y=\"43.03805922287441\" text-anchor=\"middle\">NE</text><text x=\"141\" y=\"89\" text-anchor=\"middle\">L</text><text x=\"121.96194077712559\" y=\"134.9619407771256\" text-anchor=\"middle\">SE</text><text x=\"76.00000000000001\" y=\"154\" text-anchor=\"middle\">S</text><text x=\"30.038059222874416\" y=\"134.9619407771256\" text-anchor=\"middle\">SO</text><text x=\"11\" y=\"89.00000000000001\" text-anchor=\"middle\">O</text><text x=\"30.038059222874402\" y=\"43.03805922287442\" text-anchor=\"middle\">NO</text><path d=\"M208 37H328V141H208ZM268 37V141M208 89H328\" stroke=\"#41767a\" fill=\"none\"/><circle cx=\"268\" cy=\"89\" r=\"6\" fill=\"#b33e25\"/><text x=\"208\" y=\"25\" text-anchor=\"middle\">40° O</text><text x=\"180\" y=\"43\" text-anchor=\"middle\">2° S</text><text x=\"268\" y=\"25\" text-anchor=\"middle\">38° O</text><text x=\"180\" y=\"95\" text-anchor=\"middle\">4° S</text><text x=\"328\" y=\"25\" text-anchor=\"middle\">36° O</text><text x=\"180\" y=\"147\" text-anchor=\"middle\">6° S</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Quanto vale um centímetro?",
+      "html": "<p>Na escala 1:10.000, cada centímetro no mapa representa 10.000 centímetros no terreno. Divida por 100 para obter 100 metros.</p><p>Na escala gráfica, use a barra como régua. Se uma barra vale 200 m, um trecho com duas barras e meia mede 500 m.</p>",
+      "guarde": "Multiplique a medida no mapa pelo valor representado por unidade."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marque a partida",
+      "texto": "Para ir da escola ao posto, comece a leitura na escola."
+    },
+    {
+      "titulo": "Cheque as letras",
+      "texto": "N e S acompanham latitudes. L e O acompanham longitudes."
+    },
+    {
+      "titulo": "Some as curvas",
+      "texto": "Divida um caminho com esquinas em trechos e some as medidas antes de converter."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06GE08",
+      "enunciado": "Com o norte para cima, qual direção fica à direita no mapa?",
+      "alternativas": {
+        "A": "Leste",
+        "B": "Oeste",
+        "C": "Sul",
+        "D": "Norte"
+      },
+      "correta": "A",
+      "comentario": "Localize o norte no alto. Um quarto de volta no sentido horário leva ao leste."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06GE08",
+      "enunciado": "Qual ponto colateral fica entre o sul e o oeste?",
+      "alternativas": {
+        "A": "Sudeste",
+        "B": "Noroeste",
+        "C": "Nordeste",
+        "D": "Sudoeste"
+      },
+      "correta": "D",
+      "comentario": "Combine as duas direções vizinhas. Entre sul e oeste fica o sudoeste."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06GE08",
+      "enunciado": "Qual linha corresponde à latitude de 0°?",
+      "alternativas": {
+        "A": "Meridiano de Greenwich",
+        "B": "Equador",
+        "C": "Trópico de Capricórnio",
+        "D": "Círculo Polar Ártico"
+      },
+      "correta": "B",
+      "comentario": "A latitude começa no Equador. Ele separa os hemisférios Norte e Sul."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06GE08",
+      "enunciado": "Em 6° S, 40° O, qual é a longitude?",
+      "alternativas": {
+        "A": "6° S",
+        "B": "40° L",
+        "C": "40° O",
+        "D": "6° N"
+      },
+      "correta": "C",
+      "comentario": "Procure a medida para leste ou oeste. A letra O acompanha os 40 graus a oeste de Greenwich."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06GE08",
+      "enunciado": "Cada centímetro representa 200 m. Quanto representam 3 cm?",
+      "alternativas": {
+        "A": "600 m",
+        "B": "203 m",
+        "C": "400 m",
+        "D": "800 m"
+      },
+      "correta": "A",
+      "comentario": "Conte três trechos de 200 m. A soma de 200 + 200 + 200 resulta em 600 m."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06GE08",
+      "enunciado": "A praça está a nordeste da escola. Em que direção fica a escola vista da praça?",
+      "alternativas": {
+        "A": "Sudeste",
+        "B": "Noroeste",
+        "C": "Nordeste",
+        "D": "Sudoeste"
+      },
+      "correta": "D",
+      "comentario": "Inverta os dois sentidos para fazer a volta. Norte vira sul e leste vira oeste."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06GE08",
+      "enunciado": "Na escala 1:50.000, qual distância real corresponde a 1 cm?",
+      "alternativas": {
+        "A": "50 m",
+        "B": "5 km",
+        "C": "500 m",
+        "D": "50 km"
+      },
+      "correta": "C",
+      "comentario": "Um centímetro representa 50.000 cm. Divida por 100 para converter a medida em 500 m."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06GE08",
+      "enunciado": "Uma barra gráfica inteira representa 4 km. Um traçado mede uma barra e meia. Quanto vale?",
+      "alternativas": {
+        "A": "2 km",
+        "B": "6 km",
+        "C": "4,5 km",
+        "D": "8 km"
+      },
+      "correta": "B",
+      "comentario": "Metade de 4 km vale 2 km. Some essa metade à barra inteira para obter 6 km."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06GE08",
+      "enunciado": "Do ponto 5° S, 39° O, uma equipe segue pelo mesmo meridiano até 2° S, 39° O. Que direção tomou?",
+      "alternativas": {
+        "A": "Norte",
+        "B": "Sul",
+        "C": "Leste",
+        "D": "Oeste"
+      },
+      "correta": "A",
+      "comentario": "A longitude ficou igual. A latitude sul diminuiu porque a equipe se aproximou do Equador pelo sul."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06GE08",
+      "enunciado": "Uma trilha mede 2 cm até a ponte e mais 5 cm até o lago. Cada centímetro vale 300 m. Qual a distância total?",
+      "alternativas": {
+        "A": "1,5 km",
+        "B": "0,9 km",
+        "C": "2,1 km",
+        "D": "7,3 km"
+      },
+      "correta": "C",
+      "comentario": "Some os trechos para obter 7 cm. Multiplique por 300 m e converta 2.100 m em 2,1 km."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06GE08",
+      "enunciado": "Num mapa girado, a seta norte aponta para a direita da folha. Para onde aponta o leste?",
+      "alternativas": {
+        "A": "Para cima",
+        "B": "Para a esquerda",
+        "C": "Para a direita",
+        "D": "Para baixo"
+      },
+      "correta": "D",
+      "comentario": "Parta da direita, onde está o norte. Gire um quarto de volta no sentido horário e chegará à parte inferior da folha."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06GE08",
+      "enunciado": "Uma estrada de 3 km mede 6 cm no mapa. Qual é a escala numérica?",
+      "alternativas": {
+        "A": "1:5.000",
+        "B": "1:50.000",
+        "C": "1:18.000",
+        "D": "1:300.000"
+      },
+      "correta": "B",
+      "comentario": "Converta 3 km em 300.000 cm. Divida por 6 para descobrir que 1 cm corresponde a 50.000 cm."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06GE08",
+      "enunciado": "No mapa A, um trecho mede 4 cm na escala 1:25.000. No B, outro mede 3 cm na escala 1:40.000. Qual é mais longo no terreno?",
+      "alternativas": {
+        "A": "A, por 200 m",
+        "B": "B, por 200 m",
+        "C": "B, por 400 m",
+        "D": "A, por 100 m"
+      },
+      "correta": "B",
+      "comentario": "Em A, multiplique 4 por 250 m para obter 1.000 m. Em B, 3 vezes 400 m dão 1.200 m. A diferença é 200 m."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06GE08",
+      "enunciado": "Um mapa de escala 1:20.000 foi ampliado para o dobro da largura e da altura, junto com a barra gráfica. O que vale na cópia?",
+      "alternativas": {
+        "A": "A barra continua válida e 1 cm vale 400 m.",
+        "B": "A barra perde a validade e 1 cm vale 200 m.",
+        "C": "A barra continua válida e 1 cm vale 100 m.",
+        "D": "A barra perde a validade e 1 cm vale 50 m."
+      },
+      "correta": "C",
+      "comentario": "Na folha original, 1 cm valia 200 m. Agora 2 cm representam esses 200 m. A barra cresceu na mesma proporção do desenho."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06GE08",
+      "enunciado": "Num mapa local com norte acima, um posto está 3 cm à esquerda e 2 cm abaixo da escola. Indo pelas duas ruas perpendiculares, a 150 m por centímetro, qual é a posição do posto e o percurso total?",
+      "alternativas": {
+        "A": "Sudoeste e 750 m",
+        "B": "Sudeste e 750 m",
+        "C": "Sudoeste e 450 m",
+        "D": "Noroeste e 300 m"
+      },
+      "correta": "A",
+      "comentario": "Esquerda e abaixo indicam oeste e sul. Pelas ruas, percorrem-se 3 + 2 cm. Multiplique 5 por 150 m para obter 750 m."
+    }
+  ]
+}

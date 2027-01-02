@@ -1,0 +1,284 @@
+{
+  "versao": 1,
+  "id": "ef06-por-b1-03",
+  "serie": "ef06",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Coesão, pontuação e produção de relato",
+  "subtitulo": "Organize uma lembrança para que outra pessoa acompanhe o que aconteceu.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF69LP07",
+      "titulo_aluno": "Planejamento do relato",
+      "descricao_aluno": "Organizar experiências pensando em quem vai ler."
+    },
+    {
+      "codigo": "EF06LP11",
+      "titulo_aluno": "Revisão de frases",
+      "descricao_aluno": "Usar pontuação e retomadas para tornar o texto claro."
+    }
+  ],
+  "prereqs": [
+    "ef06-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Escolha um momento",
+      "html": "<p>Para o mural da escola, conte uma cena que viveu. “Na sexta, fui com a turma à feira de ciências” situa o leitor.</p><p>Escolha um detalhe marcante, como a primeira vez que apresentou um projeto. Conte também como se sentiu.</p>",
+      "guarde": "Pense no leitor ao escolher os detalhes."
+    },
+    {
+      "id": "t2",
+      "titulo": "Ligue os acontecimentos",
+      "html": "<p>“Primeiro, montei a maquete. Depois, expliquei o projeto.” Os conectores ajudam a seguir a ordem dos fatos.</p><p>“Fiquei nervosa, mas continuei.” Aqui, mas indica contraste. Para explicar a causa, experimente “Tremi porque estava nervosa”.</p>",
+      "guarde": "Escolha o conector pela relação entre as ideias.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Meu relato, passo a passo\"><path d=\"M170 24V144\" stroke=\"#195663\" stroke-width=\"3\"/><rect x=\"8\" y=\"4\" width=\"324\" height=\"46\" rx=\"12\" fill=\"#154959\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"white\">Primeiro, montei a maquete.</text><rect x=\"8\" y=\"60\" width=\"324\" height=\"46\" rx=\"12\" fill=\"#D4F1E7\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\">Depois, apresentei o projeto.</text><rect x=\"8\" y=\"116\" width=\"324\" height=\"46\" rx=\"12\" fill=\"#FFEBBD\"/><text x=\"170\" y=\"144\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\">Por fim, ouvi os visitantes.</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Releia como visitante",
+      "html": "<p>“Levei fita, papel e cola.” A vírgula separa itens da lista. Em “A fita acabou”, mantenha sujeito e verbo juntos.</p><p>“Lia encontrou Bia. Ela sorriu.” Se foi Bia quem sorriu, repita o nome para evitar dúvida.</p>",
+      "guarde": "Na revisão, confira quem fez cada ação."
+    },
+    {
+      "id": "t4",
+      "titulo": "Como retomar um nome e chamar alguém",
+      "html": "<p>“Encontrei a chave e guardei-a.” O pronome “a” retoma “a chave”, no feminino singular. Na escrita formal, ele pode vir depois do verbo, ligado por hífen. Para “as chaves”, use “guardei-as”.</p><p>Em “Lia, a feira começou”, o nome de quem chamamos é o vocativo. A vírgula separa o chamado do restante da frase.</p>",
+      "guarde": "Em “Lia chegou”, Lia pratica a ação. Em “Lia, venha aqui”, o nome é um chamado."
+    },
+    {
+      "id": "t5",
+      "titulo": "Sua vez de escrever",
+      "html": "<p>No caderno, escreva um relato curto para o mural da escola. Conte algo que viveu, indique quando e onde aconteceu e explique como se sentiu.</p><p>Peça a um colega que reconte a sequência. Se ele ficou em dúvida sobre quem fez algo ou quando aconteceu, revise o trecho. Confira também a pontuação.</p>",
+      "guarde": "As questões ajudam a revisar escolhas de escrita. Para avaliar seu relato, mostre a versão revisada ao professor."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Trace a sequência",
+      "texto": "Anote três ações na ordem em que aconteceram."
+    },
+    {
+      "titulo": "Confira a voz",
+      "texto": "Em um relato pessoal, procure marcas como “eu”, “fui” e “lembrei”."
+    },
+    {
+      "titulo": "Teste a pausa",
+      "texto": "Procure onde termina uma ideia completa e veja se cabe um ponto."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF69LP07",
+      "enunciado": "Que início indica uma experiência de quem escreve?",
+      "alternativas": {
+        "A": "Chegue cedo à feira.",
+        "B": "A feira abre cedo.",
+        "C": "A turma chegou cedo.",
+        "D": "Cheguei cedo à feira."
+      },
+      "correta": "D",
+      "comentario": "Observe a terminação de cheguei. Ela indica que eu, a pessoa que narra, vivi a ação."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF69LP07",
+      "enunciado": "Que expressão costuma anunciar o encerramento de uma sequência?",
+      "alternativas": {
+        "A": "Antes disso",
+        "B": "Por fim",
+        "C": "No início",
+        "D": "Primeiro"
+      },
+      "correta": "B",
+      "comentario": "Imagine uma lista de etapas. Por fim prepara o leitor para a última delas."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06LP11",
+      "enunciado": "Como terminar uma pergunta direta em “Onde guardei a fita”?",
+      "alternativas": {
+        "A": "Interrogação",
+        "B": "Ponto final",
+        "C": "Dois-pontos",
+        "D": "Vírgula"
+      },
+      "correta": "A",
+      "comentario": "A pessoa quer descobrir o lugar. Feche a pergunta direta com o sinal de interrogação."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06LP11",
+      "enunciado": "Qual lista está pontuada corretamente?",
+      "alternativas": {
+        "A": "Levei, lápis cola e fita.",
+        "B": "Levei lápis cola, e fita.",
+        "C": "Levei lápis, cola e fita.",
+        "D": "Levei lápis cola e, fita."
+      },
+      "correta": "C",
+      "comentario": "Identifique os três materiais. Separe os dois primeiros com vírgula e ligue o último com e."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF69LP07",
+      "enunciado": "Que trecho situa o relato no tempo?",
+      "alternativas": {
+        "A": "Perto da janela",
+        "B": "Com minha prima",
+        "C": "Na segunda-feira",
+        "D": "De mochila azul"
+      },
+      "correta": "C",
+      "comentario": "Pergunte quando ocorreu a cena. Só a referência ao dia responde a essa pergunta."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06LP11",
+      "enunciado": "“Peguei a caixa e guardei a caixa.” Como evitar a repetição na escrita formal?",
+      "alternativas": {
+        "A": "Peguei a caixa e guardei-o.",
+        "B": "Peguei a caixa e guardei-as.",
+        "C": "Peguei a caixa e guardei-os.",
+        "D": "Peguei a caixa e guardei-a."
+      },
+      "correta": "D",
+      "comentario": "Caixa é feminino singular. Escolha o pronome a e ligue-o ao verbo com hífen."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF69LP07",
+      "enunciado": "“Queria correr, ___ o chão estava molhado.” Qual palavra destaca um obstáculo à vontade de correr?",
+      "alternativas": {
+        "A": "mas",
+        "B": "portanto",
+        "C": "pois",
+        "D": "quando"
+      },
+      "correta": "A",
+      "comentario": "Compare a intenção com o risco de escorregar. Mas introduz a dificuldade que contrasta com o desejo."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06LP11",
+      "enunciado": "Qual versão mantém sujeito e verbo unidos e marca o chamado a Rui?",
+      "alternativas": {
+        "A": "Rui a turma, chegou.",
+        "B": "Rui, a turma chegou.",
+        "C": "Rui, a turma, chegou.",
+        "D": "Rui a, turma chegou."
+      },
+      "correta": "B",
+      "comentario": "Separe Rui, a pessoa chamada, com vírgula. Leia o restante sem separar a turma de chegou."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF69LP07",
+      "enunciado": "Que frase explica a causa do atraso?",
+      "alternativas": {
+        "A": "Atrasei porque perdi o ônibus.",
+        "B": "Atrasei e avisei minha mãe.",
+        "C": "Atrasei, mas entrei na sala.",
+        "D": "Atrasei quando chovia."
+      },
+      "correta": "A",
+      "comentario": "Pergunte por que houve atraso. Perder o ônibus é a causa apresentada depois de porque."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF69LP07",
+      "enunciado": "“Antes de subir ao palco, respirei fundo. Depois da apresentação, sorri.” Qual foi a ordem?",
+      "alternativas": {
+        "A": "Subi, respirei, sorri.",
+        "B": "Sorri, subi, respirei.",
+        "C": "Respirei, subi, sorri.",
+        "D": "Respirei, sorri, subi."
+      },
+      "correta": "C",
+      "comentario": "Antes coloca a respiração no início. O sorriso veio após a apresentação, portanto encerra a série."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06LP11",
+      "enunciado": "“Minha equipe apresentou o robô ela recebeu aplausos.” Qual revisão mantém duas frases completas?",
+      "alternativas": {
+        "A": "Minha equipe. Apresentou o robô ela recebeu aplausos.",
+        "B": "Minha equipe apresentou. O robô ela recebeu aplausos.",
+        "C": "Minha equipe apresentou o robô ela. Recebeu aplausos.",
+        "D": "Minha equipe apresentou o robô. Ela recebeu aplausos."
+      },
+      "correta": "D",
+      "comentario": "A primeira ação termina em robô. Coloque o ponto ali e inicie a segunda frase com Ela."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF69LP07",
+      "enunciado": "“Quando voltei à sala, o ensaio já tinha acabado.” Que versão preserva a ordem dos fatos?",
+      "alternativas": {
+        "A": "Voltei antes de o ensaio terminar.",
+        "B": "O ensaio terminou antes de eu voltar.",
+        "C": "O ensaio terminou enquanto eu voltava pela porta.",
+        "D": "O ensaio começou depois da minha volta."
+      },
+      "correta": "B",
+      "comentario": "O verbo voltei marca a referência. Já tinha acabado indica uma ação concluída antes dessa volta."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06LP11",
+      "enunciado": "“Lara avisou Joana que ela abriria o portão.” Se Joana vai abrir, qual revisão elimina a dúvida?",
+      "alternativas": {
+        "A": "Lara avisou Joana de que ela abriria o portão.",
+        "B": "Lara avisou que Joana abriria o portão.",
+        "C": "Lara disse a Joana que abriria o portão.",
+        "D": "Lara abriria o portão e avisou Joana."
+      },
+      "correta": "B",
+      "comentario": "Substitua o pronome ambíguo pelo nome. Confira se Joana aparece como sujeito de abriria."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF69LP07",
+      "enunciado": "Para leitores de outra escola, como melhorar “Fomos lá e ganhamos” sem inventar fatos, sabendo que a turma venceu a gincana na praça?",
+      "alternativas": {
+        "A": "Fomos à praça e vencemos a gincana.",
+        "B": "Fomos lá e vencemos pela terceira vez.",
+        "C": "Fomos à praça e ganhamos medalhas.",
+        "D": "Fomos ao ginásio e vencemos a gincana."
+      },
+      "correta": "A",
+      "comentario": "Troque lá pelo lugar confirmado e diga o que foi vencido. Não há informação sobre medalhas ou vitórias anteriores."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF69LP07",
+      "enunciado": "“Choveu. O jogo continuou. Voltamos para casa ao final.” Que versão destaca contraste e mantém a volta por último?",
+      "alternativas": {
+        "A": "Choveu, então o jogo continuou. Antes, voltamos.",
+        "B": "Voltamos e depois choveu, mas o jogo continuou.",
+        "C": "Choveu porque o jogo continuou. Depois, voltamos.",
+        "D": "Choveu, mas o jogo continuou. Depois, voltamos."
+      },
+      "correta": "D",
+      "comentario": "Use mas para destacar a continuidade apesar da chuva. Depois situa a volta após o jogo."
+    }
+  ]
+}

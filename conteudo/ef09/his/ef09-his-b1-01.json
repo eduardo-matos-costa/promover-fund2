@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef09-his-b1-01",
+  "serie": "ef09",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Proclamação da República e Primeira República no Brasil",
+  "subtitulo": "Compare mudanças de governo, disputas eleitorais e resistência popular no Brasil.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09HI01",
+      "titulo_aluno": "Mudança de regime",
+      "descricao_aluno": "Analise a passagem da monarquia à república e seus limites."
+    },
+    {
+      "codigo": "EF09HI02",
+      "titulo_aluno": "Primeira República",
+      "descricao_aluno": "Relacione disputas nacionais e experiências locais entre 1889 e 1930."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "1889 e a mudança no poder",
+      "html": "<p>Em 15 de novembro de 1889, um movimento militar liderado por Deodoro da Fonseca derrubou a monarquia. Grupos republicanos civis também atuaram na crise do Império.</p><p>A Constituição de 1891 adotou o federalismo. As antigas províncias tornaram-se estados com maior autonomia e a chefia do país deixou de ser hereditária.</p>",
+      "guarde": "A mudança de regime não resultou de uma votação popular nacional."
+    },
+    {
+      "id": "t2",
+      "titulo": "O voto e as redes locais",
+      "html": "<p>A Constituição excluía analfabetos do voto. As mulheres, em geral, não tinham acesso às eleições. A abolição em 1888 não garantiu terra e renda à população liberta.</p><p>No coronelismo, chefes locais negociavam apoio eleitoral em troca de favores e recursos. Dependência econômica, pressão e fraude podiam limitar a escolha dos eleitores.</p>",
+      "guarde": "Investigue quem podia votar e em que condições escolhia."
+    },
+    {
+      "id": "t3",
+      "titulo": "Resistências em várias regiões",
+      "html": "<p>Na Bahia, o Exército destruiu Canudos em 1897 após campanhas contra a comunidade liderada por Antônio Conselheiro. No Rio, a Revolta da Vacina de 1904 ocorreu em meio a reformas urbanas autoritárias.</p><p>No Ceará, a Sedição de Juazeiro em 1914 envolveu disputas políticas que levaram à queda do governo de Franco Rabelo. Em 1930, um movimento armado depôs Washington Luís e encerrou a Primeira República.</p>",
+      "guarde": "As disputas locais tinham causas próprias e podiam mudar o poder estadual ou nacional.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Linha do tempo da proclamação ao fim da Primeira República\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">1889 → proclamação da República</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">1891 → Constituição federal</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">1897 → destruição de Canudos</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">1930 → deposição de Washington Luís</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Separe os marcos",
+      "texto": "Distinga abolição, proclamação e Constituição."
+    },
+    {
+      "titulo": "Procure os atores",
+      "texto": "Identifique militares, eleitores e lideranças locais."
+    },
+    {
+      "titulo": "Compare relatos",
+      "texto": "Observe como moradores e autoridades narram o mesmo conflito."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09HI01",
+      "enunciado": "Que regime foi derrubado no Brasil em 1889?",
+      "alternativas": {
+        "A": "República federal",
+        "B": "Monarquia",
+        "C": "República parlamentar",
+        "D": "Estado Novo"
+      },
+      "correta": "B",
+      "comentario": "A proclamação encerrou o Império. A chefia do Estado deixou de passar por herança monárquica."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09HI01",
+      "enunciado": "Qual militar liderou o movimento de 15 de novembro de 1889?",
+      "alternativas": {
+        "A": "Antônio Conselheiro",
+        "B": "Washington Luís",
+        "C": "Deodoro da Fonseca",
+        "D": "Franco Rabelo"
+      },
+      "correta": "C",
+      "comentario": "Associe a deposição de Pedro II à ação militar conduzida por Deodoro."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09HI01",
+      "enunciado": "Em que ano foi promulgada a primeira Constituição republicana brasileira?",
+      "alternativas": {
+        "A": "1888",
+        "B": "1889",
+        "C": "1891",
+        "D": "1930"
+      },
+      "correta": "C",
+      "comentario": "A República foi proclamada em 1889. Sua primeira Constituição veio dois anos depois."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09HI02",
+      "enunciado": "Onde ficava a comunidade de Canudos liderada por Antônio Conselheiro?",
+      "alternativas": {
+        "A": "Bahia",
+        "B": "Ceará",
+        "C": "Paraná",
+        "D": "Rio de Janeiro"
+      },
+      "correta": "A",
+      "comentario": "Localize a comunidade no sertão baiano, alvo de campanhas militares no fim do século XIX."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09HI02",
+      "enunciado": "Que nome se dá à rede de poder entre chefes locais e autoridades apoiada no controle eleitoral?",
+      "alternativas": {
+        "A": "Abolicionismo",
+        "B": "Coronelismo",
+        "C": "Parlamentarismo",
+        "D": "Imigração"
+      },
+      "correta": "B",
+      "comentario": "O coronelismo ligava apoio eleitoral local e acesso a favores e recursos do poder público."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09HI01",
+      "enunciado": "Qual mudança expressa o federalismo de 1891?",
+      "alternativas": {
+        "A": "Maior autonomia dos estados",
+        "B": "Restauração do poder imperial",
+        "C": "Extinção dos governos estaduais",
+        "D": "Retorno das capitanias hereditárias"
+      },
+      "correta": "A",
+      "comentario": "As antigas províncias passaram a estados. O modelo federal distribuiu competências entre eles e a União."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09HI01",
+      "enunciado": "Por que a proclamação não equivaleu ao voto universal?",
+      "alternativas": {
+        "A": "Toda a população elegeu o primeiro governo.",
+        "B": "Os estados foram impedidos de realizar eleições.",
+        "C": "Continuaram restrições à participação eleitoral.",
+        "D": "A abolição passou a depender do voto de 1891."
+      },
+      "correta": "C",
+      "comentario": "A Constituição excluía pessoas analfabetas e a participação das mulheres era em geral impedida. A mudança de regime manteve barreiras."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09HI02",
+      "enunciado": "Um fazendeiro ameaça retirar o trabalho de quem votar contra seu candidato. Que mecanismo aparece?",
+      "alternativas": {
+        "A": "Livre disputa de projetos",
+        "B": "Coerção por dependência econômica",
+        "C": "Garantia de sigilo pelo empregador",
+        "D": "Participação sem pressão externa"
+      },
+      "correta": "B",
+      "comentario": "O risco de perder renda condiciona a escolha. Essa é uma forma de pressão sobre o eleitor."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09HI02",
+      "enunciado": "Qual contexto ajuda a entender a Revolta da Vacina além da vacinação obrigatória?",
+      "alternativas": {
+        "A": "Combates em Canudos no mesmo bairro",
+        "B": "Demolições e intervenções autoritárias no Rio",
+        "C": "Disputa pelo governo de Juazeiro no Rio",
+        "D": "Transferência da capital para Brasília"
+      },
+      "correta": "B",
+      "comentario": "As reformas alteravam moradias e rotinas. A imposição de medidas agravou tensões urbanas já existentes."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09HI02",
+      "enunciado": "Qual consequência da Sedição de Juazeiro mostra sua dimensão estadual?",
+      "alternativas": {
+        "A": "Derrubada do imperador Pedro II",
+        "B": "Promulgação da Constituição de 1891",
+        "C": "Fim da Primeira República em 1930",
+        "D": "Queda do governo de Franco Rabelo"
+      },
+      "correta": "D",
+      "comentario": "A mobilização ligada a Juazeiro atingiu o comando político do Ceará em 1914."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09HI01",
+      "enunciado": "Como ordenar os fatos do mais antigo ao mais recente?",
+      "alternativas": {
+        "A": "República, abolição, Constituição de 1891",
+        "B": "Constituição de 1891, República, abolição",
+        "C": "Abolição, República, Constituição de 1891",
+        "D": "Abolição, Constituição de 1891, República"
+      },
+      "correta": "C",
+      "comentario": "Associe os marcos a 1888, 1889 e 1891. Leia as datas em ordem crescente."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09HI01",
+      "enunciado": "Uma charge mostra uma urna cercada por trabalhadores sem liberdade para escolher. Qual contradição ela sugere?",
+      "alternativas": {
+        "A": "Ausência de eleições por causa do federalismo",
+        "B": "Fim do voto após a abolição da escravidão",
+        "C": "Garantia de participação política igualitária",
+        "D": "Existência de eleições com autonomia limitada"
+      },
+      "correta": "D",
+      "comentario": "A urna indica uma eleição. A pressão sobre os trabalhadores revela a distância entre votar e escolher livremente."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09HI02",
+      "enunciado": "Um jornal chama moradores de Canudos de ameaça. Como avaliar criticamente essa versão?",
+      "alternativas": {
+        "A": "Tratar o rótulo como descrição neutra do grupo",
+        "B": "Usar a data do jornal como prova de imparcialidade",
+        "C": "Aceitar só documentos escritos depois de 1930",
+        "D": "Comparar autoria, interesses e testemunhos diversos"
+      },
+      "correta": "D",
+      "comentario": "O rótulo expressa um ponto de vista. Cruze registros de origens distintas para investigar interesses e silêncios."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09HI02",
+      "enunciado": "Qual comparação entre Canudos e a Revolta da Vacina é adequada?",
+      "alternativas": {
+        "A": "Houve repressão em contextos rurais e urbanos distintos.",
+        "B": "Ambas ocorreram na mesma cidade e no mesmo ano.",
+        "C": "As duas tinham como pauta central um imposto estadual.",
+        "D": "Ambas depuseram o presidente da República."
+      },
+      "correta": "A",
+      "comentario": "Canudos ocorreu no sertão baiano e a revolta de 1904 no Rio. A repressão aproxima experiências com motivações distintas."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09HI01",
+      "enunciado": "Alguém afirma que a República aboliu a escravidão e assegurou terra aos libertos. Que revisão é necessária?",
+      "alternativas": {
+        "A": "A abolição foi em 1891 e distribuiu terras por igual.",
+        "B": "A República começou em 1888 e manteve o cativeiro legal até 1930.",
+        "C": "A abolição aconteceu junto com a queda de Washington Luís.",
+        "D": "A abolição veio antes e o acesso à terra seguiu desigual."
+      },
+      "correta": "D",
+      "comentario": "A escravidão foi abolida em 1888, antes da República. A liberdade jurídica não garantiu redistribuição de terras."
+    }
+  ]
+}

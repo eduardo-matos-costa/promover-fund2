@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-his-b1-03",
+  "serie": "ef07",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Grandes Navegações e o encontro de mundos",
+  "subtitulo": "Compare viagens pelo Atlântico e investigue como elas transformaram relações entre povos.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07HI02",
+      "titulo_aluno": "Conexões entre povos",
+      "descricao_aluno": "Analisar trocas comerciais, relações de poder e deslocamentos forçados."
+    },
+    {
+      "codigo": "EF07HI06",
+      "titulo_aluno": "Rotas marítimas",
+      "descricao_aluno": "Comparar trajetos e objetivos das navegações dos séculos XV e XVI."
+    }
+  ],
+  "prereqs": [
+    "ef07-his-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O comércio já existia",
+      "html": "<p>Muito antes das viagens ibéricas, mercadores africanos, árabes, indianos e de outras origens circulavam pelo Índico. Tecidos e especiarias passavam por vários portos.</p><p>Com apoio das Coroas, navegadores portugueses e espanhóis buscaram ampliar o acesso a mercadorias e controlar rotas. Conhecimentos de vários povos ajudaram nas viagens.</p>",
+      "guarde": "Chegar a uma rede comercial é diferente de criar essa rede."
+    },
+    {
+      "id": "t2",
+      "titulo": "Compare os trajetos",
+      "html": "<p>Em 1492, Colombo navegou para oeste a serviço da Coroa de Castela e chegou ao Caribe. Procurava alcançar a Ásia. As ilhas já eram habitadas.</p><p>Em 1498, a expedição portuguesa de Vasco da Gama alcançou Calicute, na Índia, após contornar o sul da África. Em 1500, a frota de Cabral chegou ao litoral do atual Brasil antes de seguir à Índia.</p>",
+      "guarde": "Distinga o destino planejado dos lugares efetivamente alcançados.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Esquema de trajetos com Colombo rumo ao Caribe e Vasco da Gama pelo sul da África rumo à Índia\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect width=\"340\" height=\"168\" fill=\"#def2fa\"/><path d=\"M13 38L47 50 30 81 55 97 26 151 6 89ZM168 52L229 58 213 91 204 133 175 91 149 78ZM164 42L177 12 330 12 298 94 274 49Z\" fill=\"#dcc89c\"/><path d=\"M160 39Q95 23 43 69l5-11m-5 11 12-1\" fill=\"none\" stroke=\"#994622\" stroke-width=\"3\"/><path d=\"M160 42Q102 122 196 148Q260 147 287 90l-10 6m10-6 1 11\" stroke=\"#17638a\" fill=\"none\" stroke-width=\"3\"/><text x=\"68\" y=\"23\" text-anchor=\"middle\">1492</text><text x=\"54\" y=\"88\" text-anchor=\"middle\">Caribe</text><text x=\"201\" y=\"29\" text-anchor=\"middle\">Europa</text><text x=\"190\" y=\"78\" text-anchor=\"middle\">África</text><text x=\"302\" y=\"65\" text-anchor=\"middle\">Índia</text><text x=\"105\" y=\"141\" text-anchor=\"middle\">1498</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem contou o encontro?",
+      "html": "<p>Os contatos envolveram trocas, alianças, conflitos e conquistas. Povos indígenas atuaram de formas diversas, inclusive negociando e resistindo à ocupação.</p><p>O tráfico atlântico escravizou e deslocou à força milhões de africanos ao longo dos séculos. Chamar toda travessia de viagem voluntária apaga essa violência.</p>",
+      "guarde": "Leia os relatos de bordo junto de vestígios locais e narrativas dos povos envolvidos."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Siga a costa",
+      "texto": "No mapa, procure a passagem do Atlântico ao Índico pelo sul da África."
+    },
+    {
+      "titulo": "Confira o verbo",
+      "texto": "Pergunte de quem é o ponto de vista ao ler “descobriu”."
+    },
+    {
+      "titulo": "Separe trajetos",
+      "texto": "Anote partida, direção e chegada de cada expedição."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07HI06",
+      "enunciado": "A que região chegou Colombo em 1492?",
+      "alternativas": {
+        "A": "Índia",
+        "B": "Caribe",
+        "C": "Japão",
+        "D": "Sul da África"
+      },
+      "correta": "B",
+      "comentario": "Separe objetivo e chegada. A expedição buscava a Ásia, mas alcançou ilhas do Caribe."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07HI06",
+      "enunciado": "Quem comandou a expedição portuguesa que chegou à Índia em 1498?",
+      "alternativas": {
+        "A": "Vasco da Gama",
+        "B": "Cristóvão Colombo",
+        "C": "Pedro Álvares Cabral",
+        "D": "Martinho Lutero"
+      },
+      "correta": "A",
+      "comentario": "Associe a data de 1498 ao trajeto pelo sul da África. Vasco da Gama comandou essa expedição."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07HI02",
+      "enunciado": "Qual produto era uma especiaria valorizada no comércio com a Ásia?",
+      "alternativas": {
+        "A": "Minério de ferro",
+        "B": "Madeira de construção",
+        "C": "Pimenta-do-reino",
+        "D": "Lã de ovelha"
+      },
+      "correta": "C",
+      "comentario": "Especiarias incluem produtos vegetais usados para temperar alimentos. A pimenta-do-reino é um exemplo."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07HI06",
+      "enunciado": "Que oceano Colombo atravessou rumo ao oeste em 1492?",
+      "alternativas": {
+        "A": "Índico",
+        "B": "Pacífico",
+        "C": "Ártico",
+        "D": "Atlântico"
+      },
+      "correta": "D",
+      "comentario": "Localize a Europa e o Caribe. A travessia entre essas regiões ocorreu pelo Atlântico."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07HI02",
+      "enunciado": "Quem vivia nas ilhas do Caribe antes da chegada de Colombo?",
+      "alternativas": {
+        "A": "Colonizadores ingleses do século XVII",
+        "B": "Tripulantes da frota de Cabral",
+        "C": "Funcionários da Coroa portuguesa",
+        "D": "Povos indígenas, como os taínos"
+      },
+      "correta": "D",
+      "comentario": "As ilhas tinham sociedades próprias antes de 1492. Entre seus habitantes estavam os taínos."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07HI06",
+      "enunciado": "Qual sequência representa a viagem de Vasco da Gama até a Índia?",
+      "alternativas": {
+        "A": "Atlântico, sul da África, Índico",
+        "B": "Índico, Caribe, Atlântico",
+        "C": "Atlântico, Caribe, Pacífico",
+        "D": "Pacífico, norte da Europa, Índico"
+      },
+      "correta": "A",
+      "comentario": "Siga a costa africana para o sul. Ao contornar o continente, a expedição entrou no Índico."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07HI02",
+      "enunciado": "O que a presença de mercadores em Calicute antes de 1498 mostra?",
+      "alternativas": {
+        "A": "O porto foi criado pela primeira frota portuguesa.",
+        "B": "Os produtos locais circulavam apenas por terra.",
+        "C": "Existiam redes comerciais anteriores à chegada portuguesa.",
+        "D": "Os portugueses já controlavam todos os portos locais."
+      },
+      "correta": "C",
+      "comentario": "Compare as datas. A atividade comercial anterior mostra que a frota chegou a uma rede já existente."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07HI06",
+      "enunciado": "Que objetivo aproximou as viagens de Colombo e Vasco da Gama?",
+      "alternativas": {
+        "A": "Chegar à Índia seguindo a mesma costa",
+        "B": "Buscar acesso marítimo a mercados asiáticos",
+        "C": "Estabelecer uma capital no Caribe",
+        "D": "Atravessar o Pacífico partindo da África"
+      },
+      "correta": "B",
+      "comentario": "Compare as intenções, não apenas os destinos. Ambos buscavam caminhos marítimos para a Ásia por direções diferentes."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07HI02",
+      "enunciado": "Qual expressão descreve melhor a travessia de africanos escravizados no tráfico atlântico?",
+      "alternativas": {
+        "A": "Turismo comercial",
+        "B": "Migração por escolha livre",
+        "C": "Deslocamento forçado",
+        "D": "Intercâmbio entre estudantes"
+      },
+      "correta": "C",
+      "comentario": "As pessoas foram privadas da liberdade e transportadas sob violência. O termo forçado identifica essa condição."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07HI06",
+      "enunciado": "Qual evento ocorreu entre a viagem de Colombo de 1492 e a chegada de Cabral ao atual Brasil em 1500?",
+      "alternativas": {
+        "A": "Chegada de Vasco da Gama à Índia",
+        "B": "Início do Concílio de Trento",
+        "C": "Ato de Supremacia na Inglaterra",
+        "D": "Tomada de Constantinopla em 1453"
+      },
+      "correta": "A",
+      "comentario": "Procure uma data maior que 1492 e menor que 1500. A chegada à Índia em 1498 atende aos dois limites."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07HI02",
+      "enunciado": "Um diário descreve objetos trocados na praia. O que é preciso investigar para entender o sentido da troca para os moradores locais?",
+      "alternativas": {
+        "A": "Apenas a distância até o porto europeu",
+        "B": "Os usos e valores locais dos objetos",
+        "C": "Somente a quantidade de velas do navio",
+        "D": "A altura do mastro principal da frota"
+      },
+      "correta": "B",
+      "comentario": "O diário registra o olhar de quem escreveu. Investigar os usos locais permite considerar outros sentidos atribuídos aos objetos."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07HI06",
+      "enunciado": "Um mapa mostra uma seta da Europa ao Caribe e outra que contorna a África até a Índia. Qual legenda distingue corretamente intenção e resultado?",
+      "alternativas": {
+        "A": "Ambas buscavam o Caribe, mas só a segunda chegou lá.",
+        "B": "A primeira chegou à Índia e a segunda ao Caribe.",
+        "C": "As duas alcançaram a Índia por oceanos diferentes.",
+        "D": "Ambas buscavam a Ásia, mas só a segunda chegou lá."
+      },
+      "correta": "D",
+      "comentario": "Compare os pontos finais das setas com o objetivo asiático. O Caribe pertence à América e a Índia fica na Ásia."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07HI02",
+      "enunciado": "Um relato europeu chama um litoral de vazio. Escavações revelam moradias anteriores à chegada da frota. Como interpretar os dados?",
+      "alternativas": {
+        "A": "Rever a ideia de ausência de ocupação e investigar as datas.",
+        "B": "Concluir que as casas foram erguidas pela própria frota.",
+        "C": "Aceitar o relato escrito como superior aos vestígios.",
+        "D": "Atribuir todas as casas a um único povo sem outras pistas."
+      },
+      "correta": "A",
+      "comentario": "As moradias indicam ocupação anterior. A datação ajuda a distinguir a história local do que o visitante percebeu naquele momento."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07HI02",
+      "enunciado": "Dois povos fizeram escolhas distintas diante de uma frota. Um negociou e o outro resistiu. O que essa comparação permite afirmar?",
+      "alternativas": {
+        "A": "A negociação prova que todos aceitaram a colonização.",
+        "B": "A resistência mostra que nunca houve trocas comerciais.",
+        "C": "As respostas variaram conforme os interesses e contextos locais.",
+        "D": "As decisões locais foram idênticas em todo o litoral."
+      },
+      "correta": "C",
+      "comentario": "Compare as ações registradas. Elas demonstram escolhas diferentes e impedem generalizar uma resposta para todos os povos."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07HI06",
+      "enunciado": "Um roteiro diz que em 1500 a frota de Cabral terminou a viagem na América. Que revisão preserva a ordem dos acontecimentos?",
+      "alternativas": {
+        "A": "A frota chegou à Índia e depois avistou o Brasil em 1492.",
+        "B": "A frota alcançou o Caribe e voltou a Portugal em 1498.",
+        "C": "A frota passou pelo Brasil após retornar da Índia em 1492.",
+        "D": "A frota chegou ao atual Brasil e depois seguiu para a Índia."
+      },
+      "correta": "D",
+      "comentario": "Identifique a escala no litoral americano em 1500. A viagem prosseguiu pelo sul da África em direção ao Índico."
+    }
+  ]
+}

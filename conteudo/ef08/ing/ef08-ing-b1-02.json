@@ -1,0 +1,265 @@
+{
+  "versao": 1,
+  "id": "ef08-ing-b1-02",
+  "serie": "ef08",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Comparativos e superlativos em inglês",
+  "subtitulo": "Compare alturas, preços e preferências de um grupo.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08LI15",
+      "titulo_aluno": "Comparar características",
+      "descricao_aluno": "Expresse igualdade, diferenças e extremos em inglês."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Dois pontos de comparação",
+      "html": "<p>Em Ana is taller than Lia, Ana é mais alta que Lia. Muitos adjetivos curtos recebem <strong>-er</strong>. Use than para apresentar o outro termo.</p><p>Para igualdade, use as ... as. My bag is as heavy as yours indica que as bolsas têm o mesmo peso.</p>",
+      "guarde": "Em big, dobre o g em bigger. Em happy, troque y por i em happier.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Três blocos crescentes mostram big, bigger e the biggest\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"6\" y=\"92\" width=\"105\" height=\"38\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"58\" y=\"152\" text-anchor=\"middle\">big</text><rect x=\"117\" y=\"52\" width=\"105\" height=\"78\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"169\" y=\"152\" text-anchor=\"middle\">bigger</text><rect x=\"228\" y=\"12\" width=\"105\" height=\"118\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"280\" y=\"152\" text-anchor=\"middle\">the biggest</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Um destaque no grupo",
+      "html": "<p>The tallest player é o jogador mais alto. Muitos adjetivos curtos recebem -est, como em biggest e happiest.</p><p>Adjetivos longos como expensive usam more expensive para comparar e the most expensive para destacar o preço mais alto.</p>",
+      "guarde": "Less expensive indica preço menor. The least expensive indica o menor preço do grupo."
+    },
+    {
+      "id": "t3",
+      "titulo": "Formas especiais",
+      "html": "<p>Good muda para better e best. Bad muda para worse e worst. Compare This route is better than that one com This is the best route of the three.</p><p>Evite acumular marcas. Para dizer mais rápido, escolha faster, sem acrescentar more.</p>",
+      "guarde": "Descubra se a frase compara dois elementos ou destaca um no grupo."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Observe than",
+      "texto": "Procure o segundo elemento da comparação."
+    },
+    {
+      "titulo": "Faça uma fila",
+      "texto": "Ordene medidas para identificar o extremo."
+    },
+    {
+      "titulo": "Releia o sentido",
+      "texto": "Mais barato e menos caro indicam a mesma direção."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08LI15",
+      "enunciado": "Qual comparativo indica mais alto a partir de tall?",
+      "alternativas": {
+        "A": "taller",
+        "B": "tallest",
+        "C": "shorter",
+        "D": "shortest"
+      },
+      "correta": "A",
+      "comentario": "Tall é curto. Acrescente er para comparar alturas."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08LI15",
+      "enunciado": "Complete “Bia is older ___ Leo”.",
+      "alternativas": {
+        "A": "than",
+        "B": "then",
+        "C": "that",
+        "D": "when"
+      },
+      "correta": "A",
+      "comentario": "Older anuncia uma comparação. Use than antes do segundo nome."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08LI15",
+      "enunciado": "Qual é o comparativo de good?",
+      "alternativas": {
+        "A": "best",
+        "B": "worse",
+        "C": "well",
+        "D": "better"
+      },
+      "correta": "D",
+      "comentario": "A forma é irregular. Use better para comparar e best para o extremo."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08LI15",
+      "enunciado": "Em “the smallest house”, como é a casa?",
+      "alternativas": {
+        "A": "A maior",
+        "B": "A menor",
+        "C": "Igualmente grande",
+        "D": "Maior que outra"
+      },
+      "correta": "B",
+      "comentario": "Small indica tamanho pequeno. A terminação est destaca a menor do grupo."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08LI15",
+      "enunciado": "Que expressão indica igualdade de velocidade?",
+      "alternativas": {
+        "A": "faster than",
+        "B": "the fastest",
+        "C": "as fast as",
+        "D": "less fast than"
+      },
+      "correta": "C",
+      "comentario": "As aparece antes e depois de fast. Essa estrutura iguala as velocidades."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08LI15",
+      "enunciado": "Complete “This box is ___ than mine” com big.",
+      "alternativas": {
+        "A": "biger",
+        "B": "biggest",
+        "C": "bigger",
+        "D": "more bigger"
+      },
+      "correta": "C",
+      "comentario": "Dobre a consoante final de big e acrescente er. Than pede a comparação."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08LI15",
+      "enunciado": "Como escrever o superlativo de happy com artigo?",
+      "alternativas": {
+        "A": "the happyest",
+        "B": "the happiest",
+        "C": "the happier",
+        "D": "the most happiest"
+      },
+      "correta": "B",
+      "comentario": "Troque o y de happy por i e acrescente est. Evite repetir a marca com most."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08LI15",
+      "enunciado": "O livro custa R$ 30 e o jogo R$ 45. Complete “The game is ___ than the book”.",
+      "alternativas": {
+        "A": "less expensive",
+        "B": "cheaper",
+        "C": "the most expensive",
+        "D": "more expensive"
+      },
+      "correta": "D",
+      "comentario": "O jogo custa mais. Para comparar preços com expensive, use more e depois than."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08LI15",
+      "enunciado": "Qual frase diz que as bolsas têm o mesmo peso?",
+      "alternativas": {
+        "A": "The bags are equally heavy.",
+        "B": "One bag is heavier.",
+        "C": "One bag is lighter.",
+        "D": "The bags are equally large."
+      },
+      "correta": "A",
+      "comentario": "Heavy se refere ao peso. Equally indica igualdade, enquanto large se refere ao tamanho."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08LI15",
+      "enunciado": "Como dizer “o pior dia da semana”?",
+      "alternativas": {
+        "A": "the worse day of the week",
+        "B": "the worst day of the week",
+        "C": "the baddest day of the week",
+        "D": "the most bad day of the week"
+      },
+      "correta": "B",
+      "comentario": "O grupo é a semana inteira. Use o superlativo irregular de bad, que é worst."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08LI15",
+      "enunciado": "“Lia is younger than Jo.” Que frase preserva a relação?",
+      "alternativas": {
+        "A": "Jo is younger than Lia.",
+        "B": "Jo is older than Lia.",
+        "C": "Jo is as young as Lia.",
+        "D": "Lia is older than Jo."
+      },
+      "correta": "B",
+      "comentario": "Se Lia é mais nova, Jo é mais velha. Ao inverter os nomes, inverta a característica."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08LI15",
+      "enunciado": "“A is faster than B. C is slower than B.” Qual ordem vai do mais rápido ao mais lento?",
+      "alternativas": {
+        "A": "A, B, C",
+        "B": "C, B, A",
+        "C": "B, A, C",
+        "D": "A, C, B"
+      },
+      "correta": "A",
+      "comentario": "A supera B em velocidade. Como C é mais lento que B, fica no final."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08LI15",
+      "enunciado": "Três rotas medem 8, 6 e 9 km. Qual frase descreve a segunda?",
+      "alternativas": {
+        "A": "The second route is the longest.",
+        "B": "The second route is longer than the first.",
+        "C": "The second route is the shortest.",
+        "D": "The second route is as long as the third."
+      },
+      "correta": "C",
+      "comentario": "Ordene 6, 8 e 9. A segunda rota tem o menor comprimento entre as três."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08LI15",
+      "enunciado": "“Ana is as tall as Mia. Mia is taller than Pam.” Qual conclusão decorre das frases?",
+      "alternativas": {
+        "A": "Ana is shorter than Pam.",
+        "B": "Pam is as tall as Ana.",
+        "C": "Mia is shorter than Ana.",
+        "D": "Pam is shorter than Ana."
+      },
+      "correta": "D",
+      "comentario": "Ana e Mia têm a mesma altura. Se Mia supera Pam, Ana também supera Pam."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08LI15",
+      "enunciado": "A, B e C custam 12, 18 e 15 reais. Complete “A is ___, and C is ___ B”.",
+      "alternativas": {
+        "A": "the cheapest / more expensive than",
+        "B": "the most expensive / cheaper than",
+        "C": "the cheapest / as expensive as",
+        "D": "the cheapest / cheaper than"
+      },
+      "correta": "D",
+      "comentario": "A custa menos que as outras duas. Depois compare 15 com 18 para concluir que C custa menos que B."
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef09-ing-b1-03",
+  "serie": "ef09",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Orações condicionais (First Conditional — if + present, will)",
+  "subtitulo": "Combine um plano com uma condição possível e imagine o que aconteceria em outra situação.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09LI15",
+      "titulo_aluno": "Condições em inglês",
+      "descricao_aluno": "Use if para ligar uma possibilidade a seu resultado e comparar hipóteses."
+    }
+  ],
+  "prereqs": [
+    "ef08-ing-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Se isso acontecer...",
+      "html": "<p>“If it rains, we will stay home.” Se chover, ficaremos em casa. A condição aparece depois de <strong>if</strong>. O resultado depende dela.</p><p>No modelo de primeira condicional, use o presente simples após if e will com o verbo básico no resultado. A situação pode acontecer no futuro.</p>",
+      "guarde": "Em inglês, escrevemos if it rains para dizer se chover."
+    },
+    {
+      "id": "t2",
+      "titulo": "Troca de ordem e negativas",
+      "html": "<p>“We will stay home if it rains.” O resultado pode vir primeiro. Nessa ordem, em geral, não usamos vírgula. Com a condição no início, usamos vírgula após ela.</p><p>“If she doesn't hurry, she won't catch the bus.” Com she, use doesn't e o verbo básico na condição. Won't significa will not.</p>",
+      "guarde": "A posição das partes muda, mas if continua ligado à condição.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Duas ordens possíveis da condição de chuva e do resultado de ficar em casa\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Condição → resultado</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">If it rains, I will stay home.</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Resultado → condição</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">I will stay home if it rains.</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Possível ou imaginado?",
+      "html": "<p>“If I have time, I will help” deixa em aberto uma possibilidade real. “If I had more time, I would help” imagina uma situação diferente da atual.</p><p>No segundo exemplo, a segunda condicional usa passado simples após if e would no resultado. O passado aqui marca distância da realidade presente.</p>",
+      "guarde": "Escolha a estrutura de acordo com a forma de apresentar a hipótese."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Encontre o if",
+      "texto": "Sublinhe só a condição, mesmo quando vier no fim."
+    },
+    {
+      "titulo": "Confira o sujeito",
+      "texto": "Compare if they play e if he plays."
+    },
+    {
+      "titulo": "Expanda as formas",
+      "texto": "Troque we'll por we will e won't por will not."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09LI15",
+      "enunciado": "O que significa if em “If you call, I'll answer”?",
+      "alternativas": {
+        "A": "Mas",
+        "B": "Porque",
+        "C": "Embora",
+        "D": "Se"
+      },
+      "correta": "D",
+      "comentario": "A resposta depende da ligação. If introduz essa condição e equivale a se."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09LI15",
+      "enunciado": "Complete “If it ___, we will wait” com rain.",
+      "alternativas": {
+        "A": "rain",
+        "B": "will rain",
+        "C": "raining",
+        "D": "rains"
+      },
+      "correta": "D",
+      "comentario": "Na condição do modelo estudado, use presente simples. Com it, rain recebe s."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09LI15",
+      "enunciado": "Complete “If we win, we ___ celebrate” com a marca de futuro do modelo.",
+      "alternativas": {
+        "A": "did",
+        "B": "will",
+        "C": "are",
+        "D": "have"
+      },
+      "correta": "B",
+      "comentario": "A segunda parte traz o resultado futuro. Use will antes da forma básica celebrate."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09LI15",
+      "enunciado": "Qual trecho indica a condição em “If I finish early, I'll call you”?",
+      "alternativas": {
+        "A": "I'll call you",
+        "B": "call you",
+        "C": "If I finish early",
+        "D": "I'll call"
+      },
+      "correta": "C",
+      "comentario": "Localize if e leia até a vírgula. Terminar cedo é a condição para ligar."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09LI15",
+      "enunciado": "O que significa “we'll” em “We'll play if it's sunny”?",
+      "alternativas": {
+        "A": "we are",
+        "B": "we will",
+        "C": "we have",
+        "D": "we would"
+      },
+      "correta": "B",
+      "comentario": "A terminação 'll é a forma reduzida de will. O sujeito permanece we."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09LI15",
+      "enunciado": "Qual frase segue o modelo de primeira condicional estudado?",
+      "alternativas": {
+        "A": "If he study, he will passes.",
+        "B": "If he studies, he will to pass.",
+        "C": "If he studies, he will pass.",
+        "D": "If he studying, he will pass."
+      },
+      "correta": "C",
+      "comentario": "Use studies depois de he no presente. Depois de will, use pass sem alteração."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09LI15",
+      "enunciado": "Como inverter “If it gets cold, I'll wear a coat” mantendo a condição?",
+      "alternativas": {
+        "A": "It gets cold if I'll wear a coat.",
+        "B": "I'll get cold if I wear a coat.",
+        "C": "I'll wear a coat if it gets cold.",
+        "D": "I wear a coat if it will get cold."
+      },
+      "correta": "C",
+      "comentario": "Mova o resultado inteiro para o começo. Mantenha if ligado à mudança de temperatura."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09LI15",
+      "enunciado": "Complete “If she ___ now, she will miss the bus” com a negativa de leave.",
+      "alternativas": {
+        "A": "doesn't leave",
+        "B": "don't leave",
+        "C": "doesn't leaves",
+        "D": "not leaves"
+      },
+      "correta": "A",
+      "comentario": "O sujeito she pede doesn't. O verbo seguinte permanece na forma básica leave."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09LI15",
+      "enunciado": "“If they arrive late, we won't start on time.” Qual resultado é previsto se houver atraso?",
+      "alternativas": {
+        "A": "Não começaremos no horário.",
+        "B": "Eles chegarão sempre cedo.",
+        "C": "Começaremos antes do horário.",
+        "D": "Eles não participarão da atividade."
+      },
+      "correta": "A",
+      "comentario": "Won't start significa não começaremos. On time especifica o horário combinado."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09LI15",
+      "enunciado": "Qual pontuação segue a convenção apresentada para condição inicial?",
+      "alternativas": {
+        "A": "If, you need help I will come.",
+        "B": "If you need help, I will come.",
+        "C": "If you need, help I will come.",
+        "D": "If you need help I, will come."
+      },
+      "correta": "B",
+      "comentario": "A condição completa termina em help. A vírgula a separa do resultado."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09LI15",
+      "enunciado": "Qual frase apresenta uma situação imaginada com segunda condicional?",
+      "alternativas": {
+        "A": "If it rains, I will wait.",
+        "B": "If you call, I will answer.",
+        "C": "If we leave now, we will arrive early.",
+        "D": "If I had wings, I would fly."
+      },
+      "correta": "D",
+      "comentario": "Had e would fly criam uma hipótese imaginária sobre ter asas. As outras seguem o modelo de possibilidade futura."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09LI15",
+      "enunciado": "“If we save enough, we'll travel. If we travel, we'll visit Ana.” Se economizarmos o suficiente, qual resultado final segue das duas previsões?",
+      "alternativas": {
+        "A": "We won't travel.",
+        "B": "We'll visit Ana.",
+        "C": "Ana will save money.",
+        "D": "Ana will visit us."
+      },
+      "correta": "B",
+      "comentario": "A primeira condição leva à viagem. A viagem satisfaz a segunda condição e leva à visita a Ana."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09LI15",
+      "enunciado": "“Se ele não treinar, não jogará.” Qual versão usa as duas negativas do modelo?",
+      "alternativas": {
+        "A": "If he don't train, he won't play.",
+        "B": "If he doesn't trains, he won't play.",
+        "C": "If he doesn't train, he won't play.",
+        "D": "If he doesn't train, he will play."
+      },
+      "correta": "C",
+      "comentario": "He pede doesn't seguido de train. No resultado negativo, escolha won't play."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09LI15",
+      "enunciado": "Compare “If I have time, I'll go” e “If I had time, I would go”. Como muda a perspectiva?",
+      "alternativas": {
+        "A": "De possibilidade em aberto para hipótese mais distante",
+        "B": "De proibição para permissão explícita",
+        "C": "De ação passada concluída para ordem",
+        "D": "De duas certezas para dois relatos passados"
+      },
+      "correta": "A",
+      "comentario": "Have com will trata a condição como possibilidade. Had com would a apresenta como mais distante da realidade."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09LI15",
+      "enunciado": "“If the library opens, I'll study there.” A biblioteca não abriu. O que a frase permite concluir sobre estudar em casa?",
+      "alternativas": {
+        "A": "Garante que a pessoa estudou em casa.",
+        "B": "Garante que a pessoa não estudou em casa.",
+        "C": "Afirma que a pessoa foi à biblioteca fechada.",
+        "D": "Não informa se a pessoa estudou em casa."
+      },
+      "correta": "D",
+      "comentario": "A frase prevê uma ação caso a biblioteca abra. Sem essa condição, o plano alternativo continua desconhecido."
+    }
+  ]
+}

@@ -23,7 +23,7 @@
       "titulo": "Juntar e desfazer",
       "html": "<p>A cantina tinha 18 sucos e recebeu 6. A <strong>adição</strong> reúne as quantidades. Agora são 18 + 6 = 24 sucos.</p><p>A subtração permite descobrir quanto chegou. Compare o total final com o inicial e obtenha 24 − 18 = 6.</p>",
       "guarde": "Para descobrir quanto havia antes, tire do total o que chegou.",
-      "svg": "<svg viewBox=\"0 0 320 140\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#182C46\"><g transform=\"translate(0 0)\"><rect x=\"10\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#D8E6FF\"/><rect x=\"250\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"40\" y=\"41\">18</text><text x=\"280\" y=\"41\">24</text><text x=\"160\" y=\"21\">+ 6</text><text x=\"160\" y=\"62\">− 6</text><path d=\"M76 27H242l-7 -5m7 5 -7 5M244 40H78l7 -5m-7 5 7 5\" fill=\"none\" stroke=\"#234875\" stroke-width=\"2\"/></g><g transform=\"translate(0 70)\"><rect x=\"10\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#D8E6FF\"/><rect x=\"250\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"40\" y=\"41\">4</text><text x=\"280\" y=\"41\">24</text><text x=\"160\" y=\"21\">× 6</text><text x=\"160\" y=\"62\">÷ 6</text><path d=\"M76 27H242l-7 -5m7 5 -7 5M244 40H78l7 -5m-7 5 7 5\" fill=\"none\" stroke=\"#234875\" stroke-width=\"2\"/></g></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 140\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#182C46\"><g transform=\"translate(0 0)\"><rect x=\"10\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#D8E6FF\"/><rect x=\"250\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"40\" y=\"41\">18</text><text x=\"280\" y=\"41\">24</text><text x=\"160\" y=\"21\">+ 6</text><text x=\"160\" y=\"62\">− 6</text><path d=\"M76 27H242l-7 -5m7 5 -7 5M244 40H78l7 -5m-7 5 7 5\" fill=\"none\" stroke=\"#234875\" stroke-width=\"2\"/></g><g transform=\"translate(0 70)\"><rect x=\"10\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#D8E6FF\"/><rect x=\"250\" y=\"12\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#CDEFE5\"/><text x=\"40\" y=\"41\">4</text><text x=\"280\" y=\"41\">24</text><text x=\"160\" y=\"21\">× 6</text><text x=\"160\" y=\"62\">÷ 6</text><path d=\"M76 27H242l-7 -5m7 5 -7 5M244 40H78l7 -5m-7 5 7 5\" fill=\"none\" stroke=\"#234875\" stroke-width=\"2\"/></g></svg>"
     },
     {
       "id": "t2",
@@ -211,15 +211,15 @@
       "id": "q12",
       "nivel": 3,
       "habilidade": "EF06MA03",
-      "enunciado": "Para uma oficina, a escola comprou 8 kits iguais e pagou R$ 24 de frete. A conta total foi de R$ 216. Quanto custou cada kit sem frete?",
+      "enunciado": "Uma escola pagou R$ 216 por 8 kits iguais, incluindo R$ 24 de frete. Outra loja vende o mesmo kit por R$ 25, com frete grátis. Para os 8 kits, qual loja oferece o menor custo total e de quanto é a economia?",
       "alternativas": {
-        "A": "R$ 27",
-        "B": "R$ 30",
-        "C": "R$ 21",
-        "D": "R$ 24"
+        "A": "A primeira, com economia de R$ 8.",
+        "B": "A segunda, com economia de R$ 24.",
+        "C": "A primeira, com economia de R$ 16.",
+        "D": "A segunda, com economia de R$ 16."
       },
       "correta": "D",
-      "comentario": "Desconte o frete uma única vez. Os kits custaram 216 − 24 = 192 reais. Divida 192 por 8 e obtenha 24 reais."
+      "comentario": "Na primeira loja, o frete já está incluído nos R$ 216. Na segunda, os 8 kits custam 8 × 25 = 200 reais. A segunda loja permite economizar 216 − 200 = 16 reais."
     },
     {
       "id": "q13",

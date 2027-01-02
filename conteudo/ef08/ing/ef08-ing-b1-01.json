@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-ing-b1-01",
+  "serie": "ef08",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Futuro com Will e Going to",
+  "subtitulo": "Conte planos, faça previsões e ofereça ajuda em inglês.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08LI14",
+      "titulo_aluno": "Falando do futuro",
+      "descricao_aluno": "Use will e going to de acordo com a situação."
+    }
+  ],
+  "prereqs": [
+    "ef07-ing-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma decisão agora",
+      "html": "<p>O telefone toca e você decide atender. Diga <strong>I'll answer it!</strong> A forma I'll reúne I e will.</p><p>Depois de will, use o verbo na forma básica. She will help significa que ela ajudará. A negativa é will not ou won't.</p>",
+      "guarde": "Will também aparece em promessas e previsões."
+    },
+    {
+      "id": "t2",
+      "titulo": "Um plano anterior",
+      "html": "<p>Com a passagem comprada, diga I'm going to travel. Use am com I, is com he, she ou it e are com you, we ou they.</p><p>Depois de going to, use o verbo básico. Em We aren't going to swim, a negativa está em aren't.</p>",
+      "guarde": "Going to costuma destacar uma intenção anterior ou um indício presente."
+    },
+    {
+      "id": "t3",
+      "titulo": "Previsões e perguntas",
+      "html": "<p>Look at those clouds! It's going to rain destaca um indício. I think it will rain apresenta uma opinião sobre o futuro.</p><p>As formas podem se sobrepor. Em perguntas, antecipe will ou o verbo be, como em Will you come? e Are you going to play?</p>",
+      "guarde": "Observe o contexto e a estrutura antes de escolher.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Oferta feita agora e plano já combinado para a viagem\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Decisão agora</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">I’ll carry your bag.</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Plano anterior</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">I’m going to travel on Friday.</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Expanda a contração",
+      "texto": "Leia we'll como we will."
+    },
+    {
+      "titulo": "Combine os sujeitos",
+      "texto": "Teste she is e they are antes de inserir going to."
+    },
+    {
+      "titulo": "Procure sinais",
+      "texto": "Diferencie uma previsão baseada em nuvens de uma oferta de ajuda."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08LI14",
+      "enunciado": "Complete “I will ___ tomorrow”.",
+      "alternativas": {
+        "A": "studies",
+        "B": "studied",
+        "C": "studying",
+        "D": "study"
+      },
+      "correta": "D",
+      "comentario": "Depois de will use a forma básica do verbo. Retire as terminações de tempo e pessoa."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08LI14",
+      "enunciado": "O que significa “I'll help you”?",
+      "alternativas": {
+        "A": "Ajudei você.",
+        "B": "Você me ajudou.",
+        "C": "Estou pedindo ajuda.",
+        "D": "Vou ajudar você."
+      },
+      "correta": "D",
+      "comentario": "Expanda I'll para I will. O sujeito oferece ajuda à pessoa chamada de you."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08LI14",
+      "enunciado": "Qual forma curta equivale a will not?",
+      "alternativas": {
+        "A": "isn't",
+        "B": "don't",
+        "C": "won't",
+        "D": "can't"
+      },
+      "correta": "C",
+      "comentario": "Identifique will e a negação not. A contração tem grafia especial, won't."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08LI14",
+      "enunciado": "Complete “They ___ going to dance”.",
+      "alternativas": {
+        "A": "is",
+        "B": "am",
+        "C": "are",
+        "D": "be"
+      },
+      "correta": "C",
+      "comentario": "O sujeito they pede are. Depois vêm going to e o verbo dance."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08LI14",
+      "enunciado": "Como expandir “She'll sing”?",
+      "alternativas": {
+        "A": "She is singing.",
+        "B": "She will sing.",
+        "C": "She can sing.",
+        "D": "She has sung."
+      },
+      "correta": "B",
+      "comentario": "O trecho 'll representa will. O verbo sing permanece na forma básica."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08LI14",
+      "enunciado": "Qual pergunta segue a ordem esperada no inglês padrão?",
+      "alternativas": {
+        "A": "Will come he?",
+        "B": "Does he will come?",
+        "C": "Will he comes?",
+        "D": "Will he come?"
+      },
+      "correta": "D",
+      "comentario": "Coloque will antes de he e finalize com come sem acrescentar s."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08LI14",
+      "enunciado": "Com ingressos já comprados, como dizer que vamos assistir ao jogo usando going to?",
+      "alternativas": {
+        "A": "We're going to watch the game.",
+        "B": "We going to watch the game.",
+        "C": "We're going watch the game.",
+        "D": "We are going to watching the game."
+      },
+      "correta": "A",
+      "comentario": "Use we are, contraído em we're. Após going to, mantenha watch na forma básica."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08LI14",
+      "enunciado": "“Careful! That glass is going to fall.” O copo está na beirada. Que função tem a fala?",
+      "alternativas": {
+        "A": "Relatar uma queda passada",
+        "B": "Prometer pegar o copo",
+        "C": "Prever uma queda próxima",
+        "D": "Pedir um copo emprestado"
+      },
+      "correta": "C",
+      "comentario": "A posição do copo dá uma pista visível. O aviso antecipa o que pode acontecer."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08LI14",
+      "enunciado": "Como negar “He is going to run”?",
+      "alternativas": {
+        "A": "He isn't going to run.",
+        "B": "He doesn't going to run.",
+        "C": "He won't going to run.",
+        "D": "He not is going to run."
+      },
+      "correta": "A",
+      "comentario": "Negue o verbo is com not. A contração isn't preserva o restante da estrutura."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08LI14",
+      "enunciado": "“I promise I won't forget.” Qual compromisso foi assumido?",
+      "alternativas": {
+        "A": "Esquecer de propósito",
+        "B": "Fazer uma pergunta",
+        "C": "Cancelar a promessa",
+        "D": "Lembrar-se"
+      },
+      "correta": "D",
+      "comentario": "Won't forget significa que a pessoa não esquecerá. A promessa é lembrar."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08LI14",
+      "enunciado": "Qual resposta curta afirmativa combina com “Are they going to travel?”",
+      "alternativas": {
+        "A": "Yes, they do.",
+        "B": "Yes, they will.",
+        "C": "Yes, they are.",
+        "D": "Yes, it is."
+      },
+      "correta": "C",
+      "comentario": "Retome o sujeito they e o mesmo auxiliar are usado na pergunta."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08LI14",
+      "enunciado": "“The bags are heavy.” Qual resposta oferece ajuda decidida no momento?",
+      "alternativas": {
+        "A": "I carried one yesterday.",
+        "B": "I'll carry one for you.",
+        "C": "Will you carry both for me?",
+        "D": "I won't carry your bags."
+      },
+      "correta": "B",
+      "comentario": "Verifique quem fará a ação. Com I'll carry, quem fala se dispõe a levar uma bolsa."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08LI14",
+      "enunciado": "“I booked a room yesterday. I'm going to stay in Recife.” Qual sequência está indicada?",
+      "alternativas": {
+        "A": "Reserva feita e estadia planejada",
+        "B": "Estadia encerrada e reserva futura",
+        "C": "Reserva cancelada e viagem passada",
+        "D": "Decisão de reservar tomada agora"
+      },
+      "correta": "A",
+      "comentario": "Yesterday situa a reserva no passado. Going to stay aponta para o plano de hospedagem."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08LI14",
+      "enunciado": "Corrija “Is your friends going to plays?” mantendo a intenção.",
+      "alternativas": {
+        "A": "Is your friends going to play?",
+        "B": "Are your friends going to play?",
+        "C": "Are your friends going to plays?",
+        "D": "Do your friends going to play?"
+      },
+      "correta": "B",
+      "comentario": "Friends é plural e pede are. A segunda correção é trocar plays pela forma básica play."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08LI14",
+      "enunciado": "Em “I think we'll win” e “Look at the score! We're going to win!”, que diferença fica em destaque?",
+      "alternativas": {
+        "A": "Opinião primeiro e depois indício visível",
+        "B": "Promessa primeiro e depois ordem",
+        "C": "Ação passada primeiro e depois hábito",
+        "D": "Pergunta primeiro e depois negativa"
+      },
+      "correta": "A",
+      "comentario": "I think marca uma avaliação. Look at the score chama atenção para uma evidência no placar."
+    }
+  ]
+}

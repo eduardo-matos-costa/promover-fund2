@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-por-b1-03",
+  "serie": "ef07",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Advérbios, preposições e coesão textual",
+  "subtitulo": "Acompanhe o trajeto de uma turma e descubra como indicar tempo, lugar e modo sem perder o fio do relato.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07LP09",
+      "titulo_aluno": "Sentidos dos advérbios",
+      "descricao_aluno": "Identificar circunstâncias e perceber como advérbios alteram o sentido de verbos e adjetivos."
+    },
+    {
+      "codigo": "EF07LP12",
+      "titulo_aluno": "Ligações no texto",
+      "descricao_aluno": "Usar pronomes e expressões equivalentes para retomar pessoas, objetos e lugares."
+    }
+  ],
+  "prereqs": [
+    "ef07-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Como aconteceu?",
+      "html": "<p>Em “Ontem, a turma chegou cedo”, ontem e cedo situam a chegada no tempo. Em “A turma entrou silenciosamente”, o advérbio indica como o grupo entrou.</p><p>Em “A sala estava muito cheia”, muito intensifica o adjetivo cheia. Expressões como com cuidado também podem funcionar como advérbios.</p>",
+      "guarde": "Pergunte quando, onde, como ou com que intensidade.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Exemplos de tempo, lugar, modo e intensidade em frases curtas\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d4eee9\"/><text x=\"60\" y=\"25\" text-anchor=\"middle\">Tempo</text><text x=\"225\" y=\"25\" text-anchor=\"middle\">Cheguei ontem.</text></g><g transform=\"translate(0 42)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffebc4\"/><text x=\"60\" y=\"25\" text-anchor=\"middle\">Lugar</text><text x=\"225\" y=\"25\" text-anchor=\"middle\">Esperei aqui.</text></g><g transform=\"translate(0 84)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d4eee9\"/><text x=\"60\" y=\"25\" text-anchor=\"middle\">Modo</text><text x=\"225\" y=\"25\" text-anchor=\"middle\">Li com calma.</text></g><g transform=\"translate(0 126)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffebc4\"/><text x=\"60\" y=\"25\" text-anchor=\"middle\">Intensidade</text><text x=\"225\" y=\"25\" text-anchor=\"middle\">Muito cedo.</text></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma palavra muda o trajeto",
+      "html": "<p>Compare “Vim de Sobral” e “Vim para Sobral”. As preposições de e para ligam o verbo ao lugar e indicam origem ou destino.</p><p>Uma preposição pode se juntar a um artigo. Em “Saí da escola”, da reúne de e a. Em “Fiquei no pátio”, no reúne em e o.</p>",
+      "guarde": "Observe a relação na frase inteira. Em “copo de vidro”, de indica material."
+    },
+    {
+      "id": "t3",
+      "titulo": "Como evitar repetições?",
+      "html": "<p>“A turma visitou o museu. Lá, conheceu uma jangada. A embarcação era de madeira.” Lá retoma o museu e a embarcação retoma a jangada.</p><p>Essas ligações dão coesão ao texto. Em “Rita encontrou Ana quando ela saiu”, o pronome ela pode apontar para duas pessoas. Repita o nome se houver dúvida.</p>",
+      "guarde": "Depois de substituir uma palavra, confira se o leitor ainda sabe de quem ou do que se fala."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Mude uma pista",
+      "texto": "Troque ontem por amanhã e ajuste o verbo para perceber a mudança de tempo."
+    },
+    {
+      "titulo": "Desfaça a união",
+      "texto": "Leia dos como de mais os e procure a relação entre as palavras."
+    },
+    {
+      "titulo": "Desenhe uma seta",
+      "texto": "Ligue cada pronome ao nome que ele recupera. Duas setas possíveis pedem revisão."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07LP09",
+      "enunciado": "Em “Amanhã haverá ensaio”, que circunstância amanhã indica?",
+      "alternativas": {
+        "A": "Lugar",
+        "B": "Modo",
+        "C": "Intensidade",
+        "D": "Tempo"
+      },
+      "correta": "D",
+      "comentario": "Pergunte quando haverá ensaio. Amanhã situa o acontecimento no tempo."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07LP09",
+      "enunciado": "Qual palavra indica lugar em “O grupo esperou aqui”?",
+      "alternativas": {
+        "A": "grupo",
+        "B": "esperou",
+        "C": "aqui",
+        "D": "O"
+      },
+      "correta": "C",
+      "comentario": "Pergunte onde o grupo esperou. Aqui aponta para um lugar próximo de quem fala."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07LP09",
+      "enunciado": "Em “Bia respondeu calmamente”, como Bia respondeu?",
+      "alternativas": {
+        "A": "Com calma",
+        "B": "Com pressa",
+        "C": "Com atraso",
+        "D": "Com frequência"
+      },
+      "correta": "A",
+      "comentario": "Observe a base calma em calmamente. A palavra descreve a maneira de responder."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07LP12",
+      "enunciado": "Em “Fui para a biblioteca”, que palavra liga fui ao destino?",
+      "alternativas": {
+        "A": "a",
+        "B": "para",
+        "C": "biblioteca",
+        "D": "Fui"
+      },
+      "correta": "B",
+      "comentario": "A biblioteca é o destino. A preposição para introduz esse destino depois do verbo fui."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07LP12",
+      "enunciado": "“Davi pegou o livro. Ele começou a ler.” Quem começou a ler?",
+      "alternativas": {
+        "A": "O livro",
+        "B": "Davi",
+        "C": "O autor",
+        "D": "O narrador"
+      },
+      "correta": "B",
+      "comentario": "Ele pode retomar um nome masculino. O sentido de começar a ler aponta para Davi, a pessoa mencionada."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07LP09",
+      "enunciado": "Em “A mochila ficou muito pesada”, qual palavra tem seu sentido intensificado por muito?",
+      "alternativas": {
+        "A": "mochila",
+        "B": "ficou",
+        "C": "pesada",
+        "D": "A"
+      },
+      "correta": "C",
+      "comentario": "Compare pesada com muito pesada. O advérbio aumenta o grau da característica expressa pelo adjetivo."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07LP12",
+      "enunciado": "“A equipe saiu do ginásio.” Que palavras formam do e qual relação aparece na frase?",
+      "alternativas": {
+        "A": "De e o, indicando origem",
+        "B": "De e o, indicando destino",
+        "C": "Em e o, indicando lugar",
+        "D": "Por e o, indicando passagem"
+      },
+      "correta": "A",
+      "comentario": "Separe do em de e o. Como a equipe saiu, o ginásio é o ponto de partida."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07LP12",
+      "enunciado": "“Chegamos ao teatro. Lá, vimos a peça.” Que expressão pode substituir Lá mantendo a referência?",
+      "alternativas": {
+        "A": "Na escola",
+        "B": "Na rua",
+        "C": "Em casa",
+        "D": "No teatro"
+      },
+      "correta": "D",
+      "comentario": "Procure o local mencionado antes. Lá recupera o teatro, que é onde a turma viu a peça."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07LP09",
+      "enunciado": "Qual versão troca “com atenção” por um advérbio de sentido próximo em “Li o aviso com atenção”?",
+      "alternativas": {
+        "A": "Li o aviso atentamente.",
+        "B": "Li o aviso rapidamente.",
+        "C": "Li o aviso novamente.",
+        "D": "Li o aviso ontem."
+      },
+      "correta": "A",
+      "comentario": "A expressão indica cuidado na leitura. Atentamente preserva esse modo de ler sem acrescentar ideia de rapidez."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07LP12",
+      "enunciado": "“O sabiá pousou no muro. A ave cantou.” Como a segunda frase evita repetir sabiá?",
+      "alternativas": {
+        "A": "Apresenta outro animal que chegou depois.",
+        "B": "Troca o nome do animal pelo nome do lugar.",
+        "C": "Usa um termo mais amplo para o mesmo animal.",
+        "D": "Indica que dois animais cantaram juntos."
+      },
+      "correta": "C",
+      "comentario": "Sabiá é um tipo de ave. O artigo a e o contexto permitem reconhecer o animal já citado."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07LP09",
+      "enunciado": "Compare “Ela quase venceu” e “Ela venceu facilmente”. Qual diferença é essencial?",
+      "alternativas": {
+        "A": "As duas confirmam uma vitória fácil.",
+        "B": "Só a segunda confirma a vitória.",
+        "C": "Só a primeira confirma a vitória.",
+        "D": "As duas indicam derrota por pouco."
+      },
+      "correta": "B",
+      "comentario": "Quase venceu indica que faltou pouco para vencer. Na segunda, a vitória ocorreu e facilmente descreve o modo."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07LP12",
+      "enunciado": "“Clara avisou Júlia de que sua mochila estava na sala.” Se a mochila pertence a Júlia, qual revisão elimina a dúvida?",
+      "alternativas": {
+        "A": "Clara avisou Júlia de que a mochila dela estava na sala.",
+        "B": "Clara avisou Júlia de que uma mochila estava na sala.",
+        "C": "Clara avisou Júlia de que a mochila de Clara estava na sala.",
+        "D": "Clara disse a Júlia que a mochila de Júlia estava na sala."
+      },
+      "correta": "D",
+      "comentario": "Sua e dela podem apontar para as duas meninas. Repetir o nome Júlia identifica a dona sem depender de uma suposição."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07LP09",
+      "enunciado": "Compare “Só Lia leu o aviso” e “Lia leu só o aviso”. Em uma conversa sobre leitores e textos, o que só restringe em cada frase?",
+      "alternativas": {
+        "A": "Primeiro o texto lido, depois a leitora",
+        "B": "Primeiro a leitora, depois o texto lido",
+        "C": "Nas duas frases, o horário da leitura",
+        "D": "Nas duas frases, a maneira de ler"
+      },
+      "correta": "B",
+      "comentario": "Na primeira, Lia é a única leitora. Na segunda, o aviso é o único texto que Lia leu naquele contexto."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07LP12",
+      "enunciado": "“A turma saiu da escola, passou pela praça e chegou ao museu. Ali, desenhou o prédio.” Qual análise acompanha o trajeto e a retomada?",
+      "alternativas": {
+        "A": "Origem na escola, passagem pela praça e desenho no museu",
+        "B": "Origem na praça, passagem pela escola e desenho no museu",
+        "C": "Origem na escola, passagem pelo museu e desenho na praça",
+        "D": "Origem no museu, passagem pela praça e desenho na escola"
+      },
+      "correta": "A",
+      "comentario": "Saiu da indica origem e passou pela marca o percurso. Chegou ao introduz o destino, retomado por Ali."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07LP09",
+      "enunciado": "“Ontem, a equipe treinou muito. Hoje, treinou muito cedo.” Como muda a função de muito?",
+      "alternativas": {
+        "A": "Indica lugar e depois indica intensidade.",
+        "B": "Intensifica cedo nas duas ocorrências.",
+        "C": "Intensifica treinou e depois intensifica cedo.",
+        "D": "Marca o dia do treino nas duas frases."
+      },
+      "correta": "C",
+      "comentario": "Na primeira frase, muito modifica o verbo treinou. Na segunda, indica o quanto o treino foi cedo. Ontem e hoje situam os dias."
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef07-his-b1-01",
+  "serie": "ef07",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Idade Moderna e Renascimento Cultural",
+  "subtitulo": "Investigue uma pintura e descubra como os nomes das épocas revelam pontos de vista.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07HI01",
+      "titulo_aluno": "Sentidos de moderno",
+      "descricao_aluno": "Reconhecer a origem europeia de uma divisão do tempo e discutir seus limites."
+    },
+    {
+      "codigo": "EF07HI04",
+      "titulo_aluno": "Arte e humanismo",
+      "descricao_aluno": "Relacionar obras renascentistas ao estudo dos antigos e da experiência humana."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Onde começa uma época?",
+      "html": "<p>Muitos livros situam a Idade Moderna europeia entre 1453, tomada de Constantinopla pelos otomanos, e 1789, início da Revolução Francesa.</p><p>São marcos escolhidos para organizar o estudo. A história de uma aldeia no atual Ceará pode ser dividida por outros acontecimentos.</p>",
+      "guarde": "Pergunte para quem uma data representa uma mudança."
+    },
+    {
+      "id": "t2",
+      "titulo": "Textos antigos, perguntas novas",
+      "html": "<p>O Renascimento ganhou força em cidades da península Itálica, como Florença, entre os séculos XIV e XVI. Humanistas estudavam línguas, história e obras gregas e romanas.</p><p>Valorizar a capacidade humana de investigar e criar podia conviver com a fé. Havia estudiosos e artistas religiosos entre os renascentistas.</p>",
+      "guarde": "O estudo dos antigos inspirava novas interpretações."
+    },
+    {
+      "id": "t3",
+      "titulo": "Olhe para o fundo da cena",
+      "html": "<p>Na perspectiva linear, as bordas paralelas de uma estrada podem aparecer convergindo para um ponto de fuga. O desenho plano ganha sensação de profundidade.</p><p>Famílias ricas, governantes e instituições religiosas financiavam artistas. Esse apoio, chamado mecenato, também podia dar prestígio a quem encomendava a obra.</p>",
+      "guarde": "Investigue a técnica da pintura e quem pagou por ela.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Linhas do piso convergem para um ponto de fuga no horizonte\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path fill=\"#d5f1fd\" d=\"M0 0H340V55H0Z\"/><path d=\"M0 55H340M170 55L10 161M170 55L330 161M170 55L110 161M170 55L230 161M133 80H207M98 103H242M50 135H290\" stroke=\"#246179\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"55\" r=\"6\" fill=\"#b53126\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\">Ponto de fuga</text><text x=\"52\" y=\"46\" text-anchor=\"middle\">Horizonte</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Compare datas",
+      "texto": "Observe que parte do Renascimento ocorreu antes de 1453."
+    },
+    {
+      "titulo": "Siga as linhas",
+      "texto": "Prolongue mentalmente as bordas de um piso desenhado até o encontro delas."
+    },
+    {
+      "titulo": "Procure o patrocinador",
+      "texto": "Um brasão na obra pode dar pistas sobre a encomenda."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07HI01",
+      "enunciado": "Qual acontecimento marca convencionalmente o início da Idade Moderna em 1453?",
+      "alternativas": {
+        "A": "Revolução Francesa",
+        "B": "Chegada de Colombo ao Caribe",
+        "C": "Tomada de Constantinopla",
+        "D": "Início do Concílio de Trento"
+      },
+      "correta": "C",
+      "comentario": "Localize 1453 na divisão apresentada. Nesse ano os otomanos tomaram Constantinopla."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07HI04",
+      "enunciado": "Qual cidade italiana foi um centro renascentista?",
+      "alternativas": {
+        "A": "Florença",
+        "B": "Lisboa",
+        "C": "Londres",
+        "D": "Sevilha"
+      },
+      "correta": "A",
+      "comentario": "Localize a península Itálica. Florença reuniu oficinas de artistas e famílias que financiavam obras."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07HI04",
+      "enunciado": "Que prática se relaciona ao humanismo renascentista?",
+      "alternativas": {
+        "A": "Cobrar impostos sobre mercadorias",
+        "B": "Comparar textos gregos e latinos",
+        "C": "Definir fronteiras entre reinos",
+        "D": "Organizar patrulhas nos portos"
+      },
+      "correta": "B",
+      "comentario": "Os humanistas estudavam línguas e textos antigos. Comparar versões ajudava a interpretar as obras."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07HI04",
+      "enunciado": "Como se chama o apoio financeiro à produção artística por um patrocinador?",
+      "alternativas": {
+        "A": "Feudalismo",
+        "B": "Navegação",
+        "C": "Absolutismo",
+        "D": "Mecenato"
+      },
+      "correta": "D",
+      "comentario": "Identifique a relação entre financiador e artista. O apoio de um mecenas recebe o nome de mecenato."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07HI04",
+      "enunciado": "Que efeito a perspectiva linear ajuda a construir numa pintura?",
+      "alternativas": {
+        "A": "Perfume",
+        "B": "Textura em relevo real",
+        "C": "Movimento mecânico",
+        "D": "Profundidade"
+      },
+      "correta": "D",
+      "comentario": "Linhas que parecem se aproximar sugerem distância. A superfície continua plana."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07HI01",
+      "enunciado": "Uma obra renascentista é datada de 1420. Como ela se relaciona com o marco de 1453?",
+      "alternativas": {
+        "A": "É anterior ao marco por 33 anos.",
+        "B": "É posterior ao marco por 33 anos.",
+        "C": "É anterior ao marco por 23 anos.",
+        "D": "É posterior ao marco por 23 anos."
+      },
+      "correta": "A",
+      "comentario": "Compare as datas e subtraia 1420 de 1453. A diferença mostra que mudanças culturais atravessam divisões de época."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07HI04",
+      "enunciado": "Um pintor estuda músculos para representar uma cena bíblica. O que o exemplo combina?",
+      "alternativas": {
+        "A": "Rejeição da fé e ausência de estudo",
+        "B": "Observação do corpo e tema religioso",
+        "C": "Tema militar e cálculo de impostos",
+        "D": "Cópia de mapas e comércio marítimo"
+      },
+      "correta": "B",
+      "comentario": "O estudo muscular indica observação da anatomia. A cena bíblica preserva uma referência religiosa."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07HI04",
+      "enunciado": "Um comerciante encomenda seu retrato para o salão de visitas. Que interesse é plausível?",
+      "alternativas": {
+        "A": "Ocultar sua imagem dos visitantes",
+        "B": "Registrar o preço de cada mercadoria",
+        "C": "Dar visibilidade à sua posição social",
+        "D": "Substituir os recibos de sua loja"
+      },
+      "correta": "C",
+      "comentario": "Considere onde o retrato ficaria exposto. Os visitantes veriam o patrocinador representado em destaque."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07HI01",
+      "enunciado": "O que se perde ao usar apenas guerras europeias para dividir a história de povos americanos?",
+      "alternativas": {
+        "A": "Marcos importantes para esses povos",
+        "B": "A possibilidade de ordenar anos",
+        "C": "O significado de uma década",
+        "D": "A duração de cada século"
+      },
+      "correta": "A",
+      "comentario": "Uma cronologia seleciona acontecimentos. Ao escolher apenas guerras distantes, ela pode omitir mudanças locais."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07HI04",
+      "enunciado": "Em um desenho, ladrilhos iguais parecem menores ao fundo. Por quê?",
+      "alternativas": {
+        "A": "O piso foi construído em degraus.",
+        "B": "O material muda de composição.",
+        "C": "A sala foi pintada sem profundidade.",
+        "D": "O artista representa a distância."
+      },
+      "correta": "D",
+      "comentario": "Compare o tamanho real dos ladrilhos com sua representação. A redução aparente ajuda a mostrar distância."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07HI01",
+      "enunciado": "Um livro chama povos sem escrita alfabética de atrasados. Qual é o problema?",
+      "alternativas": {
+        "A": "Reconhecer diferentes modos de registro",
+        "B": "Usar um critério cultural como medida universal",
+        "C": "Comparar objetos de sociedades distintas",
+        "D": "Investigar como circulavam as memórias"
+      },
+      "correta": "B",
+      "comentario": "A classificação toma uma prática como padrão para todos. Ela desvaloriza outras formas de transmissão do conhecimento."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07HI04",
+      "enunciado": "Um humanista encontra duas cópias diferentes de um poema antigo. Qual procedimento ajuda a interpretar a diferença?",
+      "alternativas": {
+        "A": "Escolher a cópia com a letra mais decorada",
+        "B": "Apagar as diferenças antes de registrar as versões",
+        "C": "Comparar passagens, datas e origens das cópias",
+        "D": "Considerar mais antiga a cópia com mais páginas"
+      },
+      "correta": "C",
+      "comentario": "Localize primeiro os trechos divergentes. Depois investigue a transmissão de cada versão para explicar as mudanças."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07HI01",
+      "enunciado": "Um museu quer apresentar 1453 e a história de uma comunidade indígena. Que escolha evita impor a mesma divisão a ambas?",
+      "alternativas": {
+        "A": "Iniciar as duas histórias com a tomada da cidade",
+        "B": "Construir linhas paralelas com marcos próprios",
+        "C": "Encerrar os relatos indígenas antes de 1453",
+        "D": "Adotar apenas datas indicadas pelos europeus"
+      },
+      "correta": "B",
+      "comentario": "Linhas paralelas permitem observar simultaneidades. Os marcos próprios preservam o sentido local dos acontecimentos."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07HI04",
+      "enunciado": "Um contrato pede uma pintura religiosa com o brasão do doador. O que ele permite concluir diretamente?",
+      "alternativas": {
+        "A": "O patrocinador pediu um sinal de sua presença.",
+        "B": "A população inteira aprovou a encomenda.",
+        "C": "O pintor abandonou seus estudos de anatomia.",
+        "D": "O doador escolheu pessoalmente cada cor."
+      },
+      "correta": "A",
+      "comentario": "O contrato registra o pedido de incluir o brasão. Recepção pública e escolha de cores exigem outras fontes."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07HI01",
+      "enunciado": "Um estudante afirma que em 1453 todos os costumes medievais desapareceram. Que evidência questiona melhor a afirmação?",
+      "alternativas": {
+        "A": "Uma lista de festas celebradas só em 1400",
+        "B": "Uma descrição de uma novidade de 1500",
+        "C": "Registros da mesma festa em 1440 e 1470",
+        "D": "Um mapa de Constantinopla em 1453"
+      },
+      "correta": "C",
+      "comentario": "Procure uma prática documentada antes e depois do marco. A continuidade da festa contradiz a ideia de ruptura total."
+    }
+  ]
+}

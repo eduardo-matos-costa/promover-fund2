@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef09-ing-b1-01",
+  "serie": "ef09",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Conectores argumentativos (Although, However, Therefore)",
+  "subtitulo": "Ligue ideias em inglês para sustentar uma opinião com clareza.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09LI14",
+      "titulo_aluno": "Conectar argumentos",
+      "descricao_aluno": "Use conectores para expressar contraste, adição, causa e conclusão."
+    }
+  ],
+  "prereqs": [
+    "ef08-ing-b1-03"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma expectativa quebrada",
+      "html": "<p>“Although it was hot, we played.” Embora fizesse calor, jogamos. <strong>Although</strong> introduz uma oração com uma dificuldade que não impediu a ação.</p><p>Outra construção possível é “It was hot. However, we played.” Aqui, however liga o sentido de duas frases e marca contraste.</p>",
+      "guarde": "No modelo com although no início, coloque vírgula depois da oração concessiva."
+    },
+    {
+      "id": "t2",
+      "titulo": "Por quê? E com que resultado?",
+      "html": "<p>“We stayed home because it rained.” Because apresenta a causa. Primeiro lemos o resultado e depois seu motivo.</p><p>“It rained. Therefore, we stayed home.” Therefore apresenta a conclusão ou consequência. So também pode ligar o motivo ao resultado em “It rained, so we stayed home.”</p>",
+      "guarde": "Identifique qual ideia explica a outra antes de escolher a ligação."
+    },
+    {
+      "id": "t3",
+      "titulo": "Mais uma razão",
+      "html": "<p>“The library is free. Moreover, it is near our school.” A biblioteca é gratuita e, além disso, fica perto da escola.</p><p>Moreover e in addition acrescentam argumentos. Para encerrar um texto, in conclusion pode sinalizar uma síntese.</p>",
+      "guarde": "Antes de revisar a pontuação, identifique se o próximo trecho reforça ou contrasta com o anterior.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Funções de conectores ingleses com equivalentes em português\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Contraste → although / however</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Adição → moreover</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Causa → because</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Conclusão → therefore</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Circule a causa",
+      "texto": "Pergunte why e veja se because inicia a resposta."
+    },
+    {
+      "titulo": "Teste o contraste",
+      "texto": "Experimente a tradução mesmo assim para however."
+    },
+    {
+      "titulo": "Evite duplicar",
+      "texto": "No padrão estudado, não combine although e but para a mesma ligação."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09LI14",
+      "enunciado": "Qual conector significa “embora”?",
+      "alternativas": {
+        "A": "Although",
+        "B": "Because",
+        "C": "Therefore",
+        "D": "Moreover"
+      },
+      "correta": "A",
+      "comentario": "Although apresenta uma concessão. A tradução embora preserva esse sentido."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09LI14",
+      "enunciado": "Qual palavra apresenta o motivo em “I left because I was tired”?",
+      "alternativas": {
+        "A": "left",
+        "B": "because",
+        "C": "tired",
+        "D": "was"
+      },
+      "correta": "B",
+      "comentario": "Pergunte por que a pessoa saiu. Because introduz o cansaço como motivo."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09LI14",
+      "enunciado": "Qual expressão acrescenta outra razão?",
+      "alternativas": {
+        "A": "However",
+        "B": "Therefore",
+        "C": "In addition",
+        "D": "Although"
+      },
+      "correta": "C",
+      "comentario": "In addition significa além disso. Ela soma uma informação à que já apareceu."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09LI14",
+      "enunciado": "Qual conector indica “portanto”?",
+      "alternativas": {
+        "A": "Although",
+        "B": "Therefore",
+        "C": "Moreover",
+        "D": "Because"
+      },
+      "correta": "B",
+      "comentario": "Portanto introduz uma conclusão. Em inglês, therefore exerce essa função."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09LI14",
+      "enunciado": "Em “It was late. However, we stayed”, o que however sinaliza?",
+      "alternativas": {
+        "A": "Adição",
+        "B": "Causa",
+        "C": "Finalidade",
+        "D": "Contraste"
+      },
+      "correta": "D",
+      "comentario": "Ser tarde poderia levar à saída. A permanência quebra essa expectativa."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09LI14",
+      "enunciado": "Complete com uma causa. “I took an umbrella ___ it was raining.”",
+      "alternativas": {
+        "A": "therefore",
+        "B": "because",
+        "C": "moreover",
+        "D": "however"
+      },
+      "correta": "B",
+      "comentario": "A chuva explica a escolha do guarda-chuva. Use because antes do motivo."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09LI14",
+      "enunciado": "“The park is clean. ___, it has a playground.” Qual opção soma outra vantagem?",
+      "alternativas": {
+        "A": "However",
+        "B": "Although",
+        "C": "Moreover",
+        "D": "Because"
+      },
+      "correta": "C",
+      "comentario": "Limpeza e parquinho contam a favor do parque. Moreover acrescenta o segundo argumento."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09LI14",
+      "enunciado": "Qual versão usa although e a vírgula no padrão estudado?",
+      "alternativas": {
+        "A": "Although I was tired, I finished.",
+        "B": "Although, I was tired I finished.",
+        "C": "Although I was, tired I finished.",
+        "D": "Although I was tired I, finished."
+      },
+      "correta": "A",
+      "comentario": "A primeira oração termina em tired. Coloque a vírgula ali, antes da oração principal."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09LI14",
+      "enunciado": "“The road was closed. ___, we took another route.” Indique consequência.",
+      "alternativas": {
+        "A": "However",
+        "B": "Moreover",
+        "C": "Although",
+        "D": "Therefore"
+      },
+      "correta": "D",
+      "comentario": "A interdição motivou a mudança de caminho. Therefore anuncia o resultado."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09LI14",
+      "enunciado": "“Although the bag was small, it was heavy.” O que surpreende?",
+      "alternativas": {
+        "A": "O tamanho grande apesar do peso",
+        "B": "A ausência de peso na bolsa",
+        "C": "O peso apesar do tamanho pequeno",
+        "D": "O preço baixo da bolsa"
+      },
+      "correta": "C",
+      "comentario": "Small sugere tamanho pequeno. Heavy contraria uma possível expectativa de leveza."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09LI14",
+      "enunciado": "Qual reescrita preserva “The test was hard. However, I passed”?",
+      "alternativas": {
+        "A": "Because I passed, the test was hard.",
+        "B": "The test was hard, so I failed.",
+        "C": "Although the test was hard, I passed.",
+        "D": "Although I passed, the test was easy."
+      },
+      "correta": "C",
+      "comentario": "Preserve a dificuldade e a aprovação. Although mantém a relação de contraste entre os fatos."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09LI14",
+      "enunciado": "“The bus broke down. ___, we arrived late. ___, we saw the final scene.” Qual par indica resultado e depois contraste?",
+      "alternativas": {
+        "A": "However / Therefore",
+        "B": "Moreover / Because",
+        "C": "Although / Moreover",
+        "D": "Therefore / However"
+      },
+      "correta": "D",
+      "comentario": "A pane explica o atraso. Mesmo com atraso, o grupo conseguiu ver a cena final."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09LI14",
+      "enunciado": "Reescreva “We canceled the picnic because it rained” começando pela causa e mantendo a lógica.",
+      "alternativas": {
+        "A": "We canceled the picnic. Therefore, it rained.",
+        "B": "It rained. Therefore, we canceled the picnic.",
+        "C": "It rained. However, we had the picnic.",
+        "D": "Although it rained, we had the picnic."
+      },
+      "correta": "B",
+      "comentario": "Comece pela chuva. Apresente o cancelamento como resultado com therefore."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09LI14",
+      "enunciado": "Revise “Although it was dark, but we continued” removendo a dupla marca e mantendo duas frases com contraste.",
+      "alternativas": {
+        "A": "It was dark. However, we continued.",
+        "B": "It was dark. Therefore, we continued.",
+        "C": "It was dark. Moreover, we continued.",
+        "D": "It was dark. Because we continued."
+      },
+      "correta": "A",
+      "comentario": "Separe os fatos em duas frases. However retoma a dificuldade e introduz a ação inesperada."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09LI14",
+      "enunciado": "“The bike is cheap. ___, it is easy to repair. ___, it is too small for me.” Que par organiza duas vantagens e depois um limite?",
+      "alternativas": {
+        "A": "However / Moreover",
+        "B": "Therefore / Because",
+        "C": "Although / Therefore",
+        "D": "Moreover / However"
+      },
+      "correta": "D",
+      "comentario": "O reparo fácil soma uma vantagem ao preço. O tamanho inadequado contrasta com essas vantagens."
+    }
+  ]
+}

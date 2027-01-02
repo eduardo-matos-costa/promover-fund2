@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-his-b1-02",
+  "serie": "ef08",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Revolução Industrial e mudanças no trabalho",
+  "subtitulo": "Acompanhe o algodão, as máquinas e a rotina das famílias trabalhadoras.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08HI03",
+      "titulo_aluno": "Trabalho nas fábricas",
+      "descricao_aluno": "Investigue mudanças na produção e na vida urbana com a industrialização."
+    }
+  ],
+  "prereqs": [
+    "ef08-his-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Da oficina à fábrica",
+      "html": "<p>Na oficina artesanal, uma pessoa podia acompanhar várias etapas de uma peça. Na manufatura, trabalhadores dividiam tarefas ainda manuais.</p><p>Na Grã-Bretanha, desde a segunda metade do século XVIII, a mecanização ganhou força no setor têxtil. Máquinas passaram a executar etapas como a fiação.</p>",
+      "guarde": "Essas formas de produzir coexistiram em muitos lugares.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Três formas de organizar a produção que puderam coexistir\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Formas que coexistiram</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Oficina → domínio de várias etapas</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Manufatura → divisão manual</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Fábrica → produção mecanizada</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Força para mover os fios",
+      "html": "<p>Rodas movidas pela água e máquinas a vapor acionaram equipamentos. A queima de carvão mineral fornecia calor para gerar vapor.</p><p>Algodão de áreas escravistas das Américas abasteceu fábricas britânicas. Transportes e comércio ligavam locais de produção e consumo.</p>",
+      "guarde": "Siga a matéria-prima até o produto para descobrir relações de trabalho diferentes."
+    },
+    {
+      "id": "t3",
+      "titulo": "O tempo do relógio",
+      "html": "<p>Na fábrica, horários e máquinas regulavam o ritmo. Muitas famílias enfrentaram jornadas longas, trabalho infantil e moradia precária nas cidades.</p><p>Trabalhadores formaram associações e organizaram greves por melhores salários e jornadas menores.</p>",
+      "guarde": "Mais produção por hora não garante melhores condições de vida."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Reconstrua a peça",
+      "texto": "Liste quem plantou, fiou e teceu."
+    },
+    {
+      "titulo": "Compare ritmos",
+      "texto": "Pergunte quem controla as pausas."
+    },
+    {
+      "titulo": "Leia os números",
+      "texto": "Divida peças pelas horas para comparar produtividade."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08HI03",
+      "enunciado": "Onde começou a industrialização estudada neste período?",
+      "alternativas": {
+        "A": "Japão",
+        "B": "Portugal",
+        "C": "Grã-Bretanha",
+        "D": "Brasil"
+      },
+      "correta": "C",
+      "comentario": "Localize as primeiras grandes mudanças têxteis da segunda metade do século XVIII na Grã-Bretanha."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08HI03",
+      "enunciado": "Qual atividade pertence ao setor têxtil?",
+      "alternativas": {
+        "A": "Extração de carvão",
+        "B": "Fiação de algodão",
+        "C": "Fundição de ferro",
+        "D": "Construção de pontes"
+      },
+      "correta": "B",
+      "comentario": "A fiação transforma fibras em fios. Eles podem ser tecidos para produzir panos."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08HI03",
+      "enunciado": "Que combustível alimentou muitas caldeiras industriais britânicas?",
+      "alternativas": {
+        "A": "Gasolina",
+        "B": "Etanol de milho",
+        "C": "Querosene de aviação",
+        "D": "Carvão mineral"
+      },
+      "correta": "D",
+      "comentario": "A queima do carvão aquecia a água. O vapor podia movimentar máquinas."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08HI03",
+      "enunciado": "Na manufatura descrita, como se organiza o trabalho?",
+      "alternativas": {
+        "A": "Divisão de tarefas manuais",
+        "B": "Produção doméstica individual integral",
+        "C": "Automação de todas as etapas",
+        "D": "Operação remota das máquinas"
+      },
+      "correta": "A",
+      "comentario": "Na manufatura descrita, o grupo reparte as etapas e ainda emprega ferramentas manuais."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08HI03",
+      "enunciado": "Que ação envolve interromper coletivamente o trabalho por reivindicações?",
+      "alternativas": {
+        "A": "Contratação",
+        "B": "Migração",
+        "C": "Greve",
+        "D": "Mecanização"
+      },
+      "correta": "C",
+      "comentario": "Na greve, o grupo suspende o trabalho para pressionar por mudanças."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08HI03",
+      "enunciado": "Uma sirene define entrada e pausa. Que mudança ela representa?",
+      "alternativas": {
+        "A": "Escolha individual do ritmo de produção",
+        "B": "Controle coletivo dos horários pela fábrica",
+        "C": "Retorno da produção para cada residência",
+        "D": "Fim da separação entre turnos"
+      },
+      "correta": "B",
+      "comentario": "O mesmo sinal organiza a rotina de muitos trabalhadores e limita a escolha pessoal das pausas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08HI03",
+      "enunciado": "Um tear passa de 12 para 36 metros de tecido por dia igual de trabalho. O que triplicou?",
+      "alternativas": {
+        "A": "Produção diária",
+        "B": "Salário individual",
+        "C": "Número de funcionários",
+        "D": "Preço por metro"
+      },
+      "correta": "A",
+      "comentario": "Divida 36 por 12. O fator três descreve o tecido produzido, sem informar salários."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08HI03",
+      "enunciado": "Por que muitas fábricas com rodas hidráulicas ficavam perto de rios?",
+      "alternativas": {
+        "A": "O rio produzia o algodão.",
+        "B": "A umidade substituía os fios.",
+        "C": "A margem dispensava ferramentas.",
+        "D": "A corrente fornecia movimento."
+      },
+      "correta": "D",
+      "comentario": "A força da água girava a roda. Eixos transmitiam esse movimento às máquinas."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08HI03",
+      "enunciado": "A chegada de famílias supera a construção de moradias. Qual efeito é plausível?",
+      "alternativas": {
+        "A": "Queda imediata da população",
+        "B": "Aumento da ocupação por casa",
+        "C": "Fim dos aluguéis urbanos",
+        "D": "Sobra de casas desocupadas"
+      },
+      "correta": "B",
+      "comentario": "Mais famílias disputam poucas moradias. Algumas podem precisar dividir o mesmo espaço."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08HI03",
+      "enunciado": "Uma associação pede redução da jornada. Qual registro ajuda a medir a conquista?",
+      "alternativas": {
+        "A": "Preços do algodão no porto",
+        "B": "Quantidade de máquinas no prédio",
+        "C": "Horários antes e depois do acordo",
+        "D": "Origem da madeira dos teares"
+      },
+      "correta": "C",
+      "comentario": "A reivindicação trata de horas. Compare entrada, saída e pausas nos dois períodos."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08HI03",
+      "enunciado": "Que inovação facilita levar tecidos do interior ao porto em grandes volumes por terra?",
+      "alternativas": {
+        "A": "Rodas de fiar",
+        "B": "Teares mecânicos",
+        "C": "Caldeiras fixas",
+        "D": "Ferrovias"
+      },
+      "correta": "D",
+      "comentario": "O problema é o transporte terrestre. Trens de carga ligam áreas produtoras a portos."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08HI03",
+      "enunciado": "Uma fábrica paga salários e compra fibra de plantação escravista. Que conclusão vale para a cadeia?",
+      "alternativas": {
+        "A": "Combina trabalho assalariado e escravizado.",
+        "B": "Transforma todo trabalhador rural em operário livre.",
+        "C": "Usa uma única relação de trabalho nas etapas.",
+        "D": "Exclui a agricultura da economia industrial."
+      },
+      "correta": "A",
+      "comentario": "Distinga o cultivo da transformação. Os dois regimes de trabalho se conectam pelo comércio da fibra."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08HI03",
+      "enunciado": "A produção dobra e as horas totais trabalhadas também. O que acontece com as peças por hora de trabalho?",
+      "alternativas": {
+        "A": "Dobram",
+        "B": "Caem à metade",
+        "C": "Permanecem iguais",
+        "D": "Quadruplicam"
+      },
+      "correta": "C",
+      "comentario": "Teste 10 peças em 2 horas e 20 em 4. Ambas as razões dão 5 peças por hora."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08HI03",
+      "enunciado": "Um relatório celebra lucros e uma operária relata exaustão na mesma fábrica. Como interpretar?",
+      "alternativas": {
+        "A": "Podem retratar efeitos simultâneos.",
+        "B": "O lucro invalida a fala da operária.",
+        "C": "A exaustão prova prejuízo comercial.",
+        "D": "Ambos medem a duração da jornada."
+      },
+      "correta": "A",
+      "comentario": "Lucro mede resultado financeiro. O relato registra condições vividas, que podem piorar mesmo com ganhos."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08HI03",
+      "enunciado": "Registros mostram oficinas manuais e fábricas mecanizadas na mesma cidade em 1850. Qual hipótese eles enfraquecem?",
+      "alternativas": {
+        "A": "A presença local de máquinas industriais",
+        "B": "A substituição imediata de todas as oficinas",
+        "C": "A diversidade das formas de produção",
+        "D": "A manutenção de alguns trabalhos manuais"
+      },
+      "correta": "B",
+      "comentario": "A data e o local coincidem. A presença de oficinas contradiz a ideia de desaparecimento imediato."
+    }
+  ]
+}

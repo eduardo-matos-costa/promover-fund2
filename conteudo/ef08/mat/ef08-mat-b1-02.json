@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-mat-b1-02",
+  "serie": "ef08",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Expressões algébricas, monômios e valor numérico",
+  "subtitulo": "Descubra como uma única expressão pode prever vários preços.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08MA06",
+      "titulo_aluno": "Valores e letras",
+      "descricao_aluno": "Substitua letras por números e calcule custos, medidas e pontuações."
+    }
+  ],
+  "prereqs": [
+    "ef07-mat-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma regra para várias compras",
+      "html": "<p>A entrega custa R$ 5 e cada tapioca custa R$ 4. Para x tapiocas, o total em reais é <strong>4x + 5</strong>.</p><p>A letra representa uma quantidade que pode variar. A escrita 4x indica a multiplicação de 4 por x.</p>",
+      "guarde": "Separe o valor fixo da parte que varia.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Máquina de preços com duas entradas e taxa fixa de cinco reais\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Entrada → regra → total</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">x → 4x + 5 → preço em reais</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">2 → 4 × 2 + 5 → R$ 13</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">3 → 4 × 3 + 5 → R$ 17</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Peças de uma expressão",
+      "html": "<p>Um <strong>monômio</strong>, como 3x², tem coeficiente 3 e parte literal x². As letras têm expoentes inteiros não negativos.</p><p>Some termos semelhantes juntando os coeficientes. Assim, 3x² + 2x² = 5x². Já 3x² e 2x têm partes literais diferentes.</p>",
+      "guarde": "Na soma de semelhantes, preserve letras e expoentes."
+    },
+    {
+      "id": "t3",
+      "titulo": "A vez dos números",
+      "html": "<p>Para calcular x² − 2x com x = −3, substitua cada x por (−3). Fica (−3)² − 2 × (−3).</p><p>Resolva a potência e o produto antes da subtração. Temos 9 − (−6) = 15.</p>",
+      "guarde": "Ao distribuir um fator, multiplique cada termo dentro dos parênteses."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marque a unidade",
+      "texto": "Identifique se x conta itens ou representa um preço."
+    },
+    {
+      "titulo": "Cerque o sinal",
+      "texto": "Use parênteses ao substituir uma letra por número negativo."
+    },
+    {
+      "titulo": "Teste duas vezes",
+      "texto": "Compare a forma original e a simplificada com o mesmo valor."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08MA06",
+      "enunciado": "Qual produto equivale a 7x?",
+      "alternativas": {
+        "A": "7 + x",
+        "B": "7 × x",
+        "C": "x ÷ 7",
+        "D": "7 − x"
+      },
+      "correta": "B",
+      "comentario": "O número junto à letra multiplica seu valor. Leia sete vezes x."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08MA06",
+      "enunciado": "Qual o coeficiente de −5y²?",
+      "alternativas": {
+        "A": "5",
+        "B": "2",
+        "C": "−5",
+        "D": "−2"
+      },
+      "correta": "C",
+      "comentario": "Separe o fator numérico de y². O sinal acompanha o 5."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08MA06",
+      "enunciado": "Quanto vale x + 9 para x = 4?",
+      "alternativas": {
+        "A": "36",
+        "B": "5",
+        "C": "13",
+        "D": "49"
+      },
+      "correta": "C",
+      "comentario": "Coloque 4 no lugar da letra e some 9 unidades."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08MA06",
+      "enunciado": "Qual termo é semelhante a 6a²?",
+      "alternativas": {
+        "A": "−2a²",
+        "B": "6a",
+        "C": "2b²",
+        "D": "6a³"
+      },
+      "correta": "A",
+      "comentario": "Compare letras e expoentes. Apenas −2a² mantém a parte a²."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08MA06",
+      "enunciado": "Um suco custa R$ 6. Quanto custam n sucos em reais?",
+      "alternativas": {
+        "A": "6 + n",
+        "B": "n ÷ 6",
+        "C": "6 − n",
+        "D": "6n"
+      },
+      "correta": "D",
+      "comentario": "Cada copo acrescenta 6 reais. Multiplique esse preço pela quantidade."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08MA06",
+      "enunciado": "Quanto vale 3x − 7 para x = 5?",
+      "alternativas": {
+        "A": "−6",
+        "B": "15",
+        "C": "22",
+        "D": "8"
+      },
+      "correta": "D",
+      "comentario": "Primeiro calcule 3 × 5 = 15. Depois retire 7."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08MA06",
+      "enunciado": "Simplifique 8p − 3p + p.",
+      "alternativas": {
+        "A": "5p",
+        "B": "6p³",
+        "C": "6p",
+        "D": "4p"
+      },
+      "correta": "C",
+      "comentario": "O último p tem coeficiente 1. Some 8 − 3 + 1 e mantenha p."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08MA06",
+      "enunciado": "Se a = −4, quanto vale 2a²?",
+      "alternativas": {
+        "A": "−32",
+        "B": "64",
+        "C": "−16",
+        "D": "32"
+      },
+      "correta": "D",
+      "comentario": "Eleve (−4) ao quadrado para obter 16. O dobro é 32."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08MA06",
+      "enunciado": "Um retângulo tem lados x e x + 3. Qual é o perímetro?",
+      "alternativas": {
+        "A": "2x + 3",
+        "B": "4x + 3",
+        "C": "2x + 6",
+        "D": "4x + 6"
+      },
+      "correta": "D",
+      "comentario": "Some duas vezes cada lado. Temos 2x + 2x + 6."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08MA06",
+      "enunciado": "Qual o valor de 2m + 3n para m = 4 e n = −2?",
+      "alternativas": {
+        "A": "2",
+        "B": "14",
+        "C": "−2",
+        "D": "6"
+      },
+      "correta": "A",
+      "comentario": "Os produtos são 8 e −6. Some os dois para chegar a 2."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08MA06",
+      "enunciado": "Que expressão equivale a 3(2x − 5)?",
+      "alternativas": {
+        "A": "6x − 5",
+        "B": "6x − 15",
+        "C": "5x − 15",
+        "D": "6x + 15"
+      },
+      "correta": "B",
+      "comentario": "Distribua 3 pelos dois termos. Os produtos são 6x e −15."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08MA06",
+      "enunciado": "Compare 5x + 8 e 7x + 1 para x = 4. Qual é a diferença?",
+      "alternativas": {
+        "A": "A primeira supera a segunda em 1.",
+        "B": "As duas valem 28.",
+        "C": "A segunda supera a primeira em 1.",
+        "D": "A segunda supera a primeira em 7."
+      },
+      "correta": "C",
+      "comentario": "Substitua x por 4. Os valores são 20 + 8 e 28 + 1, ou seja, 28 e 29."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08MA06",
+      "enunciado": "Quanto vale (a − b)² − a² para a = −2 e b = 3?",
+      "alternativas": {
+        "A": "5",
+        "B": "21",
+        "C": "29",
+        "D": "−3"
+      },
+      "correta": "B",
+      "comentario": "A diferença −2 − 3 vale −5. Eleve ao quadrado e desconte (−2)², obtendo 25 − 4."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08MA06",
+      "enunciado": "Uma moldura quadrada tem lado externo x e abertura quadrada de lado x − 2, em cm. Qual a área da borda para x = 8?",
+      "alternativas": {
+        "A": "28 cm²",
+        "B": "4 cm²",
+        "C": "36 cm²",
+        "D": "60 cm²"
+      },
+      "correta": "A",
+      "comentario": "A área externa é 8² = 64. Retire a abertura de lado 6, cuja área é 36."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08MA06",
+      "enunciado": "Se x passa de 2 para 5, quanto aumenta x² + 2x − 1?",
+      "alternativas": {
+        "A": "27",
+        "B": "34",
+        "C": "21",
+        "D": "15"
+      },
+      "correta": "A",
+      "comentario": "Para 2, calcule 4 + 4 − 1 = 7. Para 5, obtenha 25 + 10 − 1 = 34. Subtraia 7 de 34."
+    }
+  ]
+}

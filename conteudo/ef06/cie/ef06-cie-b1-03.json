@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef06-cie-b1-03",
+  "serie": "ef06",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "A célula como unidade da vida e níveis de organização",
+  "subtitulo": "Acompanhe o caminho da célula muscular até o coração e o corpo inteiro.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06CI05",
+      "titulo_aluno": "Partes da célula",
+      "descricao_aluno": "Relacionar estruturas celulares às suas funções."
+    },
+    {
+      "codigo": "EF06CI06",
+      "titulo_aluno": "Organização do corpo",
+      "descricao_aluno": "Explicar como células, tecidos, órgãos e sistemas atuam em conjunto."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Vida em uma célula",
+      "html": "<p>Uma bactéria é um organismo unicelular. Sua única célula realiza as atividades necessárias à vida. Nosso corpo é multicelular e reúne muitos tipos de células.</p><p>A membrana plasmática regula trocas com o ambiente. No citoplasma ocorrem muitas reações importantes para a célula.</p>",
+      "guarde": "A célula é a unidade básica dos seres vivos."
+    },
+    {
+      "id": "t2",
+      "titulo": "Onde fica o material genético?",
+      "html": "<p>Numa célula típica da pele humana, o núcleo abriga a maior parte do DNA, que contém instruções para o funcionamento celular.</p><p>Bactérias também têm DNA, mas não possuem núcleo delimitado por membrana. Já nas células verdes das folhas, os cloroplastos realizam fotossíntese.</p>",
+      "guarde": "Há diferentes tipos de células. Nem todas possuem núcleo."
+    },
+    {
+      "id": "t3",
+      "titulo": "Um coração em equipe",
+      "html": "<p>Células musculares cardíacas trabalham juntas no tecido muscular do coração. Esse tecido e outros, como o nervoso, compõem o órgão.</p><p>O coração e os vasos fazem parte do sistema cardiovascular. Ele transporta substâncias e trabalha com outros sistemas no organismo.</p>",
+      "guarde": "Em um órgão, diferentes tecidos colaboram para uma função.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Organização do corpo humano\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"5\" y=\"2\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#bde8ea\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\">Célula muscular</text><rect x=\"25\" y=\"35\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#fee4bd\"/><text x=\"150\" y=\"55\" text-anchor=\"middle\">Tecido muscular</text><rect x=\"45\" y=\"68\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#bde8ea\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\">Coração</text><rect x=\"65\" y=\"101\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#fee4bd\"/><text x=\"190\" y=\"121\" text-anchor=\"middle\">Sistema cardiovascular</text><rect x=\"85\" y=\"134\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#bde8ea\"/><text x=\"210\" y=\"154\" text-anchor=\"middle\">Organismo</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Amplie a cena",
+      "texto": "Imagine aproximar a vista do coração até distinguir tecido e células."
+    },
+    {
+      "titulo": "Use setas",
+      "texto": "Ligue membrana a trocas e núcleo a material genético."
+    },
+    {
+      "titulo": "Confira o exemplo",
+      "texto": "Antes de listar órgãos, pergunte se o ser vivo tem apenas uma célula."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06CI05",
+      "enunciado": "Qual é a unidade básica de um ser vivo?",
+      "alternativas": {
+        "A": "Célula",
+        "B": "Órgão",
+        "C": "Tecido",
+        "D": "Sistema"
+      },
+      "correta": "A",
+      "comentario": "Comece pelo menor nível que realiza atividades vitais. Uma única célula pode até constituir um organismo."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06CI05",
+      "enunciado": "Que estrutura regula a entrada e a saída de substâncias na célula?",
+      "alternativas": {
+        "A": "Núcleo celular",
+        "B": "Membrana plasmática",
+        "C": "Material genético",
+        "D": "Cloroplasto"
+      },
+      "correta": "B",
+      "comentario": "Localize o limite da célula. A membrana controla as trocas através desse limite."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06CI05",
+      "enunciado": "Que organismo é unicelular?",
+      "alternativas": {
+        "A": "Cajueiro",
+        "B": "Formiga",
+        "C": "Bactéria",
+        "D": "Tilápia"
+      },
+      "correta": "C",
+      "comentario": "Uma bactéria realiza suas funções em uma única célula. Os demais exemplos possuem muitas células."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06CI06",
+      "enunciado": "Em que nível de organização se encontra o coração humano?",
+      "alternativas": {
+        "A": "Célula",
+        "B": "Tecido",
+        "C": "Organismo",
+        "D": "Órgão"
+      },
+      "correta": "D",
+      "comentario": "O coração reúne vários tecidos para bombear sangue. Essa organização caracteriza um órgão."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06CI05",
+      "enunciado": "Onde fica a maior parte do DNA de uma célula humana com núcleo?",
+      "alternativas": {
+        "A": "Na membrana",
+        "B": "Fora da célula",
+        "C": "Na parede celular",
+        "D": "No núcleo"
+      },
+      "correta": "D",
+      "comentario": "O núcleo abriga a maior parte do DNA. Uma pequena parte também está nas mitocôndrias."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06CI06",
+      "enunciado": "Células musculares cardíacas organizadas para se contrair em conjunto formam qual nível imediatamente acima do celular?",
+      "alternativas": {
+        "A": "Órgão",
+        "B": "Sistema",
+        "C": "Tecido",
+        "D": "Organismo"
+      },
+      "correta": "C",
+      "comentario": "Agrupe as células de função relacionada. O tecido muscular formado integra o coração."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06CI05",
+      "enunciado": "Uma bactéria não possui núcleo delimitado. O que se pode afirmar sobre seu DNA?",
+      "alternativas": {
+        "A": "Está guardado em um cloroplasto.",
+        "B": "Fica em uma região do citoplasma.",
+        "C": "Só existe quando surge um núcleo.",
+        "D": "Fica fora da membrana plasmática."
+      },
+      "correta": "B",
+      "comentario": "Ausência de núcleo não significa ausência de DNA. Ele ocupa uma região dentro da célula."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06CI05",
+      "enunciado": "Que estrutura permite a uma célula verde da folha usar luz na fotossíntese?",
+      "alternativas": {
+        "A": "Cloroplasto",
+        "B": "Núcleo",
+        "C": "Parede celular",
+        "D": "Membrana plasmática"
+      },
+      "correta": "A",
+      "comentario": "Localize a estrutura com clorofila. Nos cloroplastos, a energia luminosa participa da produção de açúcares."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06CI06",
+      "enunciado": "Qual sequência vai do nível mais simples ao mais complexo?",
+      "alternativas": {
+        "A": "Tecido, célula, órgão",
+        "B": "Órgão, tecido, célula",
+        "C": "Célula, órgão, tecido",
+        "D": "Célula, tecido, órgão"
+      },
+      "correta": "D",
+      "comentario": "Células se organizam em tecidos. Diferentes tecidos se combinam para formar órgãos."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06CI06",
+      "enunciado": "Por que coração e vasos são estudados no mesmo sistema?",
+      "alternativas": {
+        "A": "Têm exatamente a mesma forma.",
+        "B": "Atuam juntos na circulação.",
+        "C": "São um único tipo de tecido.",
+        "D": "São partes de uma só célula."
+      },
+      "correta": "B",
+      "comentario": "O coração impulsiona o sangue e os vasos conduzem o fluxo. As funções se complementam."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06CI05",
+      "enunciado": "Uma célula perde a capacidade de controlar as trocas com o meio. Que estrutura investigar primeiro?",
+      "alternativas": {
+        "A": "DNA do núcleo",
+        "B": "Cloroplasto",
+        "C": "Membrana plasmática",
+        "D": "Material fora da célula"
+      },
+      "correta": "C",
+      "comentario": "Associe o problema à função afetada. A membrana seleciona o que entra e sai da célula."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06CI06",
+      "enunciado": "Uma colega diz que toda célula precisa formar tecidos para sobreviver. Qual exemplo permite revisar essa ideia?",
+      "alternativas": {
+        "A": "Uma bactéria realiza funções vitais sozinha.",
+        "B": "Um coração reúne diferentes tecidos.",
+        "C": "Um vaso conduz sangue pelo corpo.",
+        "D": "Uma folha possui vários tipos celulares."
+      },
+      "correta": "A",
+      "comentario": "Teste a palavra toda com um organismo unicelular. A bactéria vive sem formar tecidos ou órgãos."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06CI06",
+      "enunciado": "Durante uma corrida, como os sistemas respiratório e cardiovascular colaboram para levar oxigênio aos músculos?",
+      "alternativas": {
+        "A": "O coração produz oxigênio e o envia aos pulmões pelo ar.",
+        "B": "Os músculos captam ar e o transferem ao coração pelos ossos.",
+        "C": "O oxigênio passa dos pulmões ao sangue e segue aos músculos.",
+        "D": "Os pulmões bombeiam sangue diretamente para cada músculo."
+      },
+      "correta": "C",
+      "comentario": "Nos pulmões, o oxigênio entra no sangue. O coração impulsiona o sangue pelos vasos até os músculos."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06CI06",
+      "enunciado": "Um dano em muitas células musculares cardíacas reduz a força da contração. Que sequência explica o efeito no corpo?",
+      "alternativas": {
+        "A": "Tecido contrai menos, coração bombeia menos, circulação diminui.",
+        "B": "Tecido contrai menos, coração bombeia mais, fluxo aumenta.",
+        "C": "Tecido contrai mais, coração bombeia mais, fluxo diminui.",
+        "D": "Tecido contrai menos, bombeamento e fluxo ficam iguais."
+      },
+      "correta": "A",
+      "comentario": "Comece nas células afetadas. A contração do tecido enfraquece, o que pode reduzir o bombeamento e o fluxo sanguíneo."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06CI05",
+      "enunciado": "A amostra X tem membrana, citoplasma e DNA sem núcleo delimitado. A amostra Y tem núcleo e cloroplastos. Qual interpretação combina com os dados?",
+      "alternativas": {
+        "A": "X é célula de pele e Y é uma bactéria.",
+        "B": "X pode ser bactéria e Y pode ser célula de folha.",
+        "C": "X não contém material genético e Y é muscular.",
+        "D": "X é um órgão e Y é um sistema completo."
+      },
+      "correta": "B",
+      "comentario": "X apresenta o padrão de uma bactéria, com DNA sem núcleo. Os cloroplastos de Y são compatíveis com uma célula verde de folha."
+    }
+  ]
+}

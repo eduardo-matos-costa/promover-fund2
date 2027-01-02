@@ -1,0 +1,265 @@
+{
+  "versao": 1,
+  "id": "ef09-ing-b1-02",
+  "serie": "ef09",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Verbos modais (should, must, have to, can)",
+  "subtitulo": "Diferencie conselhos, regras, permissões e possibilidades em mensagens do dia a dia.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09LI16",
+      "titulo_aluno": "Intenções na fala",
+      "descricao_aluno": "Escolha formas verbais para orientar, permitir e indicar incerteza."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Conselho ou regra?",
+      "html": "<p>“You should rest” recomenda descanso. “You must wear a badge” apresenta o uso do crachá como obrigação. Depois de should e must, use o verbo básico sem to.</p><p>Have to também expressa necessidade. Diga “We have to leave” e “She has to leave”. Com he, she e it, a forma no presente afirmativo é has to.</p>",
+      "guarde": "O contexto ajuda a distinguir uma sugestão de uma exigência.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Permissão, conselho e obrigação comparados com uma possibilidade\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Permissão → You can enter.</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Conselho → You should rest.</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Obrigação → You must stop.</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Possibilidade → It might rain.</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Duas negativas diferentes",
+      "html": "<p>“You mustn't enter” proíbe entrar. “You don't have to enter” informa que entrar é opcional.</p><p>Na terceira pessoa, diga “He doesn't have to wait”. O auxiliar does já marca a pessoa, e o verbo volta à forma have.</p>",
+      "guarde": "Mustn't proíbe. Don't have to retira a obrigação."
+    },
+    {
+      "id": "t3",
+      "titulo": "Permissão e possibilidade",
+      "html": "<p>“Can I sit here?” pede permissão. “I can swim” expressa habilidade. May também permite pedir autorização de modo formal, como em “May I come in?”</p><p>Em “It may rain” ou “It might rain”, a chuva é possível. Essas frases deixam o resultado em aberto.</p>",
+      "guarde": "Leia a situação para entender que função o verbo exerce."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Procure a regra",
+      "texto": "Veja se o texto manda ou apenas aconselha."
+    },
+    {
+      "titulo": "Cheque a negativa",
+      "texto": "Pergunte se ainda é permitido fazer a ação."
+    },
+    {
+      "titulo": "Troque o sujeito",
+      "texto": "Passe de I have to para she has to e observe a mudança."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09LI16",
+      "enunciado": "Qual palavra expressa conselho em “You should read more”?",
+      "alternativas": {
+        "A": "should",
+        "B": "you",
+        "C": "read",
+        "D": "more"
+      },
+      "correta": "A",
+      "comentario": "Should apresenta a leitura como recomendação. Read indica a ação sugerida."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09LI16",
+      "enunciado": "Qual tradução de “I can swim” indica habilidade?",
+      "alternativas": {
+        "A": "Eu preciso nadar.",
+        "B": "Eu deveria nadar.",
+        "C": "Eu sei nadar.",
+        "D": "Talvez eu nade."
+      },
+      "correta": "C",
+      "comentario": "Can com swim indica capacidade. Em português, usamos sei nadar."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09LI16",
+      "enunciado": "Complete “She ___ to study today” no presente afirmativo de have to.",
+      "alternativas": {
+        "A": "has",
+        "B": "have",
+        "C": "having",
+        "D": "had"
+      },
+      "correta": "A",
+      "comentario": "Com she no presente afirmativo, use has. A sequência é has to study."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09LI16",
+      "enunciado": "Qual aviso proíbe a entrada?",
+      "alternativas": {
+        "A": "You may enter.",
+        "B": "You can enter.",
+        "C": "You don't have to enter.",
+        "D": "You mustn't enter."
+      },
+      "correta": "D",
+      "comentario": "Mustn’t marca proibição. Já don’t have to apenas dispensa a obrigação de entrar."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09LI16",
+      "enunciado": "“It might rain.” Como entender a previsão?",
+      "alternativas": {
+        "A": "Choveu ontem.",
+        "B": "Talvez chova.",
+        "C": "Vai chover com certeza.",
+        "D": "É proibido chover."
+      },
+      "correta": "B",
+      "comentario": "Might apresenta uma possibilidade, deixando em aberto se a chuva ocorrerá."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09LI16",
+      "enunciado": "Qual pergunta pede permissão para abrir a janela?",
+      "alternativas": {
+        "A": "Must I close the window?",
+        "B": "Should I fix the window?",
+        "C": "Can you wash the window?",
+        "D": "Can I open the window?"
+      },
+      "correta": "D",
+      "comentario": "Can I permite pedir autorização para uma ação própria. Open significa abrir."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09LI16",
+      "enunciado": "O passeio é opcional. Qual frase comunica isso sem proibir?",
+      "alternativas": {
+        "A": "You mustn't go.",
+        "B": "You have to go.",
+        "C": "You don't have to go.",
+        "D": "You must go."
+      },
+      "correta": "C",
+      "comentario": "Don't have to indica ausência de obrigação. A pessoa pode decidir se vai."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09LI16",
+      "enunciado": "Qual frase segue a estrutura de should?",
+      "alternativas": {
+        "A": "He should call now.",
+        "B": "He should calls now.",
+        "C": "He should to call now.",
+        "D": "He should calling now."
+      },
+      "correta": "A",
+      "comentario": "O modal já se liga ao verbo básico call. Não acrescente s, to ou ing."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09LI16",
+      "enunciado": "Como negar a obrigação em “He has to pay”, deixando o pagamento opcional?",
+      "alternativas": {
+        "A": "He doesn't has to pay.",
+        "B": "He mustn't pay.",
+        "C": "He don't have to pay.",
+        "D": "He doesn't have to pay."
+      },
+      "correta": "D",
+      "comentario": "Use doesn't com he e volte a have. Mustn't transformaria a dispensa em proibição."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09LI16",
+      "enunciado": "Qual frase usa may para indicar possibilidade de atraso?",
+      "alternativas": {
+        "A": "May I take the train?",
+        "B": "The train must leave now.",
+        "C": "You may board the train now.",
+        "D": "The train may be late."
+      },
+      "correta": "D",
+      "comentario": "Na previsão, may be late indica uma chance de atraso. Nas frases com passageiros, may pode indicar permissão."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09LI16",
+      "enunciado": "“The rules say all players must wear shoes.” Qual interpretação cabe?",
+      "alternativas": {
+        "A": "Jogadores podem escolher jogar descalços.",
+        "B": "Todos os jogadores precisam usar calçados.",
+        "C": "O uso de calçados é apenas uma sugestão.",
+        "D": "É proibido usar calçados durante o jogo."
+      },
+      "correta": "B",
+      "comentario": "The rules say identifica uma regra. Must torna o uso obrigatório para todos os jogadores."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09LI16",
+      "enunciado": "“You mustn't bring food. You don't have to bring water.” Quem segue os dois avisos?",
+      "alternativas": {
+        "A": "Ben leva água e comida.",
+        "B": "Lia leva apenas água.",
+        "C": "Mia leva só um lanche.",
+        "D": "Tom leva apenas frutas."
+      },
+      "correta": "B",
+      "comentario": "A comida é proibida. A água é opcional, por isso levar apenas água respeita ambos os avisos."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09LI16",
+      "enunciado": "Como pedir licença formalmente e depois indicar que talvez volte cedo?",
+      "alternativas": {
+        "A": "Must I leave? I will come back early.",
+        "B": "Should I leave? I must come back early.",
+        "C": "May I leave? I might come back early.",
+        "D": "Can you leave? I have to come back early."
+      },
+      "correta": "C",
+      "comentario": "May I pede autorização para sair. Might deixa incerta a volta antecipada."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09LI16",
+      "enunciado": "Reescreva “We have to sign, but we don't have to pay” com she.",
+      "alternativas": {
+        "A": "She have to sign, but she doesn't has to pay.",
+        "B": "She has to sign, but she mustn't pay.",
+        "C": "She has to sign, but she doesn't have to pay.",
+        "D": "She should sign, but she has to pay."
+      },
+      "correta": "C",
+      "comentario": "Na afirmativa, use has to. Na negativa com doesn't, preserve have to e o sentido de pagamento opcional."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09LI16",
+      "enunciado": "“Visitors can take photos, but they mustn't use flash.” Qual aviso equivalente preserva os dois sentidos?",
+      "alternativas": {
+        "A": "Photos allowed. No flash.",
+        "B": "No photos. Flash allowed.",
+        "C": "Photos required. Flash optional.",
+        "D": "Photos optional. Flash required."
+      },
+      "correta": "A",
+      "comentario": "Can permite fotografar. Mustn't proíbe o flash, mesmo quando tirar fotos é permitido."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-his-b1-02",
+  "serie": "ef07",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Reformas Religiosas e formação das monarquias europeias",
+  "subtitulo": "Entenda como debates religiosos, oficinas de impressão e decisões dos reis se cruzaram na Europa.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07HI05",
+      "titulo_aluno": "Reformas religiosas",
+      "descricao_aluno": "Relacionar debates cristãos a mudanças culturais e políticas."
+    },
+    {
+      "codigo": "EF07HI07",
+      "titulo_aluno": "Poder dos reis",
+      "descricao_aluno": "Explicar a centralização do poder e seus limites em diferentes reinos."
+    }
+  ],
+  "prereqs": [
+    "ef07-his-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma discussão que viajou",
+      "html": "<p>Em 1517, Martinho Lutero apresentou 95 teses que questionavam práticas ligadas às indulgências, associadas à redução de penas temporais pelos pecados.</p><p>Oficinas de impressão reproduziram textos do debate. Leituras em voz alta também alcançaram pessoas que não sabiam ler.</p>",
+      "guarde": "A circulação de ideias dependia de pessoas, línguas e meios de comunicação."
+    },
+    {
+      "id": "t2",
+      "titulo": "Vários caminhos cristãos",
+      "html": "<p>As reformas protestantes deram origem a diferentes igrejas. Na Inglaterra, em 1534, o Ato de Supremacia reconheceu Henrique VIII como chefe da Igreja inglesa.</p><p>Na Reforma Católica, o Concílio de Trento reuniu-se em etapas entre 1545 e 1563. Reafirmou doutrinas católicas e orientou melhorias na formação do clero.</p>",
+      "guarde": "Houve mudanças dentro da Igreja Católica e rupturas com a autoridade do papa.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"1517 teses de Lutero, 1534 Ato de Supremacia e 1545 a 1563 Concílio de Trento\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M23 22V144\" stroke=\"#17635b\" stroke-width=\"3\"/><circle cx=\"23\" cy=\"25\" r=\"8\" fill=\"#16665b\"/><text x=\"184\" y=\"31\" text-anchor=\"middle\">1517 • Teses de Lutero</text><circle cx=\"23\" cy=\"81\" r=\"8\" fill=\"#16665b\"/><text x=\"184\" y=\"87\" text-anchor=\"middle\">1534 • Ato de Supremacia</text><circle cx=\"23\" cy=\"137\" r=\"8\" fill=\"#16665b\"/><text x=\"184\" y=\"143\" text-anchor=\"middle\">1545–1563 • Concílio de Trento</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem podia decidir?",
+      "html": "<p>Ao longo de séculos, reis europeus procuraram concentrar a cobrança de tributos, a justiça e o comando militar. Funcionários e exércitos exigiam recursos.</p><p>O processo variou. Nobres, cidades e assembleias negociaram privilégios ou resistiram. Mesmo reis poderosos dependiam de apoios.</p>",
+      "guarde": "Centralizar significa reunir decisões antes dispersas entre várias autoridades."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Monte uma sequência",
+      "texto": "Ordene 1517, 1534 e 1545 e associe cada data a um lugar."
+    },
+    {
+      "titulo": "Separe os agentes",
+      "texto": "Observe se uma decisão partiu de um rei, de um reformador ou de um concílio."
+    },
+    {
+      "titulo": "Acompanhe o imposto",
+      "texto": "Pergunte quem podia cobrar e quem decidia seu uso."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07HI05",
+      "enunciado": "Quem apresentou as 95 teses em 1517?",
+      "alternativas": {
+        "A": "Henrique VIII",
+        "B": "Cristóvão Colombo",
+        "C": "Vasco da Gama",
+        "D": "Martinho Lutero"
+      },
+      "correta": "D",
+      "comentario": "Relacione o texto ao debate sobre indulgências. Lutero foi o autor das teses."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07HI05",
+      "enunciado": "Que prática estava no centro das críticas das 95 teses?",
+      "alternativas": {
+        "A": "A navegação pelo Atlântico",
+        "B": "A pregação sobre indulgências",
+        "C": "O cultivo de trigo",
+        "D": "A construção de estradas"
+      },
+      "correta": "B",
+      "comentario": "Lutero discutia o modo como as indulgências eram apresentadas. A controvérsia envolvia seus limites e abusos."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07HI05",
+      "enunciado": "Que recurso facilitou a produção de muitas cópias de um folheto?",
+      "alternativas": {
+        "A": "Prensa de impressão",
+        "B": "Bússola magnética",
+        "C": "Astrolábio náutico",
+        "D": "Relógio de sol"
+      },
+      "correta": "A",
+      "comentario": "Uma prensa permitia reproduzir páginas repetidamente. Isso facilitava a circulação de textos."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07HI07",
+      "enunciado": "Em uma monarquia, quem ocupa a posição de monarca?",
+      "alternativas": {
+        "A": "Juiz ou escrivão",
+        "B": "Bispo ou padre",
+        "C": "Rei ou rainha",
+        "D": "Conselheiro ou embaixador"
+      },
+      "correta": "C",
+      "comentario": "Monarca é quem ocupa o trono. Os demais cargos podem existir sem exercer essa função."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07HI05",
+      "enunciado": "Qual reunião católica ocorreu em etapas entre 1545 e 1563?",
+      "alternativas": {
+        "A": "Ato de Supremacia",
+        "B": "Concílio de Trento",
+        "C": "Assembleia dos Estados Gerais de 1789",
+        "D": "Congresso de Viena"
+      },
+      "correta": "B",
+      "comentario": "Procure o encontro de autoridades católicas do século XVI. Trento tratou de doutrina e formação do clero."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07HI07",
+      "enunciado": "Antes, cada senhor local recolhia tributos para si. Agora funcionários do rei os enviam ao tesouro real. Que mudança ocorreu?",
+      "alternativas": {
+        "A": "Fim de todos os tributos",
+        "B": "Divisão do tesouro entre cidades",
+        "C": "Perda da autoridade fiscal do rei",
+        "D": "Centralização da arrecadação"
+      },
+      "correta": "D",
+      "comentario": "Compare o destino dos recursos. A arrecadação passou do controle local para o tesouro do monarca."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07HI05",
+      "enunciado": "Como um texto impresso podia alcançar alguém que não sabia ler?",
+      "alternativas": {
+        "A": "Por uma leitura pública",
+        "B": "Pelo preço do papel",
+        "C": "Pela assinatura do impressor",
+        "D": "Pela contagem das páginas"
+      },
+      "correta": "A",
+      "comentario": "Uma pessoa lia o texto em voz alta. Assim, o conteúdo escrito também circulava oralmente."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07HI05",
+      "enunciado": "O Ato de Supremacia de 1534 alterou principalmente qual relação?",
+      "alternativas": {
+        "A": "A posse das terras americanas",
+        "B": "A sucessão do trono português",
+        "C": "A chefia da Igreja na Inglaterra",
+        "D": "A cobrança de impostos em Florença"
+      },
+      "correta": "C",
+      "comentario": "O ato reconheceu a chefia religiosa do rei inglês. Isso rompeu a autoridade papal sobre a Igreja inglesa."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07HI07",
+      "enunciado": "Por que um exército permanente podia estimular a organização de uma cobrança regular de impostos?",
+      "alternativas": {
+        "A": "Os soldados dispensavam pagamento.",
+        "B": "As guerras eliminavam os gastos reais.",
+        "C": "Os impostos substituíam os soldados.",
+        "D": "Havia despesas contínuas com tropas."
+      },
+      "correta": "D",
+      "comentario": "Manter tropas exige alimentação, equipamentos e pagamentos. A regularidade dos gastos aumenta a necessidade de receitas estáveis."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07HI05",
+      "enunciado": "Qual medida mostra uma mudança interna da Igreja Católica em Trento?",
+      "alternativas": {
+        "A": "Reconhecer Lutero como papa",
+        "B": "Extinguir o sacerdócio católico",
+        "C": "Melhorar a formação dos padres",
+        "D": "Transferir o concílio ao rei inglês"
+      },
+      "correta": "C",
+      "comentario": "Observe o que muda na preparação do clero. A formação podia ser reformada enquanto doutrinas eram reafirmadas."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07HI07",
+      "enunciado": "Um rei precisa da aprovação de uma assembleia para criar um imposto. O que esse caso evidencia?",
+      "alternativas": {
+        "A": "Um limite ao poder fiscal do rei",
+        "B": "Ausência de qualquer monarquia",
+        "C": "Fim da representação política",
+        "D": "Controle real de todas as decisões"
+      },
+      "correta": "A",
+      "comentario": "O rei continua governando, mas precisa negociar o novo tributo. Essa exigência limita sua autonomia."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07HI05",
+      "enunciado": "Um texto atribui o ato inglês de 1534 às decisões finais de Trento. Que cálculo revela o problema?",
+      "alternativas": {
+        "A": "Trento começou 17 anos antes do ato.",
+        "B": "Trento começou 11 anos depois do ato.",
+        "C": "O ato ocorreu 29 anos depois de Trento.",
+        "D": "Os dois eventos começaram no mesmo ano."
+      },
+      "correta": "B",
+      "comentario": "Subtraia 1534 de 1545. O concílio ainda nem havia começado quando o ato foi aprovado, portanto suas decisões finais não o causaram."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07HI07",
+      "enunciado": "Um nobre aceita a justiça real em troca de manter uma isenção. Qual interpretação considera os dois lados do acordo?",
+      "alternativas": {
+        "A": "A Coroa amplia sua justiça e preserva um privilégio local.",
+        "B": "A Coroa abandona a justiça e elimina a isenção do nobre.",
+        "C": "O nobre perde a isenção e passa a controlar toda a justiça.",
+        "D": "O nobre assume o trono e encerra os tribunais reais."
+      },
+      "correta": "A",
+      "comentario": "Identifique a concessão de cada parte. O rei ganha autoridade judicial, mas aceita a continuidade de uma vantagem fiscal."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07HI05",
+      "enunciado": "Dois panfletos rivais descrevem a mesma reforma de modos opostos. Como investigar a divergência?",
+      "alternativas": {
+        "A": "Escolher o texto de maior tiragem como relato exato",
+        "B": "Somar as páginas e dar preferência ao mais longo",
+        "C": "Descartar ambos por apresentarem posições diferentes",
+        "D": "Comparar autores, públicos e argumentos dos dois textos"
+      },
+      "correta": "D",
+      "comentario": "Identifique quem queria convencer quem. Compare depois as alegações com outros registros do episódio."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07HI07",
+      "enunciado": "Num reino, a Coroa nomeia juízes e cobra taxas. Em outro, conselhos locais mantêm essas funções. Qual conclusão respeita a comparação?",
+      "alternativas": {
+        "A": "O segundo não possui autoridade política alguma.",
+        "B": "O primeiro controla todas as crenças dos moradores.",
+        "C": "O primeiro concentra mais poder nessas duas áreas.",
+        "D": "O segundo arrecada menos dinheiro necessariamente."
+      },
+      "correta": "C",
+      "comentario": "Compare apenas as funções descritas. Nomeações e taxas indicam maior centralização no primeiro caso, sem revelar o total arrecadado."
+    }
+  ]
+}

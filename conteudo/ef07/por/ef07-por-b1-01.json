@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-por-b1-01",
+  "serie": "ef07",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Reportagem, notícia e checagem de informações",
+  "subtitulo": "Leia duas coberturas da mesma feira e descubra até onde vão as evidências.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF69LP03",
+      "titulo_aluno": "Leitura de notícias",
+      "descricao_aluno": "Identificar o fato central de uma notícia e o tema de uma reportagem."
+    },
+    {
+      "codigo": "EF07LP01",
+      "titulo_aluno": "Escolhas da imprensa",
+      "descricao_aluno": "Perceber como títulos, fontes e cortes orientam a leitura."
+    }
+  ],
+  "prereqs": [
+    "ef06-por-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Qual é a novidade?",
+      "html": "<p>Imagine esta notícia do jornal da escola. “Na sexta, a turma abriu uma feira de troca de livros no pátio. No primeiro dia, 80 exemplares mudaram de mãos.”</p><p>O fato central é a abertura da feira. O primeiro parágrafo, chamado lide, traz informações que situam o leitor e ajudam a entender o que aconteceu.</p>",
+      "guarde": "Resuma o acontecimento em uma frase. Depois confira quem participou, onde e quando."
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma pergunta rende reportagem",
+      "html": "<p>Como os livros circulam pelo bairro? Para investigar, a equipe pode visitar casas de leitura, comparar registros de empréstimos e ouvir quem tem dificuldade de acesso.</p><p>Uma reportagem costuma aprofundar um tema. Uma notícia também pode ter entrevistas. Observe a função delas no texto para distinguir os gêneros.</p>",
+      "guarde": "Procure a pergunta que une dados, cenas e entrevistas."
+    },
+    {
+      "id": "t3",
+      "titulo": "O que o título promete?",
+      "html": "<p>“Feira troca 80 livros” destaca a quantidade. “Feira salva a leitura no bairro” sugere um resultado que a contagem sozinha não demonstra.</p><p>Busque o registro original, confira a data e compare com uma fonte independente. Se dois sites copiaram a mesma nota, você ainda tem uma só origem para o dado.</p>",
+      "guarde": "Antes de compartilhar, confira se o texto sustenta o título.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Notícia destaca um fato, reportagem investiga um tema e ambas exigem checagem\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect x=\"2\" width=\"336\" height=\"52\" rx=\"10\" fill=\"#d2ece8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\">Notícia</text><text x=\"170\" y=\"41\" text-anchor=\"middle\">O que aconteceu?</text></g><g transform=\"translate(0 56)\"><rect x=\"2\" width=\"336\" height=\"52\" rx=\"10\" fill=\"#fce7bb\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\">Reportagem</text><text x=\"170\" y=\"41\" text-anchor=\"middle\">Como e por quê?</text></g><g transform=\"translate(0 112)\"><rect x=\"2\" width=\"336\" height=\"52\" rx=\"10\" fill=\"#d9e8ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\">Checagem</text><text x=\"170\" y=\"41\" text-anchor=\"middle\">Fonte → data → comparação</text></g></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Rastreie o número",
+      "texto": "Pergunte se a contagem é de livros, trocas ou visitantes."
+    },
+    {
+      "titulo": "Confira o recorte",
+      "texto": "Leia o trecho anterior e o seguinte a uma frase entre aspas."
+    },
+    {
+      "titulo": "Teste a manchete",
+      "texto": "Retire um termo como “fracasso” e veja se algum fato se perde."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF69LP03",
+      "enunciado": "“Na segunda, a escola abriu uma sala de leitura. As paredes são amarelas.” Qual é o fato central?",
+      "alternativas": {
+        "A": "A escolha da tinta amarela",
+        "B": "A compra de livros novos",
+        "C": "A abertura da sala de leitura",
+        "D": "A reforma de toda a escola"
+      },
+      "correta": "C",
+      "comentario": "Procure a ação que traz a novidade. A escola abriu a sala. A cor das paredes é um detalhe."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF69LP03",
+      "enunciado": "“Na quinta, pescadores recolheram redes abandonadas na praia.” Que informação indica quando ocorreu a ação?",
+      "alternativas": {
+        "A": "Na praia",
+        "B": "Pescadores",
+        "C": "Redes abandonadas",
+        "D": "Na quinta"
+      },
+      "correta": "D",
+      "comentario": "Pergunte em que dia ocorreu a coleta. Na quinta situa o fato no tempo, enquanto na praia indica o lugar."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07LP01",
+      "enunciado": "Qual palavra expressa julgamento em “A turma organizou uma excelente mostra”?",
+      "alternativas": {
+        "A": "turma",
+        "B": "excelente",
+        "C": "organizou",
+        "D": "mostra"
+      },
+      "correta": "B",
+      "comentario": "Retire excelente e releia. A organização da mostra continua informada, mas o elogio desaparece."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF69LP03",
+      "enunciado": "Qual pergunta propõe investigar as causas de um problema numa reportagem?",
+      "alternativas": {
+        "A": "Por que faltam livros em alguns bairros?",
+        "B": "Que dia começa a feira de livros?",
+        "C": "Onde fica a entrada da feira?",
+        "D": "Quanto custa o ingresso da feira?"
+      },
+      "correta": "A",
+      "comentario": "Procure a pergunta que exige explicar uma situação. Investigar a falta de livros envolve buscar causas e ouvir diferentes pessoas."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07LP01",
+      "enunciado": "“Segundo a biblioteca, houve 40 empréstimos.” Quem forneceu o dado ao jornal?",
+      "alternativas": {
+        "A": "A biblioteca",
+        "B": "Os leitores",
+        "C": "A gráfica",
+        "D": "Os livreiros"
+      },
+      "correta": "A",
+      "comentario": "Substitua segundo por de acordo com. A expressão aponta a biblioteca como origem da informação."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF69LP03",
+      "enunciado": "Um texto reúne entrevistas com ciclistas, mapas de ciclovias e dados sobre viagens de bicicleta à escola. Qual tema liga o material?",
+      "alternativas": {
+        "A": "Venda de bicicletas nas férias",
+        "B": "Treino de atletas profissionais",
+        "C": "História dos mapas rodoviários",
+        "D": "Deslocamento de estudantes de bicicleta"
+      },
+      "correta": "D",
+      "comentario": "Cruze as três pistas. Os mapas mostram trajetos e as entrevistas e viagens ligam a bicicleta à ida para a escola."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07LP01",
+      "enunciado": "Uma mensagem anuncia “Amanhã não haverá aula”, mas a imagem está sem data. O que verificar primeiro?",
+      "alternativas": {
+        "A": "O número de pessoas que repassaram a foto",
+        "B": "A data e a escola do comunicado original",
+        "C": "A nitidez das letras do título",
+        "D": "A hora em que a imagem chegou ao grupo"
+      },
+      "correta": "B",
+      "comentario": "Amanhã depende do dia em que o aviso foi escrito. Confirme também se ele se aplica à escola em questão."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07LP01",
+      "enunciado": "Dois portais reproduzem a mesma nota da organização de um festival. Quantas origens independentes há para o público informado na nota?",
+      "alternativas": {
+        "A": "Duas",
+        "B": "Três",
+        "C": "Uma",
+        "D": "Quatro"
+      },
+      "correta": "C",
+      "comentario": "Siga o dado até quem o produziu. Os dois portais usaram a mesma contagem da organização."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF69LP03",
+      "enunciado": "“O campeonato foi adiado por causa da chuva. A nova data será divulgada amanhã.” O que já está confirmado?",
+      "alternativas": {
+        "A": "O horário da nova partida",
+        "B": "O adiamento e sua causa",
+        "C": "A realização do jogo amanhã",
+        "D": "O cancelamento do torneio"
+      },
+      "correta": "B",
+      "comentario": "A primeira frase confirma o adiamento pela chuva. Amanhã é o dia do anúncio, sem indicação de quando será o jogo."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07LP01",
+      "enunciado": "“Só 30 alunos compareceram” e “30 alunos compareceram”. O que a palavra só acrescenta?",
+      "alternativas": {
+        "A": "A certeza de que a sala estava cheia",
+        "B": "A duração da atividade em minutos",
+        "C": "A quantidade de vagas disponíveis",
+        "D": "A ideia de que o público foi pequeno"
+      },
+      "correta": "D",
+      "comentario": "Os dois títulos trazem o mesmo número. Só apresenta esse resultado como inferior ao esperado por quem escreveu."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07LP01",
+      "enunciado": "Uma reportagem sobre o novo horário de ônibus ouviu apenas a empresa. Qual fonte acrescenta experiência direta dos efeitos da mudança?",
+      "alternativas": {
+        "A": "Estudantes que usam a linha diariamente",
+        "B": "A equipe que redigiu a nota da empresa",
+        "C": "O perfil que republicou o anúncio",
+        "D": "A gráfica que imprimiu os horários"
+      },
+      "correta": "A",
+      "comentario": "A empresa apresenta sua decisão. Os passageiros podem descrever como a mudança afetou o percurso até a escola."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF69LP03",
+      "enunciado": "“Em abril, a biblioteca registrou 120 empréstimos, ante 90 em março. Alguns leitores levaram mais de um livro.” Qual título respeita os dados?",
+      "alternativas": {
+        "A": "Biblioteca recebe 30 novos leitores em abril",
+        "B": "Em abril, 120 pessoas diferentes retiram livros",
+        "C": "Abril registra 30 empréstimos a mais que março",
+        "D": "Número de leitores dobra entre março e abril"
+      },
+      "correta": "C",
+      "comentario": "Subtraia 90 de 120. A diferença de 30 vale para empréstimos. Uma pessoa pode aparecer várias vezes nessa contagem."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07LP01",
+      "enunciado": "Uma diretora disse “A obra terminou, mas a quadra só abrirá após a vistoria”. Um título anuncia “Quadra já está liberada”. Qual revisão recupera a condição omitida?",
+      "alternativas": {
+        "A": "Quadra abre assim que a obra termina",
+        "B": "Obra termina e abertura depende de vistoria",
+        "C": "Vistoria impede conclusão da obra",
+        "D": "Diretora confirma abertura antes da vistoria"
+      },
+      "correta": "B",
+      "comentario": "Leia a parte que vem depois de mas. A conclusão da obra já ocorreu, mas a abertura ainda depende da vistoria."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07LP01",
+      "enunciado": "Uma foto verdadeira de uma rua alagada em 2022 circula como registro da chuva de hoje. Qual conclusão é sustentada pela publicação original de 2022?",
+      "alternativas": {
+        "A": "A rua certamente ficou seca durante a chuva de hoje.",
+        "B": "A imagem foi montada porque apareceu em duas datas.",
+        "C": "A imagem antiga não comprova o alagamento de hoje.",
+        "D": "A rua ficou alagada hoje na mesma altura de 2022."
+      },
+      "correta": "C",
+      "comentario": "A publicação antiga mostra que a foto já existia. Para saber o que ocorreu hoje, procure registros atuais do local."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF69LP03",
+      "enunciado": "A notícia informa que uma horta abriu na escola. Uma reportagem pergunta se ela mudou a alimentação dos alunos. Que conjunto de dados responde melhor à reportagem?",
+      "alternativas": {
+        "A": "Lista de convidados e fotos do dia da inauguração",
+        "B": "Notas de compra de ferramentas e medidas dos canteiros",
+        "C": "Horários das visitas e nomes das turmas convidadas",
+        "D": "Cardápios e relatos de consumo antes e depois da abertura"
+      },
+      "correta": "D",
+      "comentario": "A pergunta trata de mudança na alimentação. Compare o que era servido e consumido nos dois períodos e investigue outras possíveis causas."
+    }
+  ]
+}

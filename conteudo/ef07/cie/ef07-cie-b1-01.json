@@ -1,0 +1,265 @@
+{
+  "versao": 1,
+  "id": "ef07-cie-b1-01",
+  "serie": "ef07",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Máquinas simples: alavancas, roldanas e plano inclinado",
+  "subtitulo": "Descubra como uma rampa, uma alavanca ou uma roldana muda o esforço para mover uma carga.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07CI01",
+      "titulo_aluno": "Máquinas simples",
+      "descricao_aluno": "Explicar como ferramentas mudam a intensidade ou a direção da força aplicada."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "A barra que gira",
+      "html": "<p>Uma alavanca é uma barra que gira em torno de um apoio. Na gangorra, o apoio fica entre a força aplicada e a carga, também chamada de resistência. Essa alavanca é interfixa. Quanto mais longe do apoio você empurra perpendicularmente à barra, maior o efeito de giro.</p><p>No carrinho de mão, a carga fica entre a roda e as mãos. É uma alavanca inter-resistente. Na pinça comum, os dedos aplicam força entre a união das hastes e as pontas. Ela é interpotente.</p>",
+      "guarde": "Identifique o elemento do meio para classificar a alavanca.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Alavancas com apoio, resistência ou força aplicada na posição central\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g></g><g transform=\"translate(0 56)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g></g><g transform=\"translate(0 112)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Por que usar uma roldana?",
+      "html": "<p>Uma roldana fixa permite puxar a corda para baixo enquanto o balde sobe. No modelo ideal, sem atrito e com corda leve, a força necessária para equilibrá-lo é igual ao peso.</p><p>Numa roldana móvel ideal sustentada por dois trechos verticais da mesma corda, cada trecho suporta metade do peso total. Para subir a carga 1 m, puxamos 2 m de corda.</p>",
+      "guarde": "Conte os trechos de corda que sustentam a parte móvel."
+    },
+    {
+      "id": "t3",
+      "titulo": "Uma subida mais longa",
+      "html": "<p>Uma rampa permite alcançar uma altura com uma força menor ao longo de um caminho maior. Compare rampas sem atrito para a mesma altura e com a mesma carga.</p><p>Em velocidade constante, multiplique a força paralela à rampa pelo percurso. No modelo ideal, esse produto é igual ao peso vezes a altura.</p>",
+      "guarde": "Em uma máquina ideal, reduzir a força exige aumentar o deslocamento correspondente."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Localize o giro",
+      "texto": "Na tesoura, procure o parafuso que une as lâminas."
+    },
+    {
+      "titulo": "Compare os braços",
+      "texto": "Na gangorra em equilíbrio, compare força vezes distância ao apoio de cada lado."
+    },
+    {
+      "titulo": "Leia a unidade",
+      "texto": "Peso é uma força, expressa em newtons, com símbolo N."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07CI01",
+      "enunciado": "Qual máquina simples permite subir uma caixa por uma superfície inclinada?",
+      "alternativas": {
+        "A": "Roldana fixa",
+        "B": "Rampa",
+        "C": "Alavanca",
+        "D": "Roda dentada"
+      },
+      "correta": "B",
+      "comentario": "Observe a superfície de subida. A rampa é um plano inclinado que liga duas alturas."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07CI01",
+      "enunciado": "Na gangorra, como se chama o ponto em torno do qual a barra gira?",
+      "alternativas": {
+        "A": "Apoio",
+        "B": "Resistência",
+        "C": "Carga",
+        "D": "Esforço"
+      },
+      "correta": "A",
+      "comentario": "Localize a parte que sustenta a barra enquanto as extremidades sobem e descem. Esse é o apoio."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07CI01",
+      "enunciado": "Para que serve a roldana fixa no alto de um mastro de bandeira?",
+      "alternativas": {
+        "A": "Diminuir a massa da bandeira",
+        "B": "Encurtar a altura do mastro",
+        "C": "Eliminar o peso da bandeira",
+        "D": "Mudar a direção da força"
+      },
+      "correta": "D",
+      "comentario": "Ao puxar uma ponta da corda para baixo, a bandeira sobe na outra. A roldana redireciona a força."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07CI01",
+      "enunciado": "No carrinho de mão, o que representa a resistência ao levantar uma carga de areia?",
+      "alternativas": {
+        "A": "O comprimento dos cabos",
+        "B": "A posição das mãos",
+        "C": "O peso da carga",
+        "D": "O giro da roda"
+      },
+      "correta": "C",
+      "comentario": "Identifique o que precisa ser erguido. O peso da areia se opõe ao levantamento."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07CI01",
+      "enunciado": "Numa alavanca interfixa, qual elemento fica entre os outros dois?",
+      "alternativas": {
+        "A": "Ponta livre da barra",
+        "B": "Força aplicada",
+        "C": "Apoio",
+        "D": "Resistência"
+      },
+      "correta": "C",
+      "comentario": "O ponto fixo de giro fica no meio. A força e a carga atuam em lados opostos."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07CI01",
+      "enunciado": "Por que uma maçaneta costuma ficar longe das dobradiças?",
+      "alternativas": {
+        "A": "Para reduzir a largura total da porta",
+        "B": "Para aumentar o peso das dobradiças",
+        "C": "Para encurtar o braço da força aplicada",
+        "D": "Para aumentar o efeito de giro da força"
+      },
+      "correta": "D",
+      "comentario": "As dobradiças formam o eixo. Quanto maior a distância até ele, menor a força perpendicular necessária para o mesmo giro."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07CI01",
+      "enunciado": "Na pinça, o dedo pressiona entre a união das hastes e a ponta que segura o objeto. Qual é a classificação?",
+      "alternativas": {
+        "A": "Interpotente",
+        "B": "Interfixa",
+        "C": "Inter-resistente",
+        "D": "Plano inclinado"
+      },
+      "correta": "A",
+      "comentario": "O dedo exerce a força entre o apoio e a carga. Essa posição define a alavanca interpotente."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07CI01",
+      "enunciado": "Uma roldana fixa ideal mantém um peso de 80 N parado. Qual a força na ponta livre da corda?",
+      "alternativas": {
+        "A": "40 N",
+        "B": "80 N",
+        "C": "160 N",
+        "D": "20 N"
+      },
+      "correta": "B",
+      "comentario": "A carga é sustentada por um trecho de corda. A roldana fixa muda a direção e a tensão continua em 80 N."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07CI01",
+      "enunciado": "Dois trechos verticais de uma única corda sustentam uma roldana móvel ideal e sua carga. O peso total é 120 N. Qual a tensão em cada trecho no equilíbrio?",
+      "alternativas": {
+        "A": "120 N",
+        "B": "240 N",
+        "C": "60 N",
+        "D": "30 N"
+      },
+      "correta": "C",
+      "comentario": "As duas tensões iguais somam 120 N. Divida o total por dois para obter 60 N por trecho."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07CI01",
+      "enunciado": "Duas rampas ideais vencem a mesma altura. Uma mede 3 m e outra 6 m. Na mais longa, como muda a força paralela para subir a mesma carga em velocidade constante?",
+      "alternativas": {
+        "A": "Dobra",
+        "B": "Fica igual",
+        "C": "Cai a um terço",
+        "D": "Cai à metade"
+      },
+      "correta": "D",
+      "comentario": "O produto da força pelo percurso é o mesmo. Ao dobrar o caminho de 3 para 6 m, a força cai à metade."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07CI01",
+      "enunciado": "Uma tesoura tem o parafuso entre os cabos e a região de corte. Por que cada metade funciona como alavanca interfixa?",
+      "alternativas": {
+        "A": "O apoio separa a força da resistência.",
+        "B": "O corte ocorre entre os dedos e o apoio.",
+        "C": "Os dedos ficam entre o apoio e o corte.",
+        "D": "A resistência coincide com o parafuso."
+      },
+      "correta": "A",
+      "comentario": "O parafuso é o apoio. Os dedos atuam de um lado e o material resiste ao corte do outro."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07CI01",
+      "enunciado": "Uma barra horizontal de peso desprezível tem uma carga de 90 N a 20 cm do apoio. Que força vertical para baixo a 60 cm do outro lado mantém o equilíbrio?",
+      "alternativas": {
+        "A": "270 N",
+        "B": "30 N",
+        "C": "60 N",
+        "D": "45 N"
+      },
+      "correta": "B",
+      "comentario": "Iguale os efeitos de giro. O produto 90 × 20 vale 1.800. Divida por 60 para obter 30 N."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07CI01",
+      "enunciado": "Uma roldana móvel ideal tem dois trechos verticais de sustentação. Para erguer um peso total de 200 N por 1,5 m, em velocidade constante, qual par indica força e corda puxada?",
+      "alternativas": {
+        "A": "100 N e 3 m",
+        "B": "100 N e 1,5 m",
+        "C": "200 N e 3 m",
+        "D": "50 N e 6 m"
+      },
+      "correta": "A",
+      "comentario": "Divida o peso por dois para obter 100 N. Cada trecho encurta 1,5 m, então a ponta livre percorre 3 m."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07CI01",
+      "enunciado": "Uma caixa pesa 300 N. A rampa sem atrito mede 5 m e vence 1 m de altura. Qual força paralela mantém a subida em velocidade constante?",
+      "alternativas": {
+        "A": "150 N",
+        "B": "300 N",
+        "C": "1.500 N",
+        "D": "60 N"
+      },
+      "correta": "D",
+      "comentario": "Multiplique o peso pela altura, obtendo 300 N vezes metro. Divida pelo percurso de 5 m e encontre 60 N."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07CI01",
+      "enunciado": "Uma equipe quer comparar o efeito do comprimento da rampa sobre a força. Qual montagem isola melhor essa variável?",
+      "alternativas": {
+        "A": "Mesma carga e comprimento, com alturas e pisos diferentes",
+        "B": "Mesma altura e comprimento, com cargas diferentes",
+        "C": "Mesma carga, altura e superfície, com comprimentos diferentes",
+        "D": "Mesmo piso, com cargas e alturas diferentes"
+      },
+      "correta": "C",
+      "comentario": "Mantenha iguais carga, altura e tipo de superfície. Varie o comprimento e meça a força paralela com a mesma velocidade."
+    }
+  ]
+}

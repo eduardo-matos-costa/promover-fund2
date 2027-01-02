@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-por-b1-02",
+  "serie": "ef07",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Sujeito, predicado e concordância verbal básica",
+  "subtitulo": "Desmonte frases do jornal da escola e descubra o que muda quando o sujeito passa para o plural.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07LP04",
+      "titulo_aluno": "Estrutura da oração",
+      "descricao_aluno": "Identificar o verbo e reconhecer como a oração se organiza em torno dele."
+    },
+    {
+      "codigo": "EF07LP06",
+      "titulo_aluno": "Concordância verbal",
+      "descricao_aluno": "Ajustar o verbo à pessoa e ao número do sujeito na escrita formal."
+    }
+  ],
+  "prereqs": [
+    "ef06-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Comece pelo verbo",
+      "html": "<p>Em “Os alunos do sétimo ano gravaram um podcast”, gravaram é o verbo. Pergunte quem gravou. A resposta inteira, Os alunos do sétimo ano, é o sujeito.</p><p>O predicado é o que se declara sobre o sujeito. Aqui, inclui o verbo e a informação sobre o que foi gravado.</p>",
+      "guarde": "Em uma oração como essa, o predicado completo é “gravaram um podcast”.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Os estudantes gravaram um podcast. O sujeito é Os estudantes e o predicado inclui gravaram e um podcast.\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"2\" y=\"51\" width=\"123\" height=\"45\" rx=\"7\" fill=\"#b9e8de\"/><rect x=\"128\" y=\"51\" width=\"87\" height=\"45\" rx=\"7\" fill=\"#ffdb95\"/><rect x=\"218\" y=\"51\" width=\"120\" height=\"45\" rx=\"7\" fill=\"#c9e3fa\"/><text x=\"63\" y=\"79\" text-anchor=\"middle\">Os estudantes</text><text x=\"171\" y=\"79\" text-anchor=\"middle\">gravaram</text><text x=\"278\" y=\"79\" text-anchor=\"middle\">um podcast</text><text x=\"63\" y=\"33\" text-anchor=\"middle\">Sujeito</text><text x=\"171\" y=\"33\" text-anchor=\"middle\">Verbo</text><text x=\"278\" y=\"33\" text-anchor=\"middle\">Complemento</text><path d=\"M129 103v12h207v-12\" stroke=\"#16635a\" fill=\"none\" stroke-width=\"2\"/><text x=\"232\" y=\"142\" text-anchor=\"middle\">Predicado</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Qual palavra comanda a concordância?",
+      "html": "<p>Em “A equipe de repórteres chegou”, o núcleo do sujeito é equipe. Mesmo que a equipe tenha vários repórteres, a palavra equipe está no singular.</p><p>Compare com “As equipes de repórteres chegaram”. Quando o núcleo vai ao plural, o verbo também muda.</p>",
+      "guarde": "Localize o núcleo antes de escolher a terminação verbal."
+    },
+    {
+      "id": "t3",
+      "titulo": "O sujeito pode mudar de lugar",
+      "html": "<p>“Chegaram os convites” equivale a “Os convites chegaram”. O sujeito continua no plural depois do verbo.</p><p>Em “Lia e Ravi chegaram”, o sujeito tem dois núcleos. Já em “Chegamos cedo”, a terminação verbal permite reconhecer o sujeito nós, mesmo sem escrevê-lo.</p>",
+      "guarde": "Na voz passiva, o sujeito recebe a ação. Em “O texto foi lido por Lia”, o sujeito é O texto."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marque o verbo",
+      "texto": "Passe a frase para outro tempo. Em “A turma ensaia”, ensaia pode virar ensaiou."
+    },
+    {
+      "titulo": "Encurte o sujeito",
+      "texto": "Leia “A caixa de lápis caiu” sem de lápis para conferir o núcleo."
+    },
+    {
+      "titulo": "Revise a vírgula",
+      "texto": "Na ordem direta, evite separar o sujeito do verbo por uma vírgula solta."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07LP04",
+      "enunciado": "Em “O coral ensaiou ontem”, qual palavra é o verbo?",
+      "alternativas": {
+        "A": "coral",
+        "B": "ensaiou",
+        "C": "ontem",
+        "D": "O"
+      },
+      "correta": "B",
+      "comentario": "Mude o tempo da frase para O coral ensaiará amanhã. Ensaiou é a palavra que varia para indicar a ação no passado."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07LP04",
+      "enunciado": "Qual é o sujeito completo de “As meninas da turma venceram”?",
+      "alternativas": {
+        "A": "As meninas da turma",
+        "B": "As meninas",
+        "C": "da turma",
+        "D": "venceram"
+      },
+      "correta": "A",
+      "comentario": "Pergunte quem venceu. A expressão da turma especifica quais meninas e integra o sujeito completo."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07LP04",
+      "enunciado": "Em “O gato dormiu no banco”, qual é o predicado inteiro?",
+      "alternativas": {
+        "A": "O gato",
+        "B": "no banco",
+        "C": "dormiu no banco",
+        "D": "dormiu"
+      },
+      "correta": "C",
+      "comentario": "Separe o sujeito O gato. O que se declara sobre ele inclui o verbo dormiu e o lugar no banco."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07LP06",
+      "enunciado": "Complete “Os portões ___ cedo ontem” com o verbo no passado.",
+      "alternativas": {
+        "A": "abriu",
+        "B": "abrirá",
+        "C": "abre",
+        "D": "abriram"
+      },
+      "correta": "D",
+      "comentario": "Portões está no plural e ontem indica passado. A forma abriram reúne as duas pistas."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07LP06",
+      "enunciado": "Em “A caixa de jogos sumiu”, qual é o núcleo do sujeito?",
+      "alternativas": {
+        "A": "jogos",
+        "B": "sumiu",
+        "C": "de",
+        "D": "caixa"
+      },
+      "correta": "D",
+      "comentario": "Retire temporariamente de jogos. A caixa sumiu preserva a estrutura e revela o núcleo caixa."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07LP06",
+      "enunciado": "Qual forma completa “A turma de atletas ___ amanhã” no futuro, segundo a norma-padrão?",
+      "alternativas": {
+        "A": "viajará",
+        "B": "viajarão",
+        "C": "viajamos",
+        "D": "viajaram"
+      },
+      "correta": "A",
+      "comentario": "O núcleo é turma, no singular. Amanhã indica futuro, por isso use viajará."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07LP04",
+      "enunciado": "Em “Surgiram novas ideias”, qual é o sujeito?",
+      "alternativas": {
+        "A": "Surgiram",
+        "B": "novas",
+        "C": "novas ideias",
+        "D": "Surgiram novas"
+      },
+      "correta": "C",
+      "comentario": "Reorganize a oração como Novas ideias surgiram. O grupo novas ideias é o sujeito, mesmo quando aparece no fim."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07LP06",
+      "enunciado": "Qual versão passa “A repórter fez a entrevista” para o plural apenas quanto a quem entrevistou, mantendo o tempo verbal?",
+      "alternativas": {
+        "A": "As repórteres fez a entrevista.",
+        "B": "As repórteres fizeram a entrevista.",
+        "C": "A repórter fez as entrevistas.",
+        "D": "As repórteres farão a entrevista."
+      },
+      "correta": "B",
+      "comentario": "Passe o sujeito para As repórteres. O passado de fazer no plural é fizeram. A entrevista continua no singular."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07LP04",
+      "enunciado": "Em “Revisamos o texto e enviamos a versão final”, qual sujeito pode ser recuperado pelas duas formas verbais?",
+      "alternativas": {
+        "A": "Eles",
+        "B": "Eu",
+        "C": "Nós",
+        "D": "Vocês"
+      },
+      "correta": "C",
+      "comentario": "Observe a terminação mos em revisamos e enviamos. As duas formas indicam a primeira pessoa do plural."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07LP06",
+      "enunciado": "Como completar “O fotógrafo e a editora ___ a capa ontem”?",
+      "alternativas": {
+        "A": "escolheram",
+        "B": "escolheu",
+        "C": "escolherá",
+        "D": "escolhemos"
+      },
+      "correta": "A",
+      "comentario": "Há dois núcleos ligados por e antes do verbo. O sujeito equivale a eles e a ação ocorreu ontem, então use escolheram."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07LP04",
+      "enunciado": "Quantas orações há em “O sinal tocou e os estudantes saíram”?",
+      "alternativas": {
+        "A": "Uma",
+        "B": "Duas",
+        "C": "Três",
+        "D": "Quatro"
+      },
+      "correta": "B",
+      "comentario": "Localize tocou e saíram. Cada verbo expressa uma ação com seu próprio sujeito, formando duas orações."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07LP06",
+      "enunciado": "Na revisão de “Faltou duas páginas no caderno”, qual correção mantém o sentido e explica o ajuste?",
+      "alternativas": {
+        "A": "Faltou, pois o núcleo é caderno.",
+        "B": "Faltamos, pois o leitor participa da ação.",
+        "C": "Faltaram, pois caderno está no plural.",
+        "D": "Faltaram, pois o sujeito é duas páginas."
+      },
+      "correta": "D",
+      "comentario": "Coloque o sujeito na frente e leia Duas páginas faltaram. O plural de páginas orienta o verbo, mesmo depois dele."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07LP06",
+      "enunciado": "Complete “O som dos tambores ___ a praça e os músicos ___ o desfile” com ações concluídas ontem.",
+      "alternativas": {
+        "A": "animou e abriram",
+        "B": "animaram e abriu",
+        "C": "animou e abriu",
+        "D": "animaram e abriram"
+      },
+      "correta": "A",
+      "comentario": "Na primeira oração, o núcleo é som, no singular. Na segunda, músicos está no plural. Ajuste cada verbo ao seu sujeito."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07LP04",
+      "enunciado": "Em “Os cartazes foram produzidos pelos alunos”, qual análise distingue o sujeito de quem fez a ação?",
+      "alternativas": {
+        "A": "Os alunos são o sujeito e os cartazes fizeram a ação.",
+        "B": "Os cartazes são o sujeito e também fizeram a ação.",
+        "C": "Os cartazes são o sujeito e os alunos fizeram a ação.",
+        "D": "Os alunos são o sujeito e também receberam a ação."
+      },
+      "correta": "C",
+      "comentario": "Troque Os cartazes por O cartaz e veja foram produzidos mudar para foi produzido. Na voz passiva, o sujeito recebe a ação dos alunos."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07LP06",
+      "enunciado": "Qual revisão mantém a informação e corrige concordância e pontuação em “As últimas páginas do livro, ficou molhada”?",
+      "alternativas": {
+        "A": "As últimas páginas do livro, ficaram molhadas.",
+        "B": "As últimas páginas do livro ficou molhado.",
+        "C": "As últimas páginas do livro ficaram molhada.",
+        "D": "As últimas páginas do livro ficaram molhadas."
+      },
+      "correta": "D",
+      "comentario": "O núcleo páginas pede ficaram e molhadas. Retire a vírgula que separava o sujeito do verbo."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-mat-b1-01",
+  "serie": "ef09",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Números reais, irracionais e radicais na reta numérica",
+  "subtitulo": "Localize raízes entre marcas conhecidas e compare distâncias na reta.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09MA02",
+      "titulo_aluno": "Reais na reta",
+      "descricao_aluno": "Reconheça irracionais e estime sua posição."
+    },
+    {
+      "codigo": "EF09MA03",
+      "titulo_aluno": "Cálculos com raízes",
+      "descricao_aluno": "Combine radicais e potências de expoente fracionário."
+    }
+  ],
+  "prereqs": [
+    "ef08-mat-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quem cabe em qual conjunto?",
+      "html": "<p>Os naturais, como 0 e 5, fazem parte dos inteiros, que também incluem −1 e −2. Todo inteiro é racional, pois pode ser escrito sobre 1.</p><p>Um <strong>racional</strong> é uma razão de inteiros com denominador não nulo. Sua escrita decimal termina ou repete um bloco a partir de certo ponto.</p>",
+      "guarde": "Os reais reúnem racionais e irracionais. Um irracional, como √2, tem decimal infinito sem período.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Conjuntos encaixados dos naturais aos reais com os irracionais separados dos racionais\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"3\" y=\"3\" width=\"334\" height=\"162\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"23\" text-anchor=\"middle\">Reais</text><rect x=\"10\" y=\"30\" width=\"190\" height=\"126\" rx=\"3\" fill=\"#bcdcff\"/><text x=\"105\" y=\"52\" text-anchor=\"middle\">Racionais • ½</text><rect x=\"19\" y=\"61\" width=\"172\" height=\"86\" rx=\"3\" fill=\"#ffedbf\"/><text x=\"105\" y=\"84\" text-anchor=\"middle\">Inteiros • −2</text><rect x=\"29\" y=\"96\" width=\"150\" height=\"42\" rx=\"3\" fill=\"#fff\"/><text x=\"104\" y=\"122\" text-anchor=\"middle\">Naturais • 0 e 3</text><text x=\"266\" y=\"81\" text-anchor=\"middle\">Irracionais</text><text x=\"266\" y=\"109\" text-anchor=\"middle\">√2 e π</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Onde fica uma raiz?",
+      "html": "<p>Como 4 é menor que 7 e 7 é menor que 9, √7 fica entre 2 e 3. Para afinar a estimativa, teste 2,6² = 6,76 e 2,7² = 7,29.</p><p>Na parte negativa da reta, −√7 fica entre −2,7 e −2,6. Quanto mais à esquerda, menor é o valor.</p>",
+      "guarde": "Compare quadrados de números não negativos para localizar raízes quadradas."
+    },
+    {
+      "id": "t3",
+      "titulo": "Fatores que saem da raiz",
+      "html": "<p>Em √12, separe 4 × 3. Como √4 = 2, obtemos 2√3. Assim, √12 + √3 = 3√3.</p><p>Para base positiva, o denominador do expoente indica a raiz e o numerador a potência. Em 8 elevado a 2/3, calcule (∛8)² = 4.</p>",
+      "guarde": "Só some os coeficientes diretamente quando os radicais já forem iguais."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Teste a fração",
+      "texto": "Escreva 0,25 como 25/100."
+    },
+    {
+      "titulo": "Procure quadrados",
+      "texto": "Tente fatores 4, 9, 16 e 25."
+    },
+    {
+      "titulo": "Cuide do sinal",
+      "texto": "A raiz quadrada principal de 9 é 3."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09MA02",
+      "enunciado": "Qual número é inteiro e negativo?",
+      "alternativas": {
+        "A": "−4",
+        "B": "0",
+        "C": "1/2",
+        "D": "√2"
+      },
+      "correta": "A",
+      "comentario": "Procure um valor abaixo de zero e sem parte fracionária. O número −4 atende aos dois critérios."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09MA02",
+      "enunciado": "Qual descrição da parte decimal de um número mostra que ele é irracional?",
+      "alternativas": {
+        "A": "Continua sem fim e nunca passa a repetir um bloco fixo.",
+        "B": "Continua sem fim repetindo o bloco 27 desde a vírgula.",
+        "C": "Termina depois de uma sequência de cem algarismos.",
+        "D": "Começa com 15 e depois repete o algarismo 3 para sempre."
+      },
+      "correta": "A",
+      "comentario": "Um número irracional tem escrita decimal infinita e não periódica. Mesmo que a repetição comece só depois de alguns algarismos, como em 0,15333…, o número é racional. Um decimal finito também é racional."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09MA02",
+      "enunciado": "Qual número é irracional?",
+      "alternativas": {
+        "A": "√9",
+        "B": "√3",
+        "C": "0,3",
+        "D": "−3"
+      },
+      "correta": "B",
+      "comentario": "A raiz de 3 tem decimal infinito sem período. Já √9 vale 3 e os demais admitem frações."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09MA02",
+      "enunciado": "Entre quais inteiros consecutivos fica √10?",
+      "alternativas": {
+        "A": "2 e 3",
+        "B": "4 e 5",
+        "C": "9 e 10",
+        "D": "3 e 4"
+      },
+      "correta": "D",
+      "comentario": "Como 3² = 9 e 4² = 16, a raiz positiva de 10 fica entre eles."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09MA03",
+      "enunciado": "Quanto é 25 elevado a 1/2?",
+      "alternativas": {
+        "A": "10",
+        "B": "5",
+        "C": "12,5",
+        "D": "625"
+      },
+      "correta": "B",
+      "comentario": "O expoente 1/2 pede a raiz quadrada. O quadrado de 5 vale 25."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09MA02",
+      "enunciado": "Por que 0,272727… com repetição de 27 é racional?",
+      "alternativas": {
+        "A": "Tem infinitas casas sem repetição.",
+        "B": "Equivale ao inteiro 27.",
+        "C": "Tem um período e equivale a 27/99.",
+        "D": "Termina depois de seis casas."
+      },
+      "correta": "C",
+      "comentario": "Chame o valor de x. Em 100x − x, as partes decimais se cancelam, dando 99x = 27."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09MA03",
+      "enunciado": "Qual a forma simplificada de √45?",
+      "alternativas": {
+        "A": "5√3",
+        "B": "3√5",
+        "C": "9√5",
+        "D": "3√15"
+      },
+      "correta": "B",
+      "comentario": "Separe 45 em 9 × 5. Extraia a raiz de 9 e mantenha √5."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09MA02",
+      "enunciado": "Qual é o menor valor?",
+      "alternativas": {
+        "A": "−2",
+        "B": "0",
+        "C": "−√8",
+        "D": "−1,5"
+      },
+      "correta": "C",
+      "comentario": "√8 supera 2. Ao colocar o sinal negativo, −√8 fica à esquerda de −2."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09MA03",
+      "enunciado": "Quanto vale 27 elevado a 2/3?",
+      "alternativas": {
+        "A": "6",
+        "B": "18",
+        "C": "3",
+        "D": "9"
+      },
+      "correta": "D",
+      "comentario": "Extraia ∛27 = 3. Depois eleve 3 ao quadrado."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09MA03",
+      "enunciado": "Qual é a soma √8 + √2?",
+      "alternativas": {
+        "A": "√10",
+        "B": "3√2",
+        "C": "2√2",
+        "D": "4√2"
+      },
+      "correta": "B",
+      "comentario": "Simplifique √8 para 2√2. Some os coeficientes 2 e 1."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09MA02",
+      "enunciado": "Qual intervalo contém √6?",
+      "alternativas": {
+        "A": "2,2 a 2,3",
+        "B": "2,5 a 2,6",
+        "C": "2,4 a 2,5",
+        "D": "2,6 a 2,7"
+      },
+      "correta": "C",
+      "comentario": "Calcule 2,4² = 5,76 e 2,5² = 6,25. O número 6 fica entre os dois quadrados."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09MA03",
+      "enunciado": "Qual a distância entre −√12 e √27 na reta?",
+      "alternativas": {
+        "A": "5√3",
+        "B": "√3",
+        "C": "√39",
+        "D": "6√3"
+      },
+      "correta": "A",
+      "comentario": "Os pontos estão em lados opostos do zero. Some 2√3 e 3√3 para obter a distância."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09MA02",
+      "enunciado": "Qual número fica entre √2 e √3?",
+      "alternativas": {
+        "A": "1,4",
+        "B": "1,8",
+        "C": "1,3",
+        "D": "1,6"
+      },
+      "correta": "D",
+      "comentario": "Eleve os candidatos positivos ao quadrado. Apenas 1,6² = 2,56 fica entre 2 e 3."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09MA03",
+      "enunciado": "Quanto vale (√5 + 2)(√5 − 2)?",
+      "alternativas": {
+        "A": "1",
+        "B": "9",
+        "C": "√5",
+        "D": "−1"
+      },
+      "correta": "A",
+      "comentario": "Multiplique cada termo. Os termos com 2√5 se cancelam e restam 5 − 4."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09MA03",
+      "enunciado": "De 16 elevado a 3/4, subtraia o quociente √18 ÷ √2. Quanto resta?",
+      "alternativas": {
+        "A": "2",
+        "B": "7",
+        "C": "5",
+        "D": "−1"
+      },
+      "correta": "C",
+      "comentario": "A raiz quarta de 16 é 2 e 2³ = 8. O quociente é √9 = 3. Subtraia 3 de 8."
+    }
+  ]
+}

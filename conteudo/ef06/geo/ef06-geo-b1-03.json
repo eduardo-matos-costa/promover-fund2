@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef06-geo-b1-03",
+  "serie": "ef06",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Movimentos da Terra, fusos horários e estações do ano",
+  "subtitulo": "Entenda por que anoitece, compare relógios e observe as estações nos dois hemisférios.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06GE03",
+      "titulo_aluno": "Ritmos da Terra",
+      "descricao_aluno": "Relacionar os movimentos da Terra à iluminação, aos horários e às diferenças sazonais."
+    }
+  ],
+  "prereqs": [
+    "ef06-geo-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Por que anoitece?",
+      "html": "<p>A Terra gira em torno do próprio eixo de oeste para leste. Esse movimento é a rotação. Ao longo de um dia, em geral, nosso lugar passa pela parte iluminada e pela parte escura.</p><p>O intervalo médio entre dois meios-dias solares consecutivos é de 24 horas. Nesse tempo, vemos o Sol parecer atravessar o céu de leste para oeste.</p>",
+      "guarde": "O giro da Terra explica a alternância entre dia e noite."
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma chamada entre cidades",
+      "html": "<p>A Terra tem 360° de longitude. Dividindo 360 por 24, obtemos 15° por hora no modelo ideal de fusos. Os limites oficiais também seguem decisões de cada país.</p><p>UTC é a referência de horário. Quando são 15h em UTC, num lugar em UTC−3 são 12h. Em UTC−5 são 10h.</p>",
+      "guarde": "Compare os números dos fusos e confira se o dia mudou."
+    },
+    {
+      "id": "t3",
+      "titulo": "Luz ao longo do ano",
+      "html": "<p>A translação é a volta da Terra ao redor do Sol, que leva cerca de 365 dias e 6 horas. Durante a volta, o eixo inclinado mantém quase a mesma direção no espaço.</p><p>Quando o Hemisfério Sul se inclina para o Sol, recebe luz mais direta e tem dias mais longos. É verão no Sul e inverno no Norte.</p>",
+      "guarde": "Perto do Equador, a duração do dia varia pouco. Em boa parte do Ceará, a diferença entre épocas mais secas e chuvosas chama mais atenção.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Terra em duas posições, eixo inclinado na mesma direção, com o Sul voltado para o Sol em dezembro e o Norte em junho\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><circle cx=\"170\" cy=\"83\" r=\"29\" fill=\"#ffcc56\"/><text x=\"170\" y=\"89\" text-anchor=\"middle\">Sol</text><g transform=\"translate(58 83)\"><circle r=\"33\" fill=\"#7ad5db\"/><path d=\"M0 -33A33 33 0 0 0 0 33Z\" fill=\"#345070\"/><path d=\"M-19 -46L19 46\" stroke=\"#ad3524\" stroke-width=\"3\"/><text x=\"-30\" y=\"-39\" text-anchor=\"middle\">N</text><text x=\"31\" y=\"49\" text-anchor=\"middle\">S</text></g><text x=\"58\" y=\"20\" text-anchor=\"middle\">Dezembro</text><text x=\"58\" y=\"159\" text-anchor=\"middle\">Verão no Sul</text><g transform=\"translate(282 83)\"><circle r=\"33\" fill=\"#7ad5db\"/><path d=\"M0 -33A33 33 0 0 1 0 33Z\" fill=\"#345070\"/><path d=\"M-19 -46L19 46\" stroke=\"#ad3524\" stroke-width=\"3\"/><text x=\"-30\" y=\"-39\" text-anchor=\"middle\">N</text><text x=\"31\" y=\"49\" text-anchor=\"middle\">S</text></g><text x=\"282\" y=\"20\" text-anchor=\"middle\">Junho</text><text x=\"282\" y=\"159\" text-anchor=\"middle\">Verão no Norte</text><path d=\"M134 83H99l8-6m-8 6 8 6M206 83H241l-8-6m8 6-8 6\" stroke=\"#b26700\" stroke-width=\"2\" fill=\"none\"/></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Modele o giro",
+      "texto": "Ilumine uma bola com uma lanterna e gire a bola. Acompanhe um ponto na superfície."
+    },
+    {
+      "titulo": "Conte os passos",
+      "texto": "De UTC−3 para UTC−5, volte duas horas no relógio."
+    },
+    {
+      "titulo": "Observe a sombra",
+      "texto": "Compare a sombra de uma haste no mesmo local e horário em meses diferentes."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06GE03",
+      "enunciado": "Que movimento a Terra realiza em torno do próprio eixo?",
+      "alternativas": {
+        "A": "Translação",
+        "B": "Rotação",
+        "C": "Evaporação",
+        "D": "Condensação"
+      },
+      "correta": "B",
+      "comentario": "Identifique o centro do giro. Ao girar sobre o próprio eixo, a Terra realiza a rotação."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06GE03",
+      "enunciado": "Quanto tempo a Terra leva aproximadamente para dar uma volta ao redor do Sol?",
+      "alternativas": {
+        "A": "Um dia",
+        "B": "Uma semana",
+        "C": "Um mês",
+        "D": "Um ano"
+      },
+      "correta": "D",
+      "comentario": "A volta completa ao redor do Sol é a translação. Sua duração define o ano."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06GE03",
+      "enunciado": "Que parte da Terra vive o período diurno em determinado instante?",
+      "alternativas": {
+        "A": "A que está voltada para a Lua",
+        "B": "A que está a oeste de Greenwich",
+        "C": "A que recebe luz solar direta",
+        "D": "A que fica ao sul do Equador"
+      },
+      "correta": "C",
+      "comentario": "Observe de onde vem a luz. Na parte voltada para o Sol, a superfície recebe iluminação solar."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06GE03",
+      "enunciado": "Quando é verão no Hemisfério Sul, que estação ocorre no Hemisfério Norte?",
+      "alternativas": {
+        "A": "Inverno",
+        "B": "Verão",
+        "C": "Primavera",
+        "D": "Outono"
+      },
+      "correta": "A",
+      "comentario": "Os hemisférios recebem luz de modos diferentes devido à inclinação do eixo. Ao verão de um corresponde o inverno do outro."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06GE03",
+      "enunciado": "Em UTC são 14h. Que horas marca um relógio em UTC−3?",
+      "alternativas": {
+        "A": "17h",
+        "B": "14h",
+        "C": "10h",
+        "D": "11h"
+      },
+      "correta": "D",
+      "comentario": "O sinal negativo indica que o relógio está atrás da referência. Subtraia três horas de 14h."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06GE03",
+      "enunciado": "Na cidade A, em UTC−3, são 18h. Na cidade B, em UTC−5, que horas são no mesmo instante?",
+      "alternativas": {
+        "A": "16h",
+        "B": "20h",
+        "C": "13h",
+        "D": "15h"
+      },
+      "correta": "A",
+      "comentario": "Compare os fusos. O relógio de B está duas horas atrás do de A. Volte de 18h para 16h."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06GE03",
+      "enunciado": "Por que o Sol parece se deslocar de leste para oeste ao longo do dia?",
+      "alternativas": {
+        "A": "A Terra gira de norte para sul.",
+        "B": "A Terra gira de oeste para leste.",
+        "C": "A Lua empurra a sombra da Terra.",
+        "D": "O Sol completa uma órbita diária da Terra."
+      },
+      "correta": "B",
+      "comentario": "Imagine observar a paisagem enquanto você gira. O movimento aparente ocorre no sentido oposto ao giro da Terra."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06GE03",
+      "enunciado": "No modelo ideal, quantos graus de longitude correspondem a três horas de diferença?",
+      "alternativas": {
+        "A": "15°",
+        "B": "30°",
+        "C": "45°",
+        "D": "60°"
+      },
+      "correta": "C",
+      "comentario": "Divida 360° por 24 horas para obter 15° por hora. Em três horas, são 3 vezes 15°, ou 45°."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06GE03",
+      "enunciado": "Uma faixa de luz atinge uma folha de frente e depois de forma inclinada. No segundo caso, a mesma luz cobre uma área maior. Como fica a energia por área?",
+      "alternativas": {
+        "A": "Maior, pois a faixa fica mais larga.",
+        "B": "Igual, pois a folha continua a mesma.",
+        "C": "Menor, pois a energia se espalha.",
+        "D": "Nula, pois a luz chegou inclinada."
+      },
+      "correta": "C",
+      "comentario": "Distribua a mesma energia por uma área maior. Cada parte de mesmo tamanho recebe uma parcela menor."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06GE03",
+      "enunciado": "Num lugar, o Sol nasce às 5h30 e se põe às 18h30. Quanto dura o período de luz?",
+      "alternativas": {
+        "A": "12 horas",
+        "B": "13 horas",
+        "C": "11 horas",
+        "D": "14 horas"
+      },
+      "correta": "B",
+      "comentario": "De 5h30 a 17h30 passam 12 horas. Acrescente mais uma até 18h30."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06GE03",
+      "enunciado": "Por que as estações podem ser percebidas de modo diferente no litoral cearense e no extremo sul do Brasil?",
+      "alternativas": {
+        "A": "A variação anual da duração do dia depende da latitude.",
+        "B": "Cada região completa a translação em um tempo diferente.",
+        "C": "A rotação para durante parte do inverno no sul do Brasil.",
+        "D": "Os fusos determinam a quantidade de chuva de cada região."
+      },
+      "correta": "A",
+      "comentario": "O Ceará fica mais perto do Equador. Ali a duração do dia varia menos ao longo do ano do que em latitudes mais altas do Sul."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06GE03",
+      "enunciado": "Uma chamada começa segunda às 23h30 em UTC−3. Quando começa para quem está em UTC+1?",
+      "alternativas": {
+        "A": "Segunda às 19h30",
+        "B": "Terça às 2h30",
+        "C": "Segunda às 23h30",
+        "D": "Terça às 3h30"
+      },
+      "correta": "D",
+      "comentario": "De −3 a +1 há quatro horas de avanço. Some 30 minutos até meia-noite e depois as três horas e meia restantes."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06GE03",
+      "enunciado": "Um voo sai às 21h de sexta em UTC−5 e dura 4 horas. Qual é a hora local da chegada em UTC−3?",
+      "alternativas": {
+        "A": "Sábado à 1h",
+        "B": "Sexta às 23h",
+        "C": "Sábado às 5h",
+        "D": "Sábado às 3h"
+      },
+      "correta": "D",
+      "comentario": "No relógio da origem, quatro horas após as 21h será 1h de sábado. O destino está duas horas à frente, portanto serão 3h."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06GE03",
+      "enunciado": "Alguém diz que o verão acontece apenas porque a Terra inteira fica mais perto do Sol. Que observação mostra o limite dessa ideia?",
+      "alternativas": {
+        "A": "A Terra leva cerca de um ano para completar a órbita.",
+        "B": "Os hemisférios têm estações opostas no mesmo instante.",
+        "C": "A duração média do dia solar é de 24 horas.",
+        "D": "Os relógios podem indicar horas diferentes entre países."
+      },
+      "correta": "B",
+      "comentario": "Os dois hemisférios compartilham praticamente a mesma distância ao Sol. Para explicar estações opostas, considere a inclinação do eixo e a distribuição da luz."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06GE03",
+      "enunciado": "Uma turma modelou a Terra com o eixo perpendicular ao plano da órbita, sem inclinação, mantendo o giro e uma órbita circular. O que ocorreria numa cidade a 30° S?",
+      "alternativas": {
+        "A": "Haveria seis meses de luz seguidos por seis meses de noite.",
+        "B": "O dia e a noite acabariam, mas as estações seriam iguais às atuais.",
+        "C": "Haveria dia e noite, com pouca variação anual da luz diária.",
+        "D": "O verão e o inverno se alternariam a cada volta sobre o eixo."
+      },
+      "correta": "C",
+      "comentario": "O giro ainda alternaria luz e escuridão. Sem inclinação e com órbita circular, a iluminação diária nessa latitude se repetiria ao longo do ano."
+    }
+  ]
+}

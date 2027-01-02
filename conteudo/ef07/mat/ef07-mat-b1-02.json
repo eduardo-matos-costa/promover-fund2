@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-mat-b1-02",
+  "serie": "ef07",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Frações equivalentes, comparação e números racionais",
+  "subtitulo": "Compare pedaços de mesmo tamanho e descubra quando duas escritas ocupam o mesmo ponto.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07MA08",
+      "titulo_aluno": "Sentidos da fração",
+      "descricao_aluno": "Interpretar frações como parte, divisão, razão e operador."
+    },
+    {
+      "codigo": "EF07MA10",
+      "titulo_aluno": "Ordem dos racionais",
+      "descricao_aluno": "Comparar números racionais e situá-los na reta."
+    }
+  ],
+  "prereqs": [
+    "ef06-mat-b1-03"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O que significa 3/4?",
+      "html": "<p>Se três tapiocas iguais são repartidas igualmente entre quatro pessoas, cada uma recebe 3 ÷ 4 de tapioca. É a mesma quantidade que três das quatro partes iguais de uma tapioca.</p><p>Como operador, 3/4 de 20 significa dividir 20 por 4 e multiplicar por 3. Como razão, 3/4 pode comparar três bolas azuis com quatro amarelas.</p>",
+      "guarde": "Pergunte quais quantidades estão sendo comparadas e qual é o inteiro."
+    },
+    {
+      "id": "t2",
+      "titulo": "Mais cortes, mesma porção",
+      "html": "<p>Pinte metade de uma faixa. Divida cada metade em duas partes iguais. Agora há quatro partes e duas estão pintadas. A área pintada continua igual.</p><p>Multiplicar ou dividir numerador e denominador pelo mesmo número não nulo mantém o valor da fração.</p>",
+      "guarde": "Para simplificar 6/8, divida os dois termos por 2 e obtenha 3/4.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Faixas iguais com metade pintada em uma de duas, duas de quatro e quatro de oito partes\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"34\" y=\"36\" text-anchor=\"middle\">1/2</text><rect x=\"68\" y=\"9\" width=\"132\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"200\" y=\"9\" width=\"132\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/><text x=\"34\" y=\"90\" text-anchor=\"middle\">2/4</text><rect x=\"68\" y=\"63\" width=\"66\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"134\" y=\"63\" width=\"66\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"200\" y=\"63\" width=\"66\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/><rect x=\"266\" y=\"63\" width=\"66\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/><text x=\"34\" y=\"144\" text-anchor=\"middle\">4/8</text><rect x=\"68\" y=\"117\" width=\"33\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"101\" y=\"117\" width=\"33\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"134\" y=\"117\" width=\"33\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"167\" y=\"117\" width=\"33\" height=\"40\" fill=\"#21806e\" stroke=\"#153956\"/><rect x=\"200\" y=\"117\" width=\"33\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/><rect x=\"233\" y=\"117\" width=\"33\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/><rect x=\"266\" y=\"117\" width=\"33\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/><rect x=\"299\" y=\"117\" width=\"33\" height=\"40\" fill=\"#f7edd6\" stroke=\"#153956\"/></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Onde fica na reta?",
+      "html": "<p>Um racional pode ser escrito como fração de inteiros com denominador diferente de zero. Para comparar 2/3 e 3/4, use doze avos. Temos 8/12 e 9/12.</p><p>Na reta, os valores crescem para a direita. Como −0,75 fica à esquerda de −0,5, temos −3/4 menor que −1/2.</p>",
+      "guarde": "Com denominadores positivos iguais, compare os numeradores."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confira o inteiro",
+      "texto": "Metade de uma pizza pequena pode ser menor que um terço de uma grande."
+    },
+    {
+      "titulo": "Use a divisão",
+      "texto": "Para transformar 3/5 em decimal, calcule 3 ÷ 5."
+    },
+    {
+      "titulo": "Conte intervalos",
+      "texto": "Entre 0 e 1, quatro intervalos iguais precisam de cinco marcas, incluindo as pontas."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07MA08",
+      "enunciado": "Uma barra tem 8 quadrados iguais. Lia comeu 3. Que fração da barra ela comeu?",
+      "alternativas": {
+        "A": "5/8",
+        "B": "8/3",
+        "C": "3/8",
+        "D": "3/5"
+      },
+      "correta": "C",
+      "comentario": "Use o total de 8 partes no denominador. Os 3 quadrados consumidos formam o numerador."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07MA10",
+      "enunciado": "Qual fração equivale a 1/2?",
+      "alternativas": {
+        "A": "2/6",
+        "B": "3/6",
+        "C": "4/6",
+        "D": "5/6"
+      },
+      "correta": "B",
+      "comentario": "Multiplique 1 e 2 por 3. A escrita muda para 3/6 e o valor continua sendo metade."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07MA08",
+      "enunciado": "Dois bolos iguais são divididos igualmente entre cinco pessoas. Quanto cada uma recebe em bolos?",
+      "alternativas": {
+        "A": "5/2",
+        "B": "1/5",
+        "C": "3/5",
+        "D": "2/5"
+      },
+      "correta": "D",
+      "comentario": "Divida o total de bolos pelo número de pessoas. A divisão 2 ÷ 5 corresponde a 2/5."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07MA10",
+      "enunciado": "Qual é a maior fração?",
+      "alternativas": {
+        "A": "7/9",
+        "B": "4/9",
+        "C": "5/9",
+        "D": "2/9"
+      },
+      "correta": "A",
+      "comentario": "Todas as partes são nonos. Sete é o maior numerador, então 7/9 representa a maior quantidade."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07MA10",
+      "enunciado": "Qual decimal representa 1/4?",
+      "alternativas": {
+        "A": "0,25",
+        "B": "0,4",
+        "C": "0,14",
+        "D": "0,75"
+      },
+      "correta": "A",
+      "comentario": "Escreva 1/4 como 25/100. Vinte e cinco centésimos correspondem a 0,25."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07MA08",
+      "enunciado": "Numa caixa há 6 bolas verdes e 9 azuis. Qual é a razão simplificada entre verdes e azuis, nessa ordem?",
+      "alternativas": {
+        "A": "3/2",
+        "B": "2/5",
+        "C": "2/3",
+        "D": "3/5"
+      },
+      "correta": "C",
+      "comentario": "Compare 6 com 9, sem usar o total. Divida ambos por 3 para obter 2/3."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07MA10",
+      "enunciado": "Na reta, o trecho de 0 a 1 tem cinco intervalos iguais. Qual número marca o terceiro passo a partir de 0 para a direita?",
+      "alternativas": {
+        "A": "0,3",
+        "B": "0,6",
+        "C": "0,5",
+        "D": "0,8"
+      },
+      "correta": "B",
+      "comentario": "Cada passo vale 1/5. Três passos valem 3/5, ou 6/10."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07MA08",
+      "enunciado": "Dos 28 estudantes, 3/7 foram a pé. Quantos foram a pé?",
+      "alternativas": {
+        "A": "4",
+        "B": "16",
+        "C": "21",
+        "D": "12"
+      },
+      "correta": "D",
+      "comentario": "Divida 28 em sete grupos de quatro. Três desses grupos somam 12 estudantes."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07MA10",
+      "enunciado": "Qual número fica mais à direita na reta?",
+      "alternativas": {
+        "A": "−1/2",
+        "B": "−1/4",
+        "C": "−3/4",
+        "D": "−1"
+      },
+      "correta": "B",
+      "comentario": "Todos são negativos. O mais próximo de zero é −0,25, que equivale a −1/4."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07MA10",
+      "enunciado": "Quantos vinte avos correspondem a 3/5?",
+      "alternativas": {
+        "A": "15",
+        "B": "8",
+        "C": "18",
+        "D": "12"
+      },
+      "correta": "D",
+      "comentario": "O denominador passou de 5 a 20 pelo fator 4. Multiplique também 3 por 4 para obter 12."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07MA10",
+      "enunciado": "Qual fração fica entre 1 e 2?",
+      "alternativas": {
+        "A": "4/5",
+        "B": "10/5",
+        "C": "7/5",
+        "D": "11/5"
+      },
+      "correta": "C",
+      "comentario": "Escreva os limites como 5/5 e 10/5. Apenas 7/5 está estritamente entre eles."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07MA10",
+      "enunciado": "Qual lista está em ordem crescente?",
+      "alternativas": {
+        "A": "−2/3, −0,5, 0, 3/5",
+        "B": "−0,5, −2/3, 0, 3/5",
+        "C": "−2/3, 0, −0,5, 3/5",
+        "D": "3/5, 0, −0,5, −2/3"
+      },
+      "correta": "A",
+      "comentario": "Compare −4/6 com −3/6. O primeiro é menor. Depois vêm zero e o valor positivo 3/5."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07MA08",
+      "enunciado": "Ana leu 2/3 de 90 páginas e Ivo leu 3/4 de 72 páginas. Quem leu mais e por quantas páginas?",
+      "alternativas": {
+        "A": "Ivo, por 6",
+        "B": "Ana, por 6",
+        "C": "Ana, por 18",
+        "D": "Ivo, por 12"
+      },
+      "correta": "B",
+      "comentario": "Ana leu 90 ÷ 3 × 2 = 60. Ivo leu 72 ÷ 4 × 3 = 54. A diferença é de 6 páginas."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07MA10",
+      "enunciado": "Na reta, qual número fica exatamente no meio entre 1/4 e 2/3?",
+      "alternativas": {
+        "A": "11/24",
+        "B": "5/12",
+        "C": "3/7",
+        "D": "7/12"
+      },
+      "correta": "A",
+      "comentario": "Em vinte e quatro avos, os limites são 6/24 e 16/24. Avance cinco partes a partir de 6 para chegar a 11/24."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07MA08",
+      "enunciado": "Uma mistura usa duas medidas de suco para três de água. Para obter 30 medidas no total nessa proporção, quantas devem ser de suco?",
+      "alternativas": {
+        "A": "20",
+        "B": "18",
+        "C": "10",
+        "D": "12"
+      },
+      "correta": "D",
+      "comentario": "Cada grupo tem 2 + 3 = 5 medidas. Em 30 cabem seis grupos. Cada um leva duas medidas de suco, totalizando 12."
+    }
+  ]
+}

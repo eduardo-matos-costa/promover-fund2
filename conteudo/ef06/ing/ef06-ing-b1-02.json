@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef06-ing-b1-02",
+  "serie": "ef06",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Verbo To Be no presente (afirmativa, negativa e perguntas)",
+  "subtitulo": "Aprenda a usar am, is e are para apresentar pessoas, negar ideias e fazer perguntas.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06LI19",
+      "titulo_aluno": "Verbo to be",
+      "descricao_aluno": "Usar o presente de to be para identificar pessoas e descrever estados e lugares."
+    }
+  ],
+  "prereqs": [
+    "ef06-ing-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quem está na frase?",
+      "html": "<p>O verbo to be pode significar ser ou estar. Em “I am a student”, a pessoa é estudante. Em “I am at school”, ela está na escola.</p><p>Use am com I. Combine is com he, she ou it. Para you, we e they, use are. Um nome pode ocupar o lugar do pronome, como em “Bia is here”.</p>",
+      "guarde": "You combina com are tanto para uma pessoa quanto para várias.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Combinações no presente de to be com exemplos de afirmações\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 3)\"><rect width=\"340\" height=\"49\" rx=\"10\" fill=\"#e0f3ef\"/><rect x=\"120\" width=\"60\" height=\"49\" rx=\"10\" fill=\"#ffd58c\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\">I</text><text x=\"150\" y=\"30\" text-anchor=\"middle\">am</text><text x=\"260\" y=\"30\" text-anchor=\"middle\">I am here.</text></g><g transform=\"translate(0 58)\"><rect width=\"340\" height=\"49\" rx=\"10\" fill=\"#e0f3ef\"/><rect x=\"120\" width=\"60\" height=\"49\" rx=\"10\" fill=\"#ffd58c\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\">He, she, it</text><text x=\"150\" y=\"30\" text-anchor=\"middle\">is</text><text x=\"260\" y=\"30\" text-anchor=\"middle\">She is here.</text></g><g transform=\"translate(0 113)\"><rect width=\"340\" height=\"49\" rx=\"10\" fill=\"#e0f3ef\"/><rect x=\"120\" width=\"60\" height=\"49\" rx=\"10\" fill=\"#ffd58c\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\">You, we, they</text><text x=\"150\" y=\"30\" text-anchor=\"middle\">are</text><text x=\"260\" y=\"30\" text-anchor=\"middle\">We are here.</text></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Como negar uma ideia?",
+      "html": "<p>Coloque not depois do verbo. “She is ready” significa “Ela está pronta”. “She is not ready” diz que ela não está pronta.</p><p>Você pode encurtar is not para isn’t e are not para aren’t. Com I, use I’m not. Por exemplo, “I’m not late” significa “Não estou atrasado”.</p>",
+      "guarde": "O apóstrofo marca letras que saíram na forma curta."
+    },
+    {
+      "id": "t3",
+      "titulo": "Agora é uma pergunta",
+      "html": "<p>Em “They are here”, a turma afirma que eles estão aqui. Troque a posição de they e are para perguntar “Are they here?”.</p><p>Para responder, use “Yes, they are” ou “No, they aren’t”. Se alguém perguntar “Are you ready?” só para você, responda “Yes, I am” ou “No, I’m not”.</p>",
+      "guarde": "Na pergunta direta com to be, coloque o verbo antes do sujeito."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Troque pelo pronome",
+      "texto": "Leia “Ana and Leo” como they antes de escolher o verbo."
+    },
+    {
+      "titulo": "Abra a contração",
+      "texto": "Troque isn’t por is not e confira se a ideia foi mantida."
+    },
+    {
+      "titulo": "Observe quem responde",
+      "texto": "Em uma conversa, you pode virar I na resposta."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06LI19",
+      "enunciado": "Complete “I ___ a student”.",
+      "alternativas": {
+        "A": "is",
+        "B": "are",
+        "C": "be",
+        "D": "am"
+      },
+      "correta": "D",
+      "comentario": "Procure o sujeito I. No presente de to be, a forma que o acompanha é am."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06LI19",
+      "enunciado": "Qual opção completa “She ___ happy”?",
+      "alternativas": {
+        "A": "am",
+        "B": "is",
+        "C": "are",
+        "D": "be"
+      },
+      "correta": "B",
+      "comentario": "She indica uma pessoa. Use is para formar She is happy, que significa Ela está feliz."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06LI19",
+      "enunciado": "Como dizer “Nós estamos aqui”?",
+      "alternativas": {
+        "A": "They are here.",
+        "B": "You are here.",
+        "C": "We are here.",
+        "D": "I am here."
+      },
+      "correta": "C",
+      "comentario": "Nós corresponde a we. Combine we com are e use here para indicar aqui."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06LI19",
+      "enunciado": "Qual palavra torna negativa a frase “He is ready” em “He is ___ ready”?",
+      "alternativas": {
+        "A": "not",
+        "B": "very",
+        "C": "also",
+        "D": "so"
+      },
+      "correta": "A",
+      "comentario": "Para negar a ideia de estar pronto, acrescente not logo depois de is."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06LI19",
+      "enunciado": "Qual é a forma curta de “They are”?",
+      "alternativas": {
+        "A": "They’re",
+        "B": "They’ll",
+        "C": "They’ve",
+        "D": "They’d"
+      },
+      "correta": "A",
+      "comentario": "Em they are, retire o espaço e a letra a de are. O apóstrofo marca essa redução em they’re."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06LI19",
+      "enunciado": "Complete “My friends ___ at school”.",
+      "alternativas": {
+        "A": "is",
+        "B": "am",
+        "C": "be",
+        "D": "are"
+      },
+      "correta": "D",
+      "comentario": "Friends está no plural. Substitua my friends por they e escolha a forma are."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06LI19",
+      "enunciado": "Qual pergunta direta corresponde à afirmação “The bus is here”?",
+      "alternativas": {
+        "A": "Are the bus here?",
+        "B": "Is the bus there?",
+        "C": "Is the bus here?",
+        "D": "Is the bus late?"
+      },
+      "correta": "C",
+      "comentario": "Localize is e mova o verbo para antes do sujeito the bus. Mantenha here no fim."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06LI19",
+      "enunciado": "Uma colega pergunta somente a Bia “Are you tired?”. Bia está cansada. Como responde por si mesma?",
+      "alternativas": {
+        "A": "Yes, you are.",
+        "B": "Yes, I am.",
+        "C": "No, I’m not.",
+        "D": "Yes, she is."
+      },
+      "correta": "B",
+      "comentario": "Bia fala de si, então usa I. Como está cansada, ela confirma com Yes, I am."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06LI19",
+      "enunciado": "Qual frase tem o mesmo sentido de “We are not late”?",
+      "alternativas": {
+        "A": "We’re late.",
+        "B": "They aren’t late.",
+        "C": "We isn’t late.",
+        "D": "We aren’t late."
+      },
+      "correta": "D",
+      "comentario": "Mantenha o sujeito we e a negação. A forma curta de are not é aren’t."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06LI19",
+      "enunciado": "Em “It is a blue pencil”, a que it se refere?",
+      "alternativas": {
+        "A": "A vários lápis azuis",
+        "B": "A um lápis azul",
+        "C": "A uma mochila azul",
+        "D": "A várias mochilas azuis"
+      },
+      "correta": "B",
+      "comentario": "A expressão a blue pencil identifica um único objeto. It é o pronome usado para retomá-lo."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06LI19",
+      "enunciado": "Como dizer “Léo e eu somos colegas de turma”?",
+      "alternativas": {
+        "A": "Leo and I are classmates.",
+        "B": "Leo and I am classmates.",
+        "C": "Leo and I is classmates.",
+        "D": "Leo and I aren’t classmates."
+      },
+      "correta": "A",
+      "comentario": "Leo and I equivale a we. Use are e mantenha a afirmação de que os dois são colegas."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06LI19",
+      "enunciado": "“The keys are in the bag.” Troque keys por uma única chave e transforme a frase em pergunta.",
+      "alternativas": {
+        "A": "Are the key in the bag?",
+        "B": "Is the keys in the bag?",
+        "C": "Is the key in the bag?",
+        "D": "Are the keys in the bag?"
+      },
+      "correta": "C",
+      "comentario": "No singular, keys vira key e are vira is. Para perguntar, coloque is antes de the key."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06LI19",
+      "enunciado": "“Is your sister at home?” A irmã está na biblioteca. Qual resposta curta e explicação combinam com a cena?",
+      "alternativas": {
+        "A": "Yes, she is. She’s at the library.",
+        "B": "No, he isn’t. He’s at the library.",
+        "C": "No, she isn’t. She’s at home.",
+        "D": "No, she isn’t. She’s at the library."
+      },
+      "correta": "D",
+      "comentario": "Retome sister com she. Negue que ela esteja em casa e use She’s para informar onde ela está."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06LI19",
+      "enunciado": "“Tom’s my friend. Tom’s backpack is red.” Em qual trecho ’s representa o verbo is?",
+      "alternativas": {
+        "A": "Apenas em Tom’s backpack.",
+        "B": "Nas duas ocorrências de Tom’s.",
+        "C": "Apenas em Tom’s my friend.",
+        "D": "Em nenhuma ocorrência de Tom’s."
+      },
+      "correta": "C",
+      "comentario": "Teste a substituição por Tom is. Ela funciona na primeira frase. Na segunda, Tom’s indica de quem é a mochila."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06LI19",
+      "enunciado": "Uma dupla responde “No, we aren’t. We’re from Brazil”. Qual pergunta explica a negação e a informação seguinte?",
+      "alternativas": {
+        "A": "Are you two from Brazil?",
+        "B": "Are you two from Chile?",
+        "C": "Is she from Chile?",
+        "D": "Am I from Brazil?"
+      },
+      "correta": "B",
+      "comentario": "We mostra que a dupla fala de si. A pergunta deve se dirigir aos dois e permitir que corrijam o país para Brasil."
+    }
+  ]
+}

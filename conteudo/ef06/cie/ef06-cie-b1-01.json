@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef06-cie-b1-01",
+  "serie": "ef06",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Misturas homogêneas, heterogêneas e separação",
+  "subtitulo": "Descubra por que o coador segura o pó de café e deixa passar o açúcar dissolvido.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06CI01",
+      "titulo_aluno": "Tipos de mistura",
+      "descricao_aluno": "Distinguir misturas pelas fases que apresentam."
+    },
+    {
+      "codigo": "EF06CI03",
+      "titulo_aluno": "Separação de misturas",
+      "descricao_aluno": "Escolher um método a partir das propriedades dos materiais."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O que há no copo?",
+      "html": "<p>Uma porção uniforme de um sistema é uma fase. Água com sal totalmente dissolvido tem dois componentes e uma fase. É uma mistura homogênea.</p><p>Água e óleo em repouso formam duas camadas. É uma mistura heterogênea. Em alguns casos, como o leite, só com ampliação percebemos as gotículas dispersas.</p>",
+      "guarde": "Conte as fases separadamente dos componentes."
+    },
+    {
+      "id": "t2",
+      "titulo": "Esperar ou coar?",
+      "html": "<p>Na decantação, deixamos a areia se depositar no fundo e transferimos a água de cima com cuidado.</p><p>Na filtração, a água atravessa os poros do filtro. Grãos maiores ficam retidos, mas o sal dissolvido acompanha a água.</p>",
+      "guarde": "Para escolher o filtro, compare o tamanho dos grãos com o dos poros.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Separar areia da água\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path fill=\"#bde8fa\" d=\"M15 70h110v66H15zM211 114h108v22H211z\"/><path fill=\"#be7236\" d=\"M15 119l45 -9 65 10v16H15zM224 56h82l-41 28z\"/><path fill=\"none\" stroke=\"#19495d\" stroke-width=\"3\" d=\"M15 43v93h110V43 M211 95v41h108V95 M210 43l55 46 55-46 M265 90v15\"/><text x=\"70\" y=\"24\" text-anchor=\"middle\">Decantação</text><text x=\"265\" y=\"24\" text-anchor=\"middle\">Filtração</text><text x=\"70\" y=\"98\" text-anchor=\"middle\">água</text><text x=\"70\" y=\"159\" text-anchor=\"middle\">areia no fundo</text><text x=\"265\" y=\"159\" text-anchor=\"middle\">água filtrada</text><text x=\"168\" y=\"48\" text-anchor=\"middle\">areia →</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "O que queremos recuperar?",
+      "html": "<p>Nas salinas do litoral, a água evapora e a solução se concentra até formar cristais de sal.</p><p>Para recolher também a água, a destilação simples conduz o vapor até uma região fria. Ele se condensa e volta ao estado líquido.</p>",
+      "guarde": "Defina primeiro qual componente deseja recolher."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça um desenho",
+      "texto": "Marque as camadas depois do repouso."
+    },
+    {
+      "titulo": "Compare grãos",
+      "texto": "Uma peneira pode separar pedras grandes da areia fina."
+    },
+    {
+      "titulo": "Siga o sal",
+      "texto": "Ao desenhar um coador, indique para onde vai o sal dissolvido."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06CI01",
+      "enunciado": "Qual mistura apresenta uma fase?",
+      "alternativas": {
+        "A": "Água com pedras",
+        "B": "Água com açúcar dissolvido",
+        "C": "Água com óleo em repouso",
+        "D": "Água com areia depositada"
+      },
+      "correta": "B",
+      "comentario": "O açúcar se distribui pela água. Não há uma região separada de açúcar sólido."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06CI01",
+      "enunciado": "Água e óleo formam duas camadas. Como classificar a mistura?",
+      "alternativas": {
+        "A": "Heterogênea",
+        "B": "Homogênea",
+        "C": "Substância pura",
+        "D": "Solução uniforme"
+      },
+      "correta": "A",
+      "comentario": "Cada camada forma uma fase. Duas fases indicam uma mistura heterogênea."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06CI03",
+      "enunciado": "Qual processo retém o pó no coador de café?",
+      "alternativas": {
+        "A": "Decantação",
+        "B": "Evaporação",
+        "C": "Filtração",
+        "D": "Fusão"
+      },
+      "correta": "C",
+      "comentario": "O líquido passa pelos poros. O pó fica preso no filtro."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06CI03",
+      "enunciado": "O que ajuda a retirar pedras maiores do feijão, uma a uma?",
+      "alternativas": {
+        "A": "Destilação",
+        "B": "Condensação",
+        "C": "Evaporação",
+        "D": "Catação"
+      },
+      "correta": "D",
+      "comentario": "Reconhecemos visualmente cada pedra e a retiramos à mão. Essa seleção é a catação."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06CI01",
+      "enunciado": "Quantos componentes há em uma mistura feita apenas de água pura e sal puro?",
+      "alternativas": {
+        "A": "Um",
+        "B": "Três",
+        "C": "Quatro",
+        "D": "Dois"
+      },
+      "correta": "D",
+      "comentario": "Conte os materiais usados. Mesmo dissolvido, o sal continua presente junto à água."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06CI03",
+      "enunciado": "Por que a areia se acumula no fundo da água em repouso?",
+      "alternativas": {
+        "A": "É mais densa que a água.",
+        "B": "É menos densa que a água.",
+        "C": "Transforma-se em água.",
+        "D": "Dissolve-se por completo."
+      },
+      "correta": "A",
+      "comentario": "Os grãos são mais densos e não se dissolvem. Em repouso, eles afundam."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06CI03",
+      "enunciado": "Qual material passa com a água por um filtro de papel comum?",
+      "alternativas": {
+        "A": "Pedrinhas",
+        "B": "Grãos de arroz",
+        "C": "Sal dissolvido",
+        "D": "Folhas inteiras"
+      },
+      "correta": "C",
+      "comentario": "Compare os materiais com os poros. O sal dissolvido atravessa o papel junto com a água."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06CI01",
+      "enunciado": "Há água com sal dissolvido e cristais de sal no fundo. Quantas fases existem?",
+      "alternativas": {
+        "A": "Uma",
+        "B": "Duas",
+        "C": "Três",
+        "D": "Quatro"
+      },
+      "correta": "B",
+      "comentario": "A solução forma uma fase líquida. Os cristais do mesmo sal formam outra, sólida."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06CI03",
+      "enunciado": "Nas salinas, o que favorece a formação de cristais?",
+      "alternativas": {
+        "A": "Adição de água doce",
+        "B": "Filtração do ar",
+        "C": "Evaporação da água",
+        "D": "Retirada do sal dissolvido"
+      },
+      "correta": "C",
+      "comentario": "Com menos água, a concentração aumenta. Ao atingir o limite de solubilidade, mais evaporação deixa cristais."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06CI03",
+      "enunciado": "Uma peneira deve reter pedras de 8 mm e deixar passar grãos de 2 mm. Qual abertura serve para partículas esféricas?",
+      "alternativas": {
+        "A": "5 mm",
+        "B": "1 mm",
+        "C": "9 mm",
+        "D": "12 mm"
+      },
+      "correta": "A",
+      "comentario": "A abertura precisa superar 2 mm e ficar abaixo de 8 mm. Apenas 5 mm atende às duas condições."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06CI01",
+      "enunciado": "Uma imagem ampliada do leite mostra gotículas de gordura dispersas em líquido. O que se conclui?",
+      "alternativas": {
+        "A": "Há apenas uma substância.",
+        "B": "Há mais de uma fase.",
+        "C": "Toda gordura está dissolvida.",
+        "D": "O leite é uma solução gasosa."
+      },
+      "correta": "B",
+      "comentario": "As gotículas têm limites próprios dentro do líquido. A ampliação revela a heterogeneidade."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06CI03",
+      "enunciado": "Como recuperar areia e sal, separadamente, de uma mistura seca dos dois?",
+      "alternativas": {
+        "A": "Adicionar água, evaporar tudo e filtrar",
+        "B": "Filtrar a seco e congelar o resíduo",
+        "C": "Misturar com óleo e evaporar a água",
+        "D": "Adicionar água, filtrar e evaporar o filtrado"
+      },
+      "correta": "D",
+      "comentario": "Dissolva o sal em água suficiente. A areia fica no filtro e a evaporação do líquido recupera o sal."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06CI03",
+      "enunciado": "Uma equipe quer recolher água líquida de uma solução de sal. O que falta à evaporação em recipiente aberto?",
+      "alternativas": {
+        "A": "Resfriar e recolher o vapor",
+        "B": "Peneirar os cristais maiores",
+        "C": "Agitar a solução restante",
+        "D": "Decantar o sal antes de aquecer"
+      },
+      "correta": "A",
+      "comentario": "A água sai como vapor. Na destilação, o resfriamento transforma esse vapor em líquido coletável."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06CI01",
+      "enunciado": "Um copo contém apenas água pura e gelo feito dela. Qual análise está correta?",
+      "alternativas": {
+        "A": "Dois componentes e duas fases",
+        "B": "Um componente e uma fase",
+        "C": "Um componente e duas fases",
+        "D": "Dois componentes e uma fase"
+      },
+      "correta": "C",
+      "comentario": "O gelo e o líquido são a mesma substância. Os estados físicos distintos formam duas fases."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06CI03",
+      "enunciado": "Há óleo sobre água salgada e areia no fundo. Como obter uma solução de sal sem óleo nem areia?",
+      "alternativas": {
+        "A": "Evaporar a água e juntar os resíduos",
+        "B": "Agitar tudo e recolher a camada superior",
+        "C": "Filtrar a areia e acrescentar mais óleo",
+        "D": "Retirar o óleo e filtrar o restante"
+      },
+      "correta": "D",
+      "comentario": "Primeiro separe a camada de óleo por decantação. Depois filtre a areia. O sal dissolvido segue com a água."
+    }
+  ]
+}

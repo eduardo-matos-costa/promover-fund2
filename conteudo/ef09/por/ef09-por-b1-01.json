@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-por-b1-01",
+  "serie": "ef09",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Artigo de opinião, contra-argumentação e posicionamento crítico",
+  "subtitulo": "Leia um artigo, teste suas razões e responda com respeito.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF89LP03",
+      "titulo_aluno": "Leitura crítica",
+      "descricao_aluno": "Avalie opiniões e assuma uma posição fundamentada."
+    },
+    {
+      "codigo": "EF89LP04",
+      "titulo_aluno": "Argumentos em debate",
+      "descricao_aluno": "Reconheça teses, objeções e respostas em artigos."
+    }
+  ],
+  "prereqs": [
+    "ef08-por-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma proposta em discussão",
+      "html": "<p>“A biblioteca deveria abrir no intervalo. Muitos estudantes dependem do ônibus e precisam sair assim que a aula termina.”</p><p>A primeira frase apresenta a <strong>tese</strong>. A outra dá uma razão para apoiar a mudança. Para avaliar essa razão, podemos consultar horários e ouvir estudantes.</p>",
+      "guarde": "O tema é o assunto em debate. A tese é a posição defendida."
+    },
+    {
+      "id": "t2",
+      "titulo": "Ouvir a objeção",
+      "html": "<p>“Alguns temem barulho perto das salas. A preocupação faz sentido, mas uma área de leitura silenciosa pode reduzir o problema.”</p><p>O receio é um contra-argumento. O autor reconhece parte dele e responde com uma medida concreta. Essa resposta tenta enfraquecer a objeção.</p>",
+      "guarde": "Refutar exige enfrentar a razão apresentada por quem discorda.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Tese, razão, objeção e resposta sobre abrir a biblioteca no intervalo\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Tese → abrir no intervalo</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Razão → horário dos ônibus</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Objeção → risco de barulho</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Resposta → área silenciosa</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Verificar antes de concluir",
+      "html": "<p>Uma enquete entre leitores frequentes informa o que esse grupo deseja. Para falar pela escola, é preciso ouvir também quem ainda não frequenta a biblioteca.</p><p>Num comentário público, apresente sua posição, explique a evidência e diga quais limites ela tem.</p>",
+      "guarde": "Avalie tanto a origem da informação quanto seu alcance."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Resuma a tese",
+      "texto": "Complete “O autor defende que...” com suas palavras."
+    },
+    {
+      "titulo": "Troque de lado",
+      "texto": "Escreva a objeção mais forte à sua proposta."
+    },
+    {
+      "titulo": "Confira o grupo",
+      "texto": "Compare quem respondeu com quem aparece na conclusão."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF89LP04",
+      "enunciado": "Em “A praça deve ter mais árvores”, o que se defende?",
+      "alternativas": {
+        "A": "Fechar a praça",
+        "B": "Medir a área verde",
+        "C": "Ampliar a arborização",
+        "D": "Retirar a sombra"
+      },
+      "correta": "C",
+      "comentario": "O verbo deve introduz uma proposta. A expressão mais árvores indica seu objetivo."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF89LP04",
+      "enunciado": "Qual é o tema de “O recreio deveria durar mais”?",
+      "alternativas": {
+        "A": "Preço do lanche",
+        "B": "Duração do recreio",
+        "C": "Local da aula",
+        "D": "Horário do ônibus"
+      },
+      "correta": "B",
+      "comentario": "Retire a posição favorável ao aumento. Resta o assunto sobre o qual se discute."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF89LP03",
+      "enunciado": "Qual frase expressa avaliação pessoal explícita?",
+      "alternativas": {
+        "A": "A oficina foi excelente.",
+        "B": "A oficina durou uma hora.",
+        "C": "A oficina ocorreu na terça.",
+        "D": "A oficina teve dez vagas."
+      },
+      "correta": "A",
+      "comentario": "Excelente atribui valor à experiência. Duração e quantidade podem ser conferidas em registros."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF89LP04",
+      "enunciado": "Que nome recebe uma razão contrária à tese?",
+      "alternativas": {
+        "A": "Contra-argumento",
+        "B": "Título",
+        "C": "Exemplo favorável",
+        "D": "Assinatura"
+      },
+      "correta": "A",
+      "comentario": "Identifique a direção da razão. Se contesta a tese, funciona como contra-argumento."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF89LP03",
+      "enunciado": "Qual atitude ajuda a conferir uma afirmação numérica?",
+      "alternativas": {
+        "A": "Repetir o número em voz alta",
+        "B": "Contar curtidas da postagem",
+        "C": "Verificar a cor do gráfico",
+        "D": "Consultar a pesquisa citada"
+      },
+      "correta": "D",
+      "comentario": "Procure a fonte. Nela você pode verificar como os dados foram obtidos."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF89LP04",
+      "enunciado": "“Devemos cobrir a quadra, pois a chuva interrompe os treinos.” Qual é o argumento?",
+      "alternativas": {
+        "A": "Devemos cobrir a quadra.",
+        "B": "A cobertura já foi instalada.",
+        "C": "Os treinos devem ser cancelados.",
+        "D": "A chuva interrompe os treinos."
+      },
+      "correta": "D",
+      "comentario": "A palavra pois introduz a justificativa. As interrupções explicam a proposta de cobertura."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF89LP03",
+      "enunciado": "Uma postagem diz que todos querem uniforme novo após ouvir três amigos. Qual o limite?",
+      "alternativas": {
+        "A": "A pergunta aborda um tema escolar.",
+        "B": "Os amigos conhecem o uniforme.",
+        "C": "O grupo ouvido é muito restrito.",
+        "D": "A opinião menciona uma mudança."
+      },
+      "correta": "C",
+      "comentario": "Compare três pessoas com a escola inteira. Falta base para atribuir a mesma opinião a todos."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF89LP04",
+      "enunciado": "“Embora a obra custe caro, evitará alagamentos.” Qual ideia o autor admite como dificuldade?",
+      "alternativas": {
+        "A": "A prevenção de enchentes",
+        "B": "O custo elevado",
+        "C": "A ausência de chuvas",
+        "D": "A inutilidade da obra"
+      },
+      "correta": "B",
+      "comentario": "Embora introduz uma concessão. O custo é reconhecido antes da defesa do benefício."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF89LP03",
+      "enunciado": "Qual resposta discorda sem atacar o colega?",
+      "alternativas": {
+        "A": "Só alguém distraído sugeriria esse horário.",
+        "B": "Discordo porque o horário exclui o turno da noite.",
+        "C": "Você nunca entende as necessidades da turma.",
+        "D": "Sua ideia é ruim porque veio de você."
+      },
+      "correta": "B",
+      "comentario": "A resposta respeitosa examina o efeito do horário. As demais desqualificam a pessoa."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF89LP04",
+      "enunciado": "“Faltará espaço para a feira.” Que resposta enfrenta a objeção?",
+      "alternativas": {
+        "A": "A feira terá música de vários estilos.",
+        "B": "Os cartazes já ficaram muito bonitos.",
+        "C": "O pátio comporta as 12 bancas previstas.",
+        "D": "A turma escolheu um nome para a feira."
+      },
+      "correta": "C",
+      "comentario": "A crítica trata de capacidade. Relacionar bancas e pátio responde ao problema apresentado."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF89LP03",
+      "enunciado": "Que dado avalia melhor se abrir mais cedo aumentou empréstimos?",
+      "alternativas": {
+        "A": "Idade dos livros mais antigos da biblioteca",
+        "B": "Empréstimos em períodos equivalentes antes e depois",
+        "C": "Total de salas pintadas no último semestre",
+        "D": "Preço de compra das mesas novas"
+      },
+      "correta": "B",
+      "comentario": "Escolha a medida ligada ao objetivo. Compare os empréstimos em intervalos semelhantes."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF89LP03",
+      "enunciado": "Após a criação de um clube de leitura, as notas subiram. Também houve reforço escolar. Qual conclusão é defensável?",
+      "alternativas": {
+        "A": "O clube explica sozinho todo o aumento.",
+        "B": "O reforço não teve efeito possível.",
+        "C": "As notas provam que o clube prejudicou a turma.",
+        "D": "A melhora pode envolver as duas iniciativas."
+      },
+      "correta": "D",
+      "comentario": "Duas mudanças ocorreram juntas. Os dados não isolam a contribuição de cada uma."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF89LP04",
+      "enunciado": "“Alguns alegam que a horta exige água. Concordo, porém podemos captar chuva.” Qual recurso organiza a resposta?",
+      "alternativas": {
+        "A": "Concessão seguida de alternativa",
+        "B": "Negação de qualquer uso de água",
+        "C": "Ataque aos críticos da proposta",
+        "D": "Abandono da defesa da horta"
+      },
+      "correta": "A",
+      "comentario": "Concordo admite a necessidade. Porém introduz uma forma de lidar com ela."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF89LP03",
+      "enunciado": "Dos 40 participantes voluntários, 30 apoiam o grêmio. Qual título respeita o alcance dos dados?",
+      "alternativas": {
+        "A": "75% dos voluntários apoiam o grêmio",
+        "B": "75% da escola apoia o grêmio",
+        "C": "Toda a escola rejeita o grêmio",
+        "D": "Só 25% dos voluntários apoiam o grêmio"
+      },
+      "correta": "A",
+      "comentario": "Divida 30 por 40. O resultado vale para os voluntários, sem garantir representatividade da escola."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF89LP04",
+      "enunciado": "Um artigo defende ciclovia por segurança. Um leitor teme perda de vagas de carros. Qual resposta integra as duas preocupações?",
+      "alternativas": {
+        "A": "Negar que algum motorista precise estacionar",
+        "B": "Repetir que bicicletas têm muitas vantagens",
+        "C": "Estudar rotas seguras com remanejamento de vagas",
+        "D": "Descartar a segurança e manter todas as vagas"
+      },
+      "correta": "C",
+      "comentario": "Identifique os dois interesses. Uma proposta de trajeto e reorganização do estacionamento considera ambos."
+    }
+  ]
+}

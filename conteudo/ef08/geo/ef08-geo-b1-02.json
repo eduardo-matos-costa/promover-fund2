@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef08-geo-b1-02",
+  "serie": "ef08",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Regionalização do mundo: continentes, Norte/Sul e desenvolvimento",
+  "subtitulo": "Veja como o critério escolhido muda as divisões do mapa.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08GE05",
+      "titulo_aluno": "Divisões do mundo",
+      "descricao_aluno": "Diferencie território, Estado, governo e nação ao ler mapas."
+    },
+    {
+      "codigo": "EF08GE06",
+      "titulo_aluno": "Cooperação entre países",
+      "descricao_aluno": "Identifique efeitos locais das organizações internacionais."
+    }
+  ],
+  "prereqs": [
+    "ef07-geo-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Muitos mapas possíveis",
+      "html": "<p>Regionalizar é agrupar lugares por critérios. No modelo de seis continentes usado aqui, a América é um continente. Outros modelos adotam divisões diferentes.</p><p>O <strong>território</strong> envolve relações de poder sobre um espaço. O Estado reúne instituições que o administram. O governo conduz essas instituições por certo período.</p>",
+      "guarde": "Uma nação se forma por vínculos históricos e culturais e pode atravessar fronteiras de países."
+    },
+    {
+      "id": "t2",
+      "titulo": "Norte e Sul globais",
+      "html": "<p>Essa divisão discute desigualdades econômicas e relações históricas de poder. A Austrália fica no hemisfério sul e costuma integrar o Norte Global.</p><p>O Índice de Desenvolvimento Humano (IDH) combina saúde, educação e renda. A expectativa de vida ao nascer representa a dimensão da saúde.</p>",
+      "guarde": "Médias nacionais podem esconder diferenças entre bairros e regiões.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Dois países fictícios com renda anual por pessoa em dólares e expectativa de vida\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Países fictícios • IDH e indicadores</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">A • US$ 18 mil • 73 anos • IDH 0,78</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">B • US$ 14 mil • 76 anos • IDH 0,80</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">A educação também entra no índice.</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Cooperação que chega ao bairro",
+      "html": "<p>A UNESCO promove cooperação em educação, ciência e cultura. Escolas africanas e americanas podem trocar experiências sobre patrimônio cultural.</p><p>A Organização Mundial do Comércio (OMC) reúne governos em torno de regras comerciais. Acordos podem influenciar a circulação de produtos entre países.</p>",
+      "guarde": "Para investigar efeitos locais, procure registros de projetos, rotas e participantes."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Leia a legenda",
+      "texto": "Descubra se a divisão usa renda, cultura ou posição."
+    },
+    {
+      "titulo": "Compare escalas",
+      "texto": "Busque dados locais além da média nacional."
+    },
+    {
+      "titulo": "Siga uma troca",
+      "texto": "Identifique participantes e o que circulou."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08GE05",
+      "enunciado": "O que é regionalizar?",
+      "alternativas": {
+        "A": "Agrupar espaços por um critério",
+        "B": "Medir apenas a altitude",
+        "C": "Desenhar apenas capitais",
+        "D": "Calcular uma distância"
+      },
+      "correta": "A",
+      "comentario": "Primeiro escolha uma característica. Depois reúna espaços que a compartilham."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08GE05",
+      "enunciado": "Quem conduz temporariamente as instituições de um Estado?",
+      "alternativas": {
+        "A": "Continente",
+        "B": "Governo",
+        "C": "Hemisfério",
+        "D": "Oceano"
+      },
+      "correta": "B",
+      "comentario": "O governo pode mudar nas eleições. As instituições estatais podem continuar."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08GE05",
+      "enunciado": "Qual termo destaca vínculos históricos e culturais de pertencimento?",
+      "alternativas": {
+        "A": "Nação",
+        "B": "Latitude",
+        "C": "Fronteira física",
+        "D": "Município"
+      },
+      "correta": "A",
+      "comentario": "Uma identidade compartilhada pode unir pessoas mesmo em países diferentes."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08GE05",
+      "enunciado": "Qual dimensão do IDH usa a expectativa de vida?",
+      "alternativas": {
+        "A": "Renda",
+        "B": "Educação",
+        "C": "Transporte",
+        "D": "Saúde"
+      },
+      "correta": "D",
+      "comentario": "A expectativa de vida indica longevidade. Ela representa a dimensão de saúde do índice."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08GE06",
+      "enunciado": "Que organização internacional atua na cooperação cultural e educacional?",
+      "alternativas": {
+        "A": "OMC",
+        "B": "UNESCO",
+        "C": "Banco central nacional",
+        "D": "Secretaria municipal"
+      },
+      "correta": "B",
+      "comentario": "Associe educação e patrimônio cultural à UNESCO. A OMC se concentra nas relações comerciais."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08GE05",
+      "enunciado": "Por que o Equador terrestre não separa Norte e Sul globais?",
+      "alternativas": {
+        "A": "A linha divide países pela renda média.",
+        "B": "O agrupamento segue somente os fusos.",
+        "C": "A linha delimita fronteiras comerciais.",
+        "D": "O agrupamento usa relações socioeconômicas."
+      },
+      "correta": "D",
+      "comentario": "O Equador divide hemisférios. A regionalização global considera desigualdades e posições econômicas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08GE05",
+      "enunciado": "Depois de uma eleição, mudam ministros e permanecem tribunais. Qual distinção aparece?",
+      "alternativas": {
+        "A": "Governo muda e Estado continua.",
+        "B": "Nação desaparece e território cresce.",
+        "C": "Estado termina e surge um continente.",
+        "D": "Fronteiras mudam com cada ministro."
+      },
+      "correta": "A",
+      "comentario": "Ministros integram o governo. A permanência dos tribunais ilustra a continuidade institucional."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08GE05",
+      "enunciado": "Uma comunidade mantém a mesma identidade em lados diferentes de uma fronteira africana. O que isso ilustra?",
+      "alternativas": {
+        "A": "Cada fronteira cria uma única cultura.",
+        "B": "O território elimina laços familiares.",
+        "C": "Uma nação pode atravessar Estados.",
+        "D": "Todos os Estados têm a mesma língua."
+      },
+      "correta": "C",
+      "comentario": "Os limites políticos separam jurisdições. Os laços culturais podem ultrapassar esses limites."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08GE06",
+      "enunciado": "Qual projeto mostra integração cultural entre África e América?",
+      "alternativas": {
+        "A": "Uma loja muda o horário de fechamento.",
+        "B": "Uma cidade mede sua chuva mensal.",
+        "C": "Uma fábrica troca o piso do depósito.",
+        "D": "Escolas de Recife e Luanda trocam relatos."
+      },
+      "correta": "D",
+      "comentario": "Os estudantes compartilham experiências entre continentes. A circulação envolve práticas e memórias."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08GE06",
+      "enunciado": "Onde governos discutiriam regras multilaterais sobre comércio de mercadorias?",
+      "alternativas": {
+        "A": "Na OMC",
+        "B": "Em uma biblioteca local",
+        "C": "Em um conselho de bairro",
+        "D": "Na direção de uma escola"
+      },
+      "correta": "A",
+      "comentario": "Identifique a escala e o tema. A OMC reúne países para tratar de regras do comércio."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08GE05",
+      "enunciado": "Dois países têm a mesma renda por pessoa. Por que seus IDHs podem diferir?",
+      "alternativas": {
+        "A": "A renda define sozinha o índice.",
+        "B": "O índice depende apenas da área.",
+        "C": "Saúde e educação podem variar.",
+        "D": "A latitude fixa o resultado."
+      },
+      "correta": "C",
+      "comentario": "Compare as três dimensões. A igualdade em renda deixa em aberto educação e longevidade."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08GE05",
+      "enunciado": "Dois países disputam quem pode administrar uma faixa rica em minerais. Qual combinação explica a tensão?",
+      "alternativas": {
+        "A": "Fuso horário e idioma oficial",
+        "B": "Controle territorial e recursos",
+        "C": "Expectativa de vida e matrícula",
+        "D": "Latitude e calendário escolar"
+      },
+      "correta": "B",
+      "comentario": "A disputa envolve autoridade sobre o espaço e acesso ao que existe nele. Relacione poder e território."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08GE06",
+      "enunciado": "Uma feira vende produtos importados após um acordo. Como avaliar se o acordo influenciou a mudança?",
+      "alternativas": {
+        "A": "Registrar apenas a música tocada no evento",
+        "B": "Contar compradores de uma manhã sem identificar itens",
+        "C": "Conferir tarifas, origens e volumes antes e depois",
+        "D": "Comparar apenas o tamanho físico das bancas"
+      },
+      "correta": "C",
+      "comentario": "Verifique se o acordo alcança os produtos e se as condições de entrada e os fluxos mudaram."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08GE05",
+      "enunciado": "Em outra pesquisa, X tem renda média maior e Y tem maior expectativa de vida. É possível ordenar seus IDHs só com isso?",
+      "alternativas": {
+        "A": "Sim, a renda maior sempre decide.",
+        "B": "Não, faltam educação e valores comparáveis.",
+        "C": "Sim, longevidade é o único componente.",
+        "D": "Não, porque o IDH exclui a saúde."
+      },
+      "correta": "B",
+      "comentario": "Há vantagens em dimensões distintas. Para comparar o índice composto, faltam dados e o cálculo conjunto."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08GE06",
+      "enunciado": "Um cartaz atribui um festival à UNESCO. Que evidência sustenta melhor a afirmação?",
+      "alternativas": {
+        "A": "Uma bandeira estrangeira na entrada do festival",
+        "B": "Uma notícia sobre outra festa no exterior",
+        "C": "Convênio com atividades e instituições parceiras",
+        "D": "A presença de visitantes de vários bairros"
+      },
+      "correta": "C",
+      "comentario": "A participação internacional precisa de vínculo demonstrável. O convênio identifica a organização e suas ações."
+    }
+  ]
+}

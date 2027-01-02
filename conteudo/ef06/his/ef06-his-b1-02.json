@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef06-his-b1-02",
+  "serie": "ef06",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Origem da humanidade, Pré-História e povoamento da América",
+  "subtitulo": "Siga pistas deixadas por grupos humanos e compare hipóteses sobre seus deslocamentos.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06HI03",
+      "titulo_aluno": "Origens humanas",
+      "descricao_aluno": "Distinguir explicações científicas e narrativas culturais sobre as origens."
+    },
+    {
+      "codigo": "EF06HI04",
+      "titulo_aluno": "Povoamento da América",
+      "descricao_aluno": "Comparar possíveis trajetos com base em vestígios e datas."
+    }
+  ],
+  "prereqs": [
+    "ef06-his-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Uma história africana",
+      "html": "<p>Fósseis e estudos do DNA indicam que nossa espécie, Homo sapiens, surgiu na África há cerca de 300 mil anos. Muitas gerações participaram da expansão para outras regiões.</p><p>Diferentes povos também contam histórias de origem que expressam valores e vínculos com o território. Para estudar essas narrativas, importa ouvir quem as transmite.</p>",
+      "guarde": "Na ciência, explicações são avaliadas com evidências e podem ser revistas."
+    },
+    {
+      "id": "t2",
+      "titulo": "O que uma ferramenta conta?",
+      "html": "<p>Pré-História é um termo usado para períodos anteriores à escrita em certas sociedades. Objetos, pinturas e restos de alimentos ajudam a conhecer essas experiências.</p><p>Paleolítico é associado à pedra lascada. No Neolítico de várias regiões, houve cultivo de plantas e uso de pedra polida. Essas mudanças ocorreram em épocas diferentes.</p>",
+      "guarde": "Esses nomes ajudam a organizar o estudo. Cada região teve sua própria trajetória."
+    },
+    {
+      "id": "t3",
+      "titulo": "Por onde os grupos passaram?",
+      "html": "<p>Quando o nível do mar era mais baixo, terras hoje submersas ligavam a Ásia ao Alasca na região da Beríngia. Grupos humanos circularam por essa região.</p><p>Para o avanço ao sul, pesquisadores investigam caminhos pelo litoral do Pacífico e pelo interior. É preciso comparar as datas dos sítios com as condições do gelo em cada rota.</p>",
+      "guarde": "Encontrar um sítio indica presença humana ali, mas não revela sozinho o caminho percorrido.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Da Ásia ao Alasca pela Beríngia e possíveis trajetos ao sul pelo litoral e pelo interior\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"170\" y=\"21\" text-anchor=\"middle\">Ásia → Beríngia → Alasca</text><path d=\"M170 30V47L80 81m90-34 90 34\" fill=\"none\" stroke=\"#17685a\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><text x=\"80\" y=\"103\" text-anchor=\"middle\">Litoral</text><text x=\"80\" y=\"123\" text-anchor=\"middle\">do Pacífico</text><text x=\"260\" y=\"103\" text-anchor=\"middle\">Interior</text><text x=\"260\" y=\"123\" text-anchor=\"middle\">do continente</text><text x=\"170\" y=\"155\" text-anchor=\"middle\">Possíveis caminhos ao sul</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Distinga as pistas",
+      "texto": "Separe o objeto encontrado da explicação proposta para seu uso."
+    },
+    {
+      "titulo": "Confira o mapa",
+      "texto": "Imagine como a costa mudaria se o mar recuasse."
+    },
+    {
+      "titulo": "Compare datas",
+      "texto": "Pergunte se o caminho já estava aberto quando as pessoas teriam passado."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06HI03",
+      "enunciado": "Em que continente surgiu nossa espécie, segundo as evidências científicas?",
+      "alternativas": {
+        "A": "Europa",
+        "B": "África",
+        "C": "América",
+        "D": "Oceania"
+      },
+      "correta": "B",
+      "comentario": "Fósseis antigos de nossa espécie e estudos genéticos apontam para uma origem africana."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06HI03",
+      "enunciado": "Qual é o nome científico da espécie humana atual?",
+      "alternativas": {
+        "A": "Homo erectus",
+        "B": "Homo habilis",
+        "C": "Homo sapiens",
+        "D": "Homo neanderthalensis"
+      },
+      "correta": "C",
+      "comentario": "O primeiro termo indica o gênero Homo. O conjunto Homo sapiens identifica nossa espécie."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06HI03",
+      "enunciado": "Que vestígio ajuda a estudar técnicas de lascar pedra?",
+      "alternativas": {
+        "A": "Lascas com marcas de golpes",
+        "B": "Grãos de milho carbonizados",
+        "C": "Restos de folhas secas",
+        "D": "Ossos de pequenos animais"
+      },
+      "correta": "A",
+      "comentario": "Procure sinais da ação sobre a pedra. As marcas e os encaixes das lascas ajudam a reconstruir os golpes."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06HI04",
+      "enunciado": "Que regiões a Beríngia ligava por terra quando o mar estava mais baixo?",
+      "alternativas": {
+        "A": "África e Brasil",
+        "B": "Europa e Canadá",
+        "C": "Austrália e Chile",
+        "D": "Ásia e Alasca"
+      },
+      "correta": "D",
+      "comentario": "Localize o nordeste da Ásia e o Alasca. Entre eles havia terras hoje cobertas pelo mar."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06HI04",
+      "enunciado": "Qual oceano banha o litoral oeste das Américas, estudado como possível rota de migração?",
+      "alternativas": {
+        "A": "Atlântico",
+        "B": "Índico",
+        "C": "Antártico",
+        "D": "Pacífico"
+      },
+      "correta": "D",
+      "comentario": "Localize a costa oeste americana no mapa. Do Alasca ao litoral do Peru, ela acompanha o Pacífico."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06HI03",
+      "enunciado": "Por que estudar pinturas de um povo que não usava escrita?",
+      "alternativas": {
+        "A": "Informam a data exata de cada cena.",
+        "B": "Registram formas de expressão.",
+        "C": "Traduzem todas as falas do grupo.",
+        "D": "Revelam o nome de cada artista."
+      },
+      "correta": "B",
+      "comentario": "As imagens são vestígios de escolhas e práticas culturais. Identificar nomes ou datas exige outras pistas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06HI03",
+      "enunciado": "Uma comunidade cultivava plantas e também pescava. Qual conclusão respeita os vestígios?",
+      "alternativas": {
+        "A": "Práticas diferentes podiam coexistir.",
+        "B": "O cultivo encerrou a pesca de imediato.",
+        "C": "A pesca impedia o cultivo de alimentos.",
+        "D": "Cada atividade exigia um povo distinto."
+      },
+      "correta": "A",
+      "comentario": "Considere as duas atividades no mesmo grupo. Produzir alimentos pelo cultivo era compatível com pescar."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06HI04",
+      "enunciado": "Por que o nível mais baixo do mar favoreceu deslocamentos na Beríngia?",
+      "alternativas": {
+        "A": "Criou continentes inteiramente novos.",
+        "B": "Derreteu todas as geleiras do interior.",
+        "C": "Expôs áreas antes cobertas por água.",
+        "D": "Eliminou as montanhas da região."
+      },
+      "correta": "C",
+      "comentario": "Com o recuo do mar, parte do fundo raso ficou exposta. Isso ampliou as terras disponíveis para circulação."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06HI03",
+      "enunciado": "Qual pergunta ajuda a compreender uma narrativa de origem em seu contexto cultural?",
+      "alternativas": {
+        "A": "Quando e por quem ela é contada?",
+        "B": "Qual fóssil substitui essa narrativa?",
+        "C": "Qual aparelho mede seu valor cultural?",
+        "D": "Que cálculo determina sua versão correta?"
+      },
+      "correta": "A",
+      "comentario": "Observe as pessoas e as ocasiões de transmissão. Essas pistas ajudam a entender o lugar da narrativa na comunidade."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06HI04",
+      "enunciado": "Uma ponta de pedra foi encontrada fora de sua camada original. O que fica mais difícil estabelecer?",
+      "alternativas": {
+        "A": "A cor atual da superfície da pedra",
+        "B": "A relação dela com restos datados próximos",
+        "C": "O comprimento atual da peça encontrada",
+        "D": "A quantidade de bordas visíveis na peça"
+      },
+      "correta": "B",
+      "comentario": "A posição original ajuda a ligar objetos da mesma época. Fora dela, a proximidade atual pode enganar."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06HI03",
+      "enunciado": "Duas regiões adotaram o cultivo em épocas distantes. O que isso mostra sobre o Neolítico?",
+      "alternativas": {
+        "A": "O cultivo começou no mesmo ano em toda parte.",
+        "B": "Uma região ficou sem história até plantar.",
+        "C": "A escrita surgiu junto com toda plantação.",
+        "D": "Os períodos precisam de contexto regional."
+      },
+      "correta": "D",
+      "comentario": "Compare as datas locais. Uma mudança usada para marcar um período pode ter ocorrido muito antes em outra região."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06HI04",
+      "enunciado": "Num cenário hipotético, um sítio ao sul tem 14 mil anos. Um corredor só abriu há 12 mil anos. O que se pode concluir sobre a chegada a esse sítio?",
+      "alternativas": {
+        "A": "O corredor abriu dois mil anos antes da ocupação.",
+        "B": "O sítio comprova que o grupo usou o corredor.",
+        "C": "O corredor abriu tarde demais para essa chegada.",
+        "D": "O sítio elimina qualquer migração pelo litoral."
+      },
+      "correta": "C",
+      "comentario": "Quanto maior o número de anos atrás, mais antigo o evento. O sítio já existia dois mil anos antes da abertura proposta."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06HI04",
+      "enunciado": "Parte de uma antiga costa está hoje submersa. Como isso afeta a investigação de uma rota costeira?",
+      "alternativas": {
+        "A": "Todos os sítios se deslocaram para o interior.",
+        "B": "A rota costeira fica comprovada pela inundação.",
+        "C": "A falta de sítios em terra elimina essa hipótese.",
+        "D": "Alguns sítios podem estar sob a água."
+      },
+      "correta": "D",
+      "comentario": "Reconstrua a linha antiga da costa. A subida do mar pode ter coberto vestígios e dificultado sua localização."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06HI03",
+      "enunciado": "Uma ferramenta polida aparece junto de restos de plantas. O que ajudaria a testar se ela servia para processá-las?",
+      "alternativas": {
+        "A": "Comparar o desgaste com o de réplicas usadas em plantas.",
+        "B": "Atribuir a função apenas pela proximidade dos restos.",
+        "C": "Contar quantas plantas crescem hoje perto do museu.",
+        "D": "Classificar o objeto apenas pelo tamanho da coleção."
+      },
+      "correta": "A",
+      "comentario": "A proximidade sugere uma hipótese. Reproduzir a atividade e comparar marcas oferece uma forma independente de testá-la."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06HI04",
+      "enunciado": "Um novo sítio tem datação confiável mais antiga que a de todos os sítios conhecidos na região. O que muda com segurança?",
+      "alternativas": {
+        "A": "A data da primeira chegada fica definida para sempre.",
+        "B": "A presença humana documentada recua no tempo.",
+        "C": "A descoberta confirma um único caminho de entrada.",
+        "D": "A origem de todos os grupos locais fica esclarecida."
+      },
+      "correta": "B",
+      "comentario": "O sítio mostra que já havia pessoas ali naquela época. A chegada pode ser anterior e o caminho exige outras evidências."
+    }
+  ]
+}

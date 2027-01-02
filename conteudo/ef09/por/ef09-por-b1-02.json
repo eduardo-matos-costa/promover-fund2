@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-por-b1-02",
+  "serie": "ef09",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Orações subordinadas adverbiais e sentido das conjunções",
+  "subtitulo": "Observe como uma pequena palavra muda a relação entre duas ideias.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09LP08",
+      "titulo_aluno": "Relações entre orações",
+      "descricao_aluno": "Identifique como as conjunções ligam acontecimentos."
+    },
+    {
+      "codigo": "EF09LP11",
+      "titulo_aluno": "Efeitos dos conectores",
+      "descricao_aluno": "Explique como a troca de um conector altera o sentido."
+    }
+  ],
+  "prereqs": [
+    "ef08-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Por que aconteceu?",
+      "html": "<p>“O jogo parou porque choveu.” A oração iniciada por porque explica a causa da parada. Ela modifica a oração principal e funciona como um advérbio.</p><p>“Choveu tanto que o jogo parou.” Agora o trecho iniciado por que mostra a consequência da intensidade da chuva.</p>",
+      "guarde": "Pergunte pelo motivo ou pelo resultado."
+    },
+    {
+      "id": "t2",
+      "titulo": "Quando e em que condição?",
+      "html": "<p>“Quando a aula terminar, sairemos” apresenta um marco temporal. “Se a aula terminar cedo, jogaremos” coloca uma condição.</p><p>“Saímos cedo para que todos chegassem a tempo” indica a finalidade, aquilo que se pretendia alcançar.</p>",
+      "guarde": "Quando a oração adverbial vem antes da principal, separe as duas com vírgula.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Conectores de causa, consequência, condição, tempo e concessão\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Causa → porque • tempo → quando</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Condição → se</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Consequência → tanto que</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Concessão → embora</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Um obstáculo que não impediu",
+      "html": "<p>“Embora ventasse, jogamos.” A oração concessiva admite um obstáculo que poderia impedir o jogo. “Ventava, mas jogamos” cria contraste por coordenação.</p><p>A mesma palavra pode assumir sentidos diferentes. Em “Como chovia, fiquei”, como indica causa. Em “Fiz como combinamos”, indica conformidade com o acordo.</p>",
+      "guarde": "Leia as orações inteiras antes de classificar o conector."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Teste a causa",
+      "texto": "Tente trocar o conector por já que."
+    },
+    {
+      "titulo": "Teste a concessão",
+      "texto": "Veja se apesar de expressa a dificuldade."
+    },
+    {
+      "titulo": "Cheque a intenção",
+      "texto": "Diferencie um objetivo de um resultado já ocorrido."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Fiquei porque chovia.” O que porque introduz?",
+      "alternativas": {
+        "A": "Tempo",
+        "B": "Causa",
+        "C": "Condição",
+        "D": "Finalidade"
+      },
+      "correta": "B",
+      "comentario": "Pergunte por que a pessoa ficou. A chuva é apresentada como motivo."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Quando amanheceu, partimos.” Que relação aparece?",
+      "alternativas": {
+        "A": "Causa",
+        "B": "Comparação",
+        "C": "Concessão",
+        "D": "Tempo"
+      },
+      "correta": "D",
+      "comentario": "A oração inicial localiza a partida no momento do amanhecer."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Se houver vaga, entrarei.” Qual ideia se destaca?",
+      "alternativas": {
+        "A": "Conclusão",
+        "B": "Adição",
+        "C": "Condição",
+        "D": "Consequência"
+      },
+      "correta": "C",
+      "comentario": "A entrada depende da existência de vaga. Se introduz essa condição."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Embora estivesse cansada, Lia sorriu.” Qual sentido tem embora?",
+      "alternativas": {
+        "A": "Causa",
+        "B": "Tempo",
+        "C": "Finalidade",
+        "D": "Concessão"
+      },
+      "correta": "D",
+      "comentario": "O cansaço poderia dificultar o sorriso. Mesmo assim, Lia sorriu."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Treinei para que o time melhorasse.” Qual é o objetivo?",
+      "alternativas": {
+        "A": "A melhora do time",
+        "B": "O fim do treino",
+        "C": "O início da partida",
+        "D": "A troca do técnico"
+      },
+      "correta": "A",
+      "comentario": "Pergunte para quê. A oração final apresenta a melhora desejada."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Gritou tanto que ficou rouco.” Qual é a consequência?",
+      "alternativas": {
+        "A": "Ficar rouco",
+        "B": "Começar a gritar",
+        "C": "Querer falar",
+        "D": "Precisar de silêncio"
+      },
+      "correta": "A",
+      "comentario": "Tanto intensifica o grito. A oração seguinte apresenta seu resultado."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09LP11",
+      "enunciado": "Em “Como estava tarde, voltamos”, qual troca preserva a causa?",
+      "alternativas": {
+        "A": "Embora estivesse tarde, voltamos.",
+        "B": "Se estivesse tarde, voltaríamos.",
+        "C": "Para que fosse tarde, voltamos.",
+        "D": "Já que estava tarde, voltamos."
+      },
+      "correta": "D",
+      "comentario": "O horário motiva a volta. Já que também introduz justificativa causal nesse contexto."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Fiz o cartaz como a turma orientou.” Como indica qual relação?",
+      "alternativas": {
+        "A": "Causa",
+        "B": "Conformidade",
+        "C": "Condição",
+        "D": "Consequência"
+      },
+      "correta": "B",
+      "comentario": "O cartaz segue uma orientação. Substitua como por conforme e confira o sentido."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09LP11",
+      "enunciado": "Em “Embora chovesse, saí”, que versão mantém o contraste?",
+      "alternativas": {
+        "A": "Chovia, mas saí.",
+        "B": "Saí porque chovia.",
+        "C": "Saí para que chovesse.",
+        "D": "Chovia tanto que saí."
+      },
+      "correta": "A",
+      "comentario": "A chuva seria um obstáculo. Mas preserva a quebra dessa expectativa."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09LP08",
+      "enunciado": "Qual pontuação separa corretamente a oração adverbial antecipada?",
+      "alternativas": {
+        "A": "Se, você quiser iremos juntos.",
+        "B": "Se você, quiser iremos juntos.",
+        "C": "Se você quiser iremos, juntos.",
+        "D": "Se você quiser, iremos juntos."
+      },
+      "correta": "D",
+      "comentario": "A condição termina em quiser. Coloque a vírgula entre ela e a oração principal completa."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09LP11",
+      "enunciado": "Trocar “quando chegar” por “se chegar” em “Quando chegar, aviso” destaca o quê?",
+      "alternativas": {
+        "A": "A certeza de que o aviso já ocorreu",
+        "B": "A possibilidade de a chegada não ocorrer",
+        "C": "O motivo pelo qual a pessoa chegou",
+        "D": "A duração exata da viagem"
+      },
+      "correta": "B",
+      "comentario": "Quando situa o aviso no tempo. Se apresenta a chegada como condição em aberto."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09LP11",
+      "enunciado": "“Falou baixo para que o bebê dormisse” e “Falou tão baixo que ninguém ouviu”. Qual contraste existe?",
+      "alternativas": {
+        "A": "Causa e condição",
+        "B": "Tempo e concessão",
+        "C": "Intenção e resultado",
+        "D": "Comparação e adição"
+      },
+      "correta": "C",
+      "comentario": "Na primeira frase há uma meta. Na segunda, o volume baixo produz um efeito observado."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09LP08",
+      "enunciado": "“Embora estivesse frio, saímos quando o sol nasceu.” Que relações surgem nessa ordem?",
+      "alternativas": {
+        "A": "Causa e finalidade",
+        "B": "Concessão e tempo",
+        "C": "Tempo e condição",
+        "D": "Condição e consequência"
+      },
+      "correta": "B",
+      "comentario": "O frio é o obstáculo superado. O nascimento do sol situa a saída."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09LP11",
+      "enunciado": "Como unir “Faltou energia. Por isso a sessão parou” iniciando pela consequência e preservando a causa?",
+      "alternativas": {
+        "A": "A sessão parou embora faltasse energia.",
+        "B": "Faltou energia porque a sessão parou.",
+        "C": "A sessão parou porque faltou energia.",
+        "D": "A sessão parou para que faltasse energia."
+      },
+      "correta": "C",
+      "comentario": "Mantenha a falta de energia como motivo. Depois do resultado, use porque para recuperar a causa."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09LP11",
+      "enunciado": "“Se o rio baixar, voltaremos, embora a ponte continue fechada.” Qual leitura respeita as duas relações?",
+      "alternativas": {
+        "A": "A volta depende do nível e admite a ponte fechada.",
+        "B": "A volta depende da abertura da ponte e ignora o rio.",
+        "C": "O fechamento da ponte causa a baixa do rio.",
+        "D": "O rio baixou e a volta já aconteceu."
+      },
+      "correta": "A",
+      "comentario": "Se apresenta a condição para a volta. Embora admite que a dificuldade da ponte pode continuar."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-geo-b1-03",
+  "serie": "ef09",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Ásia e Oceania: potências econômicas e demografia",
+  "subtitulo": "Compare populações, cadeias produtivas e mudanças no trabalho entre regiões.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09GE09",
+      "titulo_aluno": "Populações e economias",
+      "descricao_aluno": "Compare diversidade demográfica, produção e desafios ambientais."
+    },
+    {
+      "codigo": "EF09GE11",
+      "titulo_aluno": "Tecnologia e trabalho",
+      "descricao_aluno": "Investigue efeitos da automação nas ocupações e no Brasil."
+    }
+  ],
+  "prereqs": [
+    "ef08-geo-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Diversidade dentro das regiões",
+      "html": "<p>China e Índia têm populações muito numerosas. O Japão enfrenta envelhecimento populacional. Esses países combinam cidades de grande porte e áreas rurais com dinâmicas próprias.</p><p>A Oceania inclui Austrália, Nova Zelândia e muitos países insulares do Pacífico. Na Austrália, boa parte da população vive em cidades próximas ao litoral.</p>",
+      "guarde": "Densidade demográfica é população dividida pela área. Uma média não mostra onde se concentram os moradores.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Comparação didática de população e produto total de duas economias fictícias em unidades distintas\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">População fictícia (milhões)</text><text x=\"40\" y=\"48\" text-anchor=\"middle\">A</text><rect x=\"62\" y=\"30\" width=\"210\" height=\"20\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"300\" y=\"47\" text-anchor=\"middle\">60</text><text x=\"40\" y=\"75\" text-anchor=\"middle\">B</text><rect x=\"62\" y=\"57\" width=\"70\" height=\"20\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"300\" y=\"74\" text-anchor=\"middle\">20</text><text x=\"170\" y=\"101\" text-anchor=\"middle\">Produção anual (bilhões de R$)</text><text x=\"40\" y=\"127\" text-anchor=\"middle\">A</text><rect x=\"62\" y=\"110\" width=\"210\" height=\"20\" rx=\"3\" fill=\"#ffda98\"/><text x=\"300\" y=\"127\" text-anchor=\"middle\">600</text><text x=\"40\" y=\"154\" text-anchor=\"middle\">B</text><rect x=\"62\" y=\"137\" width=\"140\" height=\"20\" rx=\"3\" fill=\"#ffda98\"/><text x=\"300\" y=\"154\" text-anchor=\"middle\">400</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Rotas entre minas e fábricas",
+      "html": "<p>Minério de ferro australiano abastece siderúrgicas asiáticas. Empresas japonesas e chinesas atuam em cadeias industriais com fornecedores em diversos países, inclusive no Brasil.</p><p>A mineração pode gerar renda e pressionar o uso da água. Em ilhas baixas do Pacífico, a elevação do nível do mar ameaça áreas habitadas e fontes de água doce.</p>",
+      "guarde": "Compare benefícios econômicos e impactos ambientais para diferentes comunidades."
+    },
+    {
+      "id": "t3",
+      "titulo": "Máquinas e novas tarefas",
+      "html": "<p>Robôs industriais executam tarefas repetitivas, como algumas soldas em montadoras. Outras funções envolvem programação, inspeção e manutenção.</p><p>Se uma montadora no Brasil adota processos usados em fábricas asiáticas, pode mudar as qualificações exigidas. O saldo de empregos depende também das vendas e das decisões da empresa.</p>",
+      "guarde": "Diferencie produtividade por hora, número de empregos e condições de trabalho."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Divida pela área",
+      "texto": "Use habitantes por quilômetro quadrado."
+    },
+    {
+      "titulo": "Localize cada etapa",
+      "texto": "Identifique extração, transformação e montagem."
+    },
+    {
+      "titulo": "Compare tarefas",
+      "texto": "Liste atividades que mudaram com uma tecnologia."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Em qual região fica o Japão?",
+      "alternativas": {
+        "A": "Europa Central",
+        "B": "América do Sul",
+        "C": "Oceania",
+        "D": "Ásia Oriental"
+      },
+      "correta": "D",
+      "comentario": "O arquipélago japonês fica no leste da Ásia, junto ao Pacífico."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Qual país faz parte da Oceania?",
+      "alternativas": {
+        "A": "Índia",
+        "B": "Nova Zelândia",
+        "C": "Japão",
+        "D": "China"
+      },
+      "correta": "B",
+      "comentario": "A Nova Zelândia está no Pacífico Sul e integra a Oceania."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Como obter densidade demográfica média?",
+      "alternativas": {
+        "A": "Multiplicar população pela área",
+        "B": "Dividir área pela população",
+        "C": "Dividir população pela área",
+        "D": "Somar população e área"
+      },
+      "correta": "C",
+      "comentario": "A unidade habitantes por quilômetro quadrado indica quantas pessoas correspondem a cada unidade de área."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09GE09",
+      "enunciado": "Que indicador evidencia o envelhecimento da população japonesa?",
+      "alternativas": {
+        "A": "Crescimento da área de cultivo",
+        "B": "Aumento da densidade em uma rua",
+        "C": "Redução do número de municípios",
+        "D": "Aumento da proporção de idosos"
+      },
+      "correta": "D",
+      "comentario": "O exemplo japonês destaca o crescimento da participação das idades mais avançadas na população."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09GE11",
+      "enunciado": "Qual tarefa exemplifica automação industrial?",
+      "alternativas": {
+        "A": "Costura manual com agulha",
+        "B": "Solda feita por robô programado",
+        "C": "Pintura manual de uma placa",
+        "D": "Montagem manual com chave simples"
+      },
+      "correta": "B",
+      "comentario": "Uma sequência programada orienta o robô a executar a solda. A máquina realiza diretamente a tarefa."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "Uma ilha de 200 km² tem 50 mil habitantes. Qual a densidade média?",
+      "alternativas": {
+        "A": "25 hab./km²",
+        "B": "250 hab./km²",
+        "C": "100 hab./km²",
+        "D": "500 hab./km²"
+      },
+      "correta": "B",
+      "comentario": "Divida 50 000 habitantes por 200 quilômetros quadrados. O resultado é 250."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "Por que a densidade média australiana não descreve bem cada cidade do litoral?",
+      "alternativas": {
+        "A": "A área do país exclui todas as cidades.",
+        "B": "A população se distribui igualmente no interior.",
+        "C": "A população se concentra em partes do território.",
+        "D": "A densidade conta apenas as pessoas que trabalham."
+      },
+      "correta": "C",
+      "comentario": "A média usa a área inteira. A concentração próxima à costa permite densidades locais muito maiores."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "Qual sequência acompanha a transformação do minério australiano em produto industrial?",
+      "alternativas": {
+        "A": "Siderurgia, extração, transporte do minério bruto",
+        "B": "Transporte do aço, mineração, extração",
+        "C": "Extração, transporte, siderurgia",
+        "D": "Montagem final, extração, siderurgia"
+      },
+      "correta": "C",
+      "comentario": "O minério é retirado da jazida e transportado para a indústria que o transforma."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09GE11",
+      "enunciado": "Uma fábrica automatiza parte da montagem. Qual demanda pode crescer?",
+      "alternativas": {
+        "A": "Manutenção de sensores e robôs",
+        "B": "Abandono de todo controle de qualidade",
+        "C": "Retirada dos sistemas de programação",
+        "D": "Eliminação de treinamentos técnicos"
+      },
+      "correta": "A",
+      "comentario": "Os novos equipamentos precisam ser inspecionados e reparados. Isso cria demanda por formação técnica."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09GE09",
+      "enunciado": "Por que uma ilha baixa pode perder água potável com a elevação do mar?",
+      "alternativas": {
+        "A": "Água salgada pode atingir reservas doces.",
+        "B": "O sal se transforma imediatamente em água doce.",
+        "C": "O mar impede qualquer chuva na ilha.",
+        "D": "As reservas ficam isoladas de toda inundação."
+      },
+      "correta": "A",
+      "comentario": "A entrada de água do mar pode elevar a salinidade de reservas subterrâneas usadas para abastecimento."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09GE11",
+      "enunciado": "O que uma fábrica brasileira pode fazer ao importar equipamentos automatizados?",
+      "alternativas": {
+        "A": "Supor que toda tarefa antiga continuará idêntica",
+        "B": "Dispensar qualquer adaptação dos procedimentos",
+        "C": "Preparar equipes para operar e revisar as máquinas",
+        "D": "Medir efeitos apenas pelo país de origem do robô"
+      },
+      "correta": "C",
+      "comentario": "A tecnologia altera tarefas. Formação e revisão de processos ajudam a equipe a acompanhar a mudança."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09GE09",
+      "enunciado": "X tem 80 milhões de habitantes em 2 milhões de km². Y tem 30 milhões em 300 mil km². Qual comparação é correta?",
+      "alternativas": {
+        "A": "X tem mais habitantes e Y é mais denso.",
+        "B": "X tem mais habitantes e maior densidade.",
+        "C": "Y tem mais habitantes e maior densidade.",
+        "D": "Y tem mais habitantes e X é mais denso."
+      },
+      "correta": "A",
+      "comentario": "X tem 40 habitantes por km² e Y tem 100. Compare essas razões com os totais de 80 e 30 milhões."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09GE11",
+      "enunciado": "Uma linha passa de 100 peças em 10 horas de trabalho para 144 em 12 horas. Quanto cresce a produção por hora?",
+      "alternativas": {
+        "A": "20%",
+        "B": "44%",
+        "C": "12%",
+        "D": "2%"
+      },
+      "correta": "A",
+      "comentario": "A taxa passa de 10 para 12 peças por hora. O ganho de 2 sobre 10 equivale a 20%."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09GE09",
+      "enunciado": "A economia A gera 600 bilhões para 60 milhões de pessoas. B gera 400 bilhões para 20 milhões, na mesma moeda e ano. Qual comparação vale?",
+      "alternativas": {
+        "A": "B produz mais no total e A mais por pessoa.",
+        "B": "A lidera nos dois indicadores.",
+        "C": "B lidera nos dois indicadores.",
+        "D": "A produz mais no total e B mais por pessoa."
+      },
+      "correta": "D",
+      "comentario": "Divida pelos moradores. A gera 10 mil por pessoa e B gera 20 mil, apesar do menor total."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09GE11",
+      "enunciado": "Uma montadora automatiza a solda, amplia vendas e contrata técnicos. Que dados permitem medir o efeito líquido no emprego da empresa?",
+      "alternativas": {
+        "A": "Quantidade de robôs e tamanho da fábrica",
+        "B": "Postos eliminados e criados em todos os setores",
+        "C": "Somente o total de vendas após a mudança",
+        "D": "Apenas o número de técnicos contratados"
+      },
+      "correta": "B",
+      "comentario": "Some as vagas abertas e desconte as extintas. Contar só uma categoria pode ocultar perdas em outras."
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef09-cie-b1-03",
+  "serie": "ef09",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Ondas sonoras, luz e espectro eletromagnético",
+  "subtitulo": "Descubra como uma voz atravessa o ar e como a luz leva informações.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09CI05",
+      "titulo_aluno": "Som e imagem",
+      "descricao_aluno": "Explique como sons e imagens podem ser registrados e transmitidos."
+    },
+    {
+      "codigo": "EF09CI06",
+      "titulo_aluno": "Espectro de ondas",
+      "descricao_aluno": "Relacione frequência, propagação e usos de ondas eletromagnéticas."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Vibrações que viajam",
+      "html": "<p>O som no ar envolve regiões de compressão e rarefação. Precisa de um meio material. A frequência indica quantos ciclos ocorrem por segundo, em hertz (Hz).</p><p>Uma frequência sonora maior costuma corresponder a um som mais agudo. Em condições iguais, maior amplitude de pressão indica maior intensidade.</p>",
+      "guarde": "Num gráfico de onda, a amplitude vai do equilíbrio ao extremo. O comprimento de onda é a distância entre duas cristas consecutivas.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Curva de deslocamento por posição com duas cristas, vale, amplitude e comprimento de onda\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M12 93H330M50 32H250M50 26V39M250 26V39\" stroke=\"#52717a\" stroke-dasharray=\"4 2\"/><path d=\"M0 93Q50 5 100 93T200 93T300 93Q318 125 336 134\" fill=\"none\" stroke=\"#146356\" stroke-width=\"3\"/><path d=\"M250 49V93H258M243 49H257\" stroke=\"#ae5110\" stroke-width=\"3\" fill=\"none\"/><text x=\"151\" y=\"20\" text-anchor=\"middle\">Comprimento de onda</text><text x=\"50\" y=\"47\" text-anchor=\"middle\">Crista</text><text x=\"150\" y=\"158\" text-anchor=\"middle\">Vale</text><text x=\"286\" y=\"113\" text-anchor=\"middle\">Amplitude</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma família de radiações",
+      "html": "<p>Ondas eletromagnéticas podem atravessar o vácuo. Em ordem crescente de frequência vêm rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e gama.</p><p>No vácuo, todas têm a mesma velocidade. A velocidade é frequência vezes comprimento de onda. Quanto maior a frequência, menor o comprimento de onda. A luz violeta tem frequência maior que a vermelha.</p>",
+      "guarde": "A luz visível ocupa apenas uma faixa do espectro eletromagnético."
+    },
+    {
+      "id": "t3",
+      "titulo": "Da fala à chamada de vídeo",
+      "html": "<p>O microfone transforma vibrações sonoras em sinal elétrico. A câmera capta luz. Esses sinais podem virar dados digitais.</p><p>Ondas de rádio podem levar os dados até uma antena. Na fibra óptica, pulsos de luz transportam informações. No destino, a tela emite luz e o alto-falante vibra.</p>",
+      "guarde": "Separe captação, transmissão e reprodução."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Conte ciclos",
+      "texto": "Divida ciclos pelo tempo em segundos."
+    },
+    {
+      "titulo": "Compare cristas",
+      "texto": "Use pontos equivalentes de ciclos vizinhos."
+    },
+    {
+      "titulo": "Siga a mensagem",
+      "texto": "Identifique o que chega ao microfone e o que sai do alto-falante."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09CI05",
+      "enunciado": "O que o microfone capta ao gravar uma voz?",
+      "alternativas": {
+        "A": "Luz refletida do rosto",
+        "B": "Ondas de rádio da estação",
+        "C": "Variações de pressão sonora",
+        "D": "Pulsos luminosos da fibra"
+      },
+      "correta": "C",
+      "comentario": "A fala produz vibrações no ar. O microfone as transforma em sinal elétrico."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09CI06",
+      "enunciado": "Qual unidade indica ciclos por segundo?",
+      "alternativas": {
+        "A": "Metro",
+        "B": "Hertz",
+        "C": "Segundo",
+        "D": "Watt"
+      },
+      "correta": "B",
+      "comentario": "A frequência conta ciclos por unidade de tempo. Um ciclo por segundo vale um hertz."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09CI06",
+      "enunciado": "Que onda pode atravessar o vácuo?",
+      "alternativas": {
+        "A": "Som de apito",
+        "B": "Som de trovão",
+        "C": "Vibração de uma corda",
+        "D": "Luz visível"
+      },
+      "correta": "D",
+      "comentario": "A luz é eletromagnética. As demais ondas dependem de matéria para se propagar."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09CI05",
+      "enunciado": "Que peça reproduz o som recebido pelo celular?",
+      "alternativas": {
+        "A": "Câmera",
+        "B": "Alto-falante",
+        "C": "Tela",
+        "D": "Microfone"
+      },
+      "correta": "B",
+      "comentario": "O alto-falante vibra e produz variações de pressão no ar que chegam ao ouvido."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09CI06",
+      "enunciado": "Qual distância representa um comprimento de onda num desenho periódico?",
+      "alternativas": {
+        "A": "De uma crista à próxima",
+        "B": "Da crista ao vale seguinte",
+        "C": "Do equilíbrio à crista na vertical",
+        "D": "Entre quaisquer dois pontos"
+      },
+      "correta": "A",
+      "comentario": "Escolha dois pontos equivalentes consecutivos. Entre duas cristas vizinhas há um ciclo completo."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09CI05",
+      "enunciado": "Um tom passa de 220 Hz para 440 Hz. Como muda a percepção de altura?",
+      "alternativas": {
+        "A": "Fica mais grave",
+        "B": "Fica necessariamente mais forte",
+        "C": "Fica mais agudo",
+        "D": "Fica necessariamente mais fraco"
+      },
+      "correta": "C",
+      "comentario": "A frequência dobrou. Isso eleva a altura sonora, sem determinar a intensidade."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09CI06",
+      "enunciado": "Uma fonte produz 900 ciclos em 3 segundos. Qual a frequência?",
+      "alternativas": {
+        "A": "2 700 Hz",
+        "B": "897 Hz",
+        "C": "300 Hz",
+        "D": "30 Hz"
+      },
+      "correta": "C",
+      "comentario": "Divida a quantidade de ciclos pelos segundos. O resultado é 900 ÷ 3."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09CI06",
+      "enunciado": "Qual faixa fica entre luz visível e micro-ondas em frequência?",
+      "alternativas": {
+        "A": "Ultravioleta",
+        "B": "Raios X",
+        "C": "Gama",
+        "D": "Infravermelho"
+      },
+      "correta": "D",
+      "comentario": "Percorra o espectro a partir das micro-ondas. Antes do visível aparece o infravermelho."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09CI05",
+      "enunciado": "O que conduz os dados pelo interior de uma fibra óptica?",
+      "alternativas": {
+        "A": "Voz no ar",
+        "B": "Pulsos de luz",
+        "C": "Vibrações de um tambor",
+        "D": "Jatos de ar comprimido"
+      },
+      "correta": "B",
+      "comentario": "A mensagem é codificada em sinais luminosos que percorrem o interior da fibra."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09CI05",
+      "enunciado": "O vídeo chega normalmente, mas o microfone de quem fala está desligado. Qual etapa da voz falhou na origem?",
+      "alternativas": {
+        "A": "Captação",
+        "B": "Exibição da imagem",
+        "C": "Emissão de luz pela tela",
+        "D": "Recepção visual"
+      },
+      "correta": "A",
+      "comentario": "A voz precisa virar sinal antes de viajar. O microfone desligado impede essa captação."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09CI06",
+      "enunciado": "No vácuo, qual comparação vale entre luz vermelha e violeta?",
+      "alternativas": {
+        "A": "A violeta tem menor comprimento de onda.",
+        "B": "A vermelha tem maior frequência.",
+        "C": "A violeta viaja mais depressa.",
+        "D": "A vermelha precisa de ar."
+      },
+      "correta": "A",
+      "comentario": "As velocidades são iguais. Como a frequência da violeta é maior, seu comprimento de onda é menor."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09CI06",
+      "enunciado": "Há cristas nas posições 2, 6 e 10 m, sem outras entre elas. A oscilação vai de −3 a +3 cm. Quais são comprimento e amplitude?",
+      "alternativas": {
+        "A": "8 m e 6 cm",
+        "B": "4 m e 6 cm",
+        "C": "8 m e 3 cm",
+        "D": "4 m e 3 cm"
+      },
+      "correta": "D",
+      "comentario": "Subtraia 2 de 6 para obter o intervalo entre cristas. Do equilíbrio zero até +3 cm está a amplitude."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09CI05",
+      "enunciado": "Como uma mensagem de voz pode vir de uma nave pelo espaço vazio?",
+      "alternativas": {
+        "A": "O som viaja sem matéria se o volume for alto.",
+        "B": "O microfone fornece ar ao espaço entre os astros.",
+        "C": "O áudio vira dados levados por ondas de rádio.",
+        "D": "A fala se propaga no vácuo se for muito aguda."
+      },
+      "correta": "C",
+      "comentario": "O som é convertido em sinal. A onda eletromagnética atravessa o vácuo e o som é recriado no destino."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09CI06",
+      "enunciado": "Duas ondas eletromagnéticas viajam no vácuo. A frequência de B é o triplo da de A. Compare os comprimentos.",
+      "alternativas": {
+        "A": "B tem o triplo do comprimento de A.",
+        "B": "Ambas têm o mesmo comprimento.",
+        "C": "B tem nove vezes o comprimento de A.",
+        "D": "B tem um terço do comprimento de A."
+      },
+      "correta": "D",
+      "comentario": "A velocidade é frequência vezes comprimento de onda. Para manter o produto, triplicar um fator divide o outro por três."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09CI05",
+      "enunciado": "Qual sequência descreve uma fala enviada por conexão sem fio entre dois aparelhos próximos?",
+      "alternativas": {
+        "A": "Som → câmera → dados por rádio → tela",
+        "B": "Som → microfone → dados por rádio → alto-falante",
+        "C": "Luz → microfone → som no vácuo → tela",
+        "D": "Som → tela → dados por luz → câmera"
+      },
+      "correta": "B",
+      "comentario": "O microfone capta a fala. O sinal codificado segue por rádio e o alto-falante recria o som."
+    }
+  ]
+}

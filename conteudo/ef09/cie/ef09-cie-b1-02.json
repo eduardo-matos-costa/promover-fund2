@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-cie-b1-02",
+  "serie": "ef09",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Tabela periódica e transformações químicas balanceadas",
+  "subtitulo": "Decifre símbolos dos elementos e acompanhe cada átomo em uma transformação.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09CI02",
+      "titulo_aluno": "Massas e reações",
+      "descricao_aluno": "Confira proporções e a conservação dos átomos em equações."
+    },
+    {
+      "codigo": "EF09CI03",
+      "titulo_aluno": "Identidade dos átomos",
+      "descricao_aluno": "Use o número de prótons para identificar elementos químicos."
+    }
+  ],
+  "prereqs": [
+    "ef09-cie-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Identidade na tabela",
+      "html": "<p>A tabela periódica organiza elementos em ordem crescente de <strong>número atômico</strong> (Z), a quantidade de prótons. As colunas são grupos e as linhas são períodos.</p><p>No carbono com 6 prótons e 6 nêutrons, o número de massa A é 12. Átomos do mesmo elemento com diferentes números de nêutrons são isótopos.</p>",
+      "guarde": "A = prótons + nêutrons. A massa atômica indicada na tabela pode ser uma média e ter casas decimais."
+    },
+    {
+      "id": "t2",
+      "titulo": "Ler uma transformação",
+      "html": "<p>Na formação de água, H₂ e O₂ são reagentes e H₂O é produto. O índice pequeno conta átomos daquele elemento em cada molécula.</p><p>Em 2H₂O, o coeficiente 2 multiplica toda a fórmula. Há quatro átomos de hidrogênio e dois de oxigênio.</p>",
+      "guarde": "Para balancear, ajuste coeficientes. Trocar índices pode mudar a substância.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Carbono doze e contagem de hidrogênio e oxigênio em uma reação balanceada\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Carbono-12 • Z = 6 • A = 12</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">6 prótons + 6 nêutrons</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">2H₂ + O₂ → 2H₂O</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Antes e depois → 4 H e 2 O</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Conferir os dois lados",
+      "html": "<p>Em 2H₂ + O₂ → 2H₂O há quatro átomos de H e dois de O de cada lado. Os átomos se reorganizam e a massa total se conserva em sistema fechado.</p><p>Em um modelo com massas arredondadas, 2 g de hidrogênio reagem com 16 g de oxigênio formando 18 g de água. Dobrando as duas massas, formam-se 36 g.</p>",
+      "guarde": "Mantenha a proporção e conte também o reagente que sobrar."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça duas colunas",
+      "texto": "Liste cada elemento antes e depois da seta."
+    },
+    {
+      "titulo": "Distribua o coeficiente",
+      "texto": "Em 3CO₂, multiplique por três tanto C quanto O."
+    },
+    {
+      "titulo": "Cheque a balança",
+      "texto": "Inclua gases e sobras ao somar as massas."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09CI03",
+      "enunciado": "O que indica o número atômico?",
+      "alternativas": {
+        "A": "Total de nêutrons",
+        "B": "Soma de prótons e nêutrons",
+        "C": "Total de prótons",
+        "D": "Total de moléculas"
+      },
+      "correta": "C",
+      "comentario": "O número Z conta os prótons. É ele que identifica o elemento."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09CI03",
+      "enunciado": "Um núcleo tem 8 prótons e 8 nêutrons. Qual seu número de massa?",
+      "alternativas": {
+        "A": "8",
+        "B": "0",
+        "C": "64",
+        "D": "16"
+      },
+      "correta": "D",
+      "comentario": "Some as duas quantidades do núcleo. O número de massa vale 8 + 8."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09CI03",
+      "enunciado": "Como se chama uma linha horizontal da tabela periódica?",
+      "alternativas": {
+        "A": "Período",
+        "B": "Grupo",
+        "C": "Núcleo",
+        "D": "Isótopo"
+      },
+      "correta": "A",
+      "comentario": "Acompanhe a leitura horizontal. Cada linha é um período e cada coluna é um grupo."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09CI02",
+      "enunciado": "Em CO₂, quantos átomos de oxigênio há por molécula?",
+      "alternativas": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correta": "B",
+      "comentario": "Leia o índice logo após O. O número 2 se aplica ao oxigênio."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09CI02",
+      "enunciado": "Como se chamam as substâncias iniciais à esquerda de uma seta de reação direta?",
+      "alternativas": {
+        "A": "Produtos",
+        "B": "Isótopos",
+        "C": "Reagentes",
+        "D": "Períodos"
+      },
+      "correta": "C",
+      "comentario": "A seta vai das substâncias que reagem para as que se formam. As iniciais são os reagentes."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09CI03",
+      "enunciado": "Um átomo tem Z = 11 e A = 23. Quantos nêutrons possui?",
+      "alternativas": {
+        "A": "34",
+        "B": "11",
+        "C": "12",
+        "D": "23"
+      },
+      "correta": "C",
+      "comentario": "Subtraia os 11 prótons do total de 23 partículas nucleares contado por A."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09CI03",
+      "enunciado": "Dois átomos apresentam 6 prótons cada e têm 6 e 8 nêutrons. Como se relacionam?",
+      "alternativas": {
+        "A": "São isótopos do mesmo elemento.",
+        "B": "São elementos de números atômicos distintos.",
+        "C": "Possuem o mesmo número de massa.",
+        "D": "Possuem núcleos com composição idêntica."
+      },
+      "correta": "A",
+      "comentario": "Ambos têm Z = 6. A diferença entre os nêutrons muda a massa, formando isótopos."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09CI02",
+      "enunciado": "Quantos átomos de oxigênio aparecem em 3CO₂?",
+      "alternativas": {
+        "A": "5",
+        "B": "3",
+        "C": "2",
+        "D": "6"
+      },
+      "correta": "D",
+      "comentario": "O coeficiente indica três moléculas. Multiplique três pelos dois oxigênios de cada uma."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09CI02",
+      "enunciado": "Em 2H₂ + O₂ → 2H₂O, quantos átomos de H há de cada lado?",
+      "alternativas": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "correta": "B",
+      "comentario": "Nos reagentes, 2 × 2 = 4. No produto, cada uma das duas moléculas também tem dois H."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09CI02",
+      "enunciado": "Num sistema fechado, 12 g de carbono e 32 g de oxigênio são consumidos integralmente formando apenas CO₂. Qual a massa produzida?",
+      "alternativas": {
+        "A": "20 g",
+        "B": "44 g",
+        "C": "32 g",
+        "D": "24 g"
+      },
+      "correta": "B",
+      "comentario": "O produto reúne a massa dos dois reagentes consumidos. Some 12 e 32."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09CI02",
+      "enunciado": "Qual mudança é permitida ao balancear H₂ + O₂ → H₂O?",
+      "alternativas": {
+        "A": "Trocar H₂O por H₂O₂",
+        "B": "Substituir O₂ por outro elemento",
+        "C": "Ajustar números antes das fórmulas",
+        "D": "Apagar o hidrogênio do produto"
+      },
+      "correta": "C",
+      "comentario": "Os coeficientes mudam quantidades. Alterar os índices mudaria as substâncias representadas."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09CI02",
+      "enunciado": "Que coeficientes mínimos inteiros balanceiam Fe + O₂ → Fe₂O₃ nessa ordem?",
+      "alternativas": {
+        "A": "4, 3, 2",
+        "B": "2, 3, 1",
+        "C": "4, 2, 2",
+        "D": "2, 1, 1"
+      },
+      "correta": "A",
+      "comentario": "Use seis oxigênios, com 3O₂ e 2Fe₂O₃. O produto terá quatro átomos de ferro, exigindo 4Fe."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09CI02",
+      "enunciado": "Use a proporção de 2 g de hidrogênio para 16 g de oxigênio. Com 5 g e 32 g respectivamente, qual o máximo de água e a sobra?",
+      "alternativas": {
+        "A": "36 g de água e 1 g de hidrogênio",
+        "B": "37 g de água e nenhuma sobra",
+        "C": "34 g de água e 3 g de oxigênio",
+        "D": "18 g de água e 19 g de hidrogênio"
+      },
+      "correta": "A",
+      "comentario": "Os 32 g de oxigênio consomem 4 g de hidrogênio. Formam-se 36 g de água e resta 1 g de hidrogênio."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09CI02",
+      "enunciado": "Uma reação em copo aberto começou com 90 g de reagentes. Restaram 82 g no copo e só houve saída de gás. Qual interpretação cabe?",
+      "alternativas": {
+        "A": "8 g de matéria foram destruídos.",
+        "B": "8 g de gás passaram ao ambiente.",
+        "C": "82 g de gás deixaram o copo.",
+        "D": "A massa total aumentou em 8 g."
+      },
+      "correta": "B",
+      "comentario": "Subtraia 82 de 90. Ao incluir os 8 g de gás que saíram, a massa volta a somar 90 g."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09CI02",
+      "enunciado": "Em CH₄ + 2O₂ → CO₂ + 2H₂O, por que 2O₂ é necessário?",
+      "alternativas": {
+        "A": "Cada molécula de água contém dois O.",
+        "B": "O carbono exige duas moléculas de CO₂.",
+        "C": "Os reagentes precisam ter duas moléculas ao todo.",
+        "D": "Os produtos somam quatro átomos de O."
+      },
+      "correta": "D",
+      "comentario": "Conte dois O no CO₂ e outros dois nas duas águas. Para fornecer quatro O, são necessárias duas moléculas de O₂."
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-mat-b1-03",
+  "serie": "ef08",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Porcentagem, acréscimos e descontos sucessivos",
+  "subtitulo": "Compare ofertas acompanhando o preço em cada etapa.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08MA04",
+      "titulo_aluno": "Mudanças de preço",
+      "descricao_aluno": "Calcule porcentagens e descubra o efeito de mudanças sucessivas."
+    }
+  ],
+  "prereqs": [
+    "ef07-mat-b1-03"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "De cada cem",
+      "html": "<p>Uma redução de 15% tira 15 de cada 100. Para achar 15% de R$ 80, calcule 0,15 × 80 = 12.</p><p>O desconto é R$ 12. O preço pago é 80 − 12 = 68 reais.</p>",
+      "guarde": "Divida a taxa por 100 para escrevê-la em forma decimal."
+    },
+    {
+      "id": "t2",
+      "titulo": "Um atalho para o preço final",
+      "html": "<p>Com desconto de 15%, ficam 85% do preço. Multiplique por 0,85. Com aumento de 15%, use 1,15.</p><p>Na calculadora, R$ 80 × 1,15 resulta em R$ 92. Para voltar ao preço anterior, divida 92 por 1,15.</p>",
+      "guarde": "Some ou subtraia a taxa decimal de 1 para obter o fator."
+    },
+    {
+      "id": "t3",
+      "titulo": "Quando a base muda",
+      "html": "<p>Dois aumentos de 10% levam R$ 100 a R$ 110 e depois a R$ 121. Na segunda vez, o acréscimo é R$ 11.</p><p>O fator conjunto é 1,10 × 1,10 = 1,21. O aumento total é 21%.</p>",
+      "guarde": "Para medir a variação relativa, divida a diferença pelo valor inicial.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Barras partem de cem reais e comparam um aumento de vinte por cento com dois de dez\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"170\" y=\"22\" text-anchor=\"middle\">Preço inicial de R$ 100</text><rect x=\"20\" y=\"39\" width=\"240\" height=\"29\" rx=\"3\" fill=\"#ceeee6\"/><rect x=\"20\" y=\"106\" width=\"242\" height=\"29\" rx=\"3\" fill=\"#ffce84\"/><text x=\"140\" y=\"60\" text-anchor=\"middle\">+20%</text><text x=\"140\" y=\"127\" text-anchor=\"middle\">+10% e +10%</text><text x=\"294\" y=\"60\" text-anchor=\"middle\">R$ 120</text><text x=\"294\" y=\"127\" text-anchor=\"middle\">R$ 121</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Use a metade",
+      "texto": "Para achar 5%, tome metade de 10%."
+    },
+    {
+      "titulo": "Anote cada etapa",
+      "texto": "Use o preço atualizado como base da próxima taxa."
+    },
+    {
+      "titulo": "Confira a volta",
+      "texto": "Aplique o fator ao preço inicial que você encontrou."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08MA04",
+      "enunciado": "Quanto é 10% de R$ 70?",
+      "alternativas": {
+        "A": "R$ 10",
+        "B": "R$ 63",
+        "C": "R$ 7",
+        "D": "R$ 0,70"
+      },
+      "correta": "C",
+      "comentario": "Divida o valor por dez. Uma décima parte de 70 vale 7."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08MA04",
+      "enunciado": "Que decimal equivale a 8%?",
+      "alternativas": {
+        "A": "0,8",
+        "B": "0,008",
+        "C": "1,08",
+        "D": "0,08"
+      },
+      "correta": "D",
+      "comentario": "Escreva 8 sobre 100 e desloque a vírgula duas casas à esquerda."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08MA04",
+      "enunciado": "Após desconto de 30%, que parcela do preço fica?",
+      "alternativas": {
+        "A": "30%",
+        "B": "130%",
+        "C": "60%",
+        "D": "70%"
+      },
+      "correta": "D",
+      "comentario": "Parta do preço inteiro, 100%, e retire 30 pontos percentuais."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08MA04",
+      "enunciado": "Qual fator aumenta um preço em 5%?",
+      "alternativas": {
+        "A": "0,05",
+        "B": "1,05",
+        "C": "0,95",
+        "D": "1,50"
+      },
+      "correta": "B",
+      "comentario": "Some 0,05 à unidade que representa o preço original."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08MA04",
+      "enunciado": "Quanto é 25% de 60?",
+      "alternativas": {
+        "A": "25",
+        "B": "45",
+        "C": "15",
+        "D": "12"
+      },
+      "correta": "C",
+      "comentario": "Um quarto equivale a 25%. Divida 60 em quatro partes iguais."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08MA04",
+      "enunciado": "Uma mochila de R$ 120 teve desconto de 15%. Quanto se paga?",
+      "alternativas": {
+        "A": "R$ 105",
+        "B": "R$ 108",
+        "C": "R$ 98",
+        "D": "R$ 102"
+      },
+      "correta": "D",
+      "comentario": "O desconto é 120 × 0,15 = 18. Retire 18 de 120."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08MA04",
+      "enunciado": "A mensalidade passou de R$ 80 a R$ 100. Qual foi o aumento percentual?",
+      "alternativas": {
+        "A": "20%",
+        "B": "25%",
+        "C": "15%",
+        "D": "30%"
+      },
+      "correta": "B",
+      "comentario": "A diferença é 20. Divida por 80, a base inicial, e obtenha 0,25."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08MA04",
+      "enunciado": "Um preço de R$ 200 sobe 10% e depois cai 10%. Onde chega?",
+      "alternativas": {
+        "A": "R$ 198",
+        "B": "R$ 200",
+        "C": "R$ 202",
+        "D": "R$ 180"
+      },
+      "correta": "A",
+      "comentario": "O preço sobe a 220. O desconto agora é 22, deixando 198 reais."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08MA04",
+      "enunciado": "Um produto saiu por R$ 72 após desconto de 20%. Quanto custava?",
+      "alternativas": {
+        "A": "R$ 92",
+        "B": "R$ 86,40",
+        "C": "R$ 96",
+        "D": "R$ 90"
+      },
+      "correta": "D",
+      "comentario": "O pagamento equivale a 80% do original. Divida 72 por 0,8."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08MA04",
+      "enunciado": "Dois descontos de 10% sobre R$ 100 deixam qual preço?",
+      "alternativas": {
+        "A": "R$ 80",
+        "B": "R$ 82",
+        "C": "R$ 81",
+        "D": "R$ 90"
+      },
+      "correta": "C",
+      "comentario": "O primeiro desconto deixa 90 reais. O seguinte retira 9 desses 90."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08MA04",
+      "enunciado": "Depois de um reajuste de 20%, uma taxa de R$ 50 sobe outros 5%. Qual o novo valor?",
+      "alternativas": {
+        "A": "R$ 62,50",
+        "B": "R$ 63",
+        "C": "R$ 65",
+        "D": "R$ 60,50"
+      },
+      "correta": "B",
+      "comentario": "Calcule 50 × 1,2 = 60. Acrescente 5% de 60, ou seja, 3."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08MA04",
+      "enunciado": "Qual desconto único equivale a descontos sucessivos de 20% e 15%?",
+      "alternativas": {
+        "A": "35%",
+        "B": "32%",
+        "C": "30%",
+        "D": "68%"
+      },
+      "correta": "B",
+      "comentario": "Multiplique 0,8 por 0,85. Restam 68% do preço, então o desconto é de 32%."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08MA04",
+      "enunciado": "Após cair 20%, quanto um preço precisa subir para voltar ao original?",
+      "alternativas": {
+        "A": "25%",
+        "B": "20%",
+        "C": "16%",
+        "D": "24%"
+      },
+      "correta": "A",
+      "comentario": "Imagine uma queda de 100 para 80. Recuperar 20 sobre 80 exige 20 ÷ 80 = 25%."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08MA04",
+      "enunciado": "Um kit passou por aumento de 25% e desconto de 10%, chegando a R$ 135. Qual o preço inicial?",
+      "alternativas": {
+        "A": "R$ 115",
+        "B": "R$ 125",
+        "C": "R$ 120",
+        "D": "R$ 150"
+      },
+      "correta": "C",
+      "comentario": "Desfaça primeiro o desconto, dividindo 135 por 0,9. Depois divida 150 por 1,25."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08MA04",
+      "enunciado": "Para uma compra de R$ 300, compare 30% de desconto com dois descontos de 15%. Quanto a oferta mais barata economiza a mais?",
+      "alternativas": {
+        "A": "R$ 6,75",
+        "B": "R$ 4,50",
+        "C": "R$ 9,00",
+        "D": "R$ 0,00"
+      },
+      "correta": "A",
+      "comentario": "Com 30%, pague 210. Com dois descontos, calcule 300 × 0,85² = 216,75. A diferença é 6,75."
+    }
+  ]
+}

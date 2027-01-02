@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef07-geo-b1-02",
+  "serie": "ef07",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Regionalização do Brasil: IBGE e regiões geoeconômicas",
+  "subtitulo": "Escolha a divisão regional adequada para comparar população, economia e condições de vida.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07GE04",
+      "titulo_aluno": "População e regiões",
+      "descricao_aluno": "Analisar a distribuição da população e as diferenças sociais em recortes regionais do Brasil."
+    }
+  ],
+  "prereqs": [
+    "ef07-geo-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Por que dividir o mapa?",
+      "html": "<p>Regionalizar é reunir áreas com base em critérios. Para comparar estatísticas, o IBGE organiza o Brasil em cinco Grandes Regiões. Cada unidade da Federação fica inteira em uma delas.</p><p>São Norte, Nordeste, Centro-Oeste, Sudeste e Sul. O Ceará pertence ao Nordeste. O Distrito Federal integra o Centro-Oeste.</p>",
+      "guarde": "Verifique qual divisão foi usada antes de comparar tabelas."
+    },
+    {
+      "id": "t2",
+      "titulo": "Três complexos regionais",
+      "html": "<p>O geógrafo Pedro Pinchas Geiger propôs três complexos geoeconômicos. Amazônia, Nordeste e Centro-Sul agrupam áreas segundo processos históricos e econômicos.</p><p>Nesse recorte, uma linha regional pode atravessar um estado. Mesmo com nome igual, o Nordeste dos dois mapas pode ocupar áreas diferentes.</p>",
+      "guarde": "Os limites dependem do critério escolhido.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Cinco Grandes Regiões do IBGE e três complexos geoeconômicos de Geiger\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"1\" width=\"168\" height=\"168\" rx=\"10\" fill=\"#d8eeed\"/><text x=\"85\" y=\"22\" text-anchor=\"middle\">IBGE • 5 regiões</text><text x=\"85\" y=\"52\" text-anchor=\"middle\">Norte</text><text x=\"85\" y=\"78\" text-anchor=\"middle\">Nordeste</text><text x=\"85\" y=\"104\" text-anchor=\"middle\">Centro-Oeste</text><text x=\"85\" y=\"130\" text-anchor=\"middle\">Sudeste</text><text x=\"85\" y=\"156\" text-anchor=\"middle\">Sul</text><rect x=\"171\" width=\"168\" height=\"168\" rx=\"10\" fill=\"#ffedc7\"/><text x=\"255\" y=\"22\" text-anchor=\"middle\">Geiger • 3 complexos</text><text x=\"255\" y=\"52\" text-anchor=\"middle\">Amazônia</text><text x=\"255\" y=\"78\" text-anchor=\"middle\">Nordeste</text><text x=\"255\" y=\"104\" text-anchor=\"middle\">Centro-Sul</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Muita gente ou muita gente por área?",
+      "html": "<p>População absoluta é o total de habitantes. Para achar a densidade demográfica média, divida esse total pela área em quilômetros quadrados.</p><p>Uma média regional pode esconder diferenças entre bairros ou municípios. Compare também acesso a serviços e condições de vida de diferentes grupos.</p>",
+      "guarde": "Use habitantes por km² para comparar concentração média. Uma média não descreve cada lugar."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Leia o cabeçalho",
+      "texto": "Confira ano, unidade e região antes de usar um número."
+    },
+    {
+      "titulo": "Desenhe quadrados",
+      "texto": "Distribua a mesma quantidade de pontos em áreas diferentes para comparar densidades."
+    },
+    {
+      "titulo": "Compare proporções",
+      "texto": "Para comparar acesso à água, observe a porcentagem de domicílios atendidos."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07GE04",
+      "enunciado": "Quantas Grandes Regiões compõem a divisão do IBGE?",
+      "alternativas": {
+        "A": "Três",
+        "B": "Cinco",
+        "C": "Quatro",
+        "D": "Seis"
+      },
+      "correta": "B",
+      "comentario": "Conte Norte, Nordeste, Centro-Oeste, Sudeste e Sul. São cinco conjuntos."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07GE04",
+      "enunciado": "Em qual Grande Região fica o Ceará?",
+      "alternativas": {
+        "A": "Norte",
+        "B": "Centro-Oeste",
+        "C": "Sudeste",
+        "D": "Nordeste"
+      },
+      "correta": "D",
+      "comentario": "Localize o Ceará no litoral nordestino. Na divisão do IBGE, o estado inteiro pertence ao Nordeste."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07GE04",
+      "enunciado": "Qual nome identifica um complexo de Geiger, mas não uma das cinco Grandes Regiões do IBGE?",
+      "alternativas": {
+        "A": "Centro-Oeste",
+        "B": "Sudeste",
+        "C": "Centro-Sul",
+        "D": "Sul"
+      },
+      "correta": "C",
+      "comentario": "Compare as duas listas. Centro-Sul é um dos três complexos e não aparece na lista de cinco regiões."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07GE04",
+      "enunciado": "Qual medida corresponde ao total de moradores de uma área?",
+      "alternativas": {
+        "A": "População absoluta",
+        "B": "Densidade demográfica",
+        "C": "Área territorial",
+        "D": "Renda média"
+      },
+      "correta": "A",
+      "comentario": "Conte todos os moradores sem dividir pelo tamanho do território. Esse total é a população absoluta."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07GE04",
+      "enunciado": "Qual unidade expressa densidade demográfica?",
+      "alternativas": {
+        "A": "Habitantes por km²",
+        "B": "Quilômetros por hora",
+        "C": "Reais por habitante",
+        "D": "Quilômetros quadrados"
+      },
+      "correta": "A",
+      "comentario": "Divida o número de habitantes pela área. A unidade resultante combina moradores e quilômetros quadrados."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07GE04",
+      "enunciado": "Um município fictício tem 24 mil moradores em 300 km². Qual a densidade média?",
+      "alternativas": {
+        "A": "8 hab./km²",
+        "B": "72 hab./km²",
+        "C": "80 hab./km²",
+        "D": "800 hab./km²"
+      },
+      "correta": "C",
+      "comentario": "Divida 24.000 por 300. Cancele dois zeros em ambos e calcule 240 ÷ 3 = 80."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07GE04",
+      "enunciado": "Um mapa divide um estado entre dois complexos. O que explica esse traçado na proposta de Geiger?",
+      "alternativas": {
+        "A": "Todos os estados precisam aparecer em dois complexos.",
+        "B": "O mapa representa exclusivamente os limites municipais.",
+        "C": "Cada complexo corresponde a uma única capital estadual.",
+        "D": "Os critérios históricos e econômicos atravessam divisas."
+      },
+      "correta": "D",
+      "comentario": "A proposta acompanha processos de ocupação e economia. Eles podem atravessar limites estaduais."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07GE04",
+      "enunciado": "Qual comparação usa a mesma base territorial e temporal?",
+      "alternativas": {
+        "A": "População do Nordeste de Geiger e área do Nordeste do IBGE",
+        "B": "Densidade das cinco Grandes Regiões no mesmo ano",
+        "C": "Renda de um bairro hoje e área de um estado em 1980",
+        "D": "População de uma cidade em anos e limites diferentes"
+      },
+      "correta": "B",
+      "comentario": "Use a mesma divisão, o mesmo indicador e a mesma data. Assim as diferenças observadas são mais fáceis de interpretar."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07GE04",
+      "enunciado": "Duas áreas têm 10 mil moradores cada. A primeira tem 100 km² e a segunda, 200 km². Qual é mais densa?",
+      "alternativas": {
+        "A": "A segunda, com o dobro da densidade",
+        "B": "As duas, com a mesma densidade",
+        "C": "A primeira, com o triplo da densidade",
+        "D": "A primeira, com o dobro da densidade"
+      },
+      "correta": "D",
+      "comentario": "Calcule 10.000 ÷ 100 = 100 e 10.000 ÷ 200 = 50. A primeira tem o dobro de habitantes por km²."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07GE04",
+      "enunciado": "Um jornal descreve toda a população de uma região usando apenas dados de sua capital. Qual é o limite dessa escolha?",
+      "alternativas": {
+        "A": "A capital sempre representa a média da região.",
+        "B": "A capital pode ter condições diferentes do interior.",
+        "C": "Uma capital não pertence a nenhuma região.",
+        "D": "Os dados urbanos medem diretamente toda a área rural."
+      },
+      "correta": "B",
+      "comentario": "Observe quem entrou na pesquisa. A população do interior ficou de fora e pode ter outro acesso a serviços."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07GE04",
+      "enunciado": "Um quadro mostra 60 de 100 domicílios atendidos por coleta de resíduos. Qual percentual é atendido?",
+      "alternativas": {
+        "A": "40%",
+        "B": "6%",
+        "C": "60%",
+        "D": "16%"
+      },
+      "correta": "C",
+      "comentario": "O total é exatamente cem. Cada domicílio equivale a um ponto percentual e sessenta recebem o serviço."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07GE04",
+      "enunciado": "A região A tem 90 mil habitantes em 900 km². B tem 60 mil em 300 km². Qual comparação está correta?",
+      "alternativas": {
+        "A": "A tem mais habitantes e B é mais densa.",
+        "B": "B tem mais habitantes e A é mais densa.",
+        "C": "A tem mais habitantes e maior densidade.",
+        "D": "B tem mais habitantes e maior densidade."
+      },
+      "correta": "A",
+      "comentario": "Compare os totais e depois divida pelas áreas. A tem 100 hab./km² e B tem 200 hab./km²."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07GE04",
+      "enunciado": "Em X, 800 de 1.000 domicílios têm acesso à rede de água. Em Y, 450 de 500 têm acesso. Qual leitura é correta?",
+      "alternativas": {
+        "A": "Y atende mais domicílios e X tem maior cobertura percentual.",
+        "B": "X tem maior cobertura tanto em número quanto em percentual.",
+        "C": "X atende mais domicílios e Y tem maior cobertura percentual.",
+        "D": "As duas áreas têm a mesma cobertura percentual."
+      },
+      "correta": "C",
+      "comentario": "Em X, 800 ÷ 1.000 dá 80%. Em Y, 450 ÷ 500 dá 90%. O maior número atendido está em X, mas a maior proporção está em Y."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07GE04",
+      "enunciado": "Um relatório combina 2020 e 2025 usando limites diferentes para a região chamada Nordeste. Como investigar se o aumento populacional é real no mesmo território?",
+      "alternativas": {
+        "A": "Comparar os totais apenas pela igualdade do nome",
+        "B": "Usar o maior mapa como referência para os dois anos",
+        "C": "Somar as duas populações e dividir pelo número de estados",
+        "D": "Recalcular os dois totais com limites equivalentes"
+      },
+      "correta": "D",
+      "comentario": "Mudanças de limite podem incluir novos moradores na contagem. Fixe o recorte espacial antes de avaliar a variação no tempo."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07GE04",
+      "enunciado": "Dois municípios vizinhos têm 100 habitantes em 10 km² e 900 em 30 km². Qual é a densidade da área reunida?",
+      "alternativas": {
+        "A": "20 hab./km²",
+        "B": "25 hab./km²",
+        "C": "40 hab./km²",
+        "D": "50 hab./km²"
+      },
+      "correta": "B",
+      "comentario": "Some primeiro as populações e as áreas. Divida 1.000 por 40 e obtenha 25. A média simples das densidades ignora os tamanhos diferentes."
+    }
+  ]
+}

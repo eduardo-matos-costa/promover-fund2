@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef06-his-b1-03",
+  "serie": "ef06",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Primeiras civilizações: Mesopotâmia e Egito Antigo",
+  "subtitulo": "Leia pistas de escribas, agricultores e artesãos do Egito e da Mesopotâmia.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06HI07",
+      "titulo_aluno": "Registros da Antiguidade",
+      "descricao_aluno": "Comparar objetos, imagens e escritos para investigar a vida de sociedades antigas."
+    }
+  ],
+  "prereqs": [
+    "ef06-his-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Água e trabalho",
+      "html": "<p>No nordeste da África, as cheias do Nilo deixavam sedimentos férteis em áreas do Egito antigo. Na Ásia ocidental, o Tigre e o Eufrates atravessavam a Mesopotâmia.</p><p>Em várias comunidades, abrir canais, cuidar das margens e distribuir água exigia trabalho coletivo. As soluções variavam conforme o lugar e a época.</p>",
+      "guarde": "O rio oferecia recursos. As pessoas criavam formas de aproveitá-los.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Egito no nordeste africano com o Nilo e Mesopotâmia na Ásia ocidental entre Eufrates e Tigre\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"1\" y=\"2\" width=\"128\" height=\"160\" fill=\"#ffedcd\"/><rect x=\"135\" y=\"2\" width=\"204\" height=\"160\" fill=\"#f5e3c2\"/><path d=\"M61 132Q46 108 68 87T59 40M174 40Q158 76 214 110L242 131M251 40Q289 60 252 131\" stroke=\"#17619b\" stroke-width=\"5\" fill=\"none\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Egito</text><text x=\"237\" y=\"25\" text-anchor=\"middle\">Mesopotâmia</text><text x=\"65\" y=\"153\" text-anchor=\"middle\">África</text><text x=\"238\" y=\"153\" text-anchor=\"middle\">Ásia ocidental</text><text x=\"95\" y=\"86\" text-anchor=\"middle\">Nilo</text><text x=\"211\" y=\"61\" text-anchor=\"middle\">Eufrates</text><text x=\"299\" y=\"89\" text-anchor=\"middle\">Tigre</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Marcas que guardam contas",
+      "html": "<p>Na Mesopotâmia, escribas pressionavam uma ponta na argila úmida. As marcas em forma de cunha deram nome à escrita cuneiforme.</p><p>No Egito, hieróglifos aparecem em monumentos. Também havia escritas cursivas, como a hierática, usada em documentos sobre papiro, material feito de uma planta.</p>",
+      "guarde": "Diferencie a escrita, feita de sinais, do suporte que recebe os sinais."
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem aparece nos registros?",
+      "html": "<p>Uma tabuinha pode informar quanto cereal foi distribuído. Uma pintura funerária pode mostrar ferramentas e gestos de trabalhadores.</p><p>Um monumento encomendado por um governante costuma destacar suas realizações. Para conhecer outras experiências, compare casas, objetos e registros de trabalho.</p>",
+      "guarde": "Pergunte quem produziu a fonte e quais pessoas ficaram de fora."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Localize os rios",
+      "texto": "Associe o Nilo ao Egito e o par Tigre e Eufrates à Mesopotâmia."
+    },
+    {
+      "titulo": "Observe a superfície",
+      "texto": "Procure marcas pressionadas na argila ou entalhadas na pedra."
+    },
+    {
+      "titulo": "Compare versões",
+      "texto": "Ao ler um elogio ao rei, procure registros de quem realizou a obra."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06HI07",
+      "enunciado": "Qual rio aparece em relatos das cheias que fertilizavam terras do Egito antigo?",
+      "alternativas": {
+        "A": "Tigre",
+        "B": "Eufrates",
+        "C": "Nilo",
+        "D": "Indo"
+      },
+      "correta": "C",
+      "comentario": "Localize o Egito no nordeste da África. O rio que atravessa esse território é o Nilo."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06HI07",
+      "enunciado": "Que par de rios ajuda a localizar a Mesopotâmia?",
+      "alternativas": {
+        "A": "Nilo e Tigre",
+        "B": "Indo e Ganges",
+        "C": "Nilo e Eufrates",
+        "D": "Tigre e Eufrates"
+      },
+      "correta": "D",
+      "comentario": "Procure os dois rios da Ásia ocidental associados à região. São o Tigre e o Eufrates."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06HI07",
+      "enunciado": "Que suporte recebia impressões de escrita cuneiforme ainda úmido?",
+      "alternativas": {
+        "A": "Papiro",
+        "B": "Argila",
+        "C": "Tecido",
+        "D": "Couro"
+      },
+      "correta": "B",
+      "comentario": "O escriba pressionava uma ponta na argila macia. Depois de seca, a superfície conservava os sinais."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06HI07",
+      "enunciado": "Qual é um sistema de escrita usado em monumentos do Egito antigo?",
+      "alternativas": {
+        "A": "Hieróglifos egípcios",
+        "B": "Alfabeto latino",
+        "C": "Escrita chinesa",
+        "D": "Alfabeto cirílico"
+      },
+      "correta": "A",
+      "comentario": "Observe a referência ao Egito. Os hieróglifos aparecem em inscrições de templos e túmulos."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06HI07",
+      "enunciado": "Que fonte consultar primeiro para saber quanto grão um armazém entregou?",
+      "alternativas": {
+        "A": "Registro de distribuição",
+        "B": "Pintura de uma colheita",
+        "C": "Hino dedicado ao rio",
+        "D": "Estátua de um escriba"
+      },
+      "correta": "A",
+      "comentario": "A pergunta pede quantidades entregues. Uma conta de distribuição pode reunir os números e os destinatários."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06HI07",
+      "enunciado": "Uma inscrição menciona equipes limpando canais. Que atividade ela ajuda a conhecer?",
+      "alternativas": {
+        "A": "Preparação de papiro",
+        "B": "Construção de túmulos",
+        "C": "Produção de pigmentos",
+        "D": "Manutenção da irrigação"
+      },
+      "correta": "D",
+      "comentario": "Retirar sedimentos ajuda a manter a passagem da água. Equipes encarregadas disso cuidavam dos canais."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06HI07",
+      "enunciado": "Qual par apresenta primeiro uma escrita e depois um suporte?",
+      "alternativas": {
+        "A": "Papiro e hieróglifos",
+        "B": "Cuneiforme e argila",
+        "C": "Argila e pedra",
+        "D": "Hieróglifos e hierática"
+      },
+      "correta": "B",
+      "comentario": "Cuneiforme nomeia um sistema de sinais. Argila é o material em que esses sinais podiam ser impressos."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06HI07",
+      "enunciado": "Uma pintura mostra a ceifa com foices. Que descoberta ajudaria a estudar o uso real dessas ferramentas?",
+      "alternativas": {
+        "A": "Amuletos com nomes de governantes",
+        "B": "Fragmentos de jarros de perfume",
+        "C": "Lâminas com marcas de corte vegetal",
+        "D": "Pedras usadas na base de um templo"
+      },
+      "correta": "C",
+      "comentario": "A pintura representa uma prática. As marcas nas lâminas oferecem evidência material para comparar com essa representação."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06HI07",
+      "enunciado": "Uma estela afirma que o rei garantiu fartura. Por que investigar quem encomendou a inscrição?",
+      "alternativas": {
+        "A": "A pedra impede qualquer tipo de exagero.",
+        "B": "O texto pode buscar prestigiar o rei.",
+        "C": "A encomenda determina o volume da safra.",
+        "D": "O nome do rei indica a dieta de cada família."
+      },
+      "correta": "B",
+      "comentario": "Identifique o interesse de quem financiou a obra. Um elogio público pode favorecer a imagem do governante."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06HI07",
+      "enunciado": "Como as cheias do Nilo podiam favorecer a agricultura?",
+      "alternativas": {
+        "A": "Retirando toda a umidade do solo",
+        "B": "Evitando toda variação nas safras",
+        "C": "Eliminando o trabalho de plantio",
+        "D": "Depositando sedimentos férteis"
+      },
+      "correta": "D",
+      "comentario": "A água transportava sedimentos. Ao recuar, deixava parte desse material nas terras próximas ao rio."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06HI07",
+      "enunciado": "Um papiro e uma tabuinha registram entregas de alimentos. O que eles têm em comum apesar dos suportes distintos?",
+      "alternativas": {
+        "A": "A função de acompanhar entregas",
+        "B": "O material usado na fabricação",
+        "C": "O formato de todos os sinais",
+        "D": "A língua em que foram escritos"
+      },
+      "correta": "A",
+      "comentario": "Compare o propósito dos dois registros. Ambos acompanham entregas, ainda que tenham sido escritos em materiais diferentes."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06HI07",
+      "enunciado": "Uma conta registra 30 medidas de cevada para uma equipe e 20 para outra. Sem saber o tamanho dos grupos, qual conclusão é segura?",
+      "alternativas": {
+        "A": "Cada pessoa da primeira equipe recebeu mais cevada.",
+        "B": "A segunda equipe tinha dez integrantes a menos.",
+        "C": "A primeira equipe recebeu dez medidas a mais no total.",
+        "D": "As duas equipes receberam o mesmo por pessoa."
+      },
+      "correta": "C",
+      "comentario": "Subtraia 20 de 30 para comparar os totais. Para calcular a parte individual, faltam os números de pessoas e a forma de divisão."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06HI07",
+      "enunciado": "Um museu conserva mais inscrições em pedra do que textos em papiro. Por que isso não basta para dizer que se escrevia mais em pedra?",
+      "alternativas": {
+        "A": "A coleção preserva tudo que foi escrito na época.",
+        "B": "Os materiais resistem de modo diferente ao tempo.",
+        "C": "O papiro era usado apenas em regiões sem escrita.",
+        "D": "O número de peças revela a produção original exata."
+      },
+      "correta": "B",
+      "comentario": "Separe o que foi produzido do que sobreviveu. A conservação depende do material e das condições do ambiente."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06HI07",
+      "enunciado": "Uma inscrição atribui um canal ao rei. Uma lista menciona trabalhadores pagos para escavá-lo. Como conciliar as fontes?",
+      "alternativas": {
+        "A": "Concluir que o rei realizou sozinho toda a escavação do canal.",
+        "B": "Excluir a lista porque o monumento foi feito para durar.",
+        "C": "Distinguir a iniciativa atribuída ao rei do trabalho das equipes.",
+        "D": "Supor que a existência de trabalhadores elimina qualquer governo."
+      },
+      "correta": "C",
+      "comentario": "Observe o papel destacado em cada fonte. Uma celebra a iniciativa do governante e a outra documenta a execução coletiva."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06HI07",
+      "enunciado": "Um acervo reúne apenas objetos de túmulos ricos. Que escolha amplia o estudo da vida cotidiana de outros grupos?",
+      "alternativas": {
+        "A": "Reunir mais joias dos mesmos túmulos estudados.",
+        "B": "Fotografar novamente as máscaras mais valiosas.",
+        "C": "Selecionar só inscrições com títulos de governantes.",
+        "D": "Examinar utensílios de moradias de vários bairros."
+      },
+      "correta": "D",
+      "comentario": "Identifique quem está representado na coleção. Objetos domésticos de diferentes áreas ampliam a variedade de experiências estudadas."
+    }
+  ]
+}

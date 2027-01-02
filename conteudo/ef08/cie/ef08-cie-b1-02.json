@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef08-cie-b1-02",
+  "serie": "ef08",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Circuitos elétricos básicos, corrente e potência",
+  "subtitulo": "Siga o caminho da corrente em desenhos de pilhas e lâmpadas.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08CI02",
+      "titulo_aluno": "Caminhos da corrente",
+      "descricao_aluno": "Compare ligações em série e em paralelo."
+    },
+    {
+      "codigo": "EF08CI03",
+      "titulo_aluno": "Transformações de energia",
+      "descricao_aluno": "Relacione aparelhos às formas de energia que produzem."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Um caminho de ida e volta",
+      "html": "<p>Imagine dois fios ligando os polos de uma pilha aos dois contatos de uma lâmpada adequada. O caminho fechado permite o movimento organizado de cargas, a <strong>corrente</strong>.</p><p>Um interruptor aberto interrompe esse caminho. Estude os esquemas no papel ou em simulador. Nunca faça testes em tomadas.</p>",
+      "guarde": "A corrente precisa de um caminho fechado através do aparelho."
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma trilha ou várias?",
+      "html": "<p>Em série, a corrente passa por uma lâmpada e depois pela outra. Uma interrupção corta o único percurso.</p><p>Em paralelo, cada ramo liga os mesmos dois pontos. Abrir apenas um ramo pode deixar o outro funcionando.</p>",
+      "guarde": "Nos desenhos, siga cada caminho completo entre os polos.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Pilha representada por barras desiguais e duas lâmpadas em série ou em ramos paralelos\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"81\" y=\"23\" text-anchor=\"middle\">Série</text><text x=\"252\" y=\"23\" text-anchor=\"middle\">Paralelo</text><g stroke=\"#135c61\" stroke-width=\"3\" fill=\"none\"><path d=\"M73 45H16V139H146V45H89M73 31V59M89 37V53M244 45H188V139H318V45H260M244 31V59M260 37V53M188 89H318\"/><g transform=\"translate(48 139)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g><g transform=\"translate(112 139)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g><g transform=\"translate(253 89)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g><g transform=\"translate(253 139)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g></g></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Para onde vai a energia?",
+      "html": "<p>O ventilador movimenta o ar, a lâmpada ilumina e o ferro aquece. Parte da energia também pode se transformar em som ou calor indesejado.</p><p>A potência mede a energia transformada por tempo. Um watt corresponde a um joule por segundo. A 5 W constantes, em 3 s são 15 J.</p>",
+      "guarde": "Para potência constante em watts, multiplique pelos segundos para obter joules."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Use o lápis",
+      "texto": "Trace um percurso sem saltar interrupções."
+    },
+    {
+      "titulo": "Localize o corte",
+      "texto": "Veja se o ponto aberto é comum a todos os ramos."
+    },
+    {
+      "titulo": "Olhe a função",
+      "texto": "Distinga a transformação principal das demais."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08CI02",
+      "enunciado": "O que o interruptor aberto faz em um circuito simples de uma lâmpada?",
+      "alternativas": {
+        "A": "Interrompe o caminho",
+        "B": "Aumenta a carga da pilha",
+        "C": "Produz mais corrente",
+        "D": "Duplica os contatos"
+      },
+      "correta": "A",
+      "comentario": "A abertura separa os contatos. Sem percurso completo a corrente deixa de circular."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08CI02",
+      "enunciado": "Qual peça fornece energia elétrica a uma lanterna comum a pilhas?",
+      "alternativas": {
+        "A": "Interruptor",
+        "B": "Pilha",
+        "C": "Refletor",
+        "D": "Lente"
+      },
+      "correta": "B",
+      "comentario": "A pilha transforma energia química e fornece energia ao circuito."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08CI02",
+      "enunciado": "Que termo indica movimento organizado de cargas?",
+      "alternativas": {
+        "A": "Potência térmica",
+        "B": "Energia luminosa",
+        "C": "Resistência elétrica",
+        "D": "Corrente elétrica"
+      },
+      "correta": "D",
+      "comentario": "Observe o que se move. O fluxo organizado de cargas constitui corrente elétrica."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08CI03",
+      "enunciado": "Qual transformação é a principal em um ferro de passar?",
+      "alternativas": {
+        "A": "Elétrica em térmica",
+        "B": "Elétrica em sonora",
+        "C": "Térmica em elétrica",
+        "D": "Elétrica em luminosa"
+      },
+      "correta": "A",
+      "comentario": "O objetivo é aquecer a base. Ela recebe energia elétrica e transfere calor à roupa."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08CI03",
+      "enunciado": "Que grandeza é indicada por 40 W?",
+      "alternativas": {
+        "A": "Tempo",
+        "B": "Potência",
+        "C": "Corrente",
+        "D": "Distância"
+      },
+      "correta": "B",
+      "comentario": "O símbolo W representa watt. Ele informa quantos joules são transformados por segundo."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08CI02",
+      "enunciado": "Duas lâmpadas em série estão acesas. Uma delas é retirada. O que ocorre com a outra?",
+      "alternativas": {
+        "A": "Apaga",
+        "B": "Pisca regularmente",
+        "C": "Mantém o brilho",
+        "D": "Fica mais brilhante"
+      },
+      "correta": "A",
+      "comentario": "Ao retirar uma lâmpada, abre-se o único caminho disponível para as duas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08CI02",
+      "enunciado": "Em paralelo, abre-se só o interruptor de um dos dois ramos. Com pilha ideal, quantas lâmpadas seguem acesas se havia uma por ramo?",
+      "alternativas": {
+        "A": "Duas",
+        "B": "Nenhuma",
+        "C": "Uma",
+        "D": "Três"
+      },
+      "correta": "C",
+      "comentario": "Trace o percurso do outro ramo. Ele permanece ligado aos dois polos."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08CI03",
+      "enunciado": "Quantos joules um motor de 12 W constantes recebe em 5 segundos?",
+      "alternativas": {
+        "A": "17 J",
+        "B": "60 J",
+        "C": "7 J",
+        "D": "2,4 J"
+      },
+      "correta": "B",
+      "comentario": "São 12 joules a cada segundo. Em cinco segundos, multiplique 12 por 5."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08CI03",
+      "enunciado": "Um ventilador ligado esquenta um pouco. Qual explicação combina com sua função?",
+      "alternativas": {
+        "A": "Converte calor apenas em luz.",
+        "B": "Transforma som em eletricidade.",
+        "C": "Produz movimento e também calor.",
+        "D": "Usa o vento para recarregar a rede."
+      },
+      "correta": "C",
+      "comentario": "O motor gira as pás. Parte da energia elétrica também aquece os componentes."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08CI02",
+      "enunciado": "Uma lâmpada adequada tem seus dois contatos ligados ao mesmo polo da única pilha. Por que não acende?",
+      "alternativas": {
+        "A": "O fio precisa emitir luz.",
+        "B": "Falta ligação com o outro polo.",
+        "C": "Os dois fios devem ser mais longos.",
+        "D": "A pilha precisa de outro interruptor."
+      },
+      "correta": "B",
+      "comentario": "Os contatos estão no mesmo potencial. Falta um percurso pela lâmpada entre polos diferentes."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08CI03",
+      "enunciado": "Qual aparelho prioriza a mesma transformação de uma torradeira elétrica?",
+      "alternativas": {
+        "A": "Caixa de som",
+        "B": "Ventilador",
+        "C": "Luminária",
+        "D": "Chaleira elétrica"
+      },
+      "correta": "D",
+      "comentario": "A torradeira aquece o pão. A chaleira também usa eletricidade principalmente para aquecer."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08CI02",
+      "enunciado": "Duas lâmpadas em paralelo apagam juntas quando se abre uma chave. Onde ela pode estar para cortar os dois caminhos?",
+      "alternativas": {
+        "A": "No trecho comum antes da divisão",
+        "B": "Só no ramo da primeira lâmpada",
+        "C": "Só no ramo da segunda lâmpada",
+        "D": "Em um terceiro ramo independente"
+      },
+      "correta": "A",
+      "comentario": "Siga os dois percursos. Ambos passam pelo trecho comum, onde uma abertura interrompe toda a alimentação."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08CI03",
+      "enunciado": "Uma lâmpada de 8 W fica ligada por 9 s e outra de 12 W por 6 s. Compare a energia recebida.",
+      "alternativas": {
+        "A": "A primeira recebe 24 J a mais.",
+        "B": "A segunda recebe 36 J a mais.",
+        "C": "Ambas recebem 72 J.",
+        "D": "Ambas recebem 96 J."
+      },
+      "correta": "C",
+      "comentario": "Calcule separadamente 8 × 9 e 12 × 6. A maior potência é compensada pelo menor tempo."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08CI02",
+      "enunciado": "No simulador, A está em série com um conjunto de B e C em paralelo. Se apenas B for retirada, quais podem continuar acesas?",
+      "alternativas": {
+        "A": "Só C",
+        "B": "Só A",
+        "C": "Nenhuma",
+        "D": "A e C"
+      },
+      "correta": "D",
+      "comentario": "Ignore o ramo aberto de B. Ainda há um percurso fechado que passa por A e C."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08CI03",
+      "enunciado": "Um motor recebe 100 J em 4 s. Desses, 80 J viram movimento. Qual é a potência média associada às demais transformações?",
+      "alternativas": {
+        "A": "20 W",
+        "B": "25 W",
+        "C": "45 W",
+        "D": "5 W"
+      },
+      "correta": "D",
+      "comentario": "Restam 100 − 80 = 20 J. Divida pelos quatro segundos para obter 5 W."
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-cie-b1-03",
+  "serie": "ef08",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Consumo de energia elétrica em kWh e economia em casa",
+  "subtitulo": "Leia a etiqueta dos aparelhos e estime o gasto do mês.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08CI04",
+      "titulo_aluno": "Conta de luz",
+      "descricao_aluno": "Estime o consumo a partir da potência e do tempo de funcionamento."
+    }
+  ],
+  "prereqs": [
+    "ef08-cie-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Da etiqueta à conta",
+      "html": "<p>Uma TV de 100 W funcionando nessa potência por 2 horas consome 200 Wh. Divida por mil para obter 0,2 <strong>kWh</strong>.</p><p>O quilowatt indica potência. O quilowatt-hora mede energia e aparece na conta de luz.</p>",
+      "guarde": "Use potência em kW vezes tempo em horas para calcular kWh."
+    },
+    {
+      "id": "t2",
+      "titulo": "Acertando o relógio",
+      "html": "<p>Quinze minutos correspondem a 15/60 de hora, ou 0,25 h. Um aparelho de 4 kW ligado por esse tempo usa 1 kWh.</p><p>Em 30 dias iguais, seriam 30 kWh. Se o aparelho liga e desliga sozinho, considere o tempo efetivo ou use a energia medida.</p>",
+      "guarde": "Compare aparelhos pelo consumo no mesmo período.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Exemplo mensal em quilowatts-hora de quatro aparelhos com diferentes tempos de uso\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Consumo mensal fictício (kWh)</text><text x=\"51\" y=\"52\" text-anchor=\"middle\">Chuveiro</text><rect x=\"103\" y=\"35\" width=\"180\" height=\"21\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"308\" y=\"52\" text-anchor=\"middle\">36</text><text x=\"51\" y=\"84\" text-anchor=\"middle\">Geladeira</text><rect x=\"103\" y=\"67\" width=\"150\" height=\"21\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"308\" y=\"84\" text-anchor=\"middle\">30</text><text x=\"51\" y=\"116\" text-anchor=\"middle\">Ventilador</text><rect x=\"103\" y=\"99\" width=\"90\" height=\"21\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"308\" y=\"116\" text-anchor=\"middle\">18</text><text x=\"51\" y=\"148\" text-anchor=\"middle\">TV</text><rect x=\"103\" y=\"131\" width=\"60\" height=\"21\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"308\" y=\"148\" text-anchor=\"middle\">12</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Quanto custa mudar um hábito?",
+      "html": "<p>Com tarifa hipotética de R$ 0,90 por kWh, poupar 10 kWh reduz em R$ 9 a parcela proporcional ao consumo.</p><p>A conta pode incluir cobranças adicionais. Para estimar a economia, calcule a diferença de consumo e multiplique pela tarifa.</p>",
+      "guarde": "Use valores medidos ou deixe claras as hipóteses da estimativa."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Converta antes",
+      "texto": "Divida watts por mil para obter quilowatts."
+    },
+    {
+      "titulo": "Some os usos",
+      "texto": "Multiplique o tempo diário pelo número de dias."
+    },
+    {
+      "titulo": "Compare cenários",
+      "texto": "Desconte o consumo novo do antigo."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08CI04",
+      "enunciado": "Quantos kW são 500 W?",
+      "alternativas": {
+        "A": "5",
+        "B": "50",
+        "C": "0,05",
+        "D": "0,5"
+      },
+      "correta": "D",
+      "comentario": "Divida 500 por 1 000. Meio quilowatt corresponde a 500 watts."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08CI04",
+      "enunciado": "Qual unidade indica energia consumida?",
+      "alternativas": {
+        "A": "kW",
+        "B": "W",
+        "C": "min",
+        "D": "kWh"
+      },
+      "correta": "D",
+      "comentario": "Multiplicar potência pelo tempo resulta em energia. A unidade kWh inclui os dois fatores."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08CI04",
+      "enunciado": "Quanto vale meia hora em minutos?",
+      "alternativas": {
+        "A": "50",
+        "B": "60",
+        "C": "30",
+        "D": "15"
+      },
+      "correta": "C",
+      "comentario": "Uma hora tem 60 minutos. Divida esse tempo por dois."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08CI04",
+      "enunciado": "Qual o consumo de 2 kW constantes por 3 h?",
+      "alternativas": {
+        "A": "5 kWh",
+        "B": "1,5 kWh",
+        "C": "6 kWh",
+        "D": "0,6 kWh"
+      },
+      "correta": "C",
+      "comentario": "Cada hora acrescenta 2 kWh. Em três horas são 2 × 3."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08CI04",
+      "enunciado": "Qual dado falta para estimar a energia de uma lâmpada de potência constante conhecida?",
+      "alternativas": {
+        "A": "Cor da parede",
+        "B": "Duração do uso",
+        "C": "Altura do teto",
+        "D": "Formato do bocal"
+      },
+      "correta": "B",
+      "comentario": "A potência indica o ritmo de consumo. Multiplique pelo tempo em que a lâmpada fica ligada."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08CI04",
+      "enunciado": "Um ventilador de 80 W funciona 5 h. Quanto consome?",
+      "alternativas": {
+        "A": "0,4 kWh",
+        "B": "4 kWh",
+        "C": "0,04 kWh",
+        "D": "40 kWh"
+      },
+      "correta": "A",
+      "comentario": "Converta 80 W em 0,08 kW. Multiplique por 5 horas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08CI04",
+      "enunciado": "Um chuveiro de 6 kW funciona por 10 minutos. Qual o consumo?",
+      "alternativas": {
+        "A": "0,6 kWh",
+        "B": "1 kWh",
+        "C": "6 kWh",
+        "D": "0,1 kWh"
+      },
+      "correta": "B",
+      "comentario": "Dez minutos são 1/6 de hora. Multiplique 6 por 1/6."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08CI04",
+      "enunciado": "Uma TV de 100 W funciona 4 h por dia durante 30 dias. Qual o consumo?",
+      "alternativas": {
+        "A": "120 kWh",
+        "B": "1,2 kWh",
+        "C": "12 kWh",
+        "D": "40 kWh"
+      },
+      "correta": "C",
+      "comentario": "A TV funciona 120 h no período. Multiplique por 0,1 kW."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08CI04",
+      "enunciado": "Quanto custam 25 kWh a R$ 0,80 por kWh, sem adicionais?",
+      "alternativas": {
+        "A": "R$ 20",
+        "B": "R$ 25,80",
+        "C": "R$ 31,25",
+        "D": "R$ 2"
+      },
+      "correta": "A",
+      "comentario": "Multiplique as 25 unidades por 80 centavos. São 2 000 centavos."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08CI04",
+      "enunciado": "Quatro lâmpadas de 10 W ficam acesas juntas por 5 h. Quanto consomem?",
+      "alternativas": {
+        "A": "0,05 kWh",
+        "B": "0,2 kWh",
+        "C": "2 kWh",
+        "D": "0,4 kWh"
+      },
+      "correta": "B",
+      "comentario": "Some as potências para obter 40 W. Em 5 h são 200 Wh, ou 0,2 kWh."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08CI04",
+      "enunciado": "Um aparelho usa 3 kWh em 6 h a potência constante. Qual é essa potência?",
+      "alternativas": {
+        "A": "2 000 W",
+        "B": "500 W",
+        "C": "180 W",
+        "D": "50 W"
+      },
+      "correta": "B",
+      "comentario": "Divida 3 kWh por 6 h para achar 0,5 kW. Multiplique por mil."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08CI04",
+      "enunciado": "Reduzir o banho diário de 12 para 8 minutos, com 6 kW, poupa quanto em 30 dias?",
+      "alternativas": {
+        "A": "24 kWh",
+        "B": "7,2 kWh",
+        "C": "18 kWh",
+        "D": "12 kWh"
+      },
+      "correta": "D",
+      "comentario": "São 4 minutos poupados por dia. Em 30 dias, 120 minutos equivalem a 2 h. Multiplique por 6."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08CI04",
+      "enunciado": "A usa 50 W por 8 h e B usa 150 W por 2 h. Quem consome mais e quanto a mais?",
+      "alternativas": {
+        "A": "A, 0,1 kWh",
+        "B": "B, 0,1 kWh",
+        "C": "A, 0,3 kWh",
+        "D": "B, 0,2 kWh"
+      },
+      "correta": "A",
+      "comentario": "A usa 400 Wh e B usa 300 Wh. A diferença de 100 Wh equivale a 0,1 kWh."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08CI04",
+      "enunciado": "Um motor de 200 W funciona 15 minutos por hora durante 24 h. Qual o consumo diário?",
+      "alternativas": {
+        "A": "1,2 kWh",
+        "B": "4,8 kWh",
+        "C": "0,72 kWh",
+        "D": "3,6 kWh"
+      },
+      "correta": "A",
+      "comentario": "O motor atua em um quarto de cada hora, totalizando 6 h. Multiplique 0,2 por 6."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08CI04",
+      "enunciado": "Cinco lâmpadas de 20 W são trocadas por cinco de 8 W, com a mesma iluminação por 100 h. A R$ 0,90 por kWh, quanto se poupa?",
+      "alternativas": {
+        "A": "R$ 9,00",
+        "B": "R$ 3,60",
+        "C": "R$ 5,40",
+        "D": "R$ 1,08"
+      },
+      "correta": "C",
+      "comentario": "Cada troca poupa 12 W. Juntas poupam 60 W durante 100 h, ou 6 kWh. Calcule 6 × 0,90."
+    }
+  ]
+}

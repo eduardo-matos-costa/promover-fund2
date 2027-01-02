@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-ing-b1-02",
+  "serie": "ef07",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Simple Past: verbos irregulares e biografias curtas",
+  "subtitulo": "Leia minibiografias de personagens fictícios e reconheça verbos que mudam no passado.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07LI04",
+      "titulo_aluno": "Histórias de vida",
+      "descricao_aluno": "Identificar contexto e acontecimentos em relatos biográficos e falas transcritas."
+    },
+    {
+      "codigo": "EF07LI16",
+      "titulo_aluno": "Passado irregular",
+      "descricao_aluno": "Relacionar formas irregulares do passado a seus verbos de origem."
+    }
+  ],
+  "prereqs": [
+    "ef07-ing-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O que mudou no verbo?",
+      "html": "<p>Em “Nina went to Recife”, Nina foi ao Recife. Went é o passado de go. Em “She wrote a song”, ela escreveu uma canção. Wrote vem de write.</p><p>Certos verbos mudam bastante. Outros mantêm a escrita, como put em “Yesterday, she put the book on the table”.</p>",
+      "guarde": "Aprenda cada par dentro de uma frase curta.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Dez pares de verbos em inglês na forma básica e no passado\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#ffedc8\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">go → went</text></g><g transform=\"translate(170 0)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#d5eeeb\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">write → wrote</text></g><g transform=\"translate(0 33)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#ffedc8\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">begin → began</text></g><g transform=\"translate(170 33)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#d5eeeb\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">win → won</text></g><g transform=\"translate(0 66)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#ffedc8\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">meet → met</text></g><g transform=\"translate(170 66)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#d5eeeb\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">have → had</text></g><g transform=\"translate(0 99)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#ffedc8\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">take → took</text></g><g transform=\"translate(170 99)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#d5eeeb\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">make → made</text></g><g transform=\"translate(0 132)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#ffedc8\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">give → gave</text></g><g transform=\"translate(170 132)\"><rect width=\"166\" height=\"30\" rx=\"6\" fill=\"#d5eeeb\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">see → saw</text></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma história em três datas",
+      "html": "<p>“Nina was born in 2001. She began piano lessons in 2010. In 2022, she won a music prize.” Nina nasceu em 2001, começou aulas de piano em 2010 e ganhou um prêmio em 2022.</p><p>Was born indica nascimento. Com sujeito plural, use were born. Began vem de begin e won vem de win.</p>",
+      "guarde": "Ligue cada data à ação antes de resumir a vida da personagem."
+    },
+    {
+      "id": "t3",
+      "titulo": "A voz da personagem",
+      "html": "<p>Em uma entrevista, Nina conta “I met my teacher at school”. Ao narrar a história dela, escreva “She met her teacher at school”. Met é o passado de meet.</p><p>Para perguntar se ela conheceu a professora na escola, use “Did she meet her teacher at school?”. A forma básica volta depois de did.</p>",
+      "guarde": "Ao trocar quem conta a história, confira os pronomes e preserve os acontecimentos."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Faça cartões",
+      "texto": "Escreva go de um lado e went com uma frase do outro."
+    },
+    {
+      "titulo": "Localize a voz",
+      "texto": "Procure quem fala antes de interpretar I e my."
+    },
+    {
+      "titulo": "Evite adivinhar",
+      "texto": "Uma data de nascimento sem dia e mês pode não bastar para saber a idade exata em um evento."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07LI16",
+      "enunciado": "Qual é o passado de go?",
+      "alternativas": {
+        "A": "won",
+        "B": "got",
+        "C": "went",
+        "D": "gave"
+      },
+      "correta": "C",
+      "comentario": "Go indica ir. Em uma ação concluída, como ir à escola ontem, use went."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07LI04",
+      "enunciado": "“Eva was born in 2011.” Que fato é apresentado?",
+      "alternativas": {
+        "A": "Nascimento",
+        "B": "Formatura",
+        "C": "Mudança de cidade",
+        "D": "Primeiro emprego"
+      },
+      "correta": "A",
+      "comentario": "Was born significa nasceu. O ano informa quando Eva nasceu."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07LI16",
+      "enunciado": "Em “He wrote a book”, qual verbo está na forma básica correspondente a wrote?",
+      "alternativas": {
+        "A": "read",
+        "B": "write",
+        "C": "win",
+        "D": "work"
+      },
+      "correta": "B",
+      "comentario": "Wrote significa escreveu. Para voltar à forma básica, use write, escrever."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07LI04",
+      "enunciado": "“Ben won a prize.” Qual foi a conquista de Ben?",
+      "alternativas": {
+        "A": "Comprou um livro",
+        "B": "Escreveu uma carta",
+        "C": "Conheceu um artista",
+        "D": "Ganhou um prêmio"
+      },
+      "correta": "D",
+      "comentario": "Won é o passado de win. A expressão a prize indica o que Ben ganhou."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07LI16",
+      "enunciado": "Complete “The twins ___ born in May”.",
+      "alternativas": {
+        "A": "was",
+        "B": "is",
+        "C": "am",
+        "D": "were"
+      },
+      "correta": "D",
+      "comentario": "The twins indica duas pessoas. Para falar do nascimento das duas, use were born."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07LI04",
+      "enunciado": "“In 2018, I met my coach in Sobral.” Na transcrição, o que Sobral indica?",
+      "alternativas": {
+        "A": "Onde ocorreu o encontro",
+        "B": "Quando começou o treino",
+        "C": "Quem era o treinador",
+        "D": "Qual esporte foi praticado"
+      },
+      "correta": "A",
+      "comentario": "In 2018 indica tempo. In Sobral informa o lugar onde a pessoa conheceu o treinador."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "Como perguntar no passado se Nina escreveu uma canção?",
+      "alternativas": {
+        "A": "Did Nina wrote a song?",
+        "B": "Did Nina write a song?",
+        "C": "Does Nina write a song?",
+        "D": "Is Nina writing a song?"
+      },
+      "correta": "B",
+      "comentario": "O passado está marcado em did. Use write depois do sujeito Nina."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07LI04",
+      "enunciado": "“Leo began dance lessons in 2015. He won a contest in 2019.” Quanto tempo separa os anos citados?",
+      "alternativas": {
+        "A": "Três anos",
+        "B": "Cinco anos",
+        "C": "Quatro anos",
+        "D": "Nove anos"
+      },
+      "correta": "C",
+      "comentario": "Associe 2015 ao começo das aulas e 2019 à vitória. A diferença entre os anos é quatro."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "Qual frase diz que a personagem não foi à capital ontem?",
+      "alternativas": {
+        "A": "She didn’t go to the capital yesterday.",
+        "B": "She didn’t went to the capital yesterday.",
+        "C": "She went to the capital yesterday.",
+        "D": "She doesn’t go to the capital on Fridays."
+      },
+      "correta": "A",
+      "comentario": "Para negar a ida no passado, use didn’t. A forma básica de went é go."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07LI04",
+      "enunciado": "“Interviewer: Where did you grow up? Iara: In a small town near Fortaleza.” O que se sabe sobre Iara?",
+      "alternativas": {
+        "A": "Nasceu no centro de Fortaleza.",
+        "B": "Mudou-se ontem para outra capital.",
+        "C": "Trabalhou numa escola em Fortaleza.",
+        "D": "Cresceu numa cidade pequena perto de Fortaleza."
+      },
+      "correta": "D",
+      "comentario": "Grow up significa crescer. A resposta situa a infância perto de Fortaleza, sem especificar o local de nascimento."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "“Léo had a bike and took it to school.” Quais formas básicas correspondem a had e took, nessa ordem?",
+      "alternativas": {
+        "A": "take e have",
+        "B": "have e take",
+        "C": "hear e teach",
+        "D": "hold e talk"
+      },
+      "correta": "B",
+      "comentario": "Had indica que Léo tinha uma bicicleta. Took indica que ele a levou. Os verbos são have e take."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07LI04",
+      "enunciado": "“Before she won the prize in 2021, Isa wrote her first book in 2018. She began writing in 2012.” Qual sequência vai do fato mais antigo ao mais recente?",
+      "alternativas": {
+        "A": "Ganhou o prêmio, escreveu o livro, começou a escrever",
+        "B": "Escreveu o livro, começou a escrever, ganhou o prêmio",
+        "C": "Começou a escrever, escreveu o livro, ganhou o prêmio",
+        "D": "Começou a escrever, ganhou o prêmio, escreveu o livro"
+      },
+      "correta": "C",
+      "comentario": "Ordene as datas em vez de seguir a ordem das frases. Em 2012 veio o início, em 2018 o livro e em 2021 o prêmio."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07LI16",
+      "enunciado": "Lia disse “I made my first film in 2020”. Como um colega relata o mesmo fato em terceira pessoa?",
+      "alternativas": {
+        "A": "She made my first film in 2020.",
+        "B": "She made her first film in 2020.",
+        "C": "I made her first film in 2020.",
+        "D": "She makes her first film in 2020."
+      },
+      "correta": "B",
+      "comentario": "Troque I por she e my por her para manter Lia como autora. Preserve made, passado de make."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07LI04",
+      "enunciado": "“Ravi was born in 2008. He gave his first concert in 2020.” Sem mês nem dia, o que se pode afirmar sobre a idade no concerto?",
+      "alternativas": {
+        "A": "Tinha 11 ou 12 anos.",
+        "B": "Tinha exatamente 12 anos.",
+        "C": "Tinha 12 ou 13 anos.",
+        "D": "Tinha exatamente 11 anos."
+      },
+      "correta": "A",
+      "comentario": "A diferença dos anos é 12. Se o concerto veio antes do aniversário de 2020, Ravi ainda tinha 11 anos."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07LI16",
+      "enunciado": "“Did Jo see the show?” A biografia diz “Jo went to the theater but left before the show began”. Qual resposta combina com o texto?",
+      "alternativas": {
+        "A": "Yes, Jo saw the whole show.",
+        "B": "No, Jo never went to the theater.",
+        "C": "No, Jo left before it began.",
+        "D": "Yes, Jo stayed until the end."
+      },
+      "correta": "C",
+      "comentario": "Went confirma a ida ao teatro. Left before the show began informa que Jo saiu antes de o espetáculo começar."
+    }
+  ]
+}

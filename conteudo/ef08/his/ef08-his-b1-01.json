@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-his-b1-01",
+  "serie": "ef08",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Iluminismo e crítica ao Antigo Regime",
+  "subtitulo": "Explore disputas sobre autoridade, liberdade e privilégios na Europa do século XVIII.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08HI01",
+      "titulo_aluno": "Poder e direitos",
+      "descricao_aluno": "Compare críticas iluministas às formas de poder do Antigo Regime."
+    }
+  ],
+  "prereqs": [
+    "ef07-his-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quem podia decidir?",
+      "html": "<p>Em muitas monarquias europeias do Antigo Regime, o rei concentrava decisões. Mesmo reis absolutistas negociavam com grupos poderosos.</p><p>Na França, clero e nobreza tinham privilégios ligados ao nascimento ou à posição social. O restante da população formava um grupo muito diverso.</p>",
+      "guarde": "Um privilégio de ordem dependia do grupo social reconhecido pela lei."
+    },
+    {
+      "id": "t2",
+      "titulo": "O debate das Luzes",
+      "html": "<p>Pensadores iluministas valorizavam a razão e o exame crítico. Livros, cartas e encontros ajudaram ideias diferentes a circular.</p><p>Montesquieu discutiu limites entre poderes. Voltaire defendeu a tolerância religiosa. Rousseau associou a soberania ao povo.</p>",
+      "guarde": "Os iluministas compartilhavam debates, mas discordavam sobre como governar.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Concentração de decisões e privilégios comparados com limites ao poder e igualdade jurídica\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Monarquia absolutista</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Poder concentrado • privilégios</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Propostas iluministas</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Limites ao poder • igualdade jurídica</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Liberdade para quem?",
+      "html": "<p>Ideias liberais defendiam direitos individuais e limites ao governo. Na economia, críticos de monopólios defendiam maior liberdade de comércio.</p><p>Mulheres, pessoas escravizadas e outros grupos enfrentavam exclusões. Eles também mobilizaram a linguagem dos direitos para contestá-las.</p>",
+      "guarde": "Compare o direito anunciado com quem podia exercê-lo."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Separe os poderes",
+      "texto": "Pergunte quem cria, executa e julga as leis."
+    },
+    {
+      "titulo": "Leia a fonte",
+      "texto": "Identifique quem fala e qual privilégio está em debate."
+    },
+    {
+      "titulo": "Teste o alcance",
+      "texto": "Busque grupos ausentes das decisões."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08HI01",
+      "enunciado": "Que prática expressa o uso crítico da razão?",
+      "alternativas": {
+        "A": "Repetir uma tradição",
+        "B": "Aceitar pela origem",
+        "C": "Obedecer pelo título",
+        "D": "Examinar argumentos"
+      },
+      "correta": "D",
+      "comentario": "Investigue por que uma afirmação seria válida. Examinar razões permite questionar até autoridades."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08HI01",
+      "enunciado": "O que caracteriza o absolutismo monárquico?",
+      "alternativas": {
+        "A": "Eleição direta dos juízes",
+        "B": "Governo por assembleias locais",
+        "C": "Concentração de poder no rei",
+        "D": "Divisão igual entre cidadãos"
+      },
+      "correta": "C",
+      "comentario": "Observe quem concentra as decisões. No absolutismo, a autoridade real ganha destaque."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08HI01",
+      "enunciado": "Que exemplo mostra privilégio de nascimento?",
+      "alternativas": {
+        "A": "Pagamento por serviço feito",
+        "B": "Prêmio por texto escolhido",
+        "C": "Isenção por linhagem nobre",
+        "D": "Salário por hora trabalhada"
+      },
+      "correta": "C",
+      "comentario": "A linhagem liga a vantagem à família de origem. Os outros casos dependem de uma atividade."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08HI01",
+      "enunciado": "Que atitude expressa a tolerância defendida por Voltaire?",
+      "alternativas": {
+        "A": "Permitir cultos distintos",
+        "B": "Punir mudanças de crença",
+        "C": "Impor uma religião oficial exclusiva",
+        "D": "Proibir reuniões de outra fé"
+      },
+      "correta": "A",
+      "comentario": "Voltaire criticou perseguições por crença. Tolerar inclui permitir convicções diferentes."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08HI01",
+      "enunciado": "Em que século se intensificaram os debates das Luzes na França?",
+      "alternativas": {
+        "A": "XVI",
+        "B": "XVIII",
+        "C": "XIV",
+        "D": "XX"
+      },
+      "correta": "B",
+      "comentario": "Situe os debates nos anos 1700. A maior parte desses anos integra o século XVIII."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08HI01",
+      "enunciado": "Um governante cria leis e julga sozinho quem as viola. Que medida enfrenta esse acúmulo?",
+      "alternativas": {
+        "A": "Ampliar a guarda real",
+        "B": "Dar autonomia aos tribunais",
+        "C": "Herdar o cargo de juiz",
+        "D": "Restringir a defesa dos réus"
+      },
+      "correta": "B",
+      "comentario": "Separe a criação das regras do julgamento. Juízes autônomos podem limitar abusos."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08HI01",
+      "enunciado": "Qual proposta se aproxima da soberania popular em Rousseau?",
+      "alternativas": {
+        "A": "O poder legítimo vem do povo.",
+        "B": "O trono pertence a uma família.",
+        "C": "A riqueza define toda autoridade.",
+        "D": "A origem divina basta para governar."
+      },
+      "correta": "A",
+      "comentario": "Identifique a fonte da autoridade. A soberania popular atribui ao povo a decisão coletiva."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08HI01",
+      "enunciado": "Um edital reserva cargos a nobres. Qual crítica usa a igualdade jurídica?",
+      "alternativas": {
+        "A": "Aplicar critérios comuns a todos",
+        "B": "Trocar a família favorecida",
+        "C": "Criar vagas exclusivas do clero",
+        "D": "Vender os cargos aos nobres"
+      },
+      "correta": "A",
+      "comentario": "O edital distingue candidatos por origem. Critérios comuns retiram essa barreira legal."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08HI01",
+      "enunciado": "Um porto só aceita navios de uma companhia autorizada. Que reforma liberal combate esse monopólio?",
+      "alternativas": {
+        "A": "Elevar o preço da autorização única",
+        "B": "Herdar a exclusividade comercial",
+        "C": "Transferir a licença a outro favorito",
+        "D": "Abrir o comércio a concorrentes"
+      },
+      "correta": "D",
+      "comentario": "O privilégio impede a concorrência. Permitir novos comerciantes rompe a exclusividade."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08HI01",
+      "enunciado": "Por que um livro proibido encontrado em várias cidades interessa ao historiador?",
+      "alternativas": {
+        "A": "Sugere circulação apesar da censura.",
+        "B": "Prova leitura por toda a população.",
+        "C": "Demonstra ausência de fiscalização.",
+        "D": "Confirma apoio unânime às ideias."
+      },
+      "correta": "A",
+      "comentario": "A presença em vários locais indica circulação. Ela não mede quantas pessoas leram ou concordaram."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08HI01",
+      "enunciado": "Um rei promove escolas, mas conserva decisões políticas. Qual leitura cabe?",
+      "alternativas": {
+        "A": "Soberania popular já implantada",
+        "B": "Reforma cultural com poder concentrado",
+        "C": "Extinção das autoridades reais",
+        "D": "Igualdade eleitoral estabelecida"
+      },
+      "correta": "B",
+      "comentario": "Analise educação e governo separadamente. Uma reforma escolar pode coexistir com a concentração política."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08HI01",
+      "enunciado": "Uma carta proclama liberdade de opinião e exige licença real para criticar ministros. Qual tensão aparece?",
+      "alternativas": {
+        "A": "A licença garante independência da crítica.",
+        "B": "O texto elimina o controle do governo.",
+        "C": "A liberdade torna a licença desnecessária na prática.",
+        "D": "O governo controla críticas a seus ministros."
+      },
+      "correta": "D",
+      "comentario": "A exigência dá ao governo poder de bloquear críticas dirigidas a ele. Isso limita a liberdade anunciada."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08HI01",
+      "enunciado": "Um panfleto defende direitos universais, mas uma lei exclui mulheres do voto. Como comparar as fontes?",
+      "alternativas": {
+        "A": "Usar o panfleto como prova de voto feminino",
+        "B": "Tomar a lei como prova de consenso social",
+        "C": "Descartar o panfleto por ser uma proposta",
+        "D": "Distinguir o ideal da participação efetiva"
+      },
+      "correta": "D",
+      "comentario": "O panfleto anuncia um princípio. A lei mostra um limite concreto à participação política."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08HI01",
+      "enunciado": "Dois autores combatem a censura. Só um defende república. O que é possível concluir?",
+      "alternativas": {
+        "A": "Compartilham um projeto republicano completo.",
+        "B": "Defendem a mesma forma de monarquia.",
+        "C": "Concordam numa liberdade e divergem no regime.",
+        "D": "Discordam sobre a liberdade de publicar."
+      },
+      "correta": "C",
+      "comentario": "Separe as duas questões. A oposição à censura é comum, mas a escolha do regime varia."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08HI01",
+      "enunciado": "Uma vila elimina isenções de nobres, mas mantém grande concentração de terras. O que mudou?",
+      "alternativas": {
+        "A": "A distribuição de terras, com isenções mantidas",
+        "B": "A regra fiscal, com desigualdade material persistente",
+        "C": "A propriedade e a renda em igual proporção",
+        "D": "A origem social de todos os proprietários"
+      },
+      "correta": "B",
+      "comentario": "A medida altera impostos. Sem redistribuir terras, ela pode deixar grandes diferenças de riqueza."
+    }
+  ]
+}

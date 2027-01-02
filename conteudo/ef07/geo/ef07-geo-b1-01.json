@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-geo-b1-01",
+  "serie": "ef07",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Formação territorial do Brasil e suas fronteiras",
+  "subtitulo": "Compare mapas de épocas diferentes e descubra quem participou da formação do território brasileiro.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07GE01",
+      "titulo_aluno": "Leitura de mapas",
+      "descricao_aluno": "Questionar imagens que apagam a presença de comunidades no território."
+    },
+    {
+      "codigo": "EF07GE02",
+      "titulo_aluno": "Formação territorial",
+      "descricao_aluno": "Relacionar deslocamentos de pessoas, atividades econômicas e disputas por terras."
+    }
+  ],
+  "prereqs": [
+    "ef06-geo-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Muito antes das linhas",
+      "html": "<p>Antes da colonização, diferentes povos indígenas viviam, circulavam e mantinham redes de troca nas terras que hoje formam o Brasil.</p><p>Um mapa europeu antigo pode mostrar o interior em branco. Isso revela limites do conhecimento ou das escolhas de quem desenhou o mapa.</p>",
+      "guarde": "Uma área sem nomes no mapa podia estar habitada."
+    },
+    {
+      "id": "t2",
+      "titulo": "Dois tratados, dois momentos",
+      "html": "<p>Em 1494, Portugal e Espanha assinaram o Tratado de Tordesilhas. Uma linha imaginária dividia entre as duas Coroas as terras que pretendiam dominar, sem consultar os povos locais.</p><p>Em 1750, o Tratado de Madri considerou a ocupação efetiva na definição de muitos limites. Disputas e negociações continuaram depois dele.</p>",
+      "guarde": "Os limites atuais resultam de várias etapas de negociação e conflito.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Três momentos da formação territorial, de Tordesilhas a novas negociações depois de Madri\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M21 23V144\" stroke=\"#17635b\" stroke-width=\"3\"/><circle cx=\"21\" cy=\"25\" r=\"8\" fill=\"#16665b\"/><text x=\"183\" y=\"31\" text-anchor=\"middle\">1494 • Linha de Tordesilhas</text><circle cx=\"21\" cy=\"81\" r=\"8\" fill=\"#16665b\"/><text x=\"183\" y=\"87\" text-anchor=\"middle\">1750 • Tratado de Madri</text><circle cx=\"21\" cy=\"137\" r=\"8\" fill=\"#16665b\"/><text x=\"183\" y=\"143\" text-anchor=\"middle\">Depois • Novas negociações</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Caminhos para o interior",
+      "html": "<p>No Nordeste colonial, a criação de gado avançou pelo sertão, seguindo também caminhos de rios. Fazendas e povoados cresceram em áreas já usadas por povos indígenas.</p><p>A mineração atraiu pessoas, mercadorias e trabalho forçado para o interior. Esses deslocamentos alteraram rotas e produziram conflitos pelo controle das terras.</p>",
+      "guarde": "Procure quem se deslocou, em quais condições e com quais consequências."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Confira a autoria",
+      "texto": "Procure o nome de quem encomendou o mapa."
+    },
+    {
+      "titulo": "Observe a legenda",
+      "texto": "Diferencie uma linha proposta de um limite reconhecido hoje."
+    },
+    {
+      "titulo": "Escute outras vozes",
+      "texto": "Compare mapas oficiais com relatos de comunidades da região."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07GE02",
+      "enunciado": "Que tratado de 1494 estabeleceu uma linha de divisão entre as pretensões de duas Coroas ibéricas?",
+      "alternativas": {
+        "A": "Madri",
+        "B": "Petrópolis",
+        "C": "Tordesilhas",
+        "D": "Versalhes"
+      },
+      "correta": "C",
+      "comentario": "Associe a data de 1494 à primeira linha estudada. O Tratado de Madri veio séculos depois."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07GE02",
+      "enunciado": "Que reinos assinaram o Tratado de Tordesilhas?",
+      "alternativas": {
+        "A": "Portugal e França",
+        "B": "Espanha e Inglaterra",
+        "C": "França e Inglaterra",
+        "D": "Portugal e Espanha"
+      },
+      "correta": "D",
+      "comentario": "As duas Coroas ibéricas que negociaram a linha eram Portugal e Espanha."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07GE01",
+      "enunciado": "O que informa a legenda de um mapa histórico?",
+      "alternativas": {
+        "A": "A opinião de todos os habitantes",
+        "B": "O sentido dos símbolos usados",
+        "C": "A duração de todas as viagens",
+        "D": "A idade de cada povo do mapa"
+      },
+      "correta": "B",
+      "comentario": "Procure a chave de leitura. A legenda associa símbolos, linhas e cores ao que representam."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07GE02",
+      "enunciado": "Que atividade envolvia deslocar rebanhos pelo sertão nordestino?",
+      "alternativas": {
+        "A": "Pecuária",
+        "B": "Mineração",
+        "C": "Pesca oceânica",
+        "D": "Extração de ouro"
+      },
+      "correta": "A",
+      "comentario": "Rebanhos são grupos de animais criados. A criação de gado é uma atividade pecuária."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07GE01",
+      "enunciado": "O que havia nas terras do atual Brasil antes da chegada dos portugueses?",
+      "alternativas": {
+        "A": "Povos com territórios e redes de troca",
+        "B": "Estados com as fronteiras atuais",
+        "C": "Capitanias portuguesas já instaladas",
+        "D": "Municípios com prefeituras coloniais"
+      },
+      "correta": "A",
+      "comentario": "Os povos indígenas já ocupavam e conectavam diferentes áreas. As divisões administrativas coloniais surgiram depois."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07GE02",
+      "enunciado": "Quantos anos separam Tordesilhas, em 1494, de Madri, em 1750?",
+      "alternativas": {
+        "A": "246",
+        "B": "266",
+        "C": "356",
+        "D": "256"
+      },
+      "correta": "D",
+      "comentario": "Subtraia 1494 de 1750. São 6 anos até 1500 e mais 250 até 1750."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07GE01",
+      "enunciado": "Uma carta antiga mostra apenas o litoral em detalhe. Que hipótese explica o interior em branco?",
+      "alternativas": {
+        "A": "O interior inteiro era uma área sem habitantes.",
+        "B": "O autor possuía poucos dados sobre o interior.",
+        "C": "Todas as aldeias ficavam junto ao oceano.",
+        "D": "O interior não possuía caminhos nem rios."
+      },
+      "correta": "B",
+      "comentario": "Primeiro observe onde se concentram os detalhes. A falta de registro pode refletir o conhecimento limitado do autor."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07GE02",
+      "enunciado": "Por que cursos de rios ajudavam a orientar caminhos de boiadas?",
+      "alternativas": {
+        "A": "Impediam o acesso ao interior do sertão.",
+        "B": "Substituíam toda a alimentação do gado.",
+        "C": "Ofereciam referências e pontos de água.",
+        "D": "Garantiam chuva constante durante o ano."
+      },
+      "correta": "C",
+      "comentario": "Os cursos de água ajudavam na orientação. Onde havia água disponível, os animais também podiam beber."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07GE02",
+      "enunciado": "O que distingue o Tratado de Madri da divisão de Tordesilhas?",
+      "alternativas": {
+        "A": "Manteve apenas a linha original de 1494.",
+        "B": "Considerou a ocupação efetiva de muitas áreas.",
+        "C": "Criou os estados brasileiros de hoje.",
+        "D": "Transferiu todas as terras para Portugal."
+      },
+      "correta": "B",
+      "comentario": "Em 1750, a presença efetiva nos territórios pesou nas negociações. Uma linha abstrata já não explicava a ocupação."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07GE02",
+      "enunciado": "Uma vila mineradora passou a receber alimentos de fazendas distantes. Que efeito ocorreu?",
+      "alternativas": {
+        "A": "Fim das trocas entre campo e vila",
+        "B": "Isolamento comercial da mineração",
+        "C": "Redução obrigatória da população rural",
+        "D": "Formação de rotas de abastecimento"
+      },
+      "correta": "D",
+      "comentario": "A demanda por alimentos ligou produtores à vila. O transporte regular ajudou a formar rotas comerciais."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07GE01",
+      "enunciado": "Uma gravura chama a mata de intocada, mas moradores relatam manejo antigo de árvores. O que investigar?",
+      "alternativas": {
+        "A": "Marcas de cultivo e conhecimentos locais",
+        "B": "Apenas o tamanho da moldura original",
+        "C": "Somente o preço de venda da gravura",
+        "D": "A cor da roupa usada pelo gravador"
+      },
+      "correta": "A",
+      "comentario": "O manejo pode preservar cobertura vegetal. Compare o que a imagem sugere com práticas relatadas pelos moradores."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07GE02",
+      "enunciado": "Um livro diz que Tordesilhas definiu o Brasil atual. Que comparação testa diretamente essa afirmação?",
+      "alternativas": {
+        "A": "Comparar dois mapas atuais de bairros de uma mesma cidade",
+        "B": "Contar cidades de hoje sem localizar o antigo meridiano",
+        "C": "Sobrepor a linha de 1494 aos limites atuais na mesma escala e projeção",
+        "D": "Medir o tamanho de dois mapas impressos em escalas distintas"
+      },
+      "correta": "C",
+      "comentario": "Use uma base cartográfica comum. A presença de terras brasileiras a oeste da linha ajuda a mostrar as mudanças posteriores."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07GE01",
+      "enunciado": "Uma rota aparece como “nova” num mapa colonial, mas narrativas indígenas descrevem trajetos anteriores no mesmo vale. Qual hipótese concilia as fontes?",
+      "alternativas": {
+        "A": "O registro europeu determina quando ocorreu a primeira caminhada.",
+        "B": "O caminho podia ser novo para o cartógrafo e antigo para os moradores.",
+        "C": "A existência do mapa torna desnecessário investigar os relatos locais.",
+        "D": "A palavra nova garante que nenhuma trilha existia naquele vale."
+      },
+      "correta": "B",
+      "comentario": "Pergunte para quem a rota era nova. O primeiro registro de um grupo pode documentar um caminho já conhecido por outro."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07GE02",
+      "enunciado": "Um estudo reúne comerciantes que foram às minas por escolha e pessoas escravizadas levadas à força. Como comparar os deslocamentos?",
+      "alternativas": {
+        "A": "Classificar os dois grupos como trabalhadores voluntários",
+        "B": "Deduzir que todos tiveram os mesmos ganhos econômicos",
+        "C": "Distinguir condições de liberdade e coerção nos trajetos",
+        "D": "Excluir da análise quem não escolheu o próprio destino"
+      },
+      "correta": "C",
+      "comentario": "Os deslocamentos alcançaram regiões mineradoras, mas ocorreram em condições distintas. A coerção é essencial para explicar o segundo caso."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07GE02",
+      "enunciado": "Uma fazenda ampliou o comércio local e restringiu o acesso de uma comunidade ao rio. Qual conclusão reúne os dois efeitos?",
+      "alternativas": {
+        "A": "O crescimento do comércio garantiu acesso igual à água.",
+        "B": "A limitação de acesso impediu toda circulação de produtos.",
+        "C": "A criação da fazenda eliminou os usos anteriores do rio.",
+        "D": "A expansão econômica também gerou disputa por recursos."
+      },
+      "correta": "D",
+      "comentario": "Considere o aumento das trocas e a restrição de acesso. A transformação beneficiou alguns interesses e prejudicou outros."
+    }
+  ]
+}

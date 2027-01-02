@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef07-geo-b1-03",
+  "serie": "ef07",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Domínios morfoclimáticos e biomas brasileiros (destaque Caatinga)",
+  "subtitulo": "Compare os seis biomas terrestres brasileiros e observe como a Caatinga responde às chuvas.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07GE11",
+      "titulo_aluno": "Paisagens naturais brasileiras",
+      "descricao_aluno": "Relacionar clima, relevo, solos e vegetação para explicar diferenças entre paisagens."
+    }
+  ],
+  "prereqs": [
+    "ef07-geo-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Duas formas de olhar",
+      "html": "<p>Um bioma reúne ambientes com comunidades de seres vivos e condições naturais relacionadas. O IBGE identifica seis biomas terrestres no Brasil.</p><p>Um domínio morfoclimático destaca a combinação de relevo, clima, solos, águas e vegetação. O domínio dos Mares de Morros, por exemplo, associa morros arredondados e ambientes originalmente florestados.</p>",
+      "guarde": "Biomas e domínios usam critérios relacionados, mas seus limites podem diferir."
+    },
+    {
+      "id": "t2",
+      "titulo": "Florestas, campos e cheias",
+      "html": "<p>Na Amazônia predominam florestas úmidas. A Mata Atlântica reúne formações variadas, muitas delas próximas ao litoral. No Cerrado, há campos, formações com árvores espaçadas e florestas.</p><p>No Pampa predominam campos no sul do país. No Pantanal, a alternância entre cheias e secas transforma a planície e os ambientes disponíveis aos animais.</p>",
+      "guarde": "Observe o regime das águas e a estrutura da vegetação antes de identificar uma paisagem."
+    },
+    {
+      "id": "t3",
+      "titulo": "A Caatinga muda de cor",
+      "html": "<p>Em grande parte do Ceará, as chuvas são irregulares e há períodos secos prolongados. Muitas plantas da Caatinga perdem folhas na seca, reduzindo a perda de água.</p><p>Alguns cactos armazenam água no caule. Após chuvas, muitas plantas voltam a produzir folhas. Serras úmidas cearenses mostram que também há diferenças locais.</p>",
+      "guarde": "Uma paisagem com poucas folhas pode estar viva. Compare a mesma área em estações diferentes.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Seis biomas terrestres com destaque para a Caatinga e pistas sobre suas paisagens\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"167\" height=\"53\" rx=\"8\" fill=\"#ffd481\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">Caatinga</text><text x=\"83\" y=\"43\" text-anchor=\"middle\">Seca prolongada</text></g><g transform=\"translate(170 0)\"><rect width=\"167\" height=\"53\" rx=\"8\" fill=\"#d7ede5\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">Amazônia</text><text x=\"83\" y=\"43\" text-anchor=\"middle\">Floresta úmida</text></g><g transform=\"translate(0 56)\"><rect width=\"167\" height=\"53\" rx=\"8\" fill=\"#d7ede5\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">Cerrado</text><text x=\"83\" y=\"43\" text-anchor=\"middle\">Campos e matas</text></g><g transform=\"translate(170 56)\"><rect width=\"167\" height=\"53\" rx=\"8\" fill=\"#d7ede5\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">Pantanal</text><text x=\"83\" y=\"43\" text-anchor=\"middle\">Cheias sazonais</text></g><g transform=\"translate(0 112)\"><rect width=\"167\" height=\"53\" rx=\"8\" fill=\"#d7ede5\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">Pampa</text><text x=\"83\" y=\"43\" text-anchor=\"middle\">Campos do Sul</text></g><g transform=\"translate(170 112)\"><rect width=\"167\" height=\"53\" rx=\"8\" fill=\"#d7ede5\"/><text x=\"83\" y=\"21\" text-anchor=\"middle\">Mata Atlântica</text><text x=\"83\" y=\"43\" text-anchor=\"middle\">Matas e serras</text></g></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Observe o solo",
+      "texto": "Procure sinais de erosão e de cobertura por folhas secas."
+    },
+    {
+      "titulo": "Confira a época",
+      "texto": "Leia a data da foto e procure informações sobre chuvas recentes."
+    },
+    {
+      "titulo": "Use várias pistas",
+      "texto": "Cruze a vegetação observada com o relevo e a disponibilidade de água."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07GE11",
+      "enunciado": "Qual bioma ocupa grande parte do sertão cearense?",
+      "alternativas": {
+        "A": "Pampa",
+        "B": "Pantanal",
+        "C": "Amazônia",
+        "D": "Caatinga"
+      },
+      "correta": "D",
+      "comentario": "Associe o sertão ao clima semiárido e à vegetação adaptada à seca. Essas pistas apontam para a Caatinga."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07GE11",
+      "enunciado": "Qual bioma tem extensas planícies com inundações periódicas no Centro-Oeste?",
+      "alternativas": {
+        "A": "Pampa",
+        "B": "Pantanal",
+        "C": "Caatinga",
+        "D": "Mata Atlântica"
+      },
+      "correta": "B",
+      "comentario": "Combine planície e ciclos de inundação no Centro-Oeste. Essa dinâmica é marcante no Pantanal."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07GE11",
+      "enunciado": "Qual bioma brasileiro se destaca pelos campos do extremo sul do país?",
+      "alternativas": {
+        "A": "Pampa",
+        "B": "Amazônia",
+        "C": "Caatinga",
+        "D": "Pantanal"
+      },
+      "correta": "A",
+      "comentario": "Localize o extremo sul brasileiro. Os campos do Pampa ocupam parte do Rio Grande do Sul."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07GE11",
+      "enunciado": "Em muitos cactos, qual estrutura carnosa armazena água?",
+      "alternativas": {
+        "A": "Espinho",
+        "B": "Flor",
+        "C": "Caule",
+        "D": "Pólen"
+      },
+      "correta": "C",
+      "comentario": "Observe a parte espessa e verde do cacto. O caule contém tecidos capazes de guardar água."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07GE11",
+      "enunciado": "Que elemento descreve o relevo de uma paisagem?",
+      "alternativas": {
+        "A": "Quantidade de chuva",
+        "B": "Temperatura do ar",
+        "C": "Forma das encostas",
+        "D": "Duração da estiagem"
+      },
+      "correta": "C",
+      "comentario": "Relevo se refere às formas da superfície. Encostas, morros e planícies ajudam a descrevê-lo."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07GE11",
+      "enunciado": "Como perder folhas pode ajudar uma árvore durante a seca?",
+      "alternativas": {
+        "A": "Aumenta a chuva disponível ao redor das raízes.",
+        "B": "Impede a chegada de luz ao solo durante a seca.",
+        "C": "Transforma as raízes em reservas de água da chuva.",
+        "D": "Reduz a superfície que perde água por transpiração."
+      },
+      "correta": "D",
+      "comentario": "As folhas liberam água por transpiração. Ao perder parte delas, a planta pode reduzir essa perda."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07GE11",
+      "enunciado": "Uma equipe encontra campos, árvores espaçadas e matas junto aos rios no Brasil central. Qual bioma reúne esse conjunto típico?",
+      "alternativas": {
+        "A": "Cerrado",
+        "B": "Pampa",
+        "C": "Caatinga",
+        "D": "Mata Atlântica"
+      },
+      "correta": "A",
+      "comentario": "Use a localização e a variedade de formações. No Cerrado, áreas abertas convivem com matas ao longo dos cursos de água."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07GE11",
+      "enunciado": "Uma serra úmida do Ceará apresenta vegetação diferente da planície semiárida vizinha. Que fator ajuda a investigar o contraste?",
+      "alternativas": {
+        "A": "Mudança no nome do município",
+        "B": "Variação de altitude e umidade",
+        "C": "Cor escolhida para o mapa político",
+        "D": "Distância até a capital federal"
+      },
+      "correta": "B",
+      "comentario": "O relevo pode influenciar a temperatura e a distribuição das chuvas. Compare as condições locais nas duas altitudes."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07GE11",
+      "enunciado": "Qual combinação é típica do domínio dos Mares de Morros?",
+      "alternativas": {
+        "A": "Morros arredondados e formações florestais",
+        "B": "Planícies alagáveis e cheias sazonais",
+        "C": "Campos planos e clima polar",
+        "D": "Dunas costeiras e ausência de vegetação"
+      },
+      "correta": "A",
+      "comentario": "Leia o nome como pista do relevo ondulado. Relacione os morros arredondados à cobertura florestal original."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07GE11",
+      "enunciado": "No Pantanal, por que alguns animais terrestres procuram terrenos mais altos durante as cheias?",
+      "alternativas": {
+        "A": "As cheias secam os canais da planície.",
+        "B": "Os terrenos altos passam a ficar submersos primeiro.",
+        "C": "A inundação reduz a área de solo seco.",
+        "D": "O nível da água diminui em toda a região."
+      },
+      "correta": "C",
+      "comentario": "Quando a água ocupa as partes baixas, diminuem os locais secos. As elevações podem funcionar como refúgios."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07GE11",
+      "enunciado": "Qual medida permite comparar a regularidade das chuvas em duas localidades?",
+      "alternativas": {
+        "A": "Comparar a temperatura em uma única tarde",
+        "B": "Contar árvores de apenas uma das localidades",
+        "C": "Consultar o volume de chuva de um só dia",
+        "D": "Analisar totais mensais ao longo de vários anos"
+      },
+      "correta": "D",
+      "comentario": "Regularidade envolve distribuição no tempo. Séries mensais de vários anos permitem identificar períodos secos e variações."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07GE11",
+      "enunciado": "Duas fotos do mesmo lugar mostram galhos sem folhas em setembro e árvores verdes após chuvas. Que pista reforça a hipótese de mudança sazonal?",
+      "alternativas": {
+        "A": "A segunda imagem mostra outro município.",
+        "B": "Os mesmos troncos voltaram a produzir folhas.",
+        "C": "Os troncos antigos foram cortados e removidos.",
+        "D": "Uma estrada substituiu a área de vegetação."
+      },
+      "correta": "B",
+      "comentario": "Reconheça os mesmos indivíduos nas duas imagens. A volta das folhas após a chuva favorece a explicação sazonal."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07GE11",
+      "enunciado": "Duas cidades recebem 600 mm anuais. Em A, quase tudo cai em três meses. Em B, a chuva se distribui pelo ano. Com solos e temperaturas semelhantes, onde se espera uma estiagem mais longa?",
+      "alternativas": {
+        "A": "Em B, pela distribuição das chuvas",
+        "B": "Em A, pela concentração das chuvas",
+        "C": "Nas duas, com duração necessariamente igual",
+        "D": "Em B, por ter menor total anual"
+      },
+      "correta": "B",
+      "comentario": "O total anual é igual. A concentração em três meses deixa um intervalo maior com pouca chuva em A."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07GE11",
+      "enunciado": "Uma área combina características de dois domínios vizinhos. Como representá-la sem sugerir uma mudança brusca?",
+      "alternativas": {
+        "A": "Usar uma faixa de transição explicada na legenda",
+        "B": "Traçar uma divisa municipal como barreira natural",
+        "C": "Apagar da representação toda a vegetação mista",
+        "D": "Escolher apenas a característica mais fotografada"
+      },
+      "correta": "A",
+      "comentario": "A combinação de características indica mudança gradual. Uma faixa na legenda permite mostrar essa passagem no mapa."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07GE11",
+      "enunciado": "Um mapa de biomas e outro de domínios apresentam linhas diferentes na mesma região. Qual deve ser o primeiro passo antes de apontar erro?",
+      "alternativas": {
+        "A": "Escolher o mapa que tenha maior número de cores",
+        "B": "Exigir que todos os limites sigam os estados",
+        "C": "Substituir os dois mapas por uma única fotografia",
+        "D": "Comparar critérios, escalas e legendas dos mapas"
+      },
+      "correta": "D",
+      "comentario": "Cada classificação enfatiza aspectos próprios. Confira também a escala, que afeta o grau de detalhe das linhas."
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef06-his-b1-01",
+  "serie": "ef06",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Tempo histórico, calendários e fontes históricas",
+  "subtitulo": "Investigue como uma praça mudou usando fotos, lembranças e datas.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06HI01",
+      "titulo_aluno": "Medidas do tempo",
+      "descricao_aluno": "Ordenar acontecimentos e reconhecer diferentes formas de marcar o tempo."
+    },
+    {
+      "codigo": "EF06HI02",
+      "titulo_aluno": "Pistas do passado",
+      "descricao_aluno": "Investigar quem produziu cada registro e o que ele permite descobrir."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quantos tempos cabem na praça?",
+      "html": "<p>Uma feira pode acontecer toda semana e continuar por décadas no mesmo lugar. Já as barracas e os produtos podem mudar a cada ano.</p><p>Uma década dura dez anos. Um século dura cem. Na contagem tradicional, o século I vai do ano 1 ao 100. O século II começa em 101.</p>",
+      "guarde": "Procure o que mudou e o que permaneceu no período."
+    },
+    {
+      "id": "t2",
+      "titulo": "Onde começa a contagem?",
+      "html": "<p>As sociedades escolhem marcos diferentes. O calendário islâmico, por exemplo, toma como referência a Hégira, migração de Maomé de Meca para Medina.</p><p>Na contagem cristã tradicional, a.C. indica antes de Cristo e d.C., depois de Cristo. De 2 a.C. passamos a 1 a.C. e depois a 1 d.C., sem ano zero.</p>",
+      "guarde": "Antes de Cristo, o número do ano diminui conforme avançamos no tempo.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Do ano 2 antes de Cristo ao ano 2 depois de Cristo, sem ano zero\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"170\" y=\"25\" text-anchor=\"middle\">Ordem dos anos</text><path d=\"M12 74H328l-9 -7v14l9 -7\" stroke=\"#215663\" fill=\"#215663\"/><circle cx=\"46\" cy=\"74\" r=\"6\" fill=\"#15665b\"/><text x=\"46\" y=\"105\" text-anchor=\"middle\">2 a.C.</text><circle cx=\"128\" cy=\"74\" r=\"6\" fill=\"#15665b\"/><text x=\"128\" y=\"105\" text-anchor=\"middle\">1 a.C.</text><circle cx=\"210\" cy=\"74\" r=\"6\" fill=\"#15665b\"/><text x=\"210\" y=\"105\" text-anchor=\"middle\">1 d.C.</text><circle cx=\"292\" cy=\"74\" r=\"6\" fill=\"#15665b\"/><text x=\"292\" y=\"105\" text-anchor=\"middle\">2 d.C.</text><text x=\"170\" y=\"145\" text-anchor=\"middle\">De 1 a.C. para 1 d.C. sem ano zero</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem deixou essa pista?",
+      "html": "<p>Uma fotografia mostra parte da praça. Um depoimento gravado pode contar como era o barulho da feira. Ambos podem servir de fontes históricas.</p><p>Pergunte quem fez o registro, quando e para quê. Uma foto de propaganda pode mostrar só o trecho reformado.</p>",
+      "guarde": "Cruze fontes para investigar o que ficou fora de cada registro."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marque as pontas",
+      "texto": "Para calcular a duração, compare o mesmo dia e mês nos dois anos."
+    },
+    {
+      "titulo": "Confira o século",
+      "texto": "O ano 1900 encerra o século XIX. O ano 1901 abre o XX."
+    },
+    {
+      "titulo": "Leia a legenda",
+      "texto": "Separe a data em que a foto foi feita da data em que foi publicada."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06HI01",
+      "enunciado": "Quantos anos dura uma década?",
+      "alternativas": {
+        "A": "12",
+        "B": "50",
+        "C": "100",
+        "D": "10"
+      },
+      "correta": "D",
+      "comentario": "Uma década reúne dez anos. Dez décadas juntas completam um século."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06HI02",
+      "enunciado": "Qual fonte permite ouvir a voz de uma antiga feirante?",
+      "alternativas": {
+        "A": "Fotografia da banca",
+        "B": "Entrevista em áudio",
+        "C": "Lista de preços",
+        "D": "Planta da praça"
+      },
+      "correta": "B",
+      "comentario": "A pergunta pede a voz. O áudio preserva a fala e até as pausas da entrevistada."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06HI01",
+      "enunciado": "Qual é o primeiro ano do século II d.C.?",
+      "alternativas": {
+        "A": "101",
+        "B": "100",
+        "C": "110",
+        "D": "200"
+      },
+      "correta": "A",
+      "comentario": "O século I termina no ano 100. O ano seguinte, 101, abre o século II."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06HI02",
+      "enunciado": "Que objeto é uma fonte material para investigar como se pesavam frutas?",
+      "alternativas": {
+        "A": "Um retrato da praça",
+        "B": "Um anúncio de ônibus",
+        "C": "Uma balança antiga",
+        "D": "Uma receita de bolo"
+      },
+      "correta": "C",
+      "comentario": "Identifique o instrumento usado na pesagem. A balança permite examinar o mecanismo e as marcas de uso."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06HI01",
+      "enunciado": "Qual ano ocorreu primeiro?",
+      "alternativas": {
+        "A": "100 a.C.",
+        "B": "300 a.C.",
+        "C": "100 d.C.",
+        "D": "300 d.C."
+      },
+      "correta": "B",
+      "comentario": "Localize primeiro as datas anteriores a Cristo. Entre elas, 300 a.C. está mais distante do início da era cristã."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06HI01",
+      "enunciado": "Uma escola abriu em março de 1985. Quantas décadas completou em março de 2025, no aniversário?",
+      "alternativas": {
+        "A": "Três",
+        "B": "Cinco",
+        "C": "Seis",
+        "D": "Quatro"
+      },
+      "correta": "D",
+      "comentario": "Subtraia 1985 de 2025 para obter 40 anos. Divida por dez para encontrar quatro décadas."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06HI02",
+      "enunciado": "Uma foto de 1970 foi publicada em 2010. Que data situa a cena fotografada?",
+      "alternativas": {
+        "A": "1970",
+        "B": "1980",
+        "C": "2000",
+        "D": "2010"
+      },
+      "correta": "A",
+      "comentario": "Separe a produção da imagem de sua circulação. A cena foi registrada em 1970 e publicada depois."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06HI01",
+      "enunciado": "A feira continua aos domingos, mas trocou as barracas de madeira por tendas. O que permaneceu?",
+      "alternativas": {
+        "A": "O material das barracas",
+        "B": "O formato da cobertura",
+        "C": "O dia da feira",
+        "D": "O tipo de estrutura"
+      },
+      "correta": "C",
+      "comentario": "Compare o antes e o depois. As estruturas foram trocadas, enquanto o domingo foi mantido."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06HI02",
+      "enunciado": "Um anúncio chama a praça de “a mais bonita do estado”. O que ele documenta diretamente?",
+      "alternativas": {
+        "A": "A opinião de cada morador",
+        "B": "O resultado de uma votação",
+        "C": "A idade das árvores da praça",
+        "D": "Como a praça foi divulgada"
+      },
+      "correta": "D",
+      "comentario": "Identifique o objetivo de atrair visitantes. O elogio registra uma estratégia de divulgação e não comprova uma votação."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06HI01",
+      "enunciado": "Como dois calendários podem atribuir números de ano diferentes ao mesmo dia?",
+      "alternativas": {
+        "A": "Registram acontecimentos incompatíveis.",
+        "B": "Exigem que o dia ocorra duas vezes.",
+        "C": "Usam marcos de contagem diferentes.",
+        "D": "Medem tempos de viagem diferentes."
+      },
+      "correta": "C",
+      "comentario": "Compare o ponto de partida de cada contagem. Uma mesma data pode receber nomes e números distintos."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06HI02",
+      "enunciado": "Que combinação ajuda a investigar mudanças no traçado de uma rua?",
+      "alternativas": {
+        "A": "Plantas da rua de duas épocas",
+        "B": "Duas cópias de uma planta atual",
+        "C": "Dois relatos sobre uma receita",
+        "D": "Fotografias do mesmo portão hoje"
+      },
+      "correta": "A",
+      "comentario": "A pergunta exige comparar épocas e observar o caminho da rua. Plantas de datas distintas permitem fazer isso."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06HI01",
+      "enunciado": "Quantos anos separam o início de 3 a.C. do início de 2 d.C. na contagem tradicional?",
+      "alternativas": {
+        "A": "Três",
+        "B": "Quatro",
+        "C": "Cinco",
+        "D": "Seis"
+      },
+      "correta": "B",
+      "comentario": "Siga as passagens de ano. De 3 a.C. a 2 a.C., a 1 a.C., a 1 d.C. e a 2 d.C. são quatro intervalos."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06HI02",
+      "enunciado": "Uma moradora lembra a inauguração em 1998. Uma ata registra a aprovação da obra em 1997. Como avaliar os relatos?",
+      "alternativas": {
+        "A": "Investigar se tratam de etapas distintas.",
+        "B": "Descartar a lembrança por ser oral.",
+        "C": "Usar a aprovação como data da abertura.",
+        "D": "Concluir que a ata foi escrita com erro."
+      },
+      "correta": "A",
+      "comentario": "Aprovar uma obra e inaugurá-la são ações diferentes. Procure o convite de abertura para conferir a lembrança."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06HI01",
+      "enunciado": "Uma construção começou em 1899 e terminou em 1901. Quais séculos abrangem essas datas?",
+      "alternativas": {
+        "A": "XVIII e XIX",
+        "B": "XX e XXI",
+        "C": "XVII e XVIII",
+        "D": "XIX e XX"
+      },
+      "correta": "D",
+      "comentario": "O século XIX termina em 1900. A obra começou antes desse limite e terminou no primeiro ano do século XX."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06HI02",
+      "enunciado": "Um álbum oficial mostra apenas ruas asfaltadas. Como testar se todo o bairro já tinha asfalto naquele ano?",
+      "alternativas": {
+        "A": "Contar quantas vezes aparece a avenida principal.",
+        "B": "Ampliar as fotos das ruas escolhidas para o álbum.",
+        "C": "Comparar mapas de pavimentação e fotos de outras ruas.",
+        "D": "Conferir o nome de quem imprimiu cada fotografia."
+      },
+      "correta": "C",
+      "comentario": "As imagens podem ter sido selecionadas. Busque registros do mesmo período que cubram também as ruas ausentes."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-cie-b1-01",
+  "serie": "ef09",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Estados físicos da matéria e estrutura do átomo",
+  "subtitulo": "Acompanhe o gelo derretendo e explore modelos do que não vemos a olho nu.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09CI01",
+      "titulo_aluno": "Estados da matéria",
+      "descricao_aluno": "Explique mudanças de estado com o movimento das partículas."
+    },
+    {
+      "codigo": "EF09CI03",
+      "titulo_aluno": "Modelos do átomo",
+      "descricao_aluno": "Relacione evidências e mudanças nos modelos atômicos."
+    }
+  ],
+  "prereqs": [
+    "ef06-cie-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "A mesma água em três estados",
+      "html": "<p>No gelo, moléculas vibram em posições relativamente fixas. Na água líquida, continuam próximas e podem deslizar umas pelas outras.</p><p>No vapor, ficam muito mais afastadas e ocupam o espaço disponível. Cada molécula de água continua formada por dois átomos de hidrogênio e um de oxigênio.</p>",
+      "guarde": "Ao mudar de estado, a água conserva sua identidade química.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Partículas em seis posições por estado e esquema de núcleo e eletrosfera sem escala\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"5\" y=\"5\" width=\"106\" height=\"89\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"58\" y=\"23\" text-anchor=\"middle\">Sólido</text><circle cx=\"38\" cy=\"43\" r=\"6\" fill=\"#225482\"/><circle cx=\"57\" cy=\"43\" r=\"6\" fill=\"#225482\"/><circle cx=\"76\" cy=\"43\" r=\"6\" fill=\"#225482\"/><circle cx=\"38\" cy=\"65\" r=\"6\" fill=\"#225482\"/><circle cx=\"57\" cy=\"65\" r=\"6\" fill=\"#225482\"/><circle cx=\"76\" cy=\"65\" r=\"6\" fill=\"#225482\"/><rect x=\"116\" y=\"5\" width=\"106\" height=\"89\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"169\" y=\"23\" text-anchor=\"middle\">Líquido</text><circle cx=\"146\" cy=\"55\" r=\"6\" fill=\"#225482\"/><circle cx=\"165\" cy=\"49\" r=\"6\" fill=\"#225482\"/><circle cx=\"187\" cy=\"56\" r=\"6\" fill=\"#225482\"/><circle cx=\"153\" cy=\"73\" r=\"6\" fill=\"#225482\"/><circle cx=\"173\" cy=\"68\" r=\"6\" fill=\"#225482\"/><circle cx=\"192\" cy=\"75\" r=\"6\" fill=\"#225482\"/><rect x=\"227\" y=\"5\" width=\"106\" height=\"89\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"280\" y=\"23\" text-anchor=\"middle\">Gasoso</text><circle cx=\"237\" cy=\"39\" r=\"6\" fill=\"#225482\"/><circle cx=\"275\" cy=\"44\" r=\"6\" fill=\"#225482\"/><circle cx=\"314\" cy=\"33\" r=\"6\" fill=\"#225482\"/><circle cx=\"254\" cy=\"82\" r=\"6\" fill=\"#225482\"/><circle cx=\"289\" cy=\"64\" r=\"6\" fill=\"#225482\"/><circle cx=\"321\" cy=\"80\" r=\"6\" fill=\"#225482\"/><ellipse cx=\"52\" cy=\"131\" rx=\"42\" ry=\"29\" fill=\"#e2e3fc\"/><circle cx=\"52\" cy=\"131\" r=\"10\" fill=\"#b35c18\"/><circle cx=\"25\" cy=\"120\" r=\"4\"/><text x=\"217\" y=\"123\" text-anchor=\"middle\">Centro → núcleo</text><text x=\"217\" y=\"148\" text-anchor=\"middle\">Região ao redor → eletrosfera</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Energia nas mudanças",
+      "html": "<p>Na fusão, o sólido passa a líquido. Na vaporização, o líquido passa a gás. Ambas absorvem energia. A evaporação ocorre na superfície mesmo sem fervura.</p><p>Na condensação, o gás passa a líquido. Na solidificação, o líquido passa a sólido. Essas mudanças liberam energia para o ambiente.</p>",
+      "guarde": "Durante a fusão de uma substância pura a pressão constante, pode entrar energia sem subir a temperatura."
+    },
+    {
+      "id": "t3",
+      "titulo": "Como representar o átomo?",
+      "html": "<p>Dalton representava átomos por esferas indivisíveis. A identificação do elétron levou Thomson a propor cargas negativas em uma distribuição positiva.</p><p>Desvios de partículas em lâminas finas levaram Rutherford a propor um núcleo pequeno e positivo. No modelo atual, prótons e nêutrons compõem o núcleo dos átomos em geral. Elétrons ocupam a região ao redor.</p>",
+      "guarde": "Modelos mudam com novas evidências. O desenho do átomo é esquemático e está fora de escala."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Observe a forma",
+      "texto": "Veja se a amostra conserva a forma fora do recipiente."
+    },
+    {
+      "titulo": "Siga a energia",
+      "texto": "Pergunte se a amostra recebe ou libera energia."
+    },
+    {
+      "titulo": "Separe escalas",
+      "texto": "Distinga uma molécula dos átomos que a compõem."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09CI01",
+      "enunciado": "Qual mudança ocorre quando o gelo derrete?",
+      "alternativas": {
+        "A": "Fusão",
+        "B": "Condensação",
+        "C": "Solidificação",
+        "D": "Evaporação"
+      },
+      "correta": "A",
+      "comentario": "O gelo começa sólido e termina líquido. Essa passagem recebe o nome de fusão."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09CI01",
+      "enunciado": "Qual estado tende a ocupar todo o espaço disponível em um recipiente fechado?",
+      "alternativas": {
+        "A": "Sólido cristalino",
+        "B": "Gasoso",
+        "C": "Líquido",
+        "D": "Sólido amorfo"
+      },
+      "correta": "B",
+      "comentario": "No gás, partículas se deslocam por todo o volume disponível e ficam, em geral, bem separadas."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09CI03",
+      "enunciado": "Que partícula do átomo tem carga negativa?",
+      "alternativas": {
+        "A": "Próton",
+        "B": "Nêutron",
+        "C": "Núcleo de hélio",
+        "D": "Elétron"
+      },
+      "correta": "D",
+      "comentario": "Compare as cargas. O elétron é negativo, o próton é positivo e o nêutron é neutro."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09CI03",
+      "enunciado": "Onde se encontram os prótons de um átomo?",
+      "alternativas": {
+        "A": "Na eletrosfera",
+        "B": "No núcleo",
+        "C": "Entre moléculas",
+        "D": "Na superfície do material"
+      },
+      "correta": "B",
+      "comentario": "O núcleo concentra a carga positiva associada aos prótons. Os elétrons ficam ao redor."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09CI01",
+      "enunciado": "Água líquida vira gelo no congelador. Que processo ocorreu?",
+      "alternativas": {
+        "A": "Fusão",
+        "B": "Condensação",
+        "C": "Solidificação",
+        "D": "Vaporização"
+      },
+      "correta": "C",
+      "comentario": "Identifique o estado inicial líquido e o final sólido. A água liberou energia."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09CI01",
+      "enunciado": "Por que uma toalha seca mesmo sem a água ferver?",
+      "alternativas": {
+        "A": "A água se transforma em oxigênio.",
+        "B": "O tecido converte água em sólido.",
+        "C": "Moléculas escapam pela superfície.",
+        "D": "As moléculas deixam de existir."
+      },
+      "correta": "C",
+      "comentario": "Na evaporação, algumas moléculas passam da superfície para o ar sem que todo o líquido ferva."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09CI01",
+      "enunciado": "Gotas aparecem fora de um copo frio e fechado. Qual a origem mais provável em ar úmido?",
+      "alternativas": {
+        "A": "Água que atravessou o vidro intacto",
+        "B": "Vapor do ar que se condensou",
+        "C": "Oxigênio do ar que se solidificou",
+        "D": "Gelo que evaporou através da tampa"
+      },
+      "correta": "B",
+      "comentario": "O vapor do ambiente esfria perto do vidro. Parte dele passa ao estado líquido."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09CI03",
+      "enunciado": "Que descoberta exigiu rever a ideia do átomo indivisível de Dalton?",
+      "alternativas": {
+        "A": "Fusão de uma barra de gelo",
+        "B": "Mudança de forma de um líquido",
+        "C": "Existência de elétrons",
+        "D": "Dilatação de uma ponte"
+      },
+      "correta": "C",
+      "comentario": "O elétron é uma parte interna do átomo. Sua identificação mostrou que o átomo tem estrutura."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09CI03",
+      "enunciado": "Qual pesquisador propôs um núcleo pequeno e positivo em lugar da carga positiva espalhada?",
+      "alternativas": {
+        "A": "Rutherford",
+        "B": "Dalton",
+        "C": "Thomson",
+        "D": "Lavoisier"
+      },
+      "correta": "A",
+      "comentario": "Os desvios observados no experimento da lâmina levaram Rutherford a concentrar a carga positiva no núcleo."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09CI01",
+      "enunciado": "Por que o líquido muda de forma ao passar de um copo para outro?",
+      "alternativas": {
+        "A": "As partículas próximas mudam de posição relativa.",
+        "B": "Cada molécula assume a forma do novo copo.",
+        "C": "As partículas ficam presas a posições fixas.",
+        "D": "As moléculas se dividem em átomos isolados."
+      },
+      "correta": "A",
+      "comentario": "O líquido flui porque suas partículas podem deslizar. A forma geral acompanha o recipiente."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09CI03",
+      "enunciado": "Quantos átomos há em quatro moléculas de água?",
+      "alternativas": {
+        "A": "8",
+        "B": "12",
+        "C": "4",
+        "D": "16"
+      },
+      "correta": "B",
+      "comentario": "Cada molécula contém 2 átomos de hidrogênio e 1 de oxigênio. Multiplique 3 por 4."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09CI01",
+      "enunciado": "Gelo puro e água líquida coexistem durante a fusão a pressão constante. A temperatura se mantém apesar do aquecimento. Por quê?",
+      "alternativas": {
+        "A": "O gelo impede qualquer entrada de energia.",
+        "B": "Os átomos perdem toda a carga elétrica.",
+        "C": "A água para de trocar energia com a fonte.",
+        "D": "Energia altera a organização das moléculas."
+      },
+      "correta": "D",
+      "comentario": "Na fusão, a energia ajuda a desfazer a estrutura do sólido. A temperatura pode permanecer constante até o fim da mudança."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09CI03",
+      "enunciado": "Quase todas as partículas atravessam uma folha metálica fina e poucas desviam muito. Que modelo explica ambos os resultados?",
+      "alternativas": {
+        "A": "Toda a carga positiva distribuída uniformemente",
+        "B": "Átomo inteiramente preenchido por núcleo denso",
+        "C": "Átomo composto apenas de partículas neutras",
+        "D": "Carga positiva concentrada em volume pequeno"
+      },
+      "correta": "D",
+      "comentario": "A maioria passa longe da pequena região positiva. Poucas se aproximam dela e sofrem forte desvio."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09CI01",
+      "enunciado": "Água evapora e volta a condensar num frasco fechado, sem reação. O que se conserva e o que muda entre as fases?",
+      "alternativas": {
+        "A": "Conserva-se a composição e muda o afastamento.",
+        "B": "Conserva-se a distância e muda o elemento.",
+        "C": "Desaparece hidrogênio e surge oxigênio.",
+        "D": "Aumenta a massa total e some o vapor para fora."
+      },
+      "correta": "A",
+      "comentario": "As moléculas continuam sendo água. Elas se afastam na fase gasosa e se aproximam ao condensar."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09CI03",
+      "enunciado": "Um desenho mostra moléculas de água virando átomos soltos ao ferver. Como corrigir o modelo?",
+      "alternativas": {
+        "A": "Unir todas as moléculas em um único átomo",
+        "B": "Remover os elétrons de cada molécula",
+        "C": "Colocar os três átomos num núcleo comum",
+        "D": "Manter cada trio unido e afastar os trios"
+      },
+      "correta": "D",
+      "comentario": "A ebulição é uma mudança física. Represente cada molécula intacta com dois hidrogênios e um oxigênio."
+    }
+  ]
+}

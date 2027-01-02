@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef07-ing-b1-01",
+  "serie": "ef07",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Simple Past: verbos regulares e rotina no passado",
+  "subtitulo": "Conte uma rotina passada usando verbos regulares e pistas de tempo em inglês.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07LI15",
+      "titulo_aluno": "Relatos do passado",
+      "descricao_aluno": "Organizar acontecimentos da rotina em pequenos relatos."
+    },
+    {
+      "codigo": "EF07LI16",
+      "titulo_aluno": "Verbos regulares",
+      "descricao_aluno": "Reconhecer e usar formas regulares do passado simples."
+    }
+  ],
+  "prereqs": [
+    "ef06-ing-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Um dia que já passou",
+      "html": "<p>“Yesterday, I walked to school. I played volleyball after class.” Ontem, fui a pé à escola. Joguei vôlei depois da aula.</p><p>O Simple Past apresenta ações concluídas. Em frases afirmativas com verbos regulares, a forma vale para todas as pessoas. Compare I walked e she walked.</p>",
+      "guarde": "Yesterday significa ontem. Last week significa semana passada."
+    },
+    {
+      "id": "t2",
+      "titulo": "Como escrever o final?",
+      "html": "<p>Em geral, acrescente ed, como em work → worked. Se já houver e no fim, acrescente apenas d, como em live → lived.</p><p>Após consoante, troque o y final por i e acrescente ed, como em study → studied. Depois de vogal, mantenha o y, como em play → played.</p>",
+      "guarde": "Observe a letra anterior ao y antes de mudar a escrita.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Formação do passado regular em walk, live, study e play\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect y=\"0\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">+ ed</text><text x=\"220\" y=\"25\" text-anchor=\"middle\">walk → walked</text><rect y=\"42\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"67\" text-anchor=\"middle\">+ d</text><text x=\"220\" y=\"67\" text-anchor=\"middle\">live → lived</text><rect y=\"84\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"109\" text-anchor=\"middle\">y → ied</text><text x=\"220\" y=\"109\" text-anchor=\"middle\">study → studied</text><rect y=\"126\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"151\" text-anchor=\"middle\">+ ed</text><text x=\"220\" y=\"151\" text-anchor=\"middle\">play → played</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Perguntar e negar",
+      "html": "<p>“Did you visit the museum?” pergunta se você visitou o museu. Uma resposta possível é “No, I didn’t”.</p><p>Em “I didn’t visit the museum”, a pessoa diz que não visitou o museu. Did e didn’t já marcam o passado, então visit fica na forma básica.</p>",
+      "guarde": "Use visited na afirmação e visit depois de did ou didn’t."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Monte uma legenda",
+      "texto": "Comece com Last Saturday e acrescente uma ação de uma personagem."
+    },
+    {
+      "titulo": "Teste a troca",
+      "texto": "Mude I para they em I played. O verbo continua igual."
+    },
+    {
+      "titulo": "Faça a revisão",
+      "texto": "Se encontrar did, procure a forma básica do verbo principal."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07LI15",
+      "enunciado": "Em “Yesterday, I walked home”, quando ocorreu a caminhada?",
+      "alternativas": {
+        "A": "Hoje",
+        "B": "Ontem",
+        "C": "Amanhã",
+        "D": "Toda semana"
+      },
+      "correta": "B",
+      "comentario": "Localize yesterday no início. Essa palavra situa a caminhada no dia anterior."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07LI16",
+      "enunciado": "Qual é o passado regular de work?",
+      "alternativas": {
+        "A": "works",
+        "B": "working",
+        "C": "workied",
+        "D": "worked"
+      },
+      "correta": "D",
+      "comentario": "Work termina em k. Acrescente ed para indicar uma ação concluída."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07LI16",
+      "enunciado": "Complete “Last year, Ana ___ in Crato” com o passado de live.",
+      "alternativas": {
+        "A": "liveed",
+        "B": "lives",
+        "C": "lived",
+        "D": "living"
+      },
+      "correta": "C",
+      "comentario": "Live já termina em e. Acrescente apenas d e obtenha lived."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07LI15",
+      "enunciado": "“I played soccer after school.” O que a personagem fez?",
+      "alternativas": {
+        "A": "Jogou futebol",
+        "B": "Assistiu ao futebol",
+        "C": "Estudou na escola",
+        "D": "Caminhou até a escola"
+      },
+      "correta": "A",
+      "comentario": "Played indica que a pessoa jogou. Soccer identifica o esporte como futebol."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07LI16",
+      "enunciado": "Qual é a forma passada de study?",
+      "alternativas": {
+        "A": "studied",
+        "B": "studyed",
+        "C": "studies",
+        "D": "studyd"
+      },
+      "correta": "A",
+      "comentario": "Antes do y há a consoante d. Troque y por i e acrescente ed."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "Por que play vira played, mas study vira studied?",
+      "alternativas": {
+        "A": "O y sempre vira i quando o sujeito está no plural.",
+        "B": "O y muda apenas quando a ação aconteceu ontem.",
+        "C": "Antes do y há vogal em play e consoante em study.",
+        "D": "A escolha depende de a frase começar com I ou we."
+      },
+      "correta": "C",
+      "comentario": "Compare a e d antes do y. A vogal mantém o y em played e a consoante leva à forma studied."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07LI15",
+      "enunciado": "“Last Friday, we visited a farm.” Qual legenda preserva o sentido?",
+      "alternativas": {
+        "A": "Toda sexta, visitamos uma fazenda.",
+        "B": "Na sexta passada, trabalhamos na fazenda.",
+        "C": "Na próxima sexta, visitaremos uma fazenda.",
+        "D": "Na sexta passada, visitamos uma fazenda."
+      },
+      "correta": "D",
+      "comentario": "Last Friday situa a visita na sexta anterior. Visited descreve uma visita, sem mencionar trabalho."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "Transforme “She cleaned the room” em pergunta sobre a mesma ação.",
+      "alternativas": {
+        "A": "Did she cleaned the room?",
+        "B": "Did she clean the room?",
+        "C": "Does she clean the room?",
+        "D": "Is she cleaning the room?"
+      },
+      "correta": "B",
+      "comentario": "Coloque did antes de she. O auxiliar indica passado, então use clean."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "Qual frase nega “They watched a film”?",
+      "alternativas": {
+        "A": "They didn’t watched a film.",
+        "B": "They don’t watch a film.",
+        "C": "They watched a film.",
+        "D": "They didn’t watch a film."
+      },
+      "correta": "D",
+      "comentario": "Mantenha o sujeito e use didn’t para negar no passado. Depois dele, escreva watch."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07LI15",
+      "enunciado": "“I studied before lunch and played after lunch.” Que ação veio primeiro?",
+      "alternativas": {
+        "A": "Jogar",
+        "B": "Estudar",
+        "C": "Almoçar",
+        "D": "Dormir"
+      },
+      "correta": "B",
+      "comentario": "Before lunch coloca o estudo antes do almoço. After lunch situa a brincadeira depois dele."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07LI16",
+      "enunciado": "Como substituir I por Leo em “I walked to school yesterday”?",
+      "alternativas": {
+        "A": "Leo walks to school yesterday.",
+        "B": "Leo walk to school yesterday.",
+        "C": "Leo walked to school yesterday.",
+        "D": "Leo walking to school yesterday."
+      },
+      "correta": "C",
+      "comentario": "A ação continua no passado. A troca de pessoa não altera a forma regular walked."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07LI15",
+      "enunciado": "No diário de Lia, “Saturday: visit Grandma. Sunday: study English.” Qual relato respeita as duas anotações como ações já realizadas?",
+      "alternativas": {
+        "A": "I visited Grandma on Saturday and studied English on Sunday.",
+        "B": "I studied English on Saturday and visited Grandma on Sunday.",
+        "C": "I visit Grandma on Saturday and study English on Sunday.",
+        "D": "I visited Grandma on Sunday and studied English on Sunday."
+      },
+      "correta": "A",
+      "comentario": "Confira primeiro os dias das duas ações. Depois procure os verbos visited e studied no passado."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07LI16",
+      "enunciado": "“Did Rui played yesterday?” Qual revisão mantém o tempo e a intenção da pergunta?",
+      "alternativas": {
+        "A": "Does Rui play today?",
+        "B": "Rui played yesterday.",
+        "C": "Did Rui play yesterday?",
+        "D": "Did Rui plays yesterday?"
+      },
+      "correta": "C",
+      "comentario": "O auxiliar did já estabelece o passado. Troque played por play e preserve a ordem interrogativa."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07LI15",
+      "enunciado": "“Bia didn’t practice on Monday. She practiced on Tuesday and Wednesday.” Em quais dias houve treino?",
+      "alternativas": {
+        "A": "Segunda e terça",
+        "B": "Segunda e quarta",
+        "C": "Quarta e quinta",
+        "D": "Terça e quarta"
+      },
+      "correta": "D",
+      "comentario": "A negação exclui Monday. A segunda frase confirma Tuesday e Wednesday, terça e quarta."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07LI16",
+      "enunciado": "A turma quer dizer “Nós planejamos a festa ontem, mas não convidamos Tom”. Qual versão serve?",
+      "alternativas": {
+        "A": "We planned the party yesterday, but we didn’t invited Tom.",
+        "B": "We planned the party yesterday, but we didn’t invite Tom.",
+        "C": "We plan the party today, but we didn’t invite Tom.",
+        "D": "We didn’t plan the party yesterday, but we invited Tom."
+      },
+      "correta": "B",
+      "comentario": "Plan dobra o n em planned. Na segunda parte, didn’t expressa a negação e pede invite na forma básica."
+    }
+  ]
+}

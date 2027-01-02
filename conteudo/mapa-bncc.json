@@ -96,12 +96,1620 @@
       "bimestre": 1,
       "ordem": 1,
       "titulo": "Números inteiros, reta numérica e operações básicas",
-      "habilidades_bncc": ["EF07MA01", "EF07MA02", "EF07MA04"],
-      "temas_aluno": ["Reta numérica", "Saldo e temperatura", "Regra dos sinais", "Números negativos", "Módulo"],
-      "prereqs": [],
+      "habilidades_bncc": [
+        "EF07MA03",
+        "EF07MA04"
+      ],
+      "temas_aluno": [
+        "Reta numérica",
+        "Saldo e temperatura",
+        "Regra dos sinais",
+        "Números negativos",
+        "Módulo"
+      ],
+      "prereqs": [
+        "ef06-mat-b1-02"
+      ],
       "minutos": 20,
-      "status": "exemplo",
-      "arquivo": "conteudo/exemplo/ef07-mat-b1-01.exemplo.json"
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/mat/ef07-mat-b1-01.json"
+    },
+    {
+      "id": "ef06-por-b1-01",
+      "serie": "ef06",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Leitura, gênero notícia e fato vs. opinião",
+      "habilidades_bncc": [
+        "EF06LP01",
+        "EF06LP02"
+      ],
+      "temas_aluno": [
+        "Manchete",
+        "Lide",
+        "Fatos",
+        "Opiniões",
+        "Fontes",
+        "Gêneros jornalísticos"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/por/ef06-por-b1-01.json"
+    },
+    {
+      "id": "ef06-por-b1-02",
+      "serie": "ef06",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Substantivos, adjetivos e construção de sentido",
+      "habilidades_bncc": [
+        "EF06LP04",
+        "EF06LP05"
+      ],
+      "temas_aluno": [
+        "Substantivos",
+        "Adjetivos",
+        "Concordância",
+        "Verbos"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/por/ef06-por-b1-02.json"
+    },
+    {
+      "id": "ef06-por-b1-03",
+      "serie": "ef06",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Coesão, pontuação e produção de relato",
+      "habilidades_bncc": [
+        "EF69LP07",
+        "EF06LP11"
+      ],
+      "temas_aluno": [
+        "Relato pessoal",
+        "Sequência",
+        "Conectores",
+        "Pontuação",
+        "Revisão"
+      ],
+      "prereqs": [
+        "ef06-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/por/ef06-por-b1-03.json"
+    },
+    {
+      "id": "ef06-cie-b1-01",
+      "serie": "ef06",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Misturas homogêneas, heterogêneas e separação",
+      "habilidades_bncc": [
+        "EF06CI01",
+        "EF06CI03"
+      ],
+      "temas_aluno": [
+        "Fases",
+        "Água e óleo",
+        "Filtração",
+        "Decantação",
+        "Salinas"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/cie/ef06-cie-b1-01.json"
+    },
+    {
+      "id": "ef06-cie-b1-02",
+      "serie": "ef06",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Transformações físicas e químicas no dia a dia",
+      "habilidades_bncc": [
+        "EF06CI02"
+      ],
+      "temas_aluno": [
+        "Mudanças de estado",
+        "Ferrugem",
+        "Formação de gases",
+        "Fermentação"
+      ],
+      "prereqs": [
+        "ef06-cie-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/cie/ef06-cie-b1-02.json"
+    },
+    {
+      "id": "ef06-cie-b1-03",
+      "serie": "ef06",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "A célula como unidade da vida e níveis de organização",
+      "habilidades_bncc": [
+        "EF06CI05",
+        "EF06CI06"
+      ],
+      "temas_aluno": [
+        "Membrana",
+        "Citoplasma",
+        "Núcleo",
+        "Tecidos",
+        "Órgãos",
+        "Sistemas"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/cie/ef06-cie-b1-03.json"
+    },
+    {
+      "id": "ef06-his-b1-01",
+      "serie": "ef06",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Tempo histórico, calendários e fontes históricas",
+      "habilidades_bncc": [
+        "EF06HI01",
+        "EF06HI02"
+      ],
+      "temas_aluno": [
+        "Décadas",
+        "Séculos",
+        "Calendários",
+        "Fontes históricas",
+        "Memória"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/his/ef06-his-b1-01.json"
+    },
+    {
+      "id": "ef06-his-b1-02",
+      "serie": "ef06",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Origem da humanidade, Pré-História e povoamento da América",
+      "habilidades_bncc": [
+        "EF06HI03",
+        "EF06HI04"
+      ],
+      "temas_aluno": [
+        "Origem africana",
+        "Pré-História",
+        "Ferramentas",
+        "Migrações",
+        "Beríngia"
+      ],
+      "prereqs": [
+        "ef06-his-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/his/ef06-his-b1-02.json"
+    },
+    {
+      "id": "ef06-his-b1-03",
+      "serie": "ef06",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Primeiras civilizações: Mesopotâmia e Egito Antigo",
+      "habilidades_bncc": [
+        "EF06HI07"
+      ],
+      "temas_aluno": [
+        "Rio Nilo",
+        "Tigre e Eufrates",
+        "Escrita cuneiforme",
+        "Hieróglifos",
+        "Papiro"
+      ],
+      "prereqs": [
+        "ef06-his-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/his/ef06-his-b1-03.json"
+    },
+    {
+      "id": "ef06-geo-b1-01",
+      "serie": "ef06",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Paisagem, lugar e espaço geográfico",
+      "habilidades_bncc": [
+        "EF06GE01",
+        "EF06GE02"
+      ],
+      "temas_aluno": [
+        "Paisagem",
+        "Lugar",
+        "Espaço geográfico",
+        "Bairro",
+        "Mudanças no tempo"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/geo/ef06-geo-b1-01.json"
+    },
+    {
+      "id": "ef06-geo-b1-02",
+      "serie": "ef06",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Orientação, pontos cardeais e coordenadas geográficas",
+      "habilidades_bncc": [
+        "EF06GE08"
+      ],
+      "temas_aluno": [
+        "Pontos cardeais",
+        "Rosa dos ventos",
+        "Latitude",
+        "Longitude",
+        "Escala"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/geo/ef06-geo-b1-02.json"
+    },
+    {
+      "id": "ef06-geo-b1-03",
+      "serie": "ef06",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Movimentos da Terra, fusos horários e estações do ano",
+      "habilidades_bncc": [
+        "EF06GE03"
+      ],
+      "temas_aluno": [
+        "Rotação",
+        "Dia e noite",
+        "Translação",
+        "Fusos horários",
+        "Estações do ano"
+      ],
+      "prereqs": [
+        "ef06-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/geo/ef06-geo-b1-03.json"
+    },
+    {
+      "id": "ef06-ing-b1-01",
+      "serie": "ef06",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Cumprimentos, apresentações e informações pessoais",
+      "habilidades_bncc": [
+        "EF06LI01",
+        "EF06LI02"
+      ],
+      "temas_aluno": [
+        "Cumprimentos",
+        "Apresentações",
+        "Idade",
+        "Origem",
+        "Despedidas"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/ing/ef06-ing-b1-01.json"
+    },
+    {
+      "id": "ef06-ing-b1-02",
+      "serie": "ef06",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Verbo To Be no presente (afirmativa, negativa e perguntas)",
+      "habilidades_bncc": [
+        "EF06LI19"
+      ],
+      "temas_aluno": [
+        "Verbo to be",
+        "Pronomes",
+        "Frases afirmativas",
+        "Negativas",
+        "Perguntas"
+      ],
+      "prereqs": [
+        "ef06-ing-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/ing/ef06-ing-b1-02.json"
+    },
+    {
+      "id": "ef06-ing-b1-03",
+      "serie": "ef06",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Vocabulário escolar, números e dias da semana",
+      "habilidades_bncc": [
+        "EF06LI07",
+        "EF06LI16"
+      ],
+      "temas_aluno": [
+        "Materiais escolares",
+        "Números",
+        "Dias da semana",
+        "Horários",
+        "Avisos"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef06/ing/ef06-ing-b1-03.json"
+    },
+    {
+      "id": "ef07-por-b1-01",
+      "serie": "ef07",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Reportagem, notícia e checagem de informações",
+      "habilidades_bncc": [
+        "EF69LP03",
+        "EF07LP01"
+      ],
+      "temas_aluno": [
+        "Notícia",
+        "Reportagem",
+        "Manchete",
+        "Fontes",
+        "Checagem"
+      ],
+      "prereqs": [
+        "ef06-por-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/por/ef07-por-b1-01.json"
+    },
+    {
+      "id": "ef07-por-b1-02",
+      "serie": "ef07",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Sujeito, predicado e concordância verbal básica",
+      "habilidades_bncc": [
+        "EF07LP04",
+        "EF07LP06"
+      ],
+      "temas_aluno": [
+        "Sujeito",
+        "Predicado",
+        "Verbo",
+        "Núcleo",
+        "Concordância"
+      ],
+      "prereqs": [
+        "ef06-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/por/ef07-por-b1-02.json"
+    },
+    {
+      "id": "ef07-por-b1-03",
+      "serie": "ef07",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Advérbios, preposições e coesão textual",
+      "habilidades_bncc": [
+        "EF07LP09",
+        "EF07LP12"
+      ],
+      "temas_aluno": [
+        "Advérbios",
+        "Preposições",
+        "Tempo e lugar",
+        "Pronomes",
+        "Coesão"
+      ],
+      "prereqs": [
+        "ef07-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/por/ef07-por-b1-03.json"
+    },
+    {
+      "id": "ef07-mat-b1-02",
+      "serie": "ef07",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Frações equivalentes, comparação e números racionais",
+      "habilidades_bncc": [
+        "EF07MA08",
+        "EF07MA10"
+      ],
+      "temas_aluno": [
+        "Frações equivalentes",
+        "Partilha",
+        "Comparação",
+        "Decimais",
+        "Reta numérica"
+      ],
+      "prereqs": [
+        "ef06-mat-b1-03"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/mat/ef07-mat-b1-02.json"
+    },
+    {
+      "id": "ef07-mat-b1-03",
+      "serie": "ef07",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Operações com racionais e porcentagem no cotidiano",
+      "habilidades_bncc": [
+        "EF07MA02",
+        "EF07MA12"
+      ],
+      "temas_aluno": [
+        "Porcentagem",
+        "Desconto",
+        "Aumento",
+        "Saldo",
+        "Frações"
+      ],
+      "prereqs": [
+        "ef07-mat-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/mat/ef07-mat-b1-03.json"
+    },
+    {
+      "id": "ef07-cie-b1-01",
+      "serie": "ef07",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Máquinas simples: alavancas, roldanas e plano inclinado",
+      "habilidades_bncc": [
+        "EF07CI01"
+      ],
+      "temas_aluno": [
+        "Alavancas",
+        "Apoio",
+        "Roldanas",
+        "Rampas",
+        "Força"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/cie/ef07-cie-b1-01.json"
+    },
+    {
+      "id": "ef07-cie-b1-02",
+      "serie": "ef07",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Temperatura, calor e formas de propagação térmica",
+      "habilidades_bncc": [
+        "EF07CI02",
+        "EF07CI03"
+      ],
+      "temas_aluno": [
+        "Temperatura",
+        "Calor",
+        "Condução",
+        "Convecção",
+        "Irradiação",
+        "Isolantes"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/cie/ef07-cie-b1-02.json"
+    },
+    {
+      "id": "ef07-cie-b1-03",
+      "serie": "ef07",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Equilíbrio termodinâmico e combustíveis no cotidiano",
+      "habilidades_bncc": [
+        "EF07CI04",
+        "EF07CI05"
+      ],
+      "temas_aluno": [
+        "Equilíbrio térmico",
+        "Temperatura",
+        "Motores",
+        "Combustíveis",
+        "Ambiente"
+      ],
+      "prereqs": [
+        "ef07-cie-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/cie/ef07-cie-b1-03.json"
+    },
+    {
+      "id": "ef07-his-b1-01",
+      "serie": "ef07",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Idade Moderna e Renascimento Cultural",
+      "habilidades_bncc": [
+        "EF07HI01",
+        "EF07HI04"
+      ],
+      "temas_aluno": [
+        "Idade Moderna",
+        "Humanismo",
+        "Renascimento",
+        "Perspectiva",
+        "Mecenato"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/his/ef07-his-b1-01.json"
+    },
+    {
+      "id": "ef07-his-b1-02",
+      "serie": "ef07",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Reformas Religiosas e formação das monarquias europeias",
+      "habilidades_bncc": [
+        "EF07HI05",
+        "EF07HI07"
+      ],
+      "temas_aluno": [
+        "Reforma Protestante",
+        "Lutero",
+        "Imprensa",
+        "Reforma Católica",
+        "Monarquias"
+      ],
+      "prereqs": [
+        "ef07-his-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/his/ef07-his-b1-02.json"
+    },
+    {
+      "id": "ef07-his-b1-03",
+      "serie": "ef07",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Grandes Navegações e o encontro de mundos",
+      "habilidades_bncc": [
+        "EF07HI02",
+        "EF07HI06"
+      ],
+      "temas_aluno": [
+        "Navegações",
+        "Atlântico",
+        "Oceano Índico",
+        "Comércio",
+        "Povos indígenas"
+      ],
+      "prereqs": [
+        "ef07-his-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/his/ef07-his-b1-03.json"
+    },
+    {
+      "id": "ef07-geo-b1-01",
+      "serie": "ef07",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Formação territorial do Brasil e suas fronteiras",
+      "habilidades_bncc": [
+        "EF07GE01",
+        "EF07GE02"
+      ],
+      "temas_aluno": [
+        "Fronteiras",
+        "Tratados",
+        "Migrações",
+        "Territórios indígenas",
+        "Mapas"
+      ],
+      "prereqs": [
+        "ef06-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/geo/ef07-geo-b1-01.json"
+    },
+    {
+      "id": "ef07-geo-b1-02",
+      "serie": "ef07",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Regionalização do Brasil: IBGE e regiões geoeconômicas",
+      "habilidades_bncc": [
+        "EF07GE04"
+      ],
+      "temas_aluno": [
+        "Regiões do IBGE",
+        "Complexos regionais",
+        "População",
+        "Densidade demográfica",
+        "Desigualdades"
+      ],
+      "prereqs": [
+        "ef07-geo-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/geo/ef07-geo-b1-02.json"
+    },
+    {
+      "id": "ef07-geo-b1-03",
+      "serie": "ef07",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Domínios morfoclimáticos e biomas brasileiros (destaque Caatinga)",
+      "habilidades_bncc": [
+        "EF07GE11"
+      ],
+      "temas_aluno": [
+        "Caatinga",
+        "Biomas",
+        "Relevo",
+        "Clima",
+        "Vegetação",
+        "Áreas de transição"
+      ],
+      "prereqs": [
+        "ef07-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/geo/ef07-geo-b1-03.json"
+    },
+    {
+      "id": "ef07-ing-b1-01",
+      "serie": "ef07",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Simple Past: verbos regulares e rotina no passado",
+      "habilidades_bncc": [
+        "EF07LI15",
+        "EF07LI16"
+      ],
+      "temas_aluno": [
+        "Rotina",
+        "Ontem",
+        "Verbos regulares",
+        "Perguntas",
+        "Diário"
+      ],
+      "prereqs": [
+        "ef06-ing-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/ing/ef07-ing-b1-01.json"
+    },
+    {
+      "id": "ef07-ing-b1-02",
+      "serie": "ef07",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Simple Past: verbos irregulares e biografias curtas",
+      "habilidades_bncc": [
+        "EF07LI04",
+        "EF07LI16"
+      ],
+      "temas_aluno": [
+        "Biografias",
+        "Verbos irregulares",
+        "Datas",
+        "Infância",
+        "Conquistas"
+      ],
+      "prereqs": [
+        "ef07-ing-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/ing/ef07-ing-b1-02.json"
+    },
+    {
+      "id": "ef07-ing-b1-03",
+      "serie": "ef07",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Conectores temporais e compreensão de textos narrativos",
+      "habilidades_bncc": [
+        "EF07LI07",
+        "EF07LI18"
+      ],
+      "temas_aluno": [
+        "Sequência narrativa",
+        "Conectores",
+        "Personagens",
+        "Pronomes",
+        "Antes e depois"
+      ],
+      "prereqs": [
+        "ef07-ing-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef07/ing/ef07-ing-b1-03.json"
+    },
+    {
+      "id": "ef08-por-b1-01",
+      "serie": "ef08",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Texto de opinião, tese e argumentos",
+      "habilidades_bncc": [
+        "EF69LP03",
+        "EF08LP03"
+      ],
+      "temas_aluno": [
+        "Tese",
+        "Argumentos",
+        "Exemplos",
+        "Contra-argumentos",
+        "Conclusão"
+      ],
+      "prereqs": [
+        "ef07-por-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/por/ef08-por-b1-01.json"
+    },
+    {
+      "id": "ef08-por-b1-02",
+      "serie": "ef08",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Transitividade verbal e complementos (OD e OI)",
+      "habilidades_bncc": [
+        "EF08LP07",
+        "EF08LP09"
+      ],
+      "temas_aluno": [
+        "Objeto direto",
+        "Objeto indireto",
+        "Preposição",
+        "Transitividade",
+        "Adjunto adnominal"
+      ],
+      "prereqs": [
+        "ef07-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/por/ef08-por-b1-02.json"
+    },
+    {
+      "id": "ef08-por-b1-03",
+      "serie": "ef08",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Voz ativa, voz passiva e efeitos de sentido",
+      "habilidades_bncc": [
+        "EF08LP08"
+      ],
+      "temas_aluno": [
+        "Voz ativa",
+        "Voz passiva",
+        "Agente da passiva",
+        "Concordância",
+        "Manchetes"
+      ],
+      "prereqs": [
+        "ef08-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/por/ef08-por-b1-03.json"
+    },
+    {
+      "id": "ef08-mat-b1-01",
+      "serie": "ef08",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Potenciação, raízes e notação científica",
+      "habilidades_bncc": [
+        "EF08MA01",
+        "EF08MA02"
+      ],
+      "temas_aluno": [
+        "Potências de dez",
+        "Raiz quadrada",
+        "Números pequenos"
+      ],
+      "prereqs": [
+        "ef07-mat-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/mat/ef08-mat-b1-01.json"
+    },
+    {
+      "id": "ef08-mat-b1-02",
+      "serie": "ef08",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Expressões algébricas, monômios e valor numérico",
+      "habilidades_bncc": [
+        "EF08MA06"
+      ],
+      "temas_aluno": [
+        "Letras nas contas",
+        "Valor numérico",
+        "Termos semelhantes"
+      ],
+      "prereqs": [
+        "ef07-mat-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/mat/ef08-mat-b1-02.json"
+    },
+    {
+      "id": "ef08-mat-b1-03",
+      "serie": "ef08",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Porcentagem, acréscimos e descontos sucessivos",
+      "habilidades_bncc": [
+        "EF08MA04"
+      ],
+      "temas_aluno": [
+        "Descontos",
+        "Aumento de preço",
+        "Promoções"
+      ],
+      "prereqs": [
+        "ef07-mat-b1-03"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/mat/ef08-mat-b1-03.json"
+    },
+    {
+      "id": "ef08-cie-b1-01",
+      "serie": "ef08",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Fontes de energia renováveis e não renováveis",
+      "habilidades_bncc": [
+        "EF08CI01",
+        "EF08CI05"
+      ],
+      "temas_aluno": [
+        "Sol",
+        "Vento",
+        "Combustíveis",
+        "Economia de energia"
+      ],
+      "prereqs": [
+        "ef07-cie-b1-03"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/cie/ef08-cie-b1-01.json"
+    },
+    {
+      "id": "ef08-cie-b1-02",
+      "serie": "ef08",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Circuitos elétricos básicos, corrente e potência",
+      "habilidades_bncc": [
+        "EF08CI02",
+        "EF08CI03"
+      ],
+      "temas_aluno": [
+        "Pilhas",
+        "Lâmpadas",
+        "Interruptores",
+        "Potência"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/cie/ef08-cie-b1-02.json"
+    },
+    {
+      "id": "ef08-cie-b1-03",
+      "serie": "ef08",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Consumo de energia elétrica em kWh e economia em casa",
+      "habilidades_bncc": [
+        "EF08CI04"
+      ],
+      "temas_aluno": [
+        "Conta de luz",
+        "Tempo de uso",
+        "Economia de energia"
+      ],
+      "prereqs": [
+        "ef08-cie-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/cie/ef08-cie-b1-03.json"
+    },
+    {
+      "id": "ef08-his-b1-01",
+      "serie": "ef08",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Iluminismo e crítica ao Antigo Regime",
+      "habilidades_bncc": [
+        "EF08HI01"
+      ],
+      "temas_aluno": [
+        "Iluminismo",
+        "Reis",
+        "Direitos",
+        "Liberdade"
+      ],
+      "prereqs": [
+        "ef07-his-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/his/ef08-his-b1-01.json"
+    },
+    {
+      "id": "ef08-his-b1-02",
+      "serie": "ef08",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Revolução Industrial e mudanças no trabalho",
+      "habilidades_bncc": [
+        "EF08HI03"
+      ],
+      "temas_aluno": [
+        "Fábricas",
+        "Trabalho",
+        "Carvão",
+        "Cidades"
+      ],
+      "prereqs": [
+        "ef08-his-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/his/ef08-his-b1-02.json"
+    },
+    {
+      "id": "ef08-his-b1-03",
+      "serie": "ef08",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Independência dos Estados Unidos e Revolução Francesa",
+      "habilidades_bncc": [
+        "EF08HI02",
+        "EF08HI04"
+      ],
+      "temas_aluno": [
+        "Independência",
+        "Revolução Francesa",
+        "Direitos",
+        "Parlamento"
+      ],
+      "prereqs": [
+        "ef08-his-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/his/ef08-his-b1-03.json"
+    },
+    {
+      "id": "ef08-geo-b1-01",
+      "serie": "ef08",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "População mundial: crescimento, pirâmides e migrações",
+      "habilidades_bncc": [
+        "EF08GE01",
+        "EF08GE03"
+      ],
+      "temas_aluno": [
+        "Migrações",
+        "Pirâmide etária",
+        "Nascimentos"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/geo/ef08-geo-b1-01.json"
+    },
+    {
+      "id": "ef08-geo-b1-02",
+      "serie": "ef08",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Regionalização do mundo: continentes, Norte/Sul e desenvolvimento",
+      "habilidades_bncc": [
+        "EF08GE05",
+        "EF08GE06"
+      ],
+      "temas_aluno": [
+        "Continentes",
+        "Fronteiras",
+        "Qualidade de vida",
+        "Cooperação"
+      ],
+      "prereqs": [
+        "ef07-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/geo/ef08-geo-b1-02.json"
+    },
+    {
+      "id": "ef08-geo-b1-03",
+      "serie": "ef08",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "América Latina: território, economia e desigualdades",
+      "habilidades_bncc": [
+        "EF08GE09",
+        "EF08GE10"
+      ],
+      "temas_aluno": [
+        "América Latina",
+        "Exportações",
+        "Moradia",
+        "Terra"
+      ],
+      "prereqs": [
+        "ef08-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/geo/ef08-geo-b1-03.json"
+    },
+    {
+      "id": "ef08-ing-b1-01",
+      "serie": "ef08",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Futuro com Will e Going to",
+      "habilidades_bncc": [
+        "EF08LI14"
+      ],
+      "temas_aluno": [
+        "Planos",
+        "Previsões",
+        "Promessas"
+      ],
+      "prereqs": [
+        "ef07-ing-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/ing/ef08-ing-b1-01.json"
+    },
+    {
+      "id": "ef08-ing-b1-02",
+      "serie": "ef08",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Comparativos e superlativos em inglês",
+      "habilidades_bncc": [
+        "EF08LI15"
+      ],
+      "temas_aluno": [
+        "Comparações",
+        "Preços",
+        "Recordes"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/ing/ef08-ing-b1-02.json"
+    },
+    {
+      "id": "ef08-ing-b1-03",
+      "serie": "ef08",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Estratégias de leitura em inglês (skimming e scanning)",
+      "habilidades_bncc": [
+        "EF08LI06",
+        "EF08LI07"
+      ],
+      "temas_aluno": [
+        "Contos",
+        "Biblioteca digital",
+        "Leitura rápida"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef08/ing/ef08-ing-b1-03.json"
+    },
+    {
+      "id": "ef09-por-b1-01",
+      "serie": "ef09",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Artigo de opinião, contra-argumentação e posicionamento crítico",
+      "habilidades_bncc": [
+        "EF89LP03",
+        "EF89LP04"
+      ],
+      "temas_aluno": [
+        "Opinião",
+        "Argumentos",
+        "Debate",
+        "Evidências"
+      ],
+      "prereqs": [
+        "ef08-por-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/por/ef09-por-b1-01.json"
+    },
+    {
+      "id": "ef09-por-b1-02",
+      "serie": "ef09",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Orações subordinadas adverbiais e sentido das conjunções",
+      "habilidades_bncc": [
+        "EF09LP08",
+        "EF09LP11"
+      ],
+      "temas_aluno": [
+        "Conjunções",
+        "Causa",
+        "Condição",
+        "Tempo"
+      ],
+      "prereqs": [
+        "ef08-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/por/ef09-por-b1-02.json"
+    },
+    {
+      "id": "ef09-por-b1-03",
+      "serie": "ef09",
+      "area": "por",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Concordância nominal, verbal e regência essencial",
+      "habilidades_bncc": [
+        "EF09LP04",
+        "EF09LP07"
+      ],
+      "temas_aluno": [
+        "Concordância",
+        "Verbos",
+        "Preposições",
+        "Escrita formal"
+      ],
+      "prereqs": [
+        "ef08-por-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/por/ef09-por-b1-03.json"
+    },
+    {
+      "id": "ef09-mat-b1-01",
+      "serie": "ef09",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Números reais, irracionais e radicais na reta numérica",
+      "habilidades_bncc": [
+        "EF09MA02",
+        "EF09MA03"
+      ],
+      "temas_aluno": [
+        "Números reais",
+        "Raízes",
+        "Reta numérica"
+      ],
+      "prereqs": [
+        "ef08-mat-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/mat/ef09-mat-b1-01.json"
+    },
+    {
+      "id": "ef09-mat-b1-02",
+      "serie": "ef09",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Produtos notáveis e fatoração básica",
+      "habilidades_bncc": [
+        "EF09MA09"
+      ],
+      "temas_aluno": [
+        "Produtos notáveis",
+        "Fatoração",
+        "Área do quadrado"
+      ],
+      "prereqs": [
+        "ef08-mat-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/mat/ef09-mat-b1-02.json"
+    },
+    {
+      "id": "ef09-mat-b1-03",
+      "serie": "ef09",
+      "area": "mat",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Equações do 2º grau e fórmula de Bhaskara",
+      "habilidades_bncc": [
+        "EF09MA09"
+      ],
+      "temas_aluno": [
+        "Bhaskara",
+        "Equação do segundo grau",
+        "Raízes"
+      ],
+      "prereqs": [
+        "ef09-mat-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/mat/ef09-mat-b1-03.json"
+    },
+    {
+      "id": "ef09-cie-b1-01",
+      "serie": "ef09",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Estados físicos da matéria e estrutura do átomo",
+      "habilidades_bncc": [
+        "EF09CI01",
+        "EF09CI03"
+      ],
+      "temas_aluno": [
+        "Gelo",
+        "Vapor",
+        "Partículas",
+        "Átomo"
+      ],
+      "prereqs": [
+        "ef06-cie-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/cie/ef09-cie-b1-01.json"
+    },
+    {
+      "id": "ef09-cie-b1-02",
+      "serie": "ef09",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Tabela periódica e transformações químicas balanceadas",
+      "habilidades_bncc": [
+        "EF09CI02",
+        "EF09CI03"
+      ],
+      "temas_aluno": [
+        "Tabela periódica",
+        "Massa",
+        "Reações químicas"
+      ],
+      "prereqs": [
+        "ef09-cie-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/cie/ef09-cie-b1-02.json"
+    },
+    {
+      "id": "ef09-cie-b1-03",
+      "serie": "ef09",
+      "area": "cie",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Ondas sonoras, luz e espectro eletromagnético",
+      "habilidades_bncc": [
+        "EF09CI05",
+        "EF09CI06"
+      ],
+      "temas_aluno": [
+        "Som",
+        "Luz",
+        "Rádio",
+        "Frequência"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/cie/ef09-cie-b1-03.json"
+    },
+    {
+      "id": "ef09-his-b1-01",
+      "serie": "ef09",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Proclamação da República e Primeira República no Brasil",
+      "habilidades_bncc": [
+        "EF09HI01",
+        "EF09HI02"
+      ],
+      "temas_aluno": [
+        "República",
+        "Voto",
+        "Coronelismo",
+        "Canudos"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/his/ef09-his-b1-01.json"
+    },
+    {
+      "id": "ef09-his-b1-02",
+      "serie": "ef09",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Primeira Guerra Mundial e crise de 1929",
+      "habilidades_bncc": [
+        "EF09HI10",
+        "EF09HI12"
+      ],
+      "temas_aluno": [
+        "Guerra mundial",
+        "Alianças",
+        "Crise de 1929",
+        "Café"
+      ],
+      "prereqs": [
+        "ef08-his-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/his/ef09-his-b1-02.json"
+    },
+    {
+      "id": "ef09-his-b1-03",
+      "serie": "ef09",
+      "area": "his",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Era Vargas e industrialização brasileira",
+      "habilidades_bncc": [
+        "EF09HI06"
+      ],
+      "temas_aluno": [
+        "Getúlio Vargas",
+        "Trabalho",
+        "Indústria",
+        "Rádio"
+      ],
+      "prereqs": [
+        "ef09-his-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/his/ef09-his-b1-03.json"
+    },
+    {
+      "id": "ef09-geo-b1-01",
+      "serie": "ef09",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Globalização, tecnologia e redes de circulação",
+      "habilidades_bncc": [
+        "EF09GE02",
+        "EF09GE05"
+      ],
+      "temas_aluno": [
+        "Globalização",
+        "Internet",
+        "Transportes",
+        "Compras"
+      ],
+      "prereqs": [
+        "ef08-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/geo/ef09-geo-b1-01.json"
+    },
+    {
+      "id": "ef09-geo-b1-02",
+      "serie": "ef09",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Europa: diversidade, economia e União Europeia",
+      "habilidades_bncc": [
+        "EF09GE09",
+        "EF09GE10"
+      ],
+      "temas_aluno": [
+        "Europa",
+        "União Europeia",
+        "Euro",
+        "Indústrias"
+      ],
+      "prereqs": [
+        "ef08-geo-b1-02"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/geo/ef09-geo-b1-02.json"
+    },
+    {
+      "id": "ef09-geo-b1-03",
+      "serie": "ef09",
+      "area": "geo",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Ásia e Oceania: potências econômicas e demografia",
+      "habilidades_bncc": [
+        "EF09GE09",
+        "EF09GE11"
+      ],
+      "temas_aluno": [
+        "Ásia",
+        "Oceania",
+        "População",
+        "Tecnologia"
+      ],
+      "prereqs": [
+        "ef08-geo-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/geo/ef09-geo-b1-03.json"
+    },
+    {
+      "id": "ef09-ing-b1-01",
+      "serie": "ef09",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 1,
+      "titulo": "Conectores argumentativos (Although, However, Therefore)",
+      "habilidades_bncc": [
+        "EF09LI14"
+      ],
+      "temas_aluno": [
+        "Argumentação",
+        "Contraste",
+        "Causa",
+        "Conclusão"
+      ],
+      "prereqs": [
+        "ef08-ing-b1-03"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/ing/ef09-ing-b1-01.json"
+    },
+    {
+      "id": "ef09-ing-b1-02",
+      "serie": "ef09",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 2,
+      "titulo": "Verbos modais (should, must, have to, can)",
+      "habilidades_bncc": [
+        "EF09LI16"
+      ],
+      "temas_aluno": [
+        "Conselhos",
+        "Regras",
+        "Permissão",
+        "Possibilidades"
+      ],
+      "prereqs": [],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/ing/ef09-ing-b1-02.json"
+    },
+    {
+      "id": "ef09-ing-b1-03",
+      "serie": "ef09",
+      "area": "ing",
+      "bimestre": 1,
+      "ordem": 3,
+      "titulo": "Orações condicionais (First Conditional — if + present, will)",
+      "habilidades_bncc": [
+        "EF09LI15"
+      ],
+      "temas_aluno": [
+        "Condições",
+        "Planos",
+        "Se chover",
+        "Futuro"
+      ],
+      "prereqs": [
+        "ef08-ing-b1-01"
+      ],
+      "minutos": 25,
+      "status": "ativo",
+      "arquivo": "conteudo/ef09/ing/ef09-ing-b1-03.json"
     }
   ]
 }

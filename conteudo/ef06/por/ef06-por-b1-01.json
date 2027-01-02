@@ -1,0 +1,276 @@
+{
+  "versao": 1,
+  "id": "ef06-por-b1-01",
+  "serie": "ef06",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Leitura, gênero notícia e fato vs. opinião",
+  "subtitulo": "Descubra como uma notícia seleciona fatos e apresenta diferentes vozes.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06LP01",
+      "titulo_aluno": "Leitura crítica",
+      "descricao_aluno": "Reconhecer avaliações e escolhas de palavras nas notícias."
+    },
+    {
+      "codigo": "EF06LP02",
+      "titulo_aluno": "Notícia e outros gêneros",
+      "descricao_aluno": "Relacionar o fato noticiado ao que uma entrevista, uma reportagem ou um artigo de opinião acrescenta."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O essencial primeiro",
+      "html": "<p>“Turma abre biblioteca na praça.” A manchete destaca a novidade. O primeiro parágrafo, chamado lide, pode informar quem participou, onde e quando.</p><p>O corpo desenvolve a notícia com dados, contexto e falas de pessoas ouvidas pela reportagem.</p>",
+      "guarde": "Procure o acontecimento e os detalhes que o situam.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Notícia ou opinião?\"><path d=\"M170 24V144\" stroke=\"#195663\" stroke-width=\"3\"/><rect x=\"4\" y=\"4\" width=\"332\" height=\"46\" rx=\"12\" fill=\"#154959\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"white\">Manchete • Praça ganha biblioteca</text><rect x=\"18\" y=\"60\" width=\"304\" height=\"46\" rx=\"12\" fill=\"#D4F1E7\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\">Lide • Turma abriu o espaço ontem</text><rect x=\"32\" y=\"116\" width=\"276\" height=\"46\" rx=\"12\" fill=\"#FFEBBD\"/><text x=\"170\" y=\"144\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\">Corpo • Como chegaram os livros</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Como conferir?",
+      "html": "<p>“Chegaram 80 livros” é uma afirmação verificável. Para conferir, consulte a lista de doações e conte os exemplares.</p><p>“São os melhores livros do mundo” expressa uma opinião. Mesmo quem leu todos pode discordar.</p>",
+      "guarde": "Uma informação verificável ainda precisa de confirmação."
+    },
+    {
+      "id": "t3",
+      "titulo": "Duas janelas para a praça",
+      "html": "<p>A rádio anuncia “Praça ganha biblioteca”. O jornal destaca “Voluntários recuperam livros para a praça”. Os dois podem cobrir a mesma inauguração.</p><p>Compare as fontes e observe quem aparece em cada título. Escolher um destaque já orienta a leitura.</p>",
+      "guarde": "Destaques diferentes podem se completar."
+    },
+    {
+      "id": "t4",
+      "titulo": "O que vem depois da notícia?",
+      "html": "<p>A notícia informa que a biblioteca abriu. Uma entrevista pode trazer perguntas e respostas sobre como os voluntários reuniram os livros.</p><p>Uma reportagem pode investigar o acesso à leitura no bairro, reunindo dados e relatos. Já um artigo de opinião pode defender a abertura aos domingos e explicar os motivos.</p>",
+      "guarde": "Identifique o fato em comum. Depois, veja se o texto traz a voz de alguém, aprofunda a investigação ou defende uma ideia."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Teste a palavra",
+      "texto": "Troque “incrível” por “comum”. Se mudou o julgamento, procure de quem é essa opinião."
+    },
+    {
+      "titulo": "Confira a data",
+      "texto": "Compare o dia da publicação com o dia do acontecimento."
+    },
+    {
+      "titulo": "Siga as aspas",
+      "texto": "Busque o nome de quem falou e o verbo que apresenta a fala."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06LP01",
+      "enunciado": "Qual trecho traz um julgamento sobre a feira?",
+      "alternativas": {
+        "A": "A feira abriu às oito.",
+        "B": "A feira ocupou a praça.",
+        "C": "A feira foi encantadora.",
+        "D": "A feira durou três dias."
+      },
+      "correta": "C",
+      "comentario": "Procure uma palavra que depende do gosto de quem escreve. “Encantadora” avalia a experiência."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06LP01",
+      "enunciado": "“Na terça, estudantes plantaram mudas em Sobral.” Que informação indica o lugar?",
+      "alternativas": {
+        "A": "Em Sobral",
+        "B": "Na terça",
+        "C": "Estudantes",
+        "D": "Mudas"
+      },
+      "correta": "A",
+      "comentario": "Pergunte onde ocorreu o plantio. Sobral é o local e terça indica o tempo."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06LP01",
+      "enunciado": "Que parte costuma apresentar a notícia em uma frase de destaque?",
+      "alternativas": {
+        "A": "Legenda",
+        "B": "Assinatura",
+        "C": "Entrevista",
+        "D": "Manchete"
+      },
+      "correta": "D",
+      "comentario": "Observe o que vem acima do texto e anuncia o fato. Essa é a função da manchete."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06LP01",
+      "enunciado": "“Achei a visita curta”, disse Bia ao repórter Rui. De quem é a avaliação?",
+      "alternativas": {
+        "A": "De Rui",
+        "B": "De Bia",
+        "C": "Da direção",
+        "D": "Da turma"
+      },
+      "correta": "B",
+      "comentario": "Depois das aspas, leia quem disse a frase. Rui recebeu o comentário de Bia."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06LP01",
+      "enunciado": "Que registro ajuda a conferir quantos ingressos foram vendidos?",
+      "alternativas": {
+        "A": "Cartaz de divulgação",
+        "B": "Relatório de vendas",
+        "C": "Programa do evento",
+        "D": "Calendário escolar"
+      },
+      "correta": "B",
+      "comentario": "Separe a previsão do que ocorreu. O relatório registra as vendas realizadas."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06LP01",
+      "enunciado": "“Ontem, a escola abriu uma horta no pátio.” Que pergunta o lide deixa em aberto?",
+      "alternativas": {
+        "A": "Quando abriu a horta?",
+        "B": "Onde fica a horta?",
+        "C": "Por que abriu a horta?",
+        "D": "Quem abriu a horta?"
+      },
+      "correta": "C",
+      "comentario": "Localize ontem, escola e pátio. Nenhuma dessas pistas explica a motivação do projeto."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06LP02",
+      "enunciado": "A notícia informa que o time venceu. Em uma entrevista, a goleira conta como estudou as cobranças antes de defender dois pênaltis. O que a entrevista acrescenta?",
+      "alternativas": {
+        "A": "O relato da preparação da goleira.",
+        "B": "A análise do jogo pela torcida.",
+        "C": "A opinião do repórter sobre o time.",
+        "D": "O resultado dos outros jogos."
+      },
+      "correta": "A",
+      "comentario": "A notícia informa o resultado. A própria goleira explica na entrevista uma estratégia que usou na partida."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06LP01",
+      "enunciado": "Como retirar a avaliação de “O maravilhoso coral cantou na sexta” mantendo o fato e a data?",
+      "alternativas": {
+        "A": "O belo coral cantou na sexta.",
+        "B": "O coral brilhou na sexta.",
+        "C": "O coral cantou no sábado.",
+        "D": "O coral cantou na sexta."
+      },
+      "correta": "D",
+      "comentario": "Retire o adjetivo de elogio e confira o dia. “Brilhou” também sugere uma avaliação."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06LP01",
+      "enunciado": "“Segundo a direção, 90 alunos participaram.” O que indica “segundo a direção”?",
+      "alternativas": {
+        "A": "A origem do dado",
+        "B": "O horário da ação",
+        "C": "A ordem de entrada",
+        "D": "A causa da presença"
+      },
+      "correta": "A",
+      "comentario": "Leia a expressão como “de acordo com a direção”. Ela aponta quem forneceu o número."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06LP02",
+      "enunciado": "Uma notícia anuncia a mudança do ponto de ônibus. Qual proposta de reportagem ajuda a entender o impacto dessa mudança?",
+      "alternativas": {
+        "A": "Listar as datas das próximas obras da cidade.",
+        "B": "Recontar a inauguração da primeira linha do bairro.",
+        "C": "Comparar tarifas de ônibus de outras cidades.",
+        "D": "Medir os novos trajetos a pé e ouvir passageiros."
+      },
+      "correta": "D",
+      "comentario": "Quem usa o ponto pode ter de andar mais ou menos. Medir os trajetos e ouvir passageiros ajuda a investigar essa consequência."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06LP01",
+      "enunciado": "Uma foto mostra a arquibancada cheia em um setor. O texto diz que todo o estádio lotou. Qual é o limite da foto?",
+      "alternativas": {
+        "A": "Indica exatamente a lotação.",
+        "B": "Confirma que sobrou espaço.",
+        "C": "Mostra só parte do público.",
+        "D": "Prova que faltou ingresso."
+      },
+      "correta": "C",
+      "comentario": "Compare o alcance da imagem com o da afirmação. Os outros setores ficam fora da foto."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06LP02",
+      "enunciado": "Notícia sobre a segunda edição de um festival gratuito: “Festival reúne 200 pessoas”. Artigo: “A queda de 300 para 200 participantes mostra que precisamos mudar o horário”. Qual análise separa o dado da proposta?",
+      "alternativas": {
+        "A": "Os dois textos informam que o horário causou a queda.",
+        "B": "O artigo usa o público atual e o anterior para defender uma mudança.",
+        "C": "A notícia recomenda manter o horário e o artigo discorda.",
+        "D": "O artigo corrige o público da segunda edição para 300 pessoas."
+      },
+      "correta": "B",
+      "comentario": "Os dois textos registram 200 pessoas na segunda edição. O artigo compara esse dado ao anterior e propõe outro horário. A queda, por si só, não prova sua causa."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06LP01",
+      "enunciado": "“O passeio foi perfeito”, afirmou Ivo em gravação. O que a gravação permite verificar diretamente?",
+      "alternativas": {
+        "A": "Que a turma inteira concordou",
+        "B": "Que o passeio foi perfeito",
+        "C": "Que ninguém teve problemas",
+        "D": "Que Ivo fez esse elogio"
+      },
+      "correta": "D",
+      "comentario": "Separe a fala de seu conteúdo. É possível ouvir Ivo elogiando, mas a avaliação continua pessoal."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06LP02",
+      "enunciado": "A notícia diz que a quadra foi entregue. Em entrevista, a diretora diz que ainda não há jogos. Que apuração permite à reportagem explicar se as duas informações são compatíveis?",
+      "alternativas": {
+        "A": "Conferir as datas de entrega da obra e de autorização de uso.",
+        "B": "Comparar a duração da entrevista com o tamanho da notícia.",
+        "C": "Verificar o número de equipes inscritas no campeonato.",
+        "D": "Consultar o orçamento inicial e o custo final da quadra."
+      },
+      "correta": "A",
+      "comentario": "A entrega da obra pode ocorrer antes da autorização para jogar. A reportagem pode conferir os dois registros para esclarecer a diferença."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06LP02",
+      "enunciado": "A notícia anuncia um novo horário para a feira. Em artigo, o organizador afirma que a mudança atraiu mais visitantes. Como uma reportagem pode testar essa conclusão?",
+      "alternativas": {
+        "A": "Comparar os horários anunciados no cartaz antigo e no novo.",
+        "B": "Pedir ao organizador que explique sua preferência pelo horário.",
+        "C": "Comparar contagens de visitas em dias semelhantes e ouvir o público.",
+        "D": "Reunir opiniões dos feirantes sobre a divulgação dos cartazes."
+      },
+      "correta": "C",
+      "comentario": "A notícia informa a mudança e o artigo avalia seu efeito. As contagens permitem verificar se houve aumento. As entrevistas ajudam a investigar os motivos sem presumir a causa."
+    }
+  ]
+}

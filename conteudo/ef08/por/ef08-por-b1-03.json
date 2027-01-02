@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef08-por-b1-03",
+  "serie": "ef08",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Voz ativa, voz passiva e efeitos de sentido",
+  "subtitulo": "Reescreva notícias na voz ativa e na passiva e observe quem ganha destaque.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08LP08",
+      "titulo_aluno": "Vozes do verbo",
+      "descricao_aluno": "Reconhecer sujeito agente e paciente e avaliar os efeitos de destacar ou omitir quem realiza uma ação."
+    }
+  ],
+  "prereqs": [
+    "ef08-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "A mesma cena de dois jeitos",
+      "html": "<p>“A turma pintou o muro.” Na voz ativa, o sujeito a turma pratica a ação. O muro é objeto direto.</p><p>“O muro foi pintado pela turma.” Na voz passiva, o muro passa a sujeito paciente, pois recebe a ação. Pela turma indica o agente da passiva.</p>",
+      "guarde": "A ação e seus participantes podem continuar os mesmos quando muda a voz.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Da ativa A turma pintou o muro para a passiva O muro foi pintado pela turma\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Ativa</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">A turma pintou o muro.</text></g><g transform=\"translate(0 42)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Agente</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">A turma → pela turma</text></g><g transform=\"translate(0 84)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Paciente</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">o muro → O muro</text></g><g transform=\"translate(0 126)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Passiva</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">O muro foi pintado pela turma.</text></g></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Como fazer a troca?",
+      "html": "<p>Em “As alunas organizaram a feira”, o verbo está no passado. Leve a feira para o início e mantenha o tempo no verbo ser. O resultado é “A feira foi organizada pelas alunas”.</p><p>O particípio concorda com o sujeito paciente. Se forem duas feiras, escreva “As feiras foram organizadas pelas alunas”.</p>",
+      "guarde": "Confira o tempo de ser e o gênero e o número do particípio."
+    },
+    {
+      "id": "t3",
+      "titulo": "Quem ficou fora do título?",
+      "html": "<p>“A ponte foi fechada” destaca o que aconteceu com a ponte. O título não informa quem a fechou. Pode faltar informação sobre o responsável.</p><p>Também existe passiva com se. “Vendem-se livros” equivale a “Livros são vendidos”. Já em “Precisa-se de livros”, o verbo pede de e não há sujeito paciente.</p>",
+      "guarde": "Antes de atribuir intenção à omissão, procure o contexto e outras informações do texto."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Marque os papéis",
+      "texto": "Escreva ao lado de cada nome se ele pratica ou recebe a ação."
+    },
+    {
+      "titulo": "Conserve o tempo",
+      "texto": "Compare entrega, entregou e entregará com é entregue, foi entregue e será entregue."
+    },
+    {
+      "titulo": "Teste a passiva",
+      "texto": "Tente reescrever a frase com ser e particípio sem mudar o sentido."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08LP08",
+      "enunciado": "Em “O grupo gravou o vídeo”, quem pratica a ação?",
+      "alternativas": {
+        "A": "O vídeo",
+        "B": "O público",
+        "C": "A câmera",
+        "D": "O grupo"
+      },
+      "correta": "D",
+      "comentario": "Localize o verbo gravou e pergunte quem gravou. O grupo é o sujeito agente."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08LP08",
+      "enunciado": "Em “A carta foi escrita por Lia”, qual é o sujeito paciente?",
+      "alternativas": {
+        "A": "Lia",
+        "B": "por Lia",
+        "C": "A carta",
+        "D": "foi escrita"
+      },
+      "correta": "C",
+      "comentario": "Pergunte o que foi escrito. A carta recebe a ação e é o sujeito da passiva."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08LP08",
+      "enunciado": "Qual frase está na voz ativa?",
+      "alternativas": {
+        "A": "A janela foi aberta pelo aluno.",
+        "B": "O aluno abriu a janela.",
+        "C": "A janela será aberta.",
+        "D": "As janelas foram abertas."
+      },
+      "correta": "B",
+      "comentario": "Em “O aluno abriu a janela”, o sujeito aluno pratica a ação de abrir. Nas demais, as janelas recebem a ação."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08LP08",
+      "enunciado": "Em “O mural foi criado pelos artistas”, qual trecho identifica o agente da passiva?",
+      "alternativas": {
+        "A": "pelos artistas",
+        "B": "O mural",
+        "C": "foi criado",
+        "D": "criado"
+      },
+      "correta": "A",
+      "comentario": "Pergunte quem criou o mural. Pelos artistas aponta os responsáveis pela criação."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08LP08",
+      "enunciado": "Qual é o particípio em “A medalha foi entregue”?",
+      "alternativas": {
+        "A": "entregue",
+        "B": "foi",
+        "C": "medalha",
+        "D": "A"
+      },
+      "correta": "A",
+      "comentario": "Separe a forma de ser, foi, da palavra que expressa a ação de entregar. Entregue é o particípio."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08LP08",
+      "enunciado": "Qual é a passiva de “Rui consertou a bicicleta”?",
+      "alternativas": {
+        "A": "A bicicleta será consertada por Rui.",
+        "B": "Rui foi consertado pela bicicleta.",
+        "C": "A bicicleta foi consertada por Rui.",
+        "D": "A bicicleta é consertada por Rui."
+      },
+      "correta": "C",
+      "comentario": "A bicicleta recebe a ação. Consertou está no passado, por isso use foi consertada e mantenha Rui como agente."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08LP08",
+      "enunciado": "Complete “As faixas ___ pela turma ontem”.",
+      "alternativas": {
+        "A": "foi pintada",
+        "B": "foram pintadas",
+        "C": "foram pintados",
+        "D": "serão pintadas"
+      },
+      "correta": "B",
+      "comentario": "Faixas está no feminino plural. Ontem indica passado. Combine foram com pintadas."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08LP08",
+      "enunciado": "Passe “O aviso será lido pela diretora” para a voz ativa.",
+      "alternativas": {
+        "A": "A diretora leu o aviso.",
+        "B": "O aviso lerá a diretora.",
+        "C": "A diretora lê o aviso.",
+        "D": "A diretora lerá o aviso."
+      },
+      "correta": "D",
+      "comentario": "Pela diretora identifica a agente. Coloque-a como sujeito e preserve o futuro de será lido usando lerá."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08LP08",
+      "enunciado": "“O portão foi fechado às seis.” Que informação está ausente?",
+      "alternativas": {
+        "A": "Qual objeto foi fechado",
+        "B": "A hora do fechamento",
+        "C": "Quem fechou o portão",
+        "D": "A ação realizada"
+      },
+      "correta": "C",
+      "comentario": "O título informa o objeto, o horário e a ação. Não apresenta um agente que identifique o responsável."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08LP08",
+      "enunciado": "Qual frase equivale a “Alugam-se casas”?",
+      "alternativas": {
+        "A": "Casas foram alugadas.",
+        "B": "Casas serão alugadas.",
+        "C": "Casas alugam terrenos.",
+        "D": "Casas são alugadas."
+      },
+      "correta": "D",
+      "comentario": "A forma alugam está no presente e concorda com casas. Na passiva com ser, use são alugadas."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08LP08",
+      "enunciado": "Qual manchete coloca o trabalho dos estudantes em primeiro plano, com os alunos como sujeito agente?",
+      "alternativas": {
+        "A": "Estudantes recuperam jardim da escola",
+        "B": "Jardim da escola é recuperado",
+        "C": "Jardim é recuperado por estudantes",
+        "D": "Recupera-se jardim da escola"
+      },
+      "correta": "A",
+      "comentario": "Identifique quem ocupa a função de sujeito. Estudantes recuperam destaca diretamente os autores da ação."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08LP08",
+      "enunciado": "“Os desenhos serão avaliados pela comissão.” Qual versão mantém o agente, o paciente e o tempo verbal na voz ativa?",
+      "alternativas": {
+        "A": "As comissões avaliarão o desenho.",
+        "B": "A comissão avaliará os desenhos.",
+        "C": "Os desenhos avaliarão a comissão.",
+        "D": "A comissão avaliou os desenhos."
+      },
+      "correta": "B",
+      "comentario": "A comissão é o agente singular. Os desenhos continuam no plural e o futuro serão avaliados passa a avaliará."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08LP08",
+      "enunciado": "Um boletim diz “Os recursos foram transferidos”, sem nomear responsáveis. O que é possível afirmar apenas com essa frase?",
+      "alternativas": {
+        "A": "A transferência foi relatada sem identificar o agente.",
+        "B": "O redator decidiu esconder uma irregularidade.",
+        "C": "A transferência ainda ocorrerá no futuro.",
+        "D": "Os recursos executaram a própria transferência."
+      },
+      "correta": "A",
+      "comentario": "Foram transferidos indica uma ação passada. A ausência do agente é observável, mas a intenção de quem escreveu exige outras evidências."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08LP08",
+      "enunciado": "Por que se escreve “Vendem-se casas”, mas “Precisa-se de casas” na norma-padrão?",
+      "alternativas": {
+        "A": "Casas é sujeito das duas frases e exige plural em ambas.",
+        "B": "A preposição de transforma casas em agente da passiva.",
+        "C": "Casas é sujeito paciente em vendem-se e complemento em precisa-se.",
+        "D": "Os dois verbos têm sujeito indeterminado e ficam no singular."
+      },
+      "correta": "C",
+      "comentario": "Casas são vendidas é uma transformação possível. Em precisar de, a preposição introduz o complemento e o se indetermina o sujeito."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08LP08",
+      "enunciado": "Uma notícia diz “A cooperativa recolheu as garrafas e a fábrica reciclou o plástico”. Qual reescrita preserva os papéis nas duas ações?",
+      "alternativas": {
+        "A": "As garrafas foram recolhidas pela fábrica e o plástico foi reciclado pela cooperativa.",
+        "B": "As garrafas foram recolhidas pela cooperativa e o plástico foi reciclado pela fábrica.",
+        "C": "A cooperativa foi recolhida pelas garrafas e a fábrica foi reciclada pelo plástico.",
+        "D": "As garrafas serão recolhidas pela cooperativa e o plástico será reciclado pela fábrica."
+      },
+      "correta": "B",
+      "comentario": "Separe as duas ações. A cooperativa recolheu e a fábrica reciclou. Mantenha esses agentes e use foram recolhidas e foi reciclado no passado."
+    }
+  ]
+}

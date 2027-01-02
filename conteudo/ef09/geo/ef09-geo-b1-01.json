@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-geo-b1-01",
+  "serie": "ef09",
+  "area": "geo",
+  "bimestre": 1,
+  "titulo": "Globalização, tecnologia e redes de circulação",
+  "subtitulo": "Acompanhe o caminho de um pedido do celular até sua porta.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09GE02",
+      "titulo_aluno": "Empresas e cotidiano",
+      "descricao_aluno": "Investigue como empresas e organizações influenciam consumo e mobilidade."
+    },
+    {
+      "codigo": "EF09GE05",
+      "titulo_aluno": "Redes mundiais",
+      "descricao_aluno": "Compare interpretações da integração econômica e cultural."
+    }
+  ],
+  "prereqs": [
+    "ef08-geo-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Um pedido, vários caminhos",
+      "html": "<p>Ao comprar um livro, a mensagem pode percorrer cabos de fibra óptica quase instantaneamente. O exemplar impresso precisa de estoque, estradas e entregadores.</p><p>Portos e centros de distribuição são pontos de conexão das redes. Os fluxos podem ser materiais, como cargas, ou imateriais, como informações.</p>",
+      "guarde": "A velocidade do pedido pode ser muito diferente da velocidade da entrega."
+    },
+    {
+      "id": "t2",
+      "titulo": "Quem organiza as trocas?",
+      "html": "<p>Empresas transnacionais coordenam atividades em vários países. Uma pode projetar um produto em um país, comprar peças em outro e montar em um terceiro.</p><p>Organizações como a OMC participam da definição de regras comerciais entre governos. Já plataformas digitais podem selecionar ofertas e influenciar hábitos de consumo.</p>",
+      "guarde": "Diferencie quem produz, quem intermedeia e quem negocia as regras.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Pedido digital e deslocamento de mercadoria conectam loja, depósito e residência\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Compra em uma plataforma</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Pedido → internet → loja</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Loja → depósito → transporte</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Mercadoria → endereço de entrega</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Integração desigual",
+      "html": "<p>Globalização costuma destacar conexões econômicas, técnicas e financeiras. Algumas análises usam mundialização para enfatizar também a cultura. Os usos desses termos variam.</p><p>Uma música local pode alcançar ouvintes distantes. Porém, custos de acesso e escolhas de plataformas tornam a visibilidade desigual.</p>",
+      "guarde": "Uma rede mundial pode aproximar lugares e manter desigualdades de acesso."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Desenhe a rota",
+      "texto": "Use linhas diferentes para dados e produtos."
+    },
+    {
+      "titulo": "Investigue a marca",
+      "texto": "Compare sede, fabricação e mercado consumidor."
+    },
+    {
+      "titulo": "Olhe os limites",
+      "texto": "Pergunte quem fica fora da rede e por quê."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09GE05",
+      "enunciado": "Qual fluxo é material?",
+      "alternativas": {
+        "A": "Mensagem de texto",
+        "B": "Pedido digital",
+        "C": "Contêiner de frutas",
+        "D": "Cotação de moeda"
+      },
+      "correta": "C",
+      "comentario": "As frutas precisam de transporte físico. Os demais exemplos representam circulação de informação."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09GE05",
+      "enunciado": "Que local conecta navios e caminhões na circulação de cargas?",
+      "alternativas": {
+        "A": "Estúdio",
+        "B": "Biblioteca",
+        "C": "Porto",
+        "D": "Auditório"
+      },
+      "correta": "C",
+      "comentario": "No porto, as cargas passam do navio para outros meios de transporte, como o caminhão."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09GE02",
+      "enunciado": "O que caracteriza uma empresa transnacional?",
+      "alternativas": {
+        "A": "Vende apenas em um bairro.",
+        "B": "Coordena operações em vários países.",
+        "C": "Funciona como governo municipal.",
+        "D": "Reúne apenas governos nacionais."
+      },
+      "correta": "B",
+      "comentario": "Observe a distribuição das atividades empresariais. A atuação atravessa fronteiras nacionais."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09GE02",
+      "enunciado": "Qual organização reúne governos para tratar de regras do comércio mundial?",
+      "alternativas": {
+        "A": "OMC",
+        "B": "Uma rede de supermercados",
+        "C": "Uma transportadora",
+        "D": "Um aplicativo de vendas"
+      },
+      "correta": "A",
+      "comentario": "A OMC atua nas relações comerciais entre países. Os outros agentes oferecem bens ou serviços."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09GE05",
+      "enunciado": "Qual infraestrutura transporta dados por sinais de luz?",
+      "alternativas": {
+        "A": "Fibra óptica",
+        "B": "Ferrovia",
+        "C": "Rodovia",
+        "D": "Hidrovia"
+      },
+      "correta": "A",
+      "comentario": "A fibra conduz sinais luminosos que codificam dados. As outras vias transportam cargas ou pessoas."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09GE02",
+      "enunciado": "Um aplicativo destaca certas lojas na primeira tela. Que efeito pode haver?",
+      "alternativas": {
+        "A": "Igual exposição de todas as lojas",
+        "B": "Maior visibilidade para algumas ofertas",
+        "C": "Eliminação das escolhas de compra",
+        "D": "Redução obrigatória de todos os preços"
+      },
+      "correta": "B",
+      "comentario": "Posições de destaque recebem mais atenção. Isso pode influenciar quais produtos serão considerados."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09GE05",
+      "enunciado": "Um pedido é confirmado na hora, mas o livro leva cinco dias. Por quê?",
+      "alternativas": {
+        "A": "A confirmação digital já entrega o livro físico.",
+        "B": "O transporte de dados exige o mesmo caminhão.",
+        "C": "A distância física deixa de existir na venda.",
+        "D": "Dados e cargas usam redes e tempos distintos."
+      },
+      "correta": "D",
+      "comentario": "O sinal percorre a rede digital. Separação e deslocamento do livro exigem outros recursos e tempo."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09GE02",
+      "enunciado": "Uma loja importa componentes. Qual mudança pode elevar diretamente seu custo de compra no exterior em reais, com preço em dólar fixo?",
+      "alternativas": {
+        "A": "Queda do dólar em reais",
+        "B": "Alta do dólar em reais",
+        "C": "Redução do aluguel local",
+        "D": "Ampliação da vitrine"
+      },
+      "correta": "B",
+      "comentario": "Se cada dólar custa mais reais, a mesma quantia em dólares exige mais moeda brasileira."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09GE05",
+      "enunciado": "Uma série estrangeira inspira uma peça com expressões cearenses. Qual leitura cabe?",
+      "alternativas": {
+        "A": "Desaparecimento da cultura regional",
+        "B": "Ausência de contato entre culturas",
+        "C": "Reprodução sem qualquer adaptação",
+        "D": "Recriação local de referências globais"
+      },
+      "correta": "D",
+      "comentario": "A inspiração veio de fora. As expressões regionais mostram que os artistas reinterpretaram a obra."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09GE02",
+      "enunciado": "Como um aplicativo de transporte pode mudar a mobilidade no bairro?",
+      "alternativas": {
+        "A": "Alterando o encontro entre motoristas e passageiros",
+        "B": "Eliminando a necessidade de veículos nas viagens",
+        "C": "Substituindo a rede de ruas por sinais de internet",
+        "D": "Garantindo acesso igual mesmo sem conexão"
+      },
+      "correta": "A",
+      "comentario": "A plataforma combina solicitações e veículos disponíveis. A viagem ainda depende da infraestrutura local."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09GE05",
+      "enunciado": "Duas localidades têm sinal de internet, mas só uma tem planos acessíveis. Qual diferença permanece?",
+      "alternativas": {
+        "A": "Existência de cobertura apenas na primeira",
+        "B": "Ausência completa de tecnologias digitais",
+        "C": "Capacidade econômica de usar a rede",
+        "D": "Igualdade de acesso efetivo à comunicação"
+      },
+      "correta": "C",
+      "comentario": "Separe cobertura de uso. O custo pode impedir a conexão mesmo onde há sinal."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09GE05",
+      "enunciado": "Um porto fecha e fábricas distantes ficam sem peças. Qual medida reduz a vulnerabilidade sem encerrar o comércio?",
+      "alternativas": {
+        "A": "Diversificar fornecedores e rotas de entrega",
+        "B": "Concentrar compras no mesmo porto fechado",
+        "C": "Eliminar estoques e depender de uma rota",
+        "D": "Aumentar anúncios sem mudar o abastecimento"
+      },
+      "correta": "A",
+      "comentario": "O problema é a dependência de um ponto. Rotas e fontes alternativas reduzem o impacto de uma interrupção."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09GE02",
+      "enunciado": "Uma empresa anuncia geração de empregos ao abrir um centro logístico. Como avaliar o efeito sobre o trabalho local?",
+      "alternativas": {
+        "A": "Contar somente os anúncios de inauguração",
+        "B": "Usar a receita mundial da empresa como salário local",
+        "C": "Comparar contratações, perdas de postos e condições",
+        "D": "Medir apenas a distância da sede ao depósito"
+      },
+      "correta": "C",
+      "comentario": "Novos empregos podem vir com mudanças em outras atividades. Compare o saldo de postos e a qualidade do trabalho."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09GE05",
+      "enunciado": "Um estudo acompanha capitais entre bancos e outro acompanha adaptações de filmes entre países. Que leitura usa os enfoques apresentados?",
+      "alternativas": {
+        "A": "O primeiro trata de cultura e o segundo de clima.",
+        "B": "Os dois analisam apenas circulação de mercadorias.",
+        "C": "Os dois descartam conexões internacionais.",
+        "D": "O primeiro enfatiza finanças e o segundo cultura."
+      },
+      "correta": "D",
+      "comentario": "Identifique o que circula. Capitais destacam relações financeiras e adaptações mostram trocas culturais."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09GE02",
+      "enunciado": "Uma plataforma alcança muitos países, mas recomenda sobretudo produções de três deles. Como testar se há concentração de visibilidade?",
+      "alternativas": {
+        "A": "Considerar apenas quantos países acessam a plataforma",
+        "B": "Comparar a origem do catálogo com a das recomendações",
+        "C": "Medir somente o tempo de duração das produções",
+        "D": "Usar o preço mensal como medida de diversidade"
+      },
+      "correta": "B",
+      "comentario": "Compare a participação de cada origem nas obras disponíveis e nas exibidas em destaque. A diferença revela seleção desigual."
+    }
+  ]
+}

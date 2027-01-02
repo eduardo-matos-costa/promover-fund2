@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef09-his-b1-02",
+  "serie": "ef09",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Primeira Guerra Mundial e crise de 1929",
+  "subtitulo": "Investigue como conflitos e choques econômicos atravessam fronteiras.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09HI10",
+      "titulo_aluno": "Guerra e rivalidades",
+      "descricao_aluno": "Relacione imperialismo, alianças e a guerra de 1914 a 1918."
+    },
+    {
+      "codigo": "EF09HI12",
+      "titulo_aluno": "Crise de 1929",
+      "descricao_aluno": "Explique como a retração econômica atingiu outros países e o Brasil."
+    }
+  ],
+  "prereqs": [
+    "ef08-his-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Tensões antes da guerra",
+      "html": "<p>Disputas imperialistas, nacionalismos e corrida armamentista aumentaram as tensões. A Tríplice Entente reunia França, Reino Unido e Rússia. Alemanha, Áustria-Hungria e Itália integravam a Tríplice Aliança.</p><p>Em 1914, o assassinato do herdeiro austro-húngaro Francisco Ferdinando em Sarajevo desencadeou uma crise. Declarações de guerra ampliaram o conflito.</p>",
+      "guarde": "Diferencie as rivalidades anteriores do acontecimento que precipitou a guerra.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Alianças antes da guerra e mudança de posição da Itália\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Antes de 1914 • Entente</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">França • Reino Unido • Rússia</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Aliança • Alemanha e Áustria-Hungria</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">+ Itália (muda de lado em 1915)</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma guerra mundial",
+      "html": "<p>A Itália ficou inicialmente neutra e entrou em 1915 ao lado dos adversários da Áustria-Hungria. Soldados e recursos de territórios coloniais também foram mobilizados.</p><p>No front ocidental, trincheiras marcaram longos combates. O armistício de 1918 suspendeu os combates com a Alemanha. O Tratado de Versalhes foi assinado em 1919.</p>",
+      "guarde": "As alianças anteriores à guerra não coincidem exatamente com os lados que lutaram."
+    },
+    {
+      "id": "t3",
+      "titulo": "Uma queda com muitos efeitos",
+      "html": "<p>Nos Estados Unidos, expansão do crédito, especulação e dificuldades de vender a produção contribuíram para a crise. A queda da Bolsa de Nova York em 1929 foi um marco.</p><p>Com falências e desemprego, o consumo diminuiu. A redução das compras e do crédito internacional atingiu países exportadores, inclusive o Brasil, dependente das vendas de café.</p>",
+      "guarde": "Siga os vínculos entre produção, renda, crédito e demanda para explicar a propagação da crise."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Use duas cores",
+      "texto": "Separe alianças anteriores e participantes efetivos."
+    },
+    {
+      "titulo": "Diferencie datas",
+      "texto": "Distinga o fim dos combates do tratado de paz."
+    },
+    {
+      "titulo": "Siga o café",
+      "texto": "Pense no efeito de menos compradores sobre os estoques."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09HI10",
+      "enunciado": "Em que ano começou a Primeira Guerra Mundial?",
+      "alternativas": {
+        "A": "1918",
+        "B": "1919",
+        "C": "1914",
+        "D": "1929"
+      },
+      "correta": "C",
+      "comentario": "O assassinato em Sarajevo e as primeiras declarações de guerra ocorreram em 1914."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09HI10",
+      "enunciado": "Qual país integrava a Tríplice Entente antes da guerra?",
+      "alternativas": {
+        "A": "Alemanha",
+        "B": "Itália",
+        "C": "França",
+        "D": "Áustria-Hungria"
+      },
+      "correta": "C",
+      "comentario": "Reúna França, Reino Unido e Rússia. Os outros três integravam a Tríplice Aliança."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09HI10",
+      "enunciado": "Onde ocorreu o atentado contra Francisco Ferdinando?",
+      "alternativas": {
+        "A": "Sarajevo",
+        "B": "Paris",
+        "C": "Londres",
+        "D": "Roma"
+      },
+      "correta": "A",
+      "comentario": "O herdeiro austro-húngaro foi assassinado em Sarajevo, na Bósnia, em 1914."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09HI12",
+      "enunciado": "Que cidade sediava a bolsa cuja queda marcou a crise de 1929?",
+      "alternativas": {
+        "A": "Berlim",
+        "B": "Lisboa",
+        "C": "Buenos Aires",
+        "D": "Nova York"
+      },
+      "correta": "D",
+      "comentario": "O marco financeiro ocorreu nos Estados Unidos, na Bolsa de Nova York."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09HI12",
+      "enunciado": "Que produto tinha grande peso nas exportações brasileiras atingidas pela crise?",
+      "alternativas": {
+        "A": "Petróleo refinado",
+        "B": "Automóvel",
+        "C": "Café",
+        "D": "Computador"
+      },
+      "correta": "C",
+      "comentario": "A economia brasileira dependia fortemente da venda externa de café. Menos compras afetavam a receita."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09HI10",
+      "enunciado": "Por que o atentado é chamado de estopim da guerra?",
+      "alternativas": {
+        "A": "Criou sozinho todas as disputas coloniais europeias.",
+        "B": "Precipitou uma crise em meio a tensões anteriores.",
+        "C": "Encerrou a corrida armamentista antes das alianças.",
+        "D": "Foi a última ação depois do tratado de paz."
+      },
+      "correta": "B",
+      "comentario": "Separe o acontecimento imediato das rivalidades que já existiam. O atentado acelerou a escalada."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09HI10",
+      "enunciado": "Que dado mostra que o conflito ultrapassou a Europa?",
+      "alternativas": {
+        "A": "Existência de trincheiras na França",
+        "B": "Assinatura de um tratado perto de Paris",
+        "C": "Mobilização de tropas de territórios coloniais",
+        "D": "Presença de governos europeus na guerra"
+      },
+      "correta": "C",
+      "comentario": "A participação de pessoas e recursos de outros continentes revela o alcance mundial da mobilização."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09HI10",
+      "enunciado": "O que distingue 1918 de 1919 na relação com a Alemanha?",
+      "alternativas": {
+        "A": "Tratado primeiro e armistício depois",
+        "B": "Armistício primeiro e tratado depois",
+        "C": "Dois atentados em Sarajevo",
+        "D": "Entrada e saída da Itália na Entente"
+      },
+      "correta": "B",
+      "comentario": "Os combates foram suspensos em 1918. As condições do Tratado de Versalhes vieram em 1919."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09HI12",
+      "enunciado": "Se as vendas caem e a produção segue igual, o que tende a ocorrer no início?",
+      "alternativas": {
+        "A": "Escassez imediata de produtos",
+        "B": "Aumento automático dos salários",
+        "C": "Fim da necessidade de crédito",
+        "D": "Acúmulo de estoques"
+      },
+      "correta": "D",
+      "comentario": "A produção continua entrando nos depósitos. Com menos saídas, mais bens ficam sem venda."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09HI12",
+      "enunciado": "Como o desemprego pode aprofundar uma crise de vendas?",
+      "alternativas": {
+        "A": "Menor renda garante maior consumo.",
+        "B": "Menor renda reduz a capacidade de compra.",
+        "C": "Demissões eliminam todos os estoques.",
+        "D": "Demissões ampliam os salários de todos."
+      },
+      "correta": "B",
+      "comentario": "A perda de renda limita compras. Com demanda menor, empresas podem cortar ainda mais a produção."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09HI10",
+      "enunciado": "Qual exemplo caracteriza a corrida armamentista?",
+      "alternativas": {
+        "A": "Empresas reduzem o estoque de café.",
+        "B": "Países assinam o armistício e suspendem o fogo.",
+        "C": "Populações civis retomam atividades agrícolas.",
+        "D": "Governos ampliam arsenais em resposta aos rivais."
+      },
+      "correta": "D",
+      "comentario": "Corrida indica competição. Cada governo amplia recursos militares ao observar os demais."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09HI10",
+      "enunciado": "Um mapa de 1913 prevê a Itália combatendo ao lado da Alemanha em 1915. Qual falha há nessa previsão?",
+      "alternativas": {
+        "A": "Ignora a neutralidade inicial e a mudança de lado.",
+        "B": "Supõe que a Itália fazia parte da Europa.",
+        "C": "Desconsidera que a guerra terminou em 1914.",
+        "D": "Esquece que a Entente foi criada em 1929."
+      },
+      "correta": "A",
+      "comentario": "O mapa registra alianças anteriores. A Itália ficou neutra em 1914 e em 1915 entrou contra a Áustria-Hungria."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09HI12",
+      "enunciado": "O preço externo do café cai 40% e a quantidade vendida permanece igual. Qual efeito ocorre na receita em moeda externa?",
+      "alternativas": {
+        "A": "Cai 60%",
+        "B": "Sobe 40%",
+        "C": "Permanece igual",
+        "D": "Cai 40%"
+      },
+      "correta": "D",
+      "comentario": "Receita é preço vezes quantidade. Mantido o volume, a receita acompanha a queda proporcional do preço."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09HI12",
+      "enunciado": "Como uma crise bancária externa pode afetar uma empresa brasileira sem ações em Nova York?",
+      "alternativas": {
+        "A": "Crédito mais escasso dificulta financiar a produção.",
+        "B": "A empresa passa a pertencer à bolsa estrangeira.",
+        "C": "Todos os contratos internacionais perdem validade.",
+        "D": "A fábrica precisa mudar de país para continuar ativa."
+      },
+      "correta": "A",
+      "comentario": "Rastreie o financiamento. Bancos em dificuldade podem reduzir empréstimos mesmo para quem não negocia ações."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09HI10",
+      "enunciado": "Qual interpretação aproxima a guerra e a crise sem tratar uma como causa única da outra?",
+      "alternativas": {
+        "A": "Redes internacionais ampliaram choques por vias diferentes.",
+        "B": "A mesma aliança militar controlou as bolsas em 1929.",
+        "C": "O atentado de 1914 ocorreu após a queda das ações.",
+        "D": "As duas crises ficaram restritas à Europa ocidental."
+      },
+      "correta": "A",
+      "comentario": "Alianças e impérios ampliaram a guerra. Comércio e crédito transmitiram a crise econômica por outras vias."
+    }
+  ]
+}

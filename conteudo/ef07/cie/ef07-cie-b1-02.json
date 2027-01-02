@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef07-cie-b1-02",
+  "serie": "ef07",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Temperatura, calor e formas de propagação térmica",
+  "subtitulo": "Investigue por que metal e madeira parecem ter temperaturas diferentes na mesma sala.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF07CI02",
+      "titulo_aluno": "Calor e temperatura",
+      "descricao_aluno": "Distinguir temperatura, sensação térmica e energia transferida."
+    },
+    {
+      "codigo": "EF07CI03",
+      "titulo_aluno": "Caminhos do calor",
+      "descricao_aluno": "Reconhecer formas de transferência térmica e escolher materiais isolantes."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O que o termômetro mede?",
+      "html": "<p>A temperatura indica o estado térmico de um corpo. Para comparar dois objetos, use um termômetro adequado e espere a leitura se estabilizar.</p><p>Calor é energia em trânsito por diferença de temperatura. A transferência espontânea resultante vai do corpo de maior temperatura para o de menor temperatura.</p>",
+      "guarde": "A sensação na pele também depende da rapidez com que ela ganha ou perde energia."
+    },
+    {
+      "id": "t2",
+      "titulo": "Três caminhos na cozinha",
+      "html": "<p>Na condução, a energia passa entre partes vizinhas de um material, como na haste de uma colher de metal. Na convecção, o movimento do líquido ou do gás transporta energia.</p><p>Na irradiação, ondas eletromagnéticas transportam energia. É assim que a energia do Sol atravessa o espaço e chega à Terra.</p>",
+      "guarde": "Procure contato entre partes, circulação de fluido ou emissão de ondas. Os processos podem ocorrer juntos.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Condução na haste metálica, convecção no líquido e irradiação por ondas\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M10 52H195V125H10Z\" fill=\"#c4e9f7\"/><path d=\"M10 36V125H195V36M195 44H326\" fill=\"none\" stroke=\"#365569\" stroke-width=\"7\"/><path d=\"M105 108Q22 110 36 64l-7 10m7-10 7 10M108 65Q183 61 167 110l-7-11m7 11 9-8\" stroke=\"#006486\" stroke-width=\"3\" fill=\"none\"/><text x=\"105\" y=\"92\" text-anchor=\"middle\">Convecção</text><text x=\"263\" y=\"27\" text-anchor=\"middle\">Condução</text><path d=\"M225 129q-12-10 0-20t0-20M246 129q-12-10 0-20t0-20M267 129q-12-10 0-20t0-20M286 129q-12-10 0-20t0-20\" stroke=\"#b8421d\" stroke-width=\"3\" fill=\"none\"/><text x=\"256\" y=\"154\" text-anchor=\"middle\">Irradiação</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Por que a garrafa conserva a bebida?",
+      "html": "<p>Em uma garrafa térmica, o vácuo entre as paredes reduz a condução e impede correntes de convecção nesse espaço. Superfícies refletoras reduzem a troca por irradiação.</p><p>A tampa limita a circulação de ar e a evaporação. Mesmo assim, alguma energia atravessa os materiais da garrafa.</p>",
+      "guarde": "Um isolante reduz a rapidez das trocas tanto para bebidas frias quanto para quentes."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Compare com instrumentos",
+      "texto": "Não use o toque para testar se uma superfície está quente."
+    },
+    {
+      "titulo": "Siga o movimento",
+      "texto": "Na convecção, acompanhe o caminho do líquido ou do ar."
+    },
+    {
+      "titulo": "Controle a comparação",
+      "texto": "Use recipientes iguais e mude apenas o revestimento ao testar um isolante."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF07CI02",
+      "enunciado": "Que grandeza um termômetro comum mede?",
+      "alternativas": {
+        "A": "Calor transferido",
+        "B": "Volume",
+        "C": "Temperatura",
+        "D": "Massa"
+      },
+      "correta": "C",
+      "comentario": "Leia a unidade da escala. Graus Celsius indicam temperatura, enquanto energia transferida pode ser medida em joules."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF07CI02",
+      "enunciado": "Em Física, qual situação descreve calor?",
+      "alternativas": {
+        "A": "Temperatura indicada na escala de um termômetro",
+        "B": "Quantidade de líquido dentro de uma garrafa",
+        "C": "Sensação de abafamento em um dia úmido",
+        "D": "Energia transferida por diferença de temperatura"
+      },
+      "correta": "D",
+      "comentario": "Identifique a causa da transferência. Quando a energia passa por diferença de temperatura, chamamos essa transferência de calor."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF07CI03",
+      "enunciado": "O cabo metálico de uma colher aquece a partir da ponta imersa em sopa quente. Qual processo ocorre ao longo do metal?",
+      "alternativas": {
+        "A": "Condução",
+        "B": "Convecção",
+        "C": "Evaporação",
+        "D": "Condensação"
+      },
+      "correta": "A",
+      "comentario": "A energia passa entre regiões vizinhas da colher. O metal permanece no lugar, característica da condução."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF07CI03",
+      "enunciado": "Como a energia solar atravessa o espaço até a Terra?",
+      "alternativas": {
+        "A": "Condução",
+        "B": "Irradiação",
+        "C": "Convecção",
+        "D": "Ebulição"
+      },
+      "correta": "B",
+      "comentario": "No espaço quase vazio, ondas eletromagnéticas podem viajar. A irradiação dispensa um meio material."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF07CI02",
+      "enunciado": "Dois blocos a 40 °C e 25 °C entram em contato. Qual é o sentido inicial da transferência líquida de calor?",
+      "alternativas": {
+        "A": "Do bloco a 40 °C para o de 25 °C",
+        "B": "Do bloco a 25 °C para o de 40 °C",
+        "C": "Do bloco menor para o maior, sempre",
+        "D": "Do bloco mais pesado para o mais leve, sempre"
+      },
+      "correta": "A",
+      "comentario": "Compare as temperaturas iniciais. A energia passa espontaneamente, em termos líquidos, do mais quente para o mais frio."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF07CI03",
+      "enunciado": "Na água de uma panela, porções aquecidas no fundo sobem e outras descem. Como se chama esse transporte de energia?",
+      "alternativas": {
+        "A": "Condução apenas",
+        "B": "Irradiação apenas",
+        "C": "Convecção",
+        "D": "Solidificação"
+      },
+      "correta": "C",
+      "comentario": "Acompanhe o deslocamento da água. Quando o próprio fluido circula transportando energia, ocorre convecção."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF07CI02",
+      "enunciado": "Uma régua de metal e outra de madeira estão a 22 °C. A mão está mais quente. Por que o metal parece mais frio?",
+      "alternativas": {
+        "A": "Tem temperatura menor que a medida.",
+        "B": "Produz frio ao encostar na pele.",
+        "C": "Impede a saída de energia da mão.",
+        "D": "Retira energia da mão mais rapidamente."
+      },
+      "correta": "D",
+      "comentario": "As temperaturas das réguas são iguais. O metal conduz energia mais rapidamente e a pele esfria mais depressa."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF07CI03",
+      "enunciado": "Por que usar um cabo de madeira em vez de metal numa panela?",
+      "alternativas": {
+        "A": "A madeira impede toda troca de energia.",
+        "B": "A madeira conduz calor mais lentamente.",
+        "C": "A madeira reduz a temperatura da chama.",
+        "D": "A madeira aumenta a circulação no metal."
+      },
+      "correta": "B",
+      "comentario": "Compare a condução ao longo do cabo. A madeira dificulta a passagem de energia, embora também possa aquecer."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF07CI03",
+      "enunciado": "Uma caixa de espuma ajuda a conservar gelo em uma sala quente. Qual é a explicação?",
+      "alternativas": {
+        "A": "A espuma produz frio continuamente.",
+        "B": "O gelo deixa de absorver energia.",
+        "C": "A caixa mantém o ambiente mais frio.",
+        "D": "A espuma reduz a entrada de energia."
+      },
+      "correta": "D",
+      "comentario": "O ambiente está mais quente que o gelo. O ar preso na espuma dificulta a transferência de energia para dentro."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF07CI02",
+      "enunciado": "Uma piscina e um copo com água marcam 28 °C. O que se pode afirmar só com essas leituras?",
+      "alternativas": {
+        "A": "As temperaturas são iguais.",
+        "B": "As massas de água são iguais.",
+        "C": "As energias internas totais são iguais.",
+        "D": "Os volumes de água são iguais."
+      },
+      "correta": "A",
+      "comentario": "Os termômetros medem temperatura. Para comparar a energia interna total, também seria preciso considerar a quantidade de água."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF07CI03",
+      "enunciado": "Qual parte de uma garrafa térmica reduz especialmente a troca por irradiação?",
+      "alternativas": {
+        "A": "Alça para transporte",
+        "B": "Base de apoio",
+        "C": "Superfície refletora",
+        "D": "Rosca externa da tampa"
+      },
+      "correta": "C",
+      "comentario": "A irradiação envolve ondas. Uma superfície refletora reduz a absorção de radiação e ajuda a limitar essa troca."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF07CI03",
+      "enunciado": "Se o ar entrar no espaço antes evacuado entre as paredes de uma garrafa, o que pode aumentar ali?",
+      "alternativas": {
+        "A": "Somente a reflexão da luz externa",
+        "B": "Condução pelo gás e circulação de ar",
+        "C": "A produção de energia pelo vácuo",
+        "D": "A massa de líquido dentro da garrafa"
+      },
+      "correta": "B",
+      "comentario": "O gás oferece partículas para a condução. Se houver espaço e condições adequadas, também pode circular e transportar energia."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF07CI02",
+      "enunciado": "Dois copos idênticos começam a 60 °C em uma sala a 25 °C. Após 10 minutos, A está a 48 °C e B a 52 °C. Qual teve maior queda e por quanto a mais?",
+      "alternativas": {
+        "A": "B, por 4 °C",
+        "B": "A, por 12 °C",
+        "C": "B, por 8 °C",
+        "D": "A, por 4 °C"
+      },
+      "correta": "D",
+      "comentario": "A caiu 60 − 48 = 12 °C. B caiu 60 − 52 = 8 °C. A diferença entre as quedas é 4 °C."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF07CI03",
+      "enunciado": "Num aquecedor solar, uma placa escura recebe luz e aquece um tubo metálico em contato com ela. A água circula por diferença de densidade. Qual sequência descreve esses processos?",
+      "alternativas": {
+        "A": "Irradiação, condução e convecção",
+        "B": "Condução, irradiação e convecção",
+        "C": "Convecção, condução e irradiação",
+        "D": "Irradiação, convecção e condução"
+      },
+      "correta": "A",
+      "comentario": "A luz chega por irradiação. O contato entre placa e tubo permite condução. A circulação da água transporta energia por convecção."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF07CI03",
+      "enunciado": "Para comparar dois revestimentos de garrafas, qual teste permite atribuir melhor a diferença ao material usado?",
+      "alternativas": {
+        "A": "Mesma temperatura inicial, alterando o volume de cada garrafa",
+        "B": "Mesmo volume, temperatura inicial, tempo e ambiente, variando o material",
+        "C": "Mesmo volume, deixando uma ao sol e a outra à sombra",
+        "D": "Mesmo ambiente, medindo uma após dez minutos e outra após vinte"
+      },
+      "correta": "B",
+      "comentario": "Use garrafas iguais e mantenha constantes as condições de partida e de medição. Troque apenas o material de mesma espessura."
+    }
+  ]
+}

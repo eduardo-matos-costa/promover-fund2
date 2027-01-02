@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef08-cie-b1-01",
+  "serie": "ef08",
+  "area": "cie",
+  "bimestre": 1,
+  "titulo": "Fontes de energia renováveis e não renováveis",
+  "subtitulo": "Investigue de onde vem a eletricidade e como evitar desperdícios.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08CI01",
+      "titulo_aluno": "Fontes de energia",
+      "descricao_aluno": "Classifique fontes pelo tempo de renovação."
+    },
+    {
+      "codigo": "EF08CI05",
+      "titulo_aluno": "Consumo consciente",
+      "descricao_aluno": "Planeje ações coletivas para usar melhor a energia."
+    }
+  ],
+  "prereqs": [
+    "ef07-cie-b1-03"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Quanto tempo leva para repor?",
+      "html": "<p>O vento move as pás de aerogeradores no litoral cearense. A luz do Sol pode gerar eletricidade em painéis fotovoltaicos.</p><p>Esses fluxos se renovam continuamente. Petróleo, carvão mineral e gás natural levam milhões de anos para se formar.</p>",
+      "guarde": "Compare o tempo de reposição com o ritmo de uso humano.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Comparação entre fontes que se renovam e reservas fósseis\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Renováveis</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Sol • vento • água em movimento</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Fósseis não renováveis</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Carvão mineral • petróleo • gás</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Da fonte à tomada",
+      "html": "<p>A água em movimento pode girar turbinas. A queima de combustíveis pode fornecer calor para produzir vapor e mover outras turbinas.</p><p>O bagaço de cana é biomassa. Pode ser reposto com novas safras, mas a queima libera gases e partículas.</p>",
+      "guarde": "Até fontes renováveis exigem cuidado com solo, água e seres vivos."
+    },
+    {
+      "id": "t3",
+      "titulo": "Um plano para a escola",
+      "html": "<p>A turma pode registrar quando salas vazias ficam iluminadas. Depois, combina quem confere as luzes ao sair.</p><p>Compare o consumo em períodos com horários semelhantes. Ao trocar equipamentos, compare o serviço prestado e a energia usada.</p>",
+      "guarde": "Eficiência é prestar o mesmo serviço com menos energia."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Rastreie a origem",
+      "texto": "Pergunte o que move a turbina."
+    },
+    {
+      "titulo": "Observe a paisagem",
+      "texto": "Considere habitats e moradores ao avaliar uma obra."
+    },
+    {
+      "titulo": "Teste a proposta",
+      "texto": "Anote o consumo antes e depois da mudança."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08CI01",
+      "enunciado": "O que movimenta diretamente as pás de um aerogerador?",
+      "alternativas": {
+        "A": "Vapor",
+        "B": "Petróleo",
+        "C": "Vento",
+        "D": "Luz solar"
+      },
+      "correta": "C",
+      "comentario": "O ar em movimento empurra as pás. O giro aciona o gerador."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08CI01",
+      "enunciado": "Qual recurso é fóssil?",
+      "alternativas": {
+        "A": "Bagaço de cana",
+        "B": "Vento costeiro",
+        "C": "Água corrente",
+        "D": "Gás natural"
+      },
+      "correta": "D",
+      "comentario": "O gás natural se formou ao longo de tempos geológicos a partir de matéria orgânica."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08CI01",
+      "enunciado": "Qual dispositivo transforma luz diretamente em eletricidade?",
+      "alternativas": {
+        "A": "Turbina hidráulica",
+        "B": "Painel fotovoltaico",
+        "C": "Aquecedor a gás",
+        "D": "Gerador a diesel"
+      },
+      "correta": "B",
+      "comentario": "Procure a entrada de luz e a saída elétrica. Essa conversão ocorre nas células fotovoltaicas."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08CI01",
+      "enunciado": "Qual fonte aproveita o movimento da água do rio?",
+      "alternativas": {
+        "A": "Hidráulica",
+        "B": "Eólica",
+        "C": "Solar térmica",
+        "D": "Nuclear"
+      },
+      "correta": "A",
+      "comentario": "A corrente de água pode girar uma turbina ligada ao gerador."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08CI05",
+      "enunciado": "Que ação reduz o uso desnecessário de luz na sala vazia?",
+      "alternativas": {
+        "A": "Fechar as cortinas",
+        "B": "Apagar as lâmpadas",
+        "C": "Trocar os horários",
+        "D": "Pintar as carteiras"
+      },
+      "correta": "B",
+      "comentario": "Sem pessoas na sala e sem necessidade de iluminação, desligar interrompe o consumo das lâmpadas."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08CI01",
+      "enunciado": "Por que o petróleo é considerado não renovável na escala humana?",
+      "alternativas": {
+        "A": "Sua extração ocorre no mar.",
+        "B": "Seu transporte exige energia.",
+        "C": "Sua formação é muito lenta.",
+        "D": "Sua queima produz calor."
+      },
+      "correta": "C",
+      "comentario": "Compare os tempos. As reservas são usadas muito antes de novas quantidades equivalentes se formarem."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08CI01",
+      "enunciado": "Uma usina troca carvão mineral por bagaço de safras anuais. O que muda?",
+      "alternativas": {
+        "A": "Elimina os gases da queima.",
+        "B": "Deixa de produzir calor.",
+        "C": "Passa a usar energia eólica.",
+        "D": "Passa a usar biomassa renovável."
+      },
+      "correta": "D",
+      "comentario": "A cana pode crescer novamente. A combustão continua gerando calor e emissões."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08CI01",
+      "enunciado": "Em noite sem vento, qual dupla perde a fonte imediata de geração local?",
+      "alternativas": {
+        "A": "Hidráulica e eólica",
+        "B": "Eólica e solar fotovoltaica",
+        "C": "Solar e térmica a gás",
+        "D": "Hidráulica e térmica a gás"
+      },
+      "correta": "B",
+      "comentario": "Faltam vento e luz solar. O enunciado não indica falta de água ou de combustível."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08CI05",
+      "enunciado": "Duas lâmpadas iluminam igualmente. Qual dado permite escolher a mais eficiente?",
+      "alternativas": {
+        "A": "Preço de venda na loja",
+        "B": "Comprimento da embalagem",
+        "C": "Tempo desde a fabricação",
+        "D": "Energia usada em uma hora"
+      },
+      "correta": "D",
+      "comentario": "Mantenha iluminação e duração iguais. A que usar menos energia presta o mesmo serviço com menor consumo."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08CI01",
+      "enunciado": "Um reservatório alagará parte de uma mata. Qual aspecto deve entrar na avaliação?",
+      "alternativas": {
+        "A": "Esgotamento do vento local",
+        "B": "Formação de novas jazidas",
+        "C": "Aumento da luz disponível à noite",
+        "D": "Perda de habitats locais"
+      },
+      "correta": "D",
+      "comentario": "O alagamento muda o ambiente terrestre. Espécies podem perder abrigo mesmo com uma fonte renovável."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08CI05",
+      "enunciado": "Qual registro ajuda a testar uma campanha para apagar luzes?",
+      "alternativas": {
+        "A": "Total de carteiras por sala",
+        "B": "Minutos acesas sem ocupação",
+        "C": "Altura das janelas da escola",
+        "D": "Número de cartazes impressos"
+      },
+      "correta": "B",
+      "comentario": "A meta é diminuir o tempo de iluminação desnecessária. Meça esse tempo antes e depois."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08CI05",
+      "enunciado": "O consumo caiu nas férias, quando começou uma campanha. Como investigar o efeito da campanha?",
+      "alternativas": {
+        "A": "Comparar semanas letivas semelhantes",
+        "B": "Comparar as férias com dias de prova",
+        "C": "Contar somente os cartazes usados",
+        "D": "Usar apenas a conta mais barata"
+      },
+      "correta": "A",
+      "comentario": "Nas férias há menos usuários. Compare períodos com ocupação e horários próximos para reduzir essa influência."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08CI01",
+      "enunciado": "Uma comunidade usa painéis solares sem baterias e precisa de luz à noite. Que proposta atende à demanda com energia captada de dia?",
+      "alternativas": {
+        "A": "Virar painéis para oeste à noite",
+        "B": "Aumentar apenas a área dos painéis",
+        "C": "Armazenar o excedente em baterias",
+        "D": "Instalar refletores sobre os painéis"
+      },
+      "correta": "C",
+      "comentario": "A geração e o uso ocorrem em horários diferentes. Baterias adequadas podem guardar parte da energia diurna."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08CI05",
+      "enunciado": "Um ventilador usa menos energia por hora, mas ventila bem menos. Como fazer uma comparação justa?",
+      "alternativas": {
+        "A": "Medir consumo com ventilação equivalente",
+        "B": "Comparar só o tamanho das hélices",
+        "C": "Escolher pelo menor tempo de uso",
+        "D": "Comparar o preço sem testar o fluxo"
+      },
+      "correta": "A",
+      "comentario": "Iguale primeiro o serviço, incluindo fluxo de ar e duração. Depois compare a energia necessária."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08CI01",
+      "enunciado": "Uma fazenda retira mais madeira do que a mata repõe. O que se conclui?",
+      "alternativas": {
+        "A": "A madeira se transforma em combustível fóssil.",
+        "B": "A renovação garante um estoque estável.",
+        "C": "O estoque diminui apesar da renovação.",
+        "D": "O estoque cresce com cada retirada."
+      },
+      "correta": "C",
+      "comentario": "Compare entrada e saída. Se a retirada supera o crescimento, a quantidade disponível diminui."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef08-por-b1-02",
+  "serie": "ef08",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Transitividade verbal e complementos (OD e OI)",
+  "subtitulo": "Descubra como os complementos mudam de uma frase para outra e como os nomes ganham detalhes.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08LP07",
+      "titulo_aluno": "Complementos verbais",
+      "descricao_aluno": "Identificar objetos diretos e indiretos e observar a regência dos verbos."
+    },
+    {
+      "codigo": "EF08LP09",
+      "titulo_aluno": "Detalhes do nome",
+      "descricao_aluno": "Analisar como palavras ligadas ao substantivo modificam o sentido dos grupos nominais."
+    }
+  ],
+  "prereqs": [
+    "ef07-por-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O que foi entregue?",
+      "html": "<p>“A turma entregou os convites.” A turma é o sujeito. O grupo os convites completa o sentido de entregou sem preposição obrigatória. É o objeto direto, ou OD.</p><p>Em “As duas alunas entregaram os convites azuis”, azuis caracteriza convites. É um adjunto adnominal dentro do objeto direto.</p>",
+      "guarde": "Localize primeiro o grupo inteiro e só depois analise as palavras que o compõem."
+    },
+    {
+      "id": "t2",
+      "titulo": "De que você gosta?",
+      "html": "<p>“Lia gosta de cordel.” Nesse sentido, gostar exige a preposição de. O grupo de cordel é objeto indireto, ou OI.</p><p>Compare “Lia leu o cordel na varanda”. O cordel completa leu. Na varanda indica onde ela leu e funciona como adjunto adverbial de lugar.</p>",
+      "guarde": "A presença de preposição sozinha não identifica um objeto indireto."
+    },
+    {
+      "id": "t3",
+      "titulo": "Dois complementos na mesma oração",
+      "html": "<p>“Rui entregou o livro à colega.” O que ele entregou? O livro, objeto direto. A quem? À colega, objeto indireto. À reúne a preposição a e o artigo a.</p><p>Observe o uso na frase. Em “O menino correu”, correr aparece sem objeto. Em “O menino correu a maratona”, a maratona é objeto direto.</p>",
+      "guarde": "Analise a relação do verbo com os outros termos no contexto.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Rui entregou o livro à colega, com sujeito, verbo e dois objetos\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Sujeito</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">Rui</text></g><g transform=\"translate(0 42)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Verbo</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">entregou</text></g><g transform=\"translate(0 84)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Objeto direto</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">o livro</text></g><g transform=\"translate(0 126)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Objeto indireto</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">à colega</text></g></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Comece pelo verbo",
+      "texto": "Encontre quem pratica a ação nas frases ativas antes de procurar os objetos."
+    },
+    {
+      "titulo": "Teste a troca",
+      "texto": "Em “Vi o barco”, troque o barco por outro nome, como a ponte. Esse a é artigo."
+    },
+    {
+      "titulo": "Separe detalhes",
+      "texto": "Em “li o novo livro”, novo caracteriza livro dentro do objeto direto."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08LP07",
+      "enunciado": "Em “Bia comprou um lápis”, qual é o objeto direto?",
+      "alternativas": {
+        "A": "Bia",
+        "B": "comprou",
+        "C": "um lápis",
+        "D": "Bia comprou"
+      },
+      "correta": "C",
+      "comentario": "Pergunte o que Bia comprou. Um lápis completa o verbo sem preposição exigida."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08LP07",
+      "enunciado": "“Leo gosta de música.” Que preposição liga o verbo ao complemento?",
+      "alternativas": {
+        "A": "com",
+        "B": "por",
+        "C": "em",
+        "D": "de"
+      },
+      "correta": "D",
+      "comentario": "Observe a construção gostar de algo. Na frase, de introduz música."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08LP07",
+      "enunciado": "Em “Os atletas precisam de água”, qual é o objeto indireto completo?",
+      "alternativas": {
+        "A": "de água",
+        "B": "água",
+        "C": "Os atletas",
+        "D": "precisam"
+      },
+      "correta": "A",
+      "comentario": "Precisar, no sentido de necessitar, pede de nessa frase. Inclua a preposição no complemento."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08LP09",
+      "enunciado": "Em “Li um conto divertido”, qual palavra caracteriza conto?",
+      "alternativas": {
+        "A": "Li",
+        "B": "divertido",
+        "C": "um",
+        "D": "conto"
+      },
+      "correta": "B",
+      "comentario": "Pergunte como o conto foi descrito. Divertido acrescenta uma característica ao substantivo."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08LP07",
+      "enunciado": "Qual oração apresenta um verbo sem objeto?",
+      "alternativas": {
+        "A": "O bebê dormiu.",
+        "B": "O bebê ganhou um brinquedo.",
+        "C": "O bebê viu o gato.",
+        "D": "O bebê pegou a bola."
+      },
+      "correta": "A",
+      "comentario": "Dormiu já informa o acontecimento completo. Nas outras frases há algo que foi ganho, visto ou pego."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08LP07",
+      "enunciado": "Em “O aluno enviou uma mensagem ao professor”, o que funciona como objeto indireto?",
+      "alternativas": {
+        "A": "uma mensagem",
+        "B": "O aluno",
+        "C": "ao professor",
+        "D": "enviou"
+      },
+      "correta": "C",
+      "comentario": "Separe o conteúdo enviado de seu destinatário. Ao professor indica a quem o aluno enviou a mensagem."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08LP07",
+      "enunciado": "“Marina encontrou a amiga na praça.” Qual análise distingue os termos?",
+      "alternativas": {
+        "A": "A amiga é sujeito e na praça é objeto direto.",
+        "B": "A amiga indica lugar e na praça é objeto indireto.",
+        "C": "A amiga é objeto indireto e na praça é sujeito.",
+        "D": "A amiga é objeto direto e na praça indica lugar."
+      },
+      "correta": "D",
+      "comentario": "Marina encontrou quem? A amiga. Onde ocorreu o encontro? Na praça. A segunda resposta indica uma circunstância."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08LP09",
+      "enunciado": "Compare “Recebi cartas” e “Recebi duas cartas antigas”. Que informações foram acrescentadas?",
+      "alternativas": {
+        "A": "Lugar e horário",
+        "B": "Quantidade e característica",
+        "C": "Destinatário e origem",
+        "D": "Causa e consequência"
+      },
+      "correta": "B",
+      "comentario": "Duas quantifica cartas e antigas caracteriza essas cartas. Ambas as palavras integram o grupo nominal."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08LP07",
+      "enunciado": "Na escrita formal, qual frase usa assistir no sentido de ver um espetáculo com a preposição tradicionalmente exigida?",
+      "alternativas": {
+        "A": "Assistimos do espetáculo.",
+        "B": "Assistimos pelo espetáculo.",
+        "C": "Assistimos no espetáculo.",
+        "D": "Assistimos ao espetáculo."
+      },
+      "correta": "D",
+      "comentario": "No sentido pedido, a regência tradicional é assistir a. A preposição a se une ao artigo o e forma ao."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08LP07",
+      "enunciado": "Qual verbo recebe dois objetos na frase em que aparece?",
+      "alternativas": {
+        "A": "Nina ofereceu flores à avó.",
+        "B": "Nina comprou flores.",
+        "C": "Nina gosta de flores.",
+        "D": "Nina chegou cedo."
+      },
+      "correta": "A",
+      "comentario": "Ofereceu recebe flores como objeto direto e à avó como indireto. Os demais exemplos têm um objeto ou nenhum."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08LP09",
+      "enunciado": "Em “As crianças colheram as mangas maduras”, o que se perde ao retirar maduras?",
+      "alternativas": {
+        "A": "A identificação de quem colheu as mangas",
+        "B": "A informação de que houve uma colheita",
+        "C": "A indicação de quais mangas foram colhidas",
+        "D": "A indicação de que havia mais de uma manga"
+      },
+      "correta": "C",
+      "comentario": "Maduras delimita o conjunto de mangas. Sem esse adjetivo, a frase não informa o estágio de maturação."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08LP07",
+      "enunciado": "Em “A equipe entregou os novos uniformes aos jogadores ontem”, quais são os objetos completos, na ordem direta e indireta?",
+      "alternativas": {
+        "A": "os uniformes e ontem",
+        "B": "os novos uniformes e aos jogadores",
+        "C": "A equipe e os novos uniformes",
+        "D": "aos jogadores e ontem"
+      },
+      "correta": "B",
+      "comentario": "Identifique o que foi entregue, incluindo novos. Depois encontre os destinatários. Ontem indica tempo e fica fora dos objetos."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08LP07",
+      "enunciado": "Em “A aluna leu a notícia” e “A aluna obedeceu à regra”, por que há crase apenas em “à regra”?",
+      "alternativas": {
+        "A": "Ler exige a preposição a antes de qualquer notícia.",
+        "B": "Os dois verbos dispensam a preposição nessa construção.",
+        "C": "O acento depende apenas do gênero dos substantivos.",
+        "D": "Obedecer pede a, que se junta ao artigo a de regra."
+      },
+      "correta": "D",
+      "comentario": "Ler recebe a notícia diretamente. Obedecer pede a, que se combina com o artigo feminino de regra e forma à."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08LP09",
+      "enunciado": "“Os dois jovens repórteres entrevistaram a nova diretora.” Que análise respeita os grupos da oração?",
+      "alternativas": {
+        "A": "Dois e jovens modificam repórteres. Nova modifica diretora.",
+        "B": "Dois modifica diretora. Nova e jovens modificam repórteres.",
+        "C": "Jovens modifica entrevistaram. Nova modifica repórteres.",
+        "D": "Dois e nova modificam diretora. Jovens modifica entrevistaram."
+      },
+      "correta": "A",
+      "comentario": "Separe o sujeito do objeto. Dois e jovens integram o grupo de repórteres, enquanto nova caracteriza a diretora entrevistada."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08LP07",
+      "enunciado": "“A menina correu cedo” e “A menina correu a prova inteira”. Como o uso de correr varia?",
+      "alternativas": {
+        "A": "Com objeto indireto na primeira e sem objeto na segunda.",
+        "B": "Sem objeto na primeira e com objeto direto na segunda.",
+        "C": "Com objeto direto nas duas, pois os verbos são iguais.",
+        "D": "Sem objeto nas duas, pois tudo depois do verbo indica tempo."
+      },
+      "correta": "B",
+      "comentario": "Cedo informa quando ela correu. Na segunda frase, a prova inteira nomeia a competição que ela correu e completa o verbo diretamente."
+    }
+  ]
+}

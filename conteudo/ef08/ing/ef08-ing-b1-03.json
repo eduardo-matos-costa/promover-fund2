@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef08-ing-b1-03",
+  "serie": "ef08",
+  "area": "ing",
+  "bimestre": 1,
+  "titulo": "Estratégias de leitura em inglês (skimming e scanning)",
+  "subtitulo": "Use pistas para escolher um conto digital e localizar detalhes em inglês.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08LI06",
+      "titulo_aluno": "Leitura de contos",
+      "descricao_aluno": "Descubra o assunto e interprete pistas de narrativas curtas."
+    },
+    {
+      "codigo": "EF08LI07",
+      "titulo_aluno": "Bibliotecas digitais",
+      "descricao_aluno": "Localize obras e recursos de leitura em catálogos em inglês."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Um olhar pelo conjunto",
+      "html": "<p>No <strong>skimming</strong>, percorra título, começo e fim para formar uma ideia geral. Experimente com o microconto The Lost Key.</p><p>“Lia lost her key. She looked under the bed. At last, a silver key fell from her coat.” A perda e a descoberta ligam as cenas.</p>",
+      "guarde": "Use o título para criar uma hipótese e o texto para testá-la."
+    },
+    {
+      "id": "t2",
+      "titulo": "Uma busca com alvo",
+      "html": "<p>No <strong>scanning</strong>, procure uma informação específica. Para descobrir a cor da chave, busque key e leia as palavras próximas.</p><p>Em um catálogo, Author indica autoria, Language indica idioma e Length pode indicar duração ou extensão. Confira a unidade.</p>",
+      "guarde": "Depois de localizar a palavra, leia a frase para confirmar o sentido.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Percurso de leitura da ideia geral até a duração de um áudio\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Sea Stories • Audio • 8 min</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">↓ Skimming → histórias do mar</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">↓ Scanning → duração</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">8 min → oito minutos</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Escolher e apreciar",
+      "html": "<p>Imagine a ficha “Sea Stories • English • Audio • 8 min”. Ela oferece histórias do mar para ouvir em inglês. Read indica leitura e Listen indica escuta.</p><p>Para perceber o clima de um conto, desacelere. Compare o que o personagem esperava com o que de fato ocorreu.</p>",
+      "guarde": "A busca rápida ajuda a escolher o trecho que merece leitura atenta."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Comece pela pergunta",
+      "texto": "Decida se quer o tema ou um detalhe."
+    },
+    {
+      "titulo": "Use pistas visuais",
+      "texto": "Procure algarismos quando precisar de horários."
+    },
+    {
+      "titulo": "Confira o formato",
+      "texto": "Diferencie páginas, minutos e idioma antes de escolher."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08LI06",
+      "enunciado": "Qual estratégia ajuda a descobrir rapidamente o tema de um conto?",
+      "alternativas": {
+        "A": "Scanning de datas",
+        "B": "Cópia integral",
+        "C": "Skimming",
+        "D": "Contagem de letras"
+      },
+      "correta": "C",
+      "comentario": "Para formar uma visão geral, percorra o título e trechos importantes do texto."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08LI07",
+      "enunciado": "Em qual campo procurar quem escreveu o conto?",
+      "alternativas": {
+        "A": "Length",
+        "B": "Author",
+        "C": "Language",
+        "D": "Format"
+      },
+      "correta": "B",
+      "comentario": "Author identifica o autor ou a autora. Language informa o idioma."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08LI07",
+      "enunciado": "Qual botão costuma iniciar a narração de uma história?",
+      "alternativas": {
+        "A": "Read",
+        "B": "Print",
+        "C": "Close",
+        "D": "Listen"
+      },
+      "correta": "D",
+      "comentario": "Listen significa escutar. Procure essa opção para ouvir o áudio."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08LI06",
+      "enunciado": "“I held the string as my red kite flew over the beach.” Qual objeto voou?",
+      "alternativas": {
+        "A": "Uma bola",
+        "B": "Um barco",
+        "C": "Um pássaro",
+        "D": "Uma pipa"
+      },
+      "correta": "D",
+      "comentario": "Localize o verbo flew e volte ao sujeito. Red kite aqui indica uma pipa vermelha sobre a praia."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08LI07",
+      "enunciado": "Qual busca ajuda a localizar “12 min” numa ficha extensa?",
+      "alternativas": {
+        "A": "Leitura apenas do título",
+        "B": "Tradução de todo o prefácio",
+        "C": "Scanning de números e unidades",
+        "D": "Comparação das capas"
+      },
+      "correta": "C",
+      "comentario": "A duração tem algarismos e a unidade min. Percorra a ficha procurando essas pistas."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08LI06",
+      "enunciado": "“The Silent Bell. Every day Tom pulled the rope. No sound came.” Qual o problema central?",
+      "alternativas": {
+        "A": "O sino não toca.",
+        "B": "Tom perdeu a corda.",
+        "C": "O som acorda Tom.",
+        "D": "Tom esquece o horário."
+      },
+      "correta": "A",
+      "comentario": "O título sugere silêncio. No sound came confirma que puxar a corda não produz som."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08LI07",
+      "enunciado": "“River Tales • 24 pages • Audio 9 min.” Quanto tempo dura a narração?",
+      "alternativas": {
+        "A": "24 minutos",
+        "B": "9 minutos",
+        "C": "15 minutos",
+        "D": "33 minutos"
+      },
+      "correta": "B",
+      "comentario": "Separe os dois números pela unidade. Pages conta páginas e min indica duração."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08LI06",
+      "enunciado": "“Nina hid the letter inside a book before lunch.” Onde ficou a carta?",
+      "alternativas": {
+        "A": "Debaixo da mesa",
+        "B": "Dentro de um livro",
+        "C": "Ao lado do almoço",
+        "D": "Dentro da mochila"
+      },
+      "correta": "B",
+      "comentario": "Busque a pista de lugar inside. A expressão before lunch marca tempo."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08LI07",
+      "enunciado": "Você procura contos escritos em inglês. Qual combinação de filtros atende ao pedido?",
+      "alternativas": {
+        "A": "Short stories / English / Text",
+        "B": "Poetry / English / Text",
+        "C": "Short stories / Spanish / Text",
+        "D": "Short stories / English / Audio only"
+      },
+      "correta": "A",
+      "comentario": "Verifique gênero, idioma e formato. Short stories indica contos e Text oferece leitura escrita."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08LI06",
+      "enunciado": "“The lights went out. Ben held his sister's hand and whispered.” Qual pista indica voz baixa?",
+      "alternativas": {
+        "A": "lights",
+        "B": "held",
+        "C": "whispered",
+        "D": "sister"
+      },
+      "correta": "C",
+      "comentario": "Procure uma ação ligada à fala. Whispered indica que Ben sussurrou."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08LI07",
+      "enunciado": "“Written by Sam. Read by Joy.” Quem narra o audiolivro?",
+      "alternativas": {
+        "A": "Sam",
+        "B": "A dupla em coro",
+        "C": "O nome não aparece",
+        "D": "Joy"
+      },
+      "correta": "D",
+      "comentario": "Written by apresenta a autoria. Read by identifica quem lê em voz alta."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08LI06",
+      "enunciado": "“The Empty Basket. Leo left with six rolls. At each of six doors he gave away one. He came home smiling.” Por que a cesta voltou vazia?",
+      "alternativas": {
+        "A": "Leo distribuiu os pães.",
+        "B": "Leo perdeu a cesta.",
+        "C": "Leo comeu os seis pães.",
+        "D": "Leo esqueceu de comprar pão."
+      },
+      "correta": "A",
+      "comentario": "Ligue six rolls a six doors. Ao entregar um pão em cada porta, Leo distribui os seis."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08LI07",
+      "enunciado": "Há 10 minutos para ouvir dois contos completos em inglês. Qual par cabe no tempo?",
+      "alternativas": {
+        "A": "English 4 min e English 6 min",
+        "B": "English 7 min e English 5 min",
+        "C": "English 4 min e French 4 min",
+        "D": "English 6 min e English 6 min"
+      },
+      "correta": "A",
+      "comentario": "Filtre primeiro pelo idioma. Entre os pares em inglês, somente 4 + 6 não ultrapassa 10."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08LI06",
+      "enunciado": "“Tom feared the wolf. Behind the tree, a tiny puppy barked.” Como o final muda a expectativa?",
+      "alternativas": {
+        "A": "O filhote se transforma em um lobo.",
+        "B": "Uma ameaça esperada dá lugar a um filhote.",
+        "C": "Tom encontra o lobo que procurava.",
+        "D": "O silêncio confirma a ausência de animais."
+      },
+      "correta": "B",
+      "comentario": "Compare wolf com tiny puppy. A revelação de um cãozinho quebra a expectativa de perigo."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08LI07",
+      "enunciado": "Duas versões de um conto trazem “Full text • 18 pages” e “Adapted • 6 pages”. Para analisar o final original, qual decisão é mais segura?",
+      "alternativas": {
+        "A": "Usar a adaptação pelo número de páginas",
+        "B": "Comparar as capas e ignorar o texto",
+        "C": "Abrir a íntegra e conferir a edição",
+        "D": "Usar apenas o resumo do catálogo"
+      },
+      "correta": "C",
+      "comentario": "Full text indica texto integral. Confira a edição porque adaptações podem alterar o desfecho."
+    }
+  ]
+}

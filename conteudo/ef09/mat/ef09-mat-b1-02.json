@@ -1,0 +1,267 @@
+{
+  "versao": 1,
+  "id": "ef09-mat-b1-02",
+  "serie": "ef09",
+  "area": "mat",
+  "bimestre": 1,
+  "titulo": "Produtos notáveis e fatoração básica",
+  "subtitulo": "Use as áreas de um mosaico para multiplicar expressões e resolver equações.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF09MA09",
+      "titulo_aluno": "Produtos e fatores",
+      "descricao_aluno": "Passe da soma ao produto e use fatores para encontrar soluções."
+    }
+  ],
+  "prereqs": [
+    "ef08-mat-b1-02"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "O quadrado completo",
+      "html": "<p>Imagine um quadrado de lado a + b. Corte cada dimensão em a e b. Surgem dois quadrados de áreas a² e b² e dois retângulos de área ab.</p><p>Somando as áreas, (a + b)² = a² + 2ab + b². Ao desenvolver (a − b)², o termo do meio vira −2ab.</p>",
+      "guarde": "Elevar uma soma ao quadrado exige contar os dois produtos cruzados.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Quadrado de lado a mais b decomposto em quatro áreas\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"98\" y=\"4\" width=\"94\" height=\"94\" rx=\"3\" fill=\"#ceeee6\"/><rect x=\"194\" y=\"4\" width=\"46\" height=\"94\" rx=\"3\" fill=\"#ffdbac\"/><rect x=\"98\" y=\"100\" width=\"94\" height=\"46\" rx=\"3\" fill=\"#ffdbac\"/><rect x=\"194\" y=\"100\" width=\"46\" height=\"46\" rx=\"3\" fill=\"#c4dfff\"/><text x=\"145\" y=\"57\" text-anchor=\"middle\">a²</text><text x=\"217\" y=\"57\" text-anchor=\"middle\">ab</text><text x=\"145\" y=\"129\" text-anchor=\"middle\">ab</text><text x=\"217\" y=\"129\" text-anchor=\"middle\">b²</text><text x=\"145\" y=\"164\" text-anchor=\"middle\">a</text><text x=\"217\" y=\"164\" text-anchor=\"middle\">b</text><text x=\"82\" y=\"57\" text-anchor=\"middle\">a</text><text x=\"82\" y=\"129\" text-anchor=\"middle\">b</text></svg>"
+    },
+    {
+      "id": "t2",
+      "titulo": "Voltar ao produto",
+      "html": "<p>Em (a + b)(a − b), os termos −ab e +ab se cancelam. Resta a² − b². Usar a igualdade no sentido inverso é <strong>fatorar</strong>.</p><p>Também podemos retirar um fator comum. Por exemplo, 3x² + 6x = 3x(x + 2).</p>",
+      "guarde": "Para conferir uma fatoração, multiplique os fatores novamente."
+    },
+    {
+      "id": "t3",
+      "titulo": "Quando o produto zera",
+      "html": "<p>Para resolver x² − 9 = 0, escreva (x − 3)(x + 3) = 0. Pelo menos um dos fatores precisa valer zero.</p><p>Assim, x = 3 ou x = −3. Em x² + 6x + 9 = 0, temos (x + 3)² = 0 e apenas uma raiz distinta, −3.</p>",
+      "guarde": "Iguale cada fator a zero quando o produto for zero."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Desenhe as partes",
+      "texto": "Pinte os dois retângulos da mesma cor."
+    },
+    {
+      "titulo": "Cheque o meio",
+      "texto": "Compare o termo central com o dobro do produto."
+    },
+    {
+      "titulo": "Evite perder o zero",
+      "texto": "Antes de dividir por x, veja se zero é solução."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF09MA09",
+      "enunciado": "Quantos retângulos de área ab aparecem ao decompor o quadrado de lado a + b conforme o modelo?",
+      "alternativas": {
+        "A": "1",
+        "B": "3",
+        "C": "4",
+        "D": "2"
+      },
+      "correta": "D",
+      "comentario": "Um retângulo tem lados a e b e o outro tem lados b e a. Ambos medem ab em área."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF09MA09",
+      "enunciado": "Qual o termo central de (x + 3)² desenvolvido em ordem decrescente?",
+      "alternativas": {
+        "A": "6x",
+        "B": "3x",
+        "C": "9x",
+        "D": "−6x"
+      },
+      "correta": "A",
+      "comentario": "Calcule o dobro do produto de x por 3. O sinal é positivo."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF09MA09",
+      "enunciado": "Quanto vale (x + 2)(x − 2)?",
+      "alternativas": {
+        "A": "x² + 4",
+        "B": "x² − 4",
+        "C": "x² − 2",
+        "D": "x² − 4x"
+      },
+      "correta": "B",
+      "comentario": "Os termos cruzados se cancelam. Resta o quadrado de x menos o de 2."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF09MA09",
+      "enunciado": "Qual fator aparece em 5x e 5y?",
+      "alternativas": {
+        "A": "5",
+        "B": "x",
+        "C": "y",
+        "D": "xy"
+      },
+      "correta": "A",
+      "comentario": "Separe os produtos 5 vezes x e 5 vezes y. O número 5 aparece nos dois."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF09MA09",
+      "enunciado": "Se (x − 4)² = 0, quanto vale x?",
+      "alternativas": {
+        "A": "−4",
+        "B": "2",
+        "C": "16",
+        "D": "4"
+      },
+      "correta": "D",
+      "comentario": "A base do quadrado deve ser zero. Resolva x − 4 = 0."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF09MA09",
+      "enunciado": "Qual é a expansão de (2x − 3)²?",
+      "alternativas": {
+        "A": "4x² − 12x + 9",
+        "B": "4x² − 6x + 9",
+        "C": "2x² − 12x + 9",
+        "D": "4x² − 12x − 9"
+      },
+      "correta": "A",
+      "comentario": "Eleve 2x e 3 ao quadrado. No meio use −2 × 2x × 3."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF09MA09",
+      "enunciado": "Qual fatoração equivale a x² − 49?",
+      "alternativas": {
+        "A": "(x − 7)²",
+        "B": "(x + 7)²",
+        "C": "(x − 7)(x + 7)",
+        "D": "(x − 49)(x + 49)"
+      },
+      "correta": "C",
+      "comentario": "Escreva 49 como 7². A diferença de quadrados vira produto da diferença pela soma."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF09MA09",
+      "enunciado": "Fatore 6x² + 9x retirando 3x.",
+      "alternativas": {
+        "A": "3x(2x + 9)",
+        "B": "3x(2 + 3x)",
+        "C": "3x(2x + 3)",
+        "D": "3x(6x + 3)"
+      },
+      "correta": "C",
+      "comentario": "Divida cada termo por 3x na fatoração. Restam 2x e 3 dentro dos parênteses."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF09MA09",
+      "enunciado": "Que quadrado corresponde a y² − 10y + 25?",
+      "alternativas": {
+        "A": "(y + 5)²",
+        "B": "(y − 5)²",
+        "C": "(y − 10)²",
+        "D": "(y − 25)²"
+      },
+      "correta": "B",
+      "comentario": "O quadrado de 5 é 25 e −2 × 5y é −10y. Use a diferença."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF09MA09",
+      "enunciado": "Quais são as raízes de x(x + 8) = 0?",
+      "alternativas": {
+        "A": "0 e 8",
+        "B": "−8 e 8",
+        "C": "0 e −8",
+        "D": "−4 e 4"
+      },
+      "correta": "C",
+      "comentario": "O fator x pode zerar. Para o outro, resolva x + 8 = 0."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF09MA09",
+      "enunciado": "Use a diferença de quadrados para calcular 103 × 97.",
+      "alternativas": {
+        "A": "9 997",
+        "B": "9 991",
+        "C": "10 009",
+        "D": "9 919"
+      },
+      "correta": "B",
+      "comentario": "Escreva (100 + 3)(100 − 3). Subtraia 9 de 10 000."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF09MA09",
+      "enunciado": "Se x² − 6x + 9 = 16, quais são as soluções?",
+      "alternativas": {
+        "A": "1 e 7",
+        "B": "−1 e 7",
+        "C": "−7 e 1",
+        "D": "3 e 4"
+      },
+      "correta": "B",
+      "comentario": "Fatore (x − 3)² = 16. Então x − 3 vale 4 ou −4. Some 3 em cada caso."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF09MA09",
+      "enunciado": "Uma praça quadrada de lado x ganha 2 m em cada dimensão e passa a ter 81 m². Qual era a área inicial?",
+      "alternativas": {
+        "A": "77 m²",
+        "B": "64 m²",
+        "C": "25 m²",
+        "D": "49 m²"
+      },
+      "correta": "D",
+      "comentario": "O novo lado positivo mede 9 m. Retire 2 m e eleve os 7 m iniciais ao quadrado."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF09MA09",
+      "enunciado": "Quais são as soluções de (x + 2)² − x² = 20?",
+      "alternativas": {
+        "A": "Apenas 5",
+        "B": "4 e −4",
+        "C": "Apenas 4",
+        "D": "2 e −2"
+      },
+      "correta": "C",
+      "comentario": "Expanda o primeiro quadrado. Cancelando x², fica 4x + 4 = 20. Divida 16 por 4."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF09MA09",
+      "enunciado": "Ao resolver 2x² = 10x, Lia dividiu por x e achou 5. Como completar a solução?",
+      "alternativas": {
+        "A": "Incluir −5 pela troca de sinal",
+        "B": "Manter só 5 porque x é divisor",
+        "C": "Trocar 5 por 10 ao retirar 2",
+        "D": "Incluir 0 ao fatorar 2x(x − 5)"
+      },
+      "correta": "D",
+      "comentario": "Leve tudo para um lado e retire 2x. O fator 2x também pode zerar, caso perdido na divisão."
+    }
+  ]
+}

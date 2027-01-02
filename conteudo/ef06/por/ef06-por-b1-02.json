@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "id": "ef06-por-b1-02",
+  "serie": "ef06",
+  "area": "por",
+  "bimestre": 1,
+  "titulo": "Substantivos, adjetivos e construção de sentido",
+  "subtitulo": "Veja como nomes e características ajudam a construir uma descrição.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF06LP04",
+      "titulo_aluno": "Nomes e características",
+      "descricao_aluno": "Identificar substantivos e adjetivos e perceber como se combinam."
+    },
+    {
+      "codigo": "EF06LP05",
+      "titulo_aluno": "Tempos e modos",
+      "descricao_aluno": "Observar como o verbo muda o sentido de uma descrição."
+    }
+  ],
+  "prereqs": [],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Dê nome ao que percebe",
+      "html": "<p>No caminho da escola, você pode notar uma praça, ouvir música e sentir alegria. Praça, música e alegria são substantivos.</p><p>Um substantivo pode nomear um lugar específico, como Fortaleza. Nesse caso, é próprio e começa com letra maiúscula.</p>",
+      "guarde": "Sentimentos também têm nome."
+    },
+    {
+      "id": "t2",
+      "titulo": "Qual cena você imaginou?",
+      "html": "<p>Compare “rua tranquila” e “rua movimentada”. O substantivo mantém o lugar em foco. O adjetivo muda a cena imaginada.</p><p>Ao descrever duas ruas, escreva “ruas tranquilas”. O adjetivo acompanha o nome em número e, quando varia, em gênero.</p><p>Nem todo plural se faz só com um s. Em “papel azul”, o l final de cada palavra dá lugar a is. Escrevemos “papéis azuis”. Note o acento em “papéis”.</p>",
+      "guarde": "Leia o nome e a característica juntos.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Palavras que mudam a cena\"><path d=\"M170 24V144\" stroke=\"#195663\" stroke-width=\"3\"/><rect x=\"90\" y=\"4\" width=\"160\" height=\"46\" rx=\"12\" fill=\"#154959\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"white\">Uma rua</text><rect x=\"8\" y=\"60\" width=\"324\" height=\"46\" rx=\"12\" fill=\"#D4F1E7\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\">tranquila → pouco movimento</text><rect x=\"8\" y=\"116\" width=\"324\" height=\"46\" rx=\"12\" fill=\"#FFEBBD\"/><text x=\"170\" y=\"144\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\">movimentada → muita circulação</text></svg>"
+    },
+    {
+      "id": "t3",
+      "titulo": "Realidade, desejo ou pedido?",
+      "html": "<p>“A rua está limpa” apresenta uma constatação no indicativo. “Tomara que esteja limpa” expressa desejo com o subjuntivo.</p><p>“Mantenha a rua limpa” faz um pedido no imperativo. O adjetivo continua descrevendo a rua.</p>",
+      "guarde": "Observe o verbo para saber a intenção da frase."
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Ache o nome",
+      "texto": "Pergunte o que está sendo descrito em “portões azuis”."
+    },
+    {
+      "titulo": "Teste o plural",
+      "texto": "Passe “casa antiga” para “casas antigas” e confira as duas terminações."
+    },
+    {
+      "titulo": "Mude a intenção",
+      "texto": "Compare “A sala está fresca” com “Espero que esteja fresca”."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF06LP04",
+      "enunciado": "Em “A mochila verde caiu”, que palavra nomeia um objeto?",
+      "alternativas": {
+        "A": "verde",
+        "B": "mochila",
+        "C": "caiu",
+        "D": "a"
+      },
+      "correta": "B",
+      "comentario": "Pergunte o que caiu. Mochila nomeia o objeto e verde indica a cor."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF06LP04",
+      "enunciado": "Qual palavra caracteriza o mar em “O mar calmo brilhava”?",
+      "alternativas": {
+        "A": "mar",
+        "B": "brilhava",
+        "C": "o",
+        "D": "calmo"
+      },
+      "correta": "D",
+      "comentario": "Localize o nome mar e pergunte como ele estava. Calmo apresenta essa característica."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF06LP04",
+      "enunciado": "Qual substantivo nomeia um sentimento?",
+      "alternativas": {
+        "A": "Janela",
+        "B": "Caderno",
+        "C": "Saudade",
+        "D": "Varanda"
+      },
+      "correta": "C",
+      "comentario": "Pense no que se pode sentir ao lembrar de alguém. Saudade dá nome a essa sensação."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF06LP04",
+      "enunciado": "Complete “As redes estavam ___”.",
+      "alternativas": {
+        "A": "limpas",
+        "B": "limpa",
+        "C": "limpos",
+        "D": "limpo"
+      },
+      "correta": "A",
+      "comentario": "Redes é feminino plural. A forma limpas reúne as duas marcas."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF06LP04",
+      "enunciado": "Em “Lia visitou uma praia”, qual é o substantivo próprio?",
+      "alternativas": {
+        "A": "Lia",
+        "B": "visitou",
+        "C": "uma",
+        "D": "praia"
+      },
+      "correta": "A",
+      "comentario": "Procure o nome que identifica uma pessoa específica. Praia pode nomear muitos lugares."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF06LP04",
+      "enunciado": "Que troca transforma “pátio barulhento” em uma cena de pouco som?",
+      "alternativas": {
+        "A": "pátio espaçoso",
+        "B": "pátio coberto",
+        "C": "pátio silencioso",
+        "D": "pátio agitado"
+      },
+      "correta": "C",
+      "comentario": "Identifique a característica sonora. Silencioso muda o nível de ruído, enquanto espaçoso indica tamanho."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF06LP04",
+      "enunciado": "“Os jovens músicos chegaram.” Que palavra caracteriza músicos indicando idade?",
+      "alternativas": {
+        "A": "músicos",
+        "B": "chegaram",
+        "C": "os",
+        "D": "jovens"
+      },
+      "correta": "D",
+      "comentario": "O grupo é nomeado por músicos. Jovens acrescenta uma informação sobre sua faixa etária."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF06LP05",
+      "enunciado": "Qual frase apresenta a limpeza como desejo?",
+      "alternativas": {
+        "A": "Ela sempre fica limpa.",
+        "B": "Tomara que fique limpa.",
+        "C": "Deixe a sala limpa.",
+        "D": "A sala ficou limpa."
+      },
+      "correta": "B",
+      "comentario": "Observe “tomara que”. Com o verbo fique, a expressão apresenta um resultado desejado."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF06LP04",
+      "enunciado": "Como escrever “papel azul” no plural?",
+      "alternativas": {
+        "A": "papéis azul",
+        "B": "papel azuis",
+        "C": "papéis azuls",
+        "D": "papéis azuis"
+      },
+      "correta": "D",
+      "comentario": "Passe papel para papéis. Depois aplique o plural de azul, que termina em is."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF06LP05",
+      "enunciado": "Que frase pede uma ação a quem lê?",
+      "alternativas": {
+        "A": "A praça parecia arborizada.",
+        "B": "Cuide da praça arborizada.",
+        "C": "A praça ficou arborizada.",
+        "D": "Talvez a praça fique arborizada."
+      },
+      "correta": "B",
+      "comentario": "Procure um verbo dirigido ao leitor. Cuide está no imperativo e convida a agir."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF06LP04",
+      "enunciado": "Em “A luz fraca iluminou a mesa redonda”, o que fraca e redonda caracterizam, nessa ordem?",
+      "alternativas": {
+        "A": "mesa e luz",
+        "B": "luz e luz",
+        "C": "luz e mesa",
+        "D": "mesa e mesa"
+      },
+      "correta": "C",
+      "comentario": "Separe os grupos “a luz fraca” e “a mesa redonda”. Cada adjetivo acompanha o nome de seu grupo."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF06LP04",
+      "enunciado": "Em “um velho amigo” e “um amigo velho”, qual leitura é mais comum, na ordem apresentada?",
+      "alternativas": {
+        "A": "Amizade antiga e idade avançada",
+        "B": "Idade avançada e amizade antiga",
+        "C": "Amizade recente e idade avançada",
+        "D": "Idade avançada e amizade recente"
+      },
+      "correta": "A",
+      "comentario": "Antes de amigo, velho costuma indicar tempo de amizade. Depois, pode destacar a idade da pessoa."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF06LP04",
+      "enunciado": "Compare “A brasileira venceu” e “A atleta brasileira venceu”. Que função tem brasileira em cada caso?",
+      "alternativas": {
+        "A": "Caracteriza e depois nomeia",
+        "B": "Nomeia nas duas frases",
+        "C": "Nomeia e depois caracteriza",
+        "D": "Caracteriza nas duas frases"
+      },
+      "correta": "C",
+      "comentario": "Primeiro, brasileira identifica quem venceu. Na segunda frase, atleta ocupa esse lugar e brasileira indica nacionalidade."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF06LP05",
+      "enunciado": "“O jardim estava florido.” Qual versão mantém a característica e apresenta uma possibilidade futura?",
+      "alternativas": {
+        "A": "O jardim ficou florido ontem.",
+        "B": "O jardim está florido agora.",
+        "C": "Talvez o jardim fique seco amanhã.",
+        "D": "Talvez o jardim fique florido amanhã."
+      },
+      "correta": "D",
+      "comentario": "Preserve florido. Procure uma pista de futuro e outra de dúvida, como amanhã e talvez."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF06LP04",
+      "enunciado": "“Vi a professora e a aluna animada.” Como indicar claramente que as duas estavam animadas?",
+      "alternativas": {
+        "A": "Vi a professora animada e a aluna.",
+        "B": "Vi a professora e a aluna, ambas animadas.",
+        "C": "Vi a professora e a aluna muito animada.",
+        "D": "Vi a professora e a aluna, esta animada."
+      },
+      "correta": "B",
+      "comentario": "Use ambas para incluir as duas pessoas. O plural animadas confirma o alcance da característica."
+    }
+  ]
+}

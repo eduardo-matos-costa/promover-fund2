@@ -1,0 +1,272 @@
+{
+  "versao": 1,
+  "id": "ef08-his-b1-03",
+  "serie": "ef08",
+  "area": "his",
+  "bimestre": 1,
+  "titulo": "Independência dos Estados Unidos e Revolução Francesa",
+  "subtitulo": "Compare disputas por representação política na Inglaterra, nas Treze Colônias e na França.",
+  "minutos": 25,
+  "habilidades_bncc": [
+    {
+      "codigo": "EF08HI02",
+      "titulo_aluno": "Limites à Coroa",
+      "descricao_aluno": "Entenda disputas entre Parlamento e monarquia na Inglaterra."
+    },
+    {
+      "codigo": "EF08HI04",
+      "titulo_aluno": "Revoluções e direitos",
+      "descricao_aluno": "Investigue as mudanças de 1789 e seus efeitos dentro e fora da França."
+    }
+  ],
+  "prereqs": [
+    "ef08-his-b1-01"
+  ],
+  "teoria": [
+    {
+      "id": "t1",
+      "titulo": "Um antecedente inglês",
+      "html": "<p>Na Inglaterra, disputas sobre impostos, religião e autoridade marcaram o século XVII. A Revolução Gloriosa de 1688 levou à substituição de Jaime II.</p><p>Em 1689, a Declaração de Direitos limitou ações da Coroa, como cobrar tributos sem aprovação parlamentar. O acesso à representação continuou restrito.</p>",
+      "guarde": "Uma monarquia pode ter o poder do rei limitado por um Parlamento."
+    },
+    {
+      "id": "t2",
+      "titulo": "Do outro lado do Atlântico",
+      "html": "<p>Nas Treze Colônias britânicas, opositores criticavam impostos aprovados em Londres sem representantes coloniais eleitos para aquele Parlamento.</p><p>Em 1776 foi declarada a independência dos Estados Unidos. A guerra continuou até o reconhecimento britânico em 1783. A escravidão persistiu.</p>",
+      "guarde": "Diferencie declarar a separação de conseguir seu reconhecimento."
+    },
+    {
+      "id": "t3",
+      "titulo": "A França em revolução",
+      "html": "<p>Crise fiscal e privilégios alimentaram conflitos em 1789. A tomada da Bastilha e a Declaração dos Direitos do Homem e do Cidadão marcaram aquele ano.</p><p>A monarquia caiu em 1792. Na colônia francesa de São Domingos, pessoas escravizadas iniciaram em 1791 uma grande revolta que abriu caminho à independência do Haiti em 1804.</p>",
+      "guarde": "Os debates sobre liberdade atravessaram o Atlântico e ganharam sentidos próprios em cada sociedade.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Eventos ligados a representação e direitos de 1689 a 1804\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">1689 • limites à Coroa inglesa</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">1776 • declaração dos EUA</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">1789 • direitos na França</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">1804 • independência do Haiti</text></svg>"
+    }
+  ],
+  "dicas": [
+    {
+      "titulo": "Monte duas linhas",
+      "texto": "Separe eventos das colônias e da França."
+    },
+    {
+      "titulo": "Identifique a disputa",
+      "texto": "Diferencie controlar impostos de romper um vínculo colonial."
+    },
+    {
+      "titulo": "Procure as exclusões",
+      "texto": "Pergunte quem ainda precisava lutar por liberdade."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "q01",
+      "nivel": 1,
+      "habilidade": "EF08HI02",
+      "enunciado": "Qual instituição ganhou força diante da Coroa inglesa em 1689?",
+      "alternativas": {
+        "A": "Exército francês",
+        "B": "Assembleia colonial americana",
+        "C": "Parlamento",
+        "D": "Corte portuguesa"
+      },
+      "correta": "C",
+      "comentario": "O acordo inglês limitou o rei e reforçou a autoridade parlamentar sobre tributos."
+    },
+    {
+      "id": "q02",
+      "nivel": 1,
+      "habilidade": "EF08HI02",
+      "enunciado": "Qual evento inglês antecedeu a Declaração de Direitos de 1689?",
+      "alternativas": {
+        "A": "Tomada da Bastilha",
+        "B": "Independência do Haiti",
+        "C": "Revolução Gloriosa",
+        "D": "Revolução Francesa"
+      },
+      "correta": "C",
+      "comentario": "Volte um ano na linha do tempo. Em 1688 ocorreu a mudança de poder na Inglaterra."
+    },
+    {
+      "id": "q03",
+      "nivel": 1,
+      "habilidade": "EF08HI04",
+      "enunciado": "Que evento francês ocorreu em 1789?",
+      "alternativas": {
+        "A": "Proclamação da república francesa",
+        "B": "Independência do Haiti",
+        "C": "Restauração dos Bourbon em 1814",
+        "D": "Tomada da Bastilha"
+      },
+      "correta": "D",
+      "comentario": "A queda da prisão da Bastilha tornou-se símbolo da mobilização popular em 1789."
+    },
+    {
+      "id": "q04",
+      "nivel": 1,
+      "habilidade": "EF08HI04",
+      "enunciado": "Qual documento pertence à Revolução Francesa?",
+      "alternativas": {
+        "A": "Declaração dos Direitos do Homem e do Cidadão",
+        "B": "Declaração de Independência dos Estados Unidos",
+        "C": "Declaração de Direitos inglesa de 1689",
+        "D": "Tratado de reconhecimento britânico de 1783"
+      },
+      "correta": "A",
+      "comentario": "Localize a França em 1789. A declaração francesa apresentou princípios de liberdade e igualdade jurídica."
+    },
+    {
+      "id": "q05",
+      "nivel": 1,
+      "habilidade": "EF08HI04",
+      "enunciado": "Qual país surgiu da revolução em São Domingos em 1804?",
+      "alternativas": {
+        "A": "México",
+        "B": "Canadá",
+        "C": "Brasil",
+        "D": "Haiti"
+      },
+      "correta": "D",
+      "comentario": "Relacione a antiga colônia francesa à luta que levou à independência haitiana."
+    },
+    {
+      "id": "q06",
+      "nivel": 2,
+      "habilidade": "EF08HI02",
+      "enunciado": "O rei inglês cria tributo sozinho após 1689. Qual limite ele desrespeita?",
+      "alternativas": {
+        "A": "Eleição popular do monarca",
+        "B": "Aprovação das colônias francesas",
+        "C": "Consentimento parlamentar",
+        "D": "Autorização do governo americano"
+      },
+      "correta": "C",
+      "comentario": "A cobrança dependia do Parlamento. A decisão unilateral contraria essa limitação."
+    },
+    {
+      "id": "q07",
+      "nivel": 2,
+      "habilidade": "EF08HI02",
+      "enunciado": "Qual semelhança aproxima as disputas inglesas e os protestos tributários das Treze Colônias?",
+      "alternativas": {
+        "A": "Debate sobre quem autoriza impostos",
+        "B": "Defesa da mesma república federal",
+        "C": "Rejeição de qualquer assembleia",
+        "D": "Apoio à livre cobrança pela Coroa"
+      },
+      "correta": "A",
+      "comentario": "Nos dois contextos a autorização para tributar era central. Os grupos representados e os resultados diferiam."
+    },
+    {
+      "id": "q08",
+      "nivel": 2,
+      "habilidade": "EF08HI04",
+      "enunciado": "Que fato diferencia a declaração americana de 1776 do início da revolução na França?",
+      "alternativas": {
+        "A": "Proclamava a república em Paris.",
+        "B": "Reconhecia a independência haitiana.",
+        "C": "Restaurava privilégios do clero francês.",
+        "D": "Anunciava ruptura com a metrópole."
+      },
+      "correta": "D",
+      "comentario": "As Treze Colônias declararam separação. Na França, a disputa de 1789 envolvia a ordem política e social interna."
+    },
+    {
+      "id": "q09",
+      "nivel": 2,
+      "habilidade": "EF08HI04",
+      "enunciado": "Um francês de 1789 reclama que sua ordem paga encargos evitados por outras. O que ele questiona?",
+      "alternativas": {
+        "A": "Separação colonial",
+        "B": "Privilégios fiscais",
+        "C": "Circulação de jornais",
+        "D": "Direito de reunião"
+      },
+      "correta": "B",
+      "comentario": "Compare obrigações de grupos diferentes. A queixa aponta tratamento desigual na cobrança."
+    },
+    {
+      "id": "q10",
+      "nivel": 2,
+      "habilidade": "EF08HI04",
+      "enunciado": "O que mostra que a revolução francesa teve fases?",
+      "alternativas": {
+        "A": "A monarquia terminou antes de 1789.",
+        "B": "A república veio três anos após 1789.",
+        "C": "A Bastilha caiu depois da república.",
+        "D": "A França virou república em 1776."
+      },
+      "correta": "B",
+      "comentario": "Subtraia 1789 de 1792. A queda da monarquia ocorreu depois dos acontecimentos iniciais."
+    },
+    {
+      "id": "q11",
+      "nivel": 2,
+      "habilidade": "EF08HI04",
+      "enunciado": "Por que a experiência haitiana desafia a ideia de participação apenas europeia nas revoluções?",
+      "alternativas": {
+        "A": "O Parlamento inglês governava diretamente Paris.",
+        "B": "A metrópole organizou a revolta contra si mesma.",
+        "C": "A revolta começou após a independência haitiana.",
+        "D": "Pessoas escravizadas lideraram lutas locais."
+      },
+      "correta": "D",
+      "comentario": "Em São Domingos, os próprios sujeitos escravizados se mobilizaram e transformaram a ordem colonial."
+    },
+    {
+      "id": "q12",
+      "nivel": 3,
+      "habilidade": "EF08HI02",
+      "enunciado": "Se o Parlamento limita o rei, mas poucos elegem representantes, que conclusão cabe?",
+      "alternativas": {
+        "A": "Há limites ao monarca e participação restrita.",
+        "B": "Há voto universal e poder real ilimitado.",
+        "C": "O Parlamento desaparece com as eleições.",
+        "D": "A monarquia dá lugar imediato à república."
+      },
+      "correta": "A",
+      "comentario": "Observe duas dimensões. Limitar o rei muda a distribuição de poder sem incluir automaticamente toda a população."
+    },
+    {
+      "id": "q13",
+      "nivel": 3,
+      "habilidade": "EF08HI04",
+      "enunciado": "Uma legenda diz que a França aboliu a monarquia antes da revolta de São Domingos. Como corrigi-la?",
+      "alternativas": {
+        "A": "A revolta começou em 1804 e a monarquia caiu em 1789.",
+        "B": "A revolta começou em 1791 e a monarquia caiu em 1792.",
+        "C": "A monarquia caiu em 1776 e a revolta começou em 1783.",
+        "D": "Os dois eventos aconteceram em 1789."
+      },
+      "correta": "B",
+      "comentario": "Ordene os marcos. O início da revolta precede por um ano o fim da monarquia francesa naquela revolução."
+    },
+    {
+      "id": "q14",
+      "nivel": 3,
+      "habilidade": "EF08HI04",
+      "enunciado": "Uma exposição associa 1776 à liberdade de todas as pessoas nos EUA. Qual ressalva é essencial?",
+      "alternativas": {
+        "A": "O reconhecimento britânico encerrou a escravidão.",
+        "B": "A declaração foi escrita após a revolução haitiana.",
+        "C": "A separação política coexistiu com a escravidão.",
+        "D": "As colônias só declararam independência em 1789."
+      },
+      "correta": "C",
+      "comentario": "Identifique o sujeito da independência. A ruptura das colônias com a metrópole não libertou todas as pessoas."
+    },
+    {
+      "id": "q15",
+      "nivel": 3,
+      "habilidade": "EF08HI04",
+      "enunciado": "Ao comparar 1789 na França com 1804 no Haiti, qual pergunta permite investigar diferenças no alcance da liberdade?",
+      "alternativas": {
+        "A": "Quem obteve direitos e contra quais poderes lutou?",
+        "B": "Quais rotas marítimas ligavam os portos?",
+        "C": "Qual território usava o calendário europeu?",
+        "D": "Quem desenhou os mapas dos territórios?"
+      },
+      "correta": "A",
+      "comentario": "Identificar os grupos e as relações de poder permite distinguir igualdade jurídica, emancipação e independência."
+    }
+  ]
+}
