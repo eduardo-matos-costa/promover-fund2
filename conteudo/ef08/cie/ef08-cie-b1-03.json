@@ -115,10 +115,10 @@
       "habilidade": "EF08CI04",
       "enunciado": "Qual dado falta para estimar a energia de uma lâmpada de potência constante conhecida?",
       "alternativas": {
-        "A": "Cor da parede",
+        "A": "Tensão de operação",
         "B": "Duração do uso",
-        "C": "Altura do teto",
-        "D": "Formato do bocal"
+        "C": "Intensidade da luz",
+        "D": "Preço do quilowatt-hora"
       },
       "correta": "B",
       "comentario": "A potência indica o ritmo de consumo. Multiplique pelo tempo em que a lâmpada fica ligada."

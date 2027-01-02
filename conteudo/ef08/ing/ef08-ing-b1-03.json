@@ -39,6 +39,12 @@
       "titulo": "Escolher e apreciar",
       "html": "<p>Imagine a ficha “Sea Stories • English • Audio • 8 min”. Ela oferece histórias do mar para ouvir em inglês. Read indica leitura e Listen indica escuta.</p><p>Para perceber o clima de um conto, desacelere. Compare o que o personagem esperava com o que de fato ocorreu.</p>",
       "guarde": "A busca rápida ajuda a escolher o trecho que merece leitura atenta."
+    },
+    {
+      "id": "t4",
+      "titulo": "Uma história em duas versões",
+      "html": "<p><strong>The Light • English • Original</strong></p><p>“Every evening, Jo lit a lamp by the window. The street was empty. One rainy night, a light blinked across the street. Jo waved. A small hand waved back.”</p><p><strong>The Light • English • Adapted</strong></p><p>“Jo saw a light across the street and waved to a new friend.”</p><p>Localize as duas versões nesta página. Leia a íntegra e compare o final com o resumo. Que detalhe mostra a presença de outra pessoa? Que sensação se perde na versão curta?</p>",
+      "guarde": "O catálogo ajuda a escolher uma versão. Para apreciar o efeito do final, leia o conto inteiro."
     }
   ],
   "dicas": [
@@ -242,15 +248,15 @@
       "id": "q14",
       "nivel": 3,
       "habilidade": "EF08LI06",
-      "enunciado": "“Tom feared the wolf. Behind the tree, a tiny puppy barked.” Como o final muda a expectativa?",
+      "enunciado": "Em “The Light”, Jo olha para uma rua vazia. No fim, “A small hand waved back”. Como esse gesto muda o clima da cena?",
       "alternativas": {
-        "A": "O filhote se transforma em um lobo.",
-        "B": "Uma ameaça esperada dá lugar a um filhote.",
-        "C": "Tom encontra o lobo que procurava.",
-        "D": "O silêncio confirma a ausência de animais."
+        "A": "A luz da janela se apaga com a chuva.",
+        "B": "Um gesto revela companhia na rua vazia.",
+        "C": "A pessoa na outra casa pede uma lâmpada.",
+        "D": "A chuva impede que Jo veja a outra casa."
       },
       "correta": "B",
-      "comentario": "Compare wolf com tiny puppy. A revelação de um cãozinho quebra a expectativa de perigo."
+      "comentario": "Waved back indica que alguém retribuiu o aceno. A imagem de isolamento dá lugar a um contato entre vizinhos."
     },
     {
       "id": "q15",
@@ -258,10 +264,10 @@
       "habilidade": "EF08LI07",
       "enunciado": "Duas versões de um conto trazem “Full text • 18 pages” e “Adapted • 6 pages”. Para analisar o final original, qual decisão é mais segura?",
       "alternativas": {
-        "A": "Usar a adaptação pelo número de páginas",
-        "B": "Comparar as capas e ignorar o texto",
+        "A": "Escolher a versão curta pelo título semelhante",
+        "B": "Preferir a versão com linguagem mais simples",
         "C": "Abrir a íntegra e conferir a edição",
-        "D": "Usar apenas o resumo do catálogo"
+        "D": "Ler a última página da versão adaptada"
       },
       "correta": "C",
       "comentario": "Full text indica texto integral. Confira a edição porque adaptações podem alterar o desfecho."

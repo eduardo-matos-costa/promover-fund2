@@ -15,8 +15,8 @@
     },
     {
       "codigo": "EF07LI16",
-      "titulo_aluno": "Verbos regulares",
-      "descricao_aluno": "Reconhecer e usar formas regulares do passado simples."
+      "titulo_aluno": "Sons do passado",
+      "descricao_aluno": "Distinguir os sons de ed em verbos regulares no passado."
     }
   ],
   "prereqs": [
@@ -32,7 +32,7 @@
     {
       "id": "t2",
       "titulo": "Como escrever o final?",
-      "html": "<p>Em geral, acrescente ed, como em work → worked. Se já houver e no fim, acrescente apenas d, como em live → lived.</p><p>Após consoante, troque o y final por i e acrescente ed, como em study → studied. Depois de vogal, mantenha o y, como em play → played.</p>",
+      "html": "<p>Em geral, acrescente ed, como em work → worked. Se já houver e no fim, acrescente apenas d, como em live → lived.</p><p>Após consoante, troque o y final por i e acrescente ed, como em study → studied. Depois de vogal, mantenha o y, como em play → played.</p><p>Em plan, que tem uma só sílaba e termina em uma vogal seguida de n, dobre a consoante antes de ed. Escreva planned. A terminação ed pode soar como /t/ em worked, /d/ em played ou /ɪd/ em visited. Ouça o professor ler as três palavras em outra ordem e identifique cada som.</p>",
       "guarde": "Observe a letra anterior ao y antes de mudar a escrita.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Formação do passado regular em walk, live, study e play\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect y=\"0\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">+ ed</text><text x=\"220\" y=\"25\" text-anchor=\"middle\">walk → walked</text><rect y=\"42\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"67\" text-anchor=\"middle\">+ d</text><text x=\"220\" y=\"67\" text-anchor=\"middle\">live → lived</text><rect y=\"84\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"109\" text-anchor=\"middle\">y → ied</text><text x=\"220\" y=\"109\" text-anchor=\"middle\">study → studied</text><rect y=\"126\" width=\"340\" height=\"39\" rx=\"8\" fill=\"#d8ede8\"/><text x=\"65\" y=\"151\" text-anchor=\"middle\">+ ed</text><text x=\"220\" y=\"151\" text-anchor=\"middle\">play → played</text></svg>"
     },
@@ -76,20 +76,20 @@
       "id": "q02",
       "nivel": 1,
       "habilidade": "EF07LI16",
-      "enunciado": "Qual é o passado regular de work?",
+      "enunciado": "Qual verbo termina com som de /t/ no passado?",
       "alternativas": {
-        "A": "works",
-        "B": "working",
-        "C": "workied",
+        "A": "played",
+        "B": "visited",
+        "C": "needed",
         "D": "worked"
       },
       "correta": "D",
-      "comentario": "Work termina em k. Acrescente ed para indicar uma ação concluída."
+      "comentario": "Em worked, depois do som de k, ed soa como /t/. Em played soa como /d/. Visited e needed ganham uma sílaba."
     },
     {
       "id": "q03",
       "nivel": 1,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Complete “Last year, Ana ___ in Crato” com o passado de live.",
       "alternativas": {
         "A": "liveed",
@@ -118,26 +118,26 @@
       "id": "q05",
       "nivel": 1,
       "habilidade": "EF07LI16",
-      "enunciado": "Qual é a forma passada de study?",
+      "enunciado": "Em qual palavra a terminação ed forma uma sílaba extra, como em needed?",
       "alternativas": {
-        "A": "studied",
-        "B": "studyed",
-        "C": "studies",
-        "D": "studyd"
+        "A": "visited",
+        "B": "played",
+        "C": "worked",
+        "D": "cleaned"
       },
       "correta": "A",
-      "comentario": "Antes do y há a consoante d. Troque y por i e acrescente ed."
+      "comentario": "Depois dos sons de t ou d, ed soa como /ɪd/. Compare visit e visited."
     },
     {
       "id": "q06",
       "nivel": 2,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Por que play vira played, mas study vira studied?",
       "alternativas": {
-        "A": "O y sempre vira i quando o sujeito está no plural.",
-        "B": "O y muda apenas quando a ação aconteceu ontem.",
-        "C": "Antes do y há vogal em play e consoante em study.",
-        "D": "A escolha depende de a frase começar com I ou we."
+        "A": "O y muda em verbos com mais de uma sílaba.",
+        "B": "O y muda quando vem depois de uma vogal.",
+        "C": "O y muda quando vem depois de uma consoante.",
+        "D": "O y muda quando a sílaba final é a mais forte."
       },
       "correta": "C",
       "comentario": "Compare a e d antes do y. A vogal mantém o y em played e a consoante leva à forma studied."
@@ -159,7 +159,7 @@
     {
       "id": "q08",
       "nivel": 2,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Transforme “She cleaned the room” em pergunta sobre a mesma ação.",
       "alternativas": {
         "A": "Did she cleaned the room?",
@@ -173,7 +173,7 @@
     {
       "id": "q09",
       "nivel": 2,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Qual frase nega “They watched a film”?",
       "alternativas": {
         "A": "They didn’t watched a film.",
@@ -202,15 +202,15 @@
       "id": "q11",
       "nivel": 2,
       "habilidade": "EF07LI16",
-      "enunciado": "Como substituir I por Leo em “I walked to school yesterday”?",
+      "enunciado": "Qual par tem o mesmo som final de ed, sem sílaba extra?",
       "alternativas": {
-        "A": "Leo walks to school yesterday.",
-        "B": "Leo walk to school yesterday.",
-        "C": "Leo walked to school yesterday.",
-        "D": "Leo walking to school yesterday."
+        "A": "worked e played",
+        "B": "visited e cleaned",
+        "C": "played e cleaned",
+        "D": "worked e visited"
       },
       "correta": "C",
-      "comentario": "A ação continua no passado. A troca de pessoa não altera a forma regular walked."
+      "comentario": "Played e cleaned terminam com o som /d/. Worked termina em /t/ e visited em /ɪd/."
     },
     {
       "id": "q12",
@@ -229,7 +229,7 @@
     {
       "id": "q13",
       "nivel": 3,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "“Did Rui played yesterday?” Qual revisão mantém o tempo e a intenção da pergunta?",
       "alternativas": {
         "A": "Does Rui play today?",
@@ -257,7 +257,7 @@
     {
       "id": "q15",
       "nivel": 3,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "A turma quer dizer “Nós planejamos a festa ontem, mas não convidamos Tom”. Qual versão serve?",
       "alternativas": {
         "A": "We planned the party yesterday, but we didn’t invited Tom.",

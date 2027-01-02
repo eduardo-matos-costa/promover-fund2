@@ -36,7 +36,7 @@
     {
       "id": "t3",
       "titulo": "Um coração em equipe",
-      "html": "<p>Células musculares cardíacas trabalham juntas no tecido muscular do coração. Esse tecido e outros, como o nervoso, compõem o órgão.</p><p>O coração e os vasos fazem parte do sistema cardiovascular. Ele transporta substâncias e trabalha com outros sistemas no organismo.</p>",
+      "html": "<p>Células musculares cardíacas trabalham juntas no tecido muscular do coração. Esse tecido e outros, como o nervoso, compõem o órgão.</p><p>O coração e os vasos fazem parte do sistema cardiovascular. Ele transporta substâncias e trabalha com outros sistemas no organismo.</p><p>Nos pulmões, o oxigênio do ar passa para o sangue. O coração impulsiona esse sangue pelos vasos até os músculos. As células musculares usam oxigênio na obtenção de energia.</p>",
       "guarde": "Em um órgão, diferentes tecidos colaboram para uma função.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Organização do corpo humano\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"5\" y=\"2\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#bde8ea\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\">Célula muscular</text><rect x=\"25\" y=\"35\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#fee4bd\"/><text x=\"150\" y=\"55\" text-anchor=\"middle\">Tecido muscular</text><rect x=\"45\" y=\"68\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#bde8ea\"/><text x=\"170\" y=\"88\" text-anchor=\"middle\">Coração</text><rect x=\"65\" y=\"101\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#fee4bd\"/><text x=\"190\" y=\"121\" text-anchor=\"middle\">Sistema cardiovascular</text><rect x=\"85\" y=\"134\" width=\"250\" height=\"29\" rx=\"7\" fill=\"#bde8ea\"/><text x=\"210\" y=\"154\" text-anchor=\"middle\">Organismo</text></svg>"
     }
@@ -230,10 +230,10 @@
       "habilidade": "EF06CI06",
       "enunciado": "Durante uma corrida, como os sistemas respiratório e cardiovascular colaboram para levar oxigênio aos músculos?",
       "alternativas": {
-        "A": "O coração produz oxigênio e o envia aos pulmões pelo ar.",
-        "B": "Os músculos captam ar e o transferem ao coração pelos ossos.",
-        "C": "O oxigênio passa dos pulmões ao sangue e segue aos músculos.",
-        "D": "Os pulmões bombeiam sangue diretamente para cada músculo."
+        "A": "O sangue leva oxigênio dos músculos aos pulmões para abastecê-los.",
+        "B": "O coração retira oxigênio do ar e o envia pelo sangue aos pulmões.",
+        "C": "O oxigênio passa dos pulmões ao sangue e segue para os músculos.",
+        "D": "O ar passa dos pulmões aos vasos e circula como bolhas até os músculos."
       },
       "correta": "C",
       "comentario": "Nos pulmões, o oxigênio entra no sangue. O coração impulsiona o sangue pelos vasos até os músculos."

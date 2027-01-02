@@ -134,10 +134,10 @@
       "habilidade": "EF09CI01",
       "enunciado": "Por que uma toalha seca mesmo sem a água ferver?",
       "alternativas": {
-        "A": "A água se transforma em oxigênio.",
-        "B": "O tecido converte água em sólido.",
-        "C": "Moléculas escapam pela superfície.",
-        "D": "As moléculas deixam de existir."
+        "A": "As fibras absorvem toda a água da superfície.",
+        "B": "A água precisa atingir a temperatura de ebulição.",
+        "C": "Moléculas passam da superfície para o ar.",
+        "D": "A água se transforma em gás apenas por dentro."
       },
       "correta": "C",
       "comentario": "Na evaporação, algumas moléculas passam da superfície para o ar sem que todo o líquido ferva."
@@ -218,10 +218,10 @@
       "habilidade": "EF09CI01",
       "enunciado": "Gelo puro e água líquida coexistem durante a fusão a pressão constante. A temperatura se mantém apesar do aquecimento. Por quê?",
       "alternativas": {
-        "A": "O gelo impede qualquer entrada de energia.",
-        "B": "Os átomos perdem toda a carga elétrica.",
-        "C": "A água para de trocar energia com a fonte.",
-        "D": "Energia altera a organização das moléculas."
+        "A": "A energia aumenta a temperatura apenas do gelo.",
+        "B": "O calor recebido separa os átomos de cada molécula.",
+        "C": "A mistura deixa de absorver calor durante a fusão.",
+        "D": "A energia modifica a organização das moléculas."
       },
       "correta": "D",
       "comentario": "Na fusão, a energia ajuda a desfazer a estrutura do sólido. A temperatura pode permanecer constante até o fim da mudança."
@@ -260,10 +260,10 @@
       "habilidade": "EF09CI03",
       "enunciado": "Um desenho mostra moléculas de água virando átomos soltos ao ferver. Como corrigir o modelo?",
       "alternativas": {
-        "A": "Unir todas as moléculas em um único átomo",
-        "B": "Remover os elétrons de cada molécula",
-        "C": "Colocar os três átomos num núcleo comum",
-        "D": "Manter cada trio unido e afastar os trios"
+        "A": "Aproximar os trios e manter os átomos unidos",
+        "B": "Separar cada trio em hidrogênio e oxigênio",
+        "C": "Aumentar o tamanho das moléculas sem afastá-las",
+        "D": "Manter os trios unidos e aumentar a distância entre eles"
       },
       "correta": "D",
       "comentario": "A ebulição é uma mudança física. Represente cada molécula intacta com dois hidrogênios e um oxigênio."

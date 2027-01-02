@@ -19,9 +19,9 @@
     {
       "id": "t1",
       "titulo": "A barra que gira",
-      "html": "<p>Uma alavanca é uma barra que gira em torno de um apoio. Na gangorra, o apoio fica entre a força aplicada e a carga, também chamada de resistência. Essa alavanca é interfixa. Quanto mais longe do apoio você empurra perpendicularmente à barra, maior o efeito de giro.</p><p>No carrinho de mão, a carga fica entre a roda e as mãos. É uma alavanca inter-resistente. Na pinça comum, os dedos aplicam força entre a união das hastes e as pontas. Ela é interpotente.</p>",
+      "html": "<p>Uma alavanca é uma barra que gira em torno de um apoio. Na gangorra, o apoio fica entre a força aplicada e a carga, também chamada de resistência. Essa alavanca é interfixa. Quanto mais longe do apoio você empurra perpendicularmente à barra, maior o efeito de giro.</p><p>No carrinho de mão, a carga fica entre a roda e as mãos. É uma alavanca inter-resistente. Na pinça comum, os dedos aplicam força entre a união das hastes e as pontas. Ela é interpotente.</p><p>Para erguer uma carga, faça a barra girar contra o efeito do peso. Em uma gangorra, empurre o lado oposto para baixo. No carrinho de mão, levante os cabos.</p>",
       "guarde": "Identifique o elemento do meio para classificar a alavanca.",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Alavancas com apoio, resistência ou força aplicada na posição central\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g></g><g transform=\"translate(0 56)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g></g><g transform=\"translate(0 112)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g></g></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Para levantar a carga, aplique força para baixo na primeira barra e para cima nas outras duas.\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 27V49l-7-8m7 8 7-8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g></g><g transform=\"translate(0 56)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 50V26l-7 8m7-8 7 8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g></g><g transform=\"translate(0 112)\"><path d=\"M38 29H302\" stroke=\"#284653\" stroke-width=\"5\"/><g transform=\"translate(38 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Apoio</text><path d=\"M0 30l-13 21h26z\" fill=\"#14776c\"/></g><g transform=\"translate(170 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Força</text><path d=\"M0 50V26l-7 8m7-8 7 8\" stroke=\"#963b25\" stroke-width=\"3\" fill=\"none\"/></g><g transform=\"translate(302 0)\"><text x=\"0\" y=\"18\" text-anchor=\"middle\">Carga</text><rect x=\"-12\" y=\"31\" width=\"24\" height=\"19\" fill=\"#ad5428\"/></g></g></svg>"
     },
     {
       "id": "t2",
@@ -32,7 +32,7 @@
     {
       "id": "t3",
       "titulo": "Uma subida mais longa",
-      "html": "<p>Uma rampa permite alcançar uma altura com uma força menor ao longo de um caminho maior. Compare rampas sem atrito para a mesma altura e com a mesma carga.</p><p>Em velocidade constante, multiplique a força paralela à rampa pelo percurso. No modelo ideal, esse produto é igual ao peso vezes a altura.</p>",
+      "html": "<p>Uma rampa permite alcançar uma altura com uma força menor ao longo de um caminho maior. Compare rampas sem atrito para a mesma altura e com a mesma carga.</p><p>Em velocidade constante, multiplique a força paralela à rampa pelo percurso. No modelo ideal, esse produto é igual ao peso vezes a altura.</p><p>Há séculos, roldanas ajudam a içar materiais em obras. Desenhe uma solução para levantar um balde com menos força. Compare o percurso da corda com o de uma roldana fixa.</p>",
       "guarde": "Em uma máquina ideal, reduzir a força exige aumentar o deslocamento correspondente."
     }
   ],
@@ -85,9 +85,9 @@
       "habilidade": "EF07CI01",
       "enunciado": "Para que serve a roldana fixa no alto de um mastro de bandeira?",
       "alternativas": {
-        "A": "Diminuir a massa da bandeira",
-        "B": "Encurtar a altura do mastro",
-        "C": "Eliminar o peso da bandeira",
+        "A": "Reduzir a força à metade",
+        "B": "Dobrar o percurso da corda",
+        "C": "Dividir a carga entre dois ramos",
         "D": "Mudar a direção da força"
       },
       "correta": "D",
@@ -127,10 +127,10 @@
       "habilidade": "EF07CI01",
       "enunciado": "Por que uma maçaneta costuma ficar longe das dobradiças?",
       "alternativas": {
-        "A": "Para reduzir a largura total da porta",
-        "B": "Para aumentar o peso das dobradiças",
-        "C": "Para encurtar o braço da força aplicada",
-        "D": "Para aumentar o efeito de giro da força"
+        "A": "Para diminuir o peso que age na porta",
+        "B": "Para encurtar o percurso da maçaneta",
+        "C": "Para reduzir o braço da força aplicada",
+        "D": "Para ampliar o efeito de giro da força"
       },
       "correta": "D",
       "comentario": "As dobradiças formam o eixo. Quanto maior a distância até ele, menor a força perpendicular necessária para o mesmo giro."

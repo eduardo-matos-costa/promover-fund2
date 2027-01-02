@@ -33,7 +33,7 @@
     {
       "id": "t2",
       "titulo": "Da fonte à tomada",
-      "html": "<p>A água em movimento pode girar turbinas. A queima de combustíveis pode fornecer calor para produzir vapor e mover outras turbinas.</p><p>O bagaço de cana é biomassa. Pode ser reposto com novas safras, mas a queima libera gases e partículas.</p>",
+      "html": "<p>A água em movimento pode girar turbinas. A queima de combustíveis pode fornecer calor para produzir vapor e mover outras turbinas.</p><p>O bagaço de cana é biomassa. Pode ser reposto com novas safras, mas a queima libera gases e partículas.</p><p>Os painéis fotovoltaicos geram eletricidade com a luz. Uma bateria pode armazenar parte da energia gerada durante o dia e fornecê-la à noite.</p>",
       "guarde": "Até fontes renováveis exigem cuidado com solo, água e seres vivos."
     },
     {
@@ -148,9 +148,9 @@
       "habilidade": "EF08CI01",
       "enunciado": "Uma usina troca carvão mineral por bagaço de safras anuais. O que muda?",
       "alternativas": {
-        "A": "Elimina os gases da queima.",
-        "B": "Deixa de produzir calor.",
-        "C": "Passa a usar energia eólica.",
+        "A": "Passa a usar uma fonte mineral.",
+        "B": "Troca a combustão por energia hidráulica.",
+        "C": "Transforma a biomassa em carvão mineral.",
         "D": "Passa a usar biomassa renovável."
       },
       "correta": "D",
@@ -188,12 +188,12 @@
       "id": "q10",
       "nivel": 2,
       "habilidade": "EF08CI01",
-      "enunciado": "Um reservatório alagará parte de uma mata. Qual aspecto deve entrar na avaliação?",
+      "enunciado": "Um reservatório vai cobrir parte de uma mata. Qual impacto direto sobre os animais da área deve ser investigado?",
       "alternativas": {
-        "A": "Esgotamento do vento local",
-        "B": "Formação de novas jazidas",
-        "C": "Aumento da luz disponível à noite",
-        "D": "Perda de habitats locais"
+        "A": "Variação na produção de energia solar",
+        "B": "Custo de transporte das turbinas",
+        "C": "Distância até as linhas de transmissão",
+        "D": "Perda de habitats na área inundada"
       },
       "correta": "D",
       "comentario": "O alagamento muda o ambiente terrestre. Espécies podem perder abrigo mesmo com uma fonte renovável."
@@ -204,10 +204,10 @@
       "habilidade": "EF08CI05",
       "enunciado": "Qual registro ajuda a testar uma campanha para apagar luzes?",
       "alternativas": {
-        "A": "Total de carteiras por sala",
-        "B": "Minutos acesas sem ocupação",
-        "C": "Altura das janelas da escola",
-        "D": "Número de cartazes impressos"
+        "A": "Horas de aula em cada sala",
+        "B": "Minutos de luz acesa sem ocupação",
+        "C": "Potência das lâmpadas instaladas",
+        "D": "Número de interruptores por sala"
       },
       "correta": "B",
       "comentario": "A meta é diminuir o tempo de iluminação desnecessária. Meça esse tempo antes e depois."
@@ -218,10 +218,10 @@
       "habilidade": "EF08CI05",
       "enunciado": "O consumo caiu nas férias, quando começou uma campanha. Como investigar o efeito da campanha?",
       "alternativas": {
-        "A": "Comparar semanas letivas semelhantes",
-        "B": "Comparar as férias com dias de prova",
-        "C": "Contar somente os cartazes usados",
-        "D": "Usar apenas a conta mais barata"
+        "A": "Comparar semanas letivas de ocupação parecida",
+        "B": "Comparar as férias com o mês anterior às férias",
+        "C": "Comparar contas de escolas de tamanhos distintos",
+        "D": "Confrontar o gasto das férias com a média anual"
       },
       "correta": "A",
       "comentario": "Nas férias há menos usuários. Compare períodos com ocupação e horários próximos para reduzir essa influência."
@@ -232,10 +232,10 @@
       "habilidade": "EF08CI01",
       "enunciado": "Uma comunidade usa painéis solares sem baterias e precisa de luz à noite. Que proposta atende à demanda com energia captada de dia?",
       "alternativas": {
-        "A": "Virar painéis para oeste à noite",
-        "B": "Aumentar apenas a área dos painéis",
-        "C": "Armazenar o excedente em baterias",
-        "D": "Instalar refletores sobre os painéis"
+        "A": "Ajustar a inclinação dos painéis",
+        "B": "Ampliar o número de painéis",
+        "C": "Guardar o excedente em baterias",
+        "D": "Trocar as lâmpadas por modelos LED"
       },
       "correta": "C",
       "comentario": "A geração e o uso ocorrem em horários diferentes. Baterias adequadas podem guardar parte da energia diurna."
@@ -246,10 +246,10 @@
       "habilidade": "EF08CI05",
       "enunciado": "Um ventilador usa menos energia por hora, mas ventila bem menos. Como fazer uma comparação justa?",
       "alternativas": {
-        "A": "Medir consumo com ventilação equivalente",
-        "B": "Comparar só o tamanho das hélices",
-        "C": "Escolher pelo menor tempo de uso",
-        "D": "Comparar o preço sem testar o fluxo"
+        "A": "Medir o gasto com fluxo de ar igual",
+        "B": "Comparar o consumo na rotação máxima",
+        "C": "Medir a potência mínima de cada motor",
+        "D": "Comparar o tempo para ligar cada aparelho"
       },
       "correta": "A",
       "comentario": "Iguale primeiro o serviço, incluindo fluxo de ar e duração. Depois compare a energia necessária."

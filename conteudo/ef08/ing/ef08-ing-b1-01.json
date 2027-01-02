@@ -211,26 +211,26 @@
       "id": "q12",
       "nivel": 3,
       "habilidade": "EF08LI14",
-      "enunciado": "“The bags are heavy.” Qual resposta oferece ajuda decidida no momento?",
+      "enunciado": "Leo diz “These bags are heavy.” Bia decide ajudar na hora. Qual fala oferece ajuda em vez de pedi-la ou relatar outro plano?",
       "alternativas": {
-        "A": "I carried one yesterday.",
-        "B": "I'll carry one for you.",
+        "A": "I’m going to buy a new bag.",
+        "B": "I’ll carry one for you.",
         "C": "Will you carry both for me?",
-        "D": "I won't carry your bags."
+        "D": "I carried one for you yesterday."
       },
       "correta": "B",
-      "comentario": "Verifique quem fará a ação. Com I'll carry, quem fala se dispõe a levar uma bolsa."
+      "comentario": "I’ll carry one for you é uma oferta feita por Bia. Will you carry pede ajuda, enquanto a compra planejada não resolve o peso das bolsas agora."
     },
     {
       "id": "q13",
       "nivel": 3,
       "habilidade": "EF08LI14",
-      "enunciado": "“I booked a room yesterday. I'm going to stay in Recife.” Qual sequência está indicada?",
+      "enunciado": "“I booked a room yesterday. I’m going to stay in Recife next month.” A agência precisa separar ações concluídas de planos. Como registrar o caso?",
       "alternativas": {
-        "A": "Reserva feita e estadia planejada",
-        "B": "Estadia encerrada e reserva futura",
-        "C": "Reserva cancelada e viagem passada",
-        "D": "Decisão de reservar tomada agora"
+        "A": "Reserva já feita e viagem planejada",
+        "B": "Reserva planejada e viagem já feita",
+        "C": "Reserva e viagem ainda em planejamento",
+        "D": "Reserva e viagem já concluídas"
       },
       "correta": "A",
       "comentario": "Yesterday situa a reserva no passado. Going to stay aponta para o plano de hospedagem."

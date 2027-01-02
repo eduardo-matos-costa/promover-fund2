@@ -34,7 +34,7 @@
     {
       "id": "t3",
       "titulo": "Muita gente ou muita gente por área?",
-      "html": "<p>População absoluta é o total de habitantes. Para achar a densidade demográfica média, divida esse total pela área em quilômetros quadrados.</p><p>Uma média regional pode esconder diferenças entre bairros ou municípios. Compare também acesso a serviços e condições de vida de diferentes grupos.</p>",
+      "html": "<p>População absoluta é o total de habitantes. Para achar a densidade demográfica média, divida esse total pela área em quilômetros quadrados.</p><p>Uma média regional pode esconder diferenças entre bairros ou municípios. Compare também acesso a serviços e condições de vida de diferentes grupos.</p><p>Duas regiões com a mesma densidade podem ter perfis distintos. Compare as faixas de idade, a renda e a distribuição de diferentes comunidades, como as indígenas e quilombolas. Confira a data e a área de cada levantamento.</p>",
       "guarde": "Use habitantes por km² para comparar concentração média. Uma média não descreve cada lugar."
     }
   ],
@@ -143,10 +143,10 @@
       "habilidade": "EF07GE04",
       "enunciado": "Um mapa divide um estado entre dois complexos. O que explica esse traçado na proposta de Geiger?",
       "alternativas": {
-        "A": "Todos os estados precisam aparecer em dois complexos.",
-        "B": "O mapa representa exclusivamente os limites municipais.",
-        "C": "Cada complexo corresponde a uma única capital estadual.",
-        "D": "Os critérios históricos e econômicos atravessam divisas."
+        "A": "A divisão considera a ordem de criação dos estados.",
+        "B": "Cada área corresponde à população de uma capital.",
+        "C": "As fronteiras regionais acompanham os limites municipais.",
+        "D": "Os critérios históricos e econômicos cruzam divisas."
       },
       "correta": "D",
       "comentario": "A proposta acompanha processos de ocupação e economia. Eles podem atravessar limites estaduais."
@@ -185,10 +185,10 @@
       "habilidade": "EF07GE04",
       "enunciado": "Um jornal descreve toda a população de uma região usando apenas dados de sua capital. Qual é o limite dessa escolha?",
       "alternativas": {
-        "A": "A capital sempre representa a média da região.",
-        "B": "A capital pode ter condições diferentes do interior.",
-        "C": "Uma capital não pertence a nenhuma região.",
-        "D": "Os dados urbanos medem diretamente toda a área rural."
+        "A": "A capital concentra a maior parte dos municípios.",
+        "B": "As condições do interior podem ser diferentes.",
+        "C": "O levantamento da capital representa o interior rural.",
+        "D": "A média da capital já inclui os demais municípios."
       },
       "correta": "B",
       "comentario": "Observe quem entrou na pesquisa. A população do interior ficou de fora e pode ter outro acesso a serviços."
@@ -197,15 +197,15 @@
       "id": "q11",
       "nivel": 2,
       "habilidade": "EF07GE04",
-      "enunciado": "Um quadro mostra 60 de 100 domicílios atendidos por coleta de resíduos. Qual percentual é atendido?",
+      "enunciado": "Dois bairros têm a mesma densidade. Que dado ajuda a investigar se os moradores idosos têm rendas diferentes nos dois bairros?",
       "alternativas": {
-        "A": "40%",
-        "B": "6%",
-        "C": "60%",
-        "D": "16%"
+        "A": "A soma dos moradores das duas áreas",
+        "B": "A média de renda de todo o estado",
+        "C": "A renda por faixa etária em cada área",
+        "D": "A densidade média dos dois bairros"
       },
       "correta": "C",
-      "comentario": "O total é exatamente cem. Cada domicílio equivale a um ponto percentual e sessenta recebem o serviço."
+      "comentario": "Separe os dados de renda por idade e por bairro. A média estadual pode esconder diferenças entre os grupos."
     },
     {
       "id": "q12",

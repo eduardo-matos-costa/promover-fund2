@@ -21,7 +21,7 @@
     {
       "id": "t1",
       "titulo": "Mudou de forma",
-      "html": "<p>Um cubo de gelo derrete no copo. A água passa do estado sólido ao líquido e continua sendo água. Essa é uma transformação física.</p><p>Cortar papel também muda o material sem formar novas substâncias. Mesmo sem conseguir juntar as fibras como antes, a mudança é física.</p>",
+      "html": "<p>Um cubo de gelo derrete no copo. A água passa do estado sólido ao líquido e continua sendo água. Essa é uma transformação física.</p><p>Cortar papel também muda o material sem formar novas substâncias. Mesmo sem conseguir juntar as fibras como antes, a mudança é física.</p><p>O gelo vira líquido na fusão. Na solidificação ocorre o inverso. Ao passar de líquido para gás, a água sofre vaporização. Quando o vapor do ar esfria e forma gotas na parte externa de um copo gelado, ocorre condensação.</p>",
       "guarde": "Voltar à forma inicial nem sempre é possível em mudanças físicas.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Gelo e ferro em transformação\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"12\" y=\"35\" width=\"70\" height=\"48\" rx=\"8\" fill=\"#b9def3\"/><ellipse cx=\"278\" cy=\"65\" rx=\"53\" ry=\"19\" fill=\"#b9def3\"/><rect x=\"12\" y=\"117\" width=\"70\" height=\"23\" fill=\"#95a5ae\"/><rect x=\"226\" y=\"117\" width=\"104\" height=\"23\" fill=\"#bb6037\"/><text x=\"47\" y=\"24\" text-anchor=\"middle\">Gelo</text><text x=\"278\" y=\"24\" text-anchor=\"middle\">Água líquida</text><text x=\"150\" y=\"65\" text-anchor=\"middle\">fusão →</text><text x=\"47\" y=\"108\" text-anchor=\"middle\">Ferro</text><text x=\"278\" y=\"108\" text-anchor=\"middle\">Com ferrugem</text><text x=\"154\" y=\"134\" text-anchor=\"middle\">oxidação →</text></svg>"
     },
@@ -127,12 +127,12 @@
       "id": "q06",
       "nivel": 2,
       "habilidade": "EF06CI02",
-      "enunciado": "Um copo gelado fica molhado por fora. De onde vêm as gotas em um copo sem vazamento?",
+      "enunciado": "Um copo fechado com bebida gelada está seco por fora e não tem vazamentos. De onde vêm as gotas que se formam na superfície externa?",
       "alternativas": {
-        "A": "Do vidro que derreteu",
-        "B": "Do vapor de água do ar",
-        "C": "Do gelo que cruzou o vidro",
-        "D": "Do oxigênio que virou água"
+        "A": "Da água absorvida pelo vidro",
+        "B": "Do vapor de água do ar externo",
+        "C": "Do vapor que sai pela tampa",
+        "D": "Da água que atravessa o vidro"
       },
       "correta": "B",
       "comentario": "O ar próximo ao copo esfria. Parte do vapor de água se condensa na superfície."
@@ -143,10 +143,10 @@
       "habilidade": "EF06CI02",
       "enunciado": "Qual argumento explica por que quebrar um prato é uma mudança física?",
       "alternativas": {
-        "A": "Os cacos voltam sozinhos à forma inicial.",
-        "B": "O impacto cria outra substância.",
-        "C": "Os cacos mantêm o material do prato.",
-        "D": "A quebra elimina parte da matéria."
+        "A": "A quebra pode ser revertida sem cola.",
+        "B": "O choque transforma o material em pó de outra composição.",
+        "C": "Os fragmentos conservam o material original.",
+        "D": "A redução do tamanho altera a composição do prato."
       },
       "correta": "C",
       "comentario": "Compare a composição, não a facilidade de reparo. Os pedaços ainda são do mesmo material."
@@ -228,9 +228,9 @@
       "enunciado": "Duas massas iguais ficaram pelo mesmo tempo em local morno. Só uma recebeu leveduras e cresceu mais. Para que serve a outra?",
       "alternativas": {
         "A": "Comparar o efeito das leveduras",
-        "B": "Medir o efeito de outro forno",
-        "C": "Identificar a massa de cada gás",
-        "D": "Provar que calor impede crescimento"
+        "B": "Comparar dois tempos de fermentação",
+        "C": "Testar a influência da temperatura",
+        "D": "Testar a diferença entre farinhas"
       },
       "correta": "A",
       "comentario": "Tempo e temperatura foram mantidos iguais. A diferença planejada foi a presença das leveduras."
@@ -241,10 +241,10 @@
       "habilidade": "EF06CI02",
       "enunciado": "Água fervente e refrigerante recém-aberto apresentam bolhas. Por que isso não prova uma reação nos dois casos?",
       "alternativas": {
-        "A": "Toda bolha contém apenas oxigênio.",
-        "B": "O gás sempre nasce de uma reação.",
-        "C": "A água se divide em dois gases ao ferver.",
-        "D": "Pode haver vapor ou gás já dissolvido."
+        "A": "As bolhas indicam oxigênio nos dois líquidos.",
+        "B": "O aquecimento produz hidrogênio na água.",
+        "C": "A abertura da garrafa cria o gás do refrigerante.",
+        "D": "Pode sair vapor ou um gás que já estava dissolvido."
       },
       "correta": "D",
       "comentario": "Na água, há vaporização. No refrigerante, a queda de pressão facilita a saída do gás que já estava dissolvido."
@@ -255,10 +255,10 @@
       "habilidade": "EF06CI02",
       "enunciado": "Um tecido ficou azul ao receber tinta. Outro escureceu ao queimar. Qual conclusão usa melhor as evidências?",
       "alternativas": {
-        "A": "Toda alteração de cor comprova a formação de novos compostos.",
-        "B": "A queima apenas muda o tamanho e a disposição das fibras.",
-        "C": "A tinta pode só cobrir fibras, enquanto a queima forma produtos.",
-        "D": "O tecido tingido sempre passa pela mesma reação da queima."
+        "A": "Nos dois casos, a mudança de cor basta para identificar uma reação.",
+        "B": "A queima muda a forma e a tinta altera a composição das fibras.",
+        "C": "A tinta pode cobrir as fibras, e a queima forma novas substâncias.",
+        "D": "Os dois processos são físicos porque ainda se observa o tecido."
       },
       "correta": "C",
       "comentario": "A tinta pode transferir uma cor que já existia. Na combustão, o material reage e forma produtos, como gases."

@@ -99,12 +99,12 @@
       "id": "q04",
       "nivel": 1,
       "habilidade": "EF09LI15",
-      "enunciado": "Qual trecho indica a condição em “If I finish early, I'll call you”?",
+      "enunciado": "Em “If I finish early, I’ll call you”, qual trecho traz a condição completa, incluindo o conector e a indicação de tempo?",
       "alternativas": {
-        "A": "I'll call you",
-        "B": "call you",
+        "A": "I’ll call you",
+        "B": "I finish early",
         "C": "If I finish early",
-        "D": "I'll call"
+        "D": "If I finish"
       },
       "correta": "C",
       "comentario": "Localize if e leia até a vírgula. Terminar cedo é a condição para ligar."

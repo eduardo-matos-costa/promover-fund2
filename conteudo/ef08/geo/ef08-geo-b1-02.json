@@ -26,7 +26,7 @@
     {
       "id": "t1",
       "titulo": "Muitos mapas possíveis",
-      "html": "<p>Regionalizar é agrupar lugares por critérios. No modelo de seis continentes usado aqui, a América é um continente. Outros modelos adotam divisões diferentes.</p><p>O <strong>território</strong> envolve relações de poder sobre um espaço. O Estado reúne instituições que o administram. O governo conduz essas instituições por certo período.</p>",
+      "html": "<p>Regionalizar é agrupar lugares por critérios. No modelo de seis continentes usado aqui, a América é um continente. Outros modelos adotam divisões diferentes.</p><p>O <strong>território</strong> envolve relações de poder sobre um espaço. O Estado reúne instituições que o administram. O governo conduz essas instituições por certo período.</p><p>Imagine uma fronteira que corta as terras de uma comunidade. Os governos negociam a passagem de pessoas e o uso da água. A comunidade pode manter vínculos de nação mesmo vivendo em territórios administrados por Estados diferentes.</p>",
       "guarde": "Uma nação se forma por vínculos históricos e culturais e pode atravessar fronteiras de países."
     },
     {
@@ -64,10 +64,10 @@
       "habilidade": "EF08GE05",
       "enunciado": "O que é regionalizar?",
       "alternativas": {
-        "A": "Agrupar espaços por um critério",
-        "B": "Medir apenas a altitude",
-        "C": "Desenhar apenas capitais",
-        "D": "Calcular uma distância"
+        "A": "Agrupar áreas segundo um critério",
+        "B": "Localizar pontos por coordenadas",
+        "C": "Calcular a extensão de um território",
+        "D": "Reduzir distâncias a uma escala"
       },
       "correta": "A",
       "comentario": "Primeiro escolha uma característica. Depois reúna espaços que a compartilham."
@@ -78,10 +78,10 @@
       "habilidade": "EF08GE05",
       "enunciado": "Quem conduz temporariamente as instituições de um Estado?",
       "alternativas": {
-        "A": "Continente",
-        "B": "Governo",
-        "C": "Hemisfério",
-        "D": "Oceano"
+        "A": "O território",
+        "B": "O governo",
+        "C": "A nação",
+        "D": "O Estado"
       },
       "correta": "B",
       "comentario": "O governo pode mudar nas eleições. As instituições estatais podem continuar."
@@ -93,9 +93,9 @@
       "enunciado": "Qual termo destaca vínculos históricos e culturais de pertencimento?",
       "alternativas": {
         "A": "Nação",
-        "B": "Latitude",
-        "C": "Fronteira física",
-        "D": "Município"
+        "B": "Governo",
+        "C": "Estado",
+        "D": "Território"
       },
       "correta": "A",
       "comentario": "Uma identidade compartilhada pode unir pessoas mesmo em países diferentes."
@@ -104,15 +104,15 @@
       "id": "q04",
       "nivel": 1,
       "habilidade": "EF08GE05",
-      "enunciado": "Qual dimensão do IDH usa a expectativa de vida?",
+      "enunciado": "Dois Estados disputam quem pode autorizar a pesca em uma área de fronteira. Qual é o objeto imediato da disputa?",
       "alternativas": {
-        "A": "Renda",
-        "B": "Educação",
-        "C": "Transporte",
-        "D": "Saúde"
+        "A": "A eleição de novos governantes",
+        "B": "A definição de uma nacionalidade",
+        "C": "A mudança de regime político",
+        "D": "O controle de um território"
       },
       "correta": "D",
-      "comentario": "A expectativa de vida indica longevidade. Ela representa a dimensão de saúde do índice."
+      "comentario": "Autorizar uma atividade em certa área é exercer poder sobre esse espaço. Por isso, o conflito envolve controle territorial."
     },
     {
       "id": "q05",
@@ -134,9 +134,9 @@
       "habilidade": "EF08GE05",
       "enunciado": "Por que o Equador terrestre não separa Norte e Sul globais?",
       "alternativas": {
-        "A": "A linha divide países pela renda média.",
-        "B": "O agrupamento segue somente os fusos.",
-        "C": "A linha delimita fronteiras comerciais.",
+        "A": "As regiões seguem limites de longitude.",
+        "B": "Os grupos seguem divisões continentais.",
+        "C": "As regiões coincidem com blocos comerciais.",
         "D": "O agrupamento usa relações socioeconômicas."
       },
       "correta": "D",
@@ -162,10 +162,10 @@
       "habilidade": "EF08GE05",
       "enunciado": "Uma comunidade mantém a mesma identidade em lados diferentes de uma fronteira africana. O que isso ilustra?",
       "alternativas": {
-        "A": "Cada fronteira cria uma única cultura.",
-        "B": "O território elimina laços familiares.",
-        "C": "Uma nação pode atravessar Estados.",
-        "D": "Todos os Estados têm a mesma língua."
+        "A": "Cada Estado corresponde a uma única nação.",
+        "B": "O mesmo governo atua nos dois territórios.",
+        "C": "Uma nação pode atravessar fronteiras.",
+        "D": "A identidade comum exige uma fronteira única."
       },
       "correta": "C",
       "comentario": "Os limites políticos separam jurisdições. Os laços culturais podem ultrapassar esses limites."
@@ -176,10 +176,10 @@
       "habilidade": "EF08GE06",
       "enunciado": "Qual projeto mostra integração cultural entre África e América?",
       "alternativas": {
-        "A": "Uma loja muda o horário de fechamento.",
-        "B": "Uma cidade mede sua chuva mensal.",
-        "C": "Uma fábrica troca o piso do depósito.",
-        "D": "Escolas de Recife e Luanda trocam relatos."
+        "A": "Uma escola de Recife traduz um conto argentino.",
+        "B": "Alunos de Luanda estudam ritmos de Moçambique.",
+        "C": "Duas escolas brasileiras criam um arquivo de músicas.",
+        "D": "Escolas de Recife e Luanda trocam relatos locais."
       },
       "correta": "D",
       "comentario": "Os estudantes compartilham experiências entre continentes. A circulação envolve práticas e memórias."
@@ -188,29 +188,29 @@
       "id": "q10",
       "nivel": 2,
       "habilidade": "EF08GE06",
-      "enunciado": "Onde governos discutiriam regras multilaterais sobre comércio de mercadorias?",
+      "enunciado": "Em qual instituição os governos negociam regras multilaterais para o comércio de mercadorias?",
       "alternativas": {
         "A": "Na OMC",
-        "B": "Em uma biblioteca local",
-        "C": "Em um conselho de bairro",
-        "D": "Na direção de uma escola"
+        "B": "Na UNESCO",
+        "C": "Na OMS",
+        "D": "No FMI"
       },
       "correta": "A",
-      "comentario": "Identifique a escala e o tema. A OMC reúne países para tratar de regras do comércio."
+      "comentario": "A Organização Mundial do Comércio (OMC) trata das regras de comércio. A UNESCO atua em educação, ciência e cultura, a OMS em saúde e o FMI em questões monetárias."
     },
     {
       "id": "q11",
       "nivel": 2,
       "habilidade": "EF08GE05",
-      "enunciado": "Dois países têm a mesma renda por pessoa. Por que seus IDHs podem diferir?",
+      "enunciado": "Uma comunidade dos dois lados de uma fronteira compartilha língua, história e símbolos. Que aspecto ajuda a compreender a reivindicação de circulação entre os dois países?",
       "alternativas": {
-        "A": "A renda define sozinha o índice.",
-        "B": "O índice depende apenas da área.",
-        "C": "Saúde e educação podem variar.",
-        "D": "A latitude fixa o resultado."
+        "A": "O território administrado por cada governo",
+        "B": "A quantidade de habitantes em cada país",
+        "C": "A abrangência da nação além da fronteira",
+        "D": "O número de municípios em cada Estado"
       },
       "correta": "C",
-      "comentario": "Compare as três dimensões. A igualdade em renda deixa em aberto educação e longevidade."
+      "comentario": "As fronteiras dos Estados podem atravessar a área em que uma população compartilha laços de identidade nacional."
     },
     {
       "id": "q12",
@@ -232,10 +232,10 @@
       "habilidade": "EF08GE06",
       "enunciado": "Uma feira vende produtos importados após um acordo. Como avaliar se o acordo influenciou a mudança?",
       "alternativas": {
-        "A": "Registrar apenas a música tocada no evento",
-        "B": "Contar compradores de uma manhã sem identificar itens",
-        "C": "Conferir tarifas, origens e volumes antes e depois",
-        "D": "Comparar apenas o tamanho físico das bancas"
+        "A": "Comparar o público das feiras em cada mês",
+        "B": "Conferir a renda de quem comprou na feira",
+        "C": "Cruzar tarifas, origens e volumes nos dois períodos",
+        "D": "Comparar preços de produtos nacionais entre lojas"
       },
       "correta": "C",
       "comentario": "Verifique se o acordo alcança os produtos e se as condições de entrada e os fluxos mudaram."
@@ -244,15 +244,15 @@
       "id": "q14",
       "nivel": 3,
       "habilidade": "EF08GE05",
-      "enunciado": "Em outra pesquisa, X tem renda média maior e Y tem maior expectativa de vida. É possível ordenar seus IDHs só com isso?",
+      "enunciado": "Após uma disputa pela água, dois países vizinhos definiram cotas de retirada do mesmo rio sem alterar fronteiras. O que mudou?",
       "alternativas": {
-        "A": "Sim, a renda maior sempre decide.",
-        "B": "Não, faltam educação e valores comparáveis.",
-        "C": "Sim, longevidade é o único componente.",
-        "D": "Não, porque o IDH exclui a saúde."
+        "A": "Os dois Estados formaram uma só nação.",
+        "B": "Os governos acertaram regras de uso do território.",
+        "C": "A fronteira passou a separar duas novas nações.",
+        "D": "A gestão do rio deixou de envolver os Estados."
       },
       "correta": "B",
-      "comentario": "Há vantagens em dimensões distintas. Para comparar o índice composto, faltam dados e o cálculo conjunto."
+      "comentario": "O acordo alterou as condições de uso de um recurso comum. As instituições dos países e as fronteiras foram mantidas."
     },
     {
       "id": "q15",
@@ -260,10 +260,10 @@
       "habilidade": "EF08GE06",
       "enunciado": "Um cartaz atribui um festival à UNESCO. Que evidência sustenta melhor a afirmação?",
       "alternativas": {
-        "A": "Uma bandeira estrangeira na entrada do festival",
-        "B": "Uma notícia sobre outra festa no exterior",
-        "C": "Convênio com atividades e instituições parceiras",
-        "D": "A presença de visitantes de vários bairros"
+        "A": "Programa com o nome de uma atração internacional",
+        "B": "Entrevista com um artista convidado do exterior",
+        "C": "Convênio da UNESCO com atividades e parceiros locais",
+        "D": "Registro de visitantes de outros países no evento"
       },
       "correta": "C",
       "comentario": "A participação internacional precisa de vínculo demonstrável. O convênio identifica a organização e suas ações."

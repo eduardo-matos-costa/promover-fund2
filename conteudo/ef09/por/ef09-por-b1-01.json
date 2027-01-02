@@ -26,20 +26,20 @@
     {
       "id": "t1",
       "titulo": "Uma proposta em discussão",
-      "html": "<p>“A biblioteca deveria abrir no intervalo. Muitos estudantes dependem do ônibus e precisam sair assim que a aula termina.”</p><p>A primeira frase apresenta a <strong>tese</strong>. A outra dá uma razão para apoiar a mudança. Para avaliar essa razão, podemos consultar horários e ouvir estudantes.</p>",
+      "html": "<p>“A escola deveria instalar um bicicletário coberto. Hoje as bicicletas ficam expostas à chuva no pátio.”</p><p>A primeira frase apresenta a <strong>tese</strong>. A segunda traz uma razão para apoiá-la. Para conferir a necessidade, observe onde as bicicletas ficam e ouça quem vem pedalando.</p>",
       "guarde": "O tema é o assunto em debate. A tese é a posição defendida."
     },
     {
       "id": "t2",
       "titulo": "Ouvir a objeção",
-      "html": "<p>“Alguns temem barulho perto das salas. A preocupação faz sentido, mas uma área de leitura silenciosa pode reduzir o problema.”</p><p>O receio é um contra-argumento. O autor reconhece parte dele e responde com uma medida concreta. Essa resposta tenta enfraquecer a objeção.</p>",
+      "html": "<p>“Alguns temem perder espaço para o recreio. É uma preocupação legítima, mas há uma faixa sem uso ao lado do portão.”</p><p>A perda de espaço é uma objeção. Indicar outro local é uma resposta que pode ser testada medindo a área disponível.</p>",
       "guarde": "Refutar exige enfrentar a razão apresentada por quem discorda.",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Tese, razão, objeção e resposta sobre abrir a biblioteca no intervalo\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Tese → abrir no intervalo</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Razão → horário dos ônibus</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Objeção → risco de barulho</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Resposta → área silenciosa</text></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Tese, razão, objeção e resposta sobre um bicicletário\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Tese → cobrir o bicicletário</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Razão → proteção contra a chuva</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Objeção → perda de espaço</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Resposta → usar a lateral do portão</text></svg>"
     },
     {
       "id": "t3",
       "titulo": "Verificar antes de concluir",
-      "html": "<p>Uma enquete entre leitores frequentes informa o que esse grupo deseja. Para falar pela escola, é preciso ouvir também quem ainda não frequenta a biblioteca.</p><p>Num comentário público, apresente sua posição, explique a evidência e diga quais limites ela tem.</p>",
+      "html": "<p>Uma enquete entre ciclistas informa o que esse grupo deseja. Para falar pela escola, é preciso ouvir também quem chega de outros modos.</p><p>Num comentário público, apresente sua posição, explique a evidência e diga quais limites ela tem.</p>",
       "guarde": "Avalie tanto a origem da informação quanto seu alcance."
     }
   ],
@@ -107,9 +107,9 @@
       "enunciado": "Que nome recebe uma razão contrária à tese?",
       "alternativas": {
         "A": "Contra-argumento",
-        "B": "Título",
-        "C": "Exemplo favorável",
-        "D": "Assinatura"
+        "B": "Tese principal",
+        "C": "Exemplo de apoio",
+        "D": "Síntese do texto"
       },
       "correta": "A",
       "comentario": "Identifique a direção da razão. Se contesta a tese, funciona como contra-argumento."
@@ -176,10 +176,10 @@
       "habilidade": "EF89LP03",
       "enunciado": "Qual resposta discorda sem atacar o colega?",
       "alternativas": {
-        "A": "Só alguém distraído sugeriria esse horário.",
-        "B": "Discordo porque o horário exclui o turno da noite.",
-        "C": "Você nunca entende as necessidades da turma.",
-        "D": "Sua ideia é ruim porque veio de você."
+        "A": "Discordo porque você nem leu a proposta.",
+        "B": "Discordo porque o turno da noite fica de fora.",
+        "C": "Prefiro ouvir quem entende mais do que você.",
+        "D": "Sua sugestão mostra que você não conhece a turma."
       },
       "correta": "B",
       "comentario": "A resposta respeitosa examina o efeito do horário. As demais desqualificam a pessoa."
@@ -190,10 +190,10 @@
       "habilidade": "EF89LP04",
       "enunciado": "“Faltará espaço para a feira.” Que resposta enfrenta a objeção?",
       "alternativas": {
-        "A": "A feira terá música de vários estilos.",
-        "B": "Os cartazes já ficaram muito bonitos.",
+        "A": "A feira contará com monitores por turno.",
+        "B": "Os expositores terão mesas padronizadas.",
         "C": "O pátio comporta as 12 bancas previstas.",
-        "D": "A turma escolheu um nome para a feira."
+        "D": "As inscrições foram divididas por turma."
       },
       "correta": "C",
       "comentario": "A crítica trata de capacidade. Relacionar bancas e pátio responde ao problema apresentado."
@@ -218,9 +218,9 @@
       "habilidade": "EF89LP03",
       "enunciado": "Após a criação de um clube de leitura, as notas subiram. Também houve reforço escolar. Qual conclusão é defensável?",
       "alternativas": {
-        "A": "O clube explica sozinho todo o aumento.",
-        "B": "O reforço não teve efeito possível.",
-        "C": "As notas provam que o clube prejudicou a turma.",
+        "A": "O aumento mede a eficácia isolada do clube.",
+        "B": "O aumento comprova o efeito exclusivo do reforço.",
+        "C": "Os dois projetos contribuíram em partes iguais.",
         "D": "A melhora pode envolver as duas iniciativas."
       },
       "correta": "D",
@@ -260,10 +260,10 @@
       "habilidade": "EF89LP04",
       "enunciado": "Um artigo defende ciclovia por segurança. Um leitor teme perda de vagas de carros. Qual resposta integra as duas preocupações?",
       "alternativas": {
-        "A": "Negar que algum motorista precise estacionar",
-        "B": "Repetir que bicicletas têm muitas vantagens",
+        "A": "Priorizar a ciclovia sem rever o estacionamento",
+        "B": "Divulgar os benefícios da bicicleta para a saúde",
         "C": "Estudar rotas seguras com remanejamento de vagas",
-        "D": "Descartar a segurança e manter todas as vagas"
+        "D": "Preservar as vagas e adiar a análise do trajeto"
       },
       "correta": "C",
       "comentario": "Identifique os dois interesses. Uma proposta de trajeto e reorganização do estacionamento considera ambos."

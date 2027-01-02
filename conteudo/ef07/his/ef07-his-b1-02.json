@@ -32,7 +32,7 @@
     {
       "id": "t2",
       "titulo": "Vários caminhos cristãos",
-      "html": "<p>As reformas protestantes deram origem a diferentes igrejas. Na Inglaterra, em 1534, o Ato de Supremacia reconheceu Henrique VIII como chefe da Igreja inglesa.</p><p>Na Reforma Católica, o Concílio de Trento reuniu-se em etapas entre 1545 e 1563. Reafirmou doutrinas católicas e orientou melhorias na formação do clero.</p>",
+      "html": "<p>As reformas protestantes deram origem a diferentes igrejas. Na Inglaterra, em 1534, o Ato de Supremacia reconheceu Henrique VIII como chefe da Igreja inglesa.</p><p>Na Reforma Católica, o Concílio de Trento reuniu-se em etapas entre 1545 e 1563. Reafirmou doutrinas católicas e orientou melhorias na formação do clero.</p><p>Na América portuguesa, missionários católicos participaram da catequese e do ensino. Povos indígenas reagiram de maneiras diversas às tentativas de mudar suas crenças e formas de vida.</p>",
       "guarde": "Houve mudanças dentro da Igreja Católica e rupturas com a autoridade do papa.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"1517 teses de Lutero, 1534 Ato de Supremacia e 1545 a 1563 Concílio de Trento\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M23 22V144\" stroke=\"#17635b\" stroke-width=\"3\"/><circle cx=\"23\" cy=\"25\" r=\"8\" fill=\"#16665b\"/><text x=\"184\" y=\"31\" text-anchor=\"middle\">1517 • Teses de Lutero</text><circle cx=\"23\" cy=\"81\" r=\"8\" fill=\"#16665b\"/><text x=\"184\" y=\"87\" text-anchor=\"middle\">1534 • Ato de Supremacia</text><circle cx=\"23\" cy=\"137\" r=\"8\" fill=\"#16665b\"/><text x=\"184\" y=\"143\" text-anchor=\"middle\">1545–1563 • Concílio de Trento</text></svg>"
     },
@@ -90,12 +90,12 @@
       "id": "q03",
       "nivel": 1,
       "habilidade": "EF07HI05",
-      "enunciado": "Que recurso facilitou a produção de muitas cópias de um folheto?",
+      "enunciado": "Que técnica permitiu reproduzir rapidamente muitas cópias impressas do mesmo folheto?",
       "alternativas": {
-        "A": "Prensa de impressão",
-        "B": "Bússola magnética",
-        "C": "Astrolábio náutico",
-        "D": "Relógio de sol"
+        "A": "Prensa de tipos móveis",
+        "B": "Cópia por escribas",
+        "C": "Leitura em voz alta",
+        "D": "Tradução para línguas locais"
       },
       "correta": "A",
       "comentario": "Uma prensa permitia reproduzir páginas repetidamente. Isso facilitava a circulação de textos."
@@ -149,9 +149,9 @@
       "enunciado": "Como um texto impresso podia alcançar alguém que não sabia ler?",
       "alternativas": {
         "A": "Por uma leitura pública",
-        "B": "Pelo preço do papel",
-        "C": "Pela assinatura do impressor",
-        "D": "Pela contagem das páginas"
+        "B": "Por uma nova tiragem",
+        "C": "Por uma tradução escrita",
+        "D": "Por uma edição mais barata"
       },
       "correta": "A",
       "comentario": "Uma pessoa lia o texto em voz alta. Assim, o conteúdo escrito também circulava oralmente."
@@ -176,10 +176,10 @@
       "habilidade": "EF07HI07",
       "enunciado": "Por que um exército permanente podia estimular a organização de uma cobrança regular de impostos?",
       "alternativas": {
-        "A": "Os soldados dispensavam pagamento.",
-        "B": "As guerras eliminavam os gastos reais.",
-        "C": "Os impostos substituíam os soldados.",
-        "D": "Havia despesas contínuas com tropas."
+        "A": "Os impostos financiavam a dispensa de soldados.",
+        "B": "Os gastos militares se limitavam ao início da guerra.",
+        "C": "A cobrança regular dispensava o pagamento de soldos.",
+        "D": "A manutenção das tropas exigia gastos contínuos."
       },
       "correta": "D",
       "comentario": "Manter tropas exige alimentação, equipamentos e pagamentos. A regularidade dos gastos aumenta a necessidade de receitas estáveis."
@@ -190,10 +190,10 @@
       "habilidade": "EF07HI05",
       "enunciado": "Qual medida mostra uma mudança interna da Igreja Católica em Trento?",
       "alternativas": {
-        "A": "Reconhecer Lutero como papa",
-        "B": "Extinguir o sacerdócio católico",
+        "A": "Adotar as teses de Lutero",
+        "B": "Suspender os seminários",
         "C": "Melhorar a formação dos padres",
-        "D": "Transferir o concílio ao rei inglês"
+        "D": "Reconhecer a chefia do rei inglês"
       },
       "correta": "C",
       "comentario": "Observe o que muda na preparação do clero. A formação podia ser reformada enquanto doutrinas eram reafirmadas."
@@ -205,9 +205,9 @@
       "enunciado": "Um rei precisa da aprovação de uma assembleia para criar um imposto. O que esse caso evidencia?",
       "alternativas": {
         "A": "Um limite ao poder fiscal do rei",
-        "B": "Ausência de qualquer monarquia",
-        "C": "Fim da representação política",
-        "D": "Controle real de todas as decisões"
+        "B": "Uma eleição direta do monarca",
+        "C": "Uma redução no valor dos impostos",
+        "D": "Uma transferência do trono à assembleia"
       },
       "correta": "A",
       "comentario": "O rei continua governando, mas precisa negociar o novo tributo. Essa exigência limita sua autonomia."
@@ -232,10 +232,10 @@
       "habilidade": "EF07HI07",
       "enunciado": "Um nobre aceita a justiça real em troca de manter uma isenção. Qual interpretação considera os dois lados do acordo?",
       "alternativas": {
-        "A": "A Coroa amplia sua justiça e preserva um privilégio local.",
-        "B": "A Coroa abandona a justiça e elimina a isenção do nobre.",
-        "C": "O nobre perde a isenção e passa a controlar toda a justiça.",
-        "D": "O nobre assume o trono e encerra os tribunais reais."
+        "A": "A Coroa amplia sua justiça e mantém um privilégio local.",
+        "B": "A Coroa transfere a justiça e cancela o benefício fiscal.",
+        "C": "O nobre assume a justiça e mantém a cobrança dos tributos.",
+        "D": "O nobre aceita a justiça e renuncia ao benefício fiscal."
       },
       "correta": "A",
       "comentario": "Identifique a concessão de cada parte. O rei ganha autoridade judicial, mas aceita a continuidade de uma vantagem fiscal."
@@ -260,10 +260,10 @@
       "habilidade": "EF07HI07",
       "enunciado": "Num reino, a Coroa nomeia juízes e cobra taxas. Em outro, conselhos locais mantêm essas funções. Qual conclusão respeita a comparação?",
       "alternativas": {
-        "A": "O segundo não possui autoridade política alguma.",
-        "B": "O primeiro controla todas as crenças dos moradores.",
-        "C": "O primeiro concentra mais poder nessas duas áreas.",
-        "D": "O segundo arrecada menos dinheiro necessariamente."
+        "A": "O segundo reino arrecada menos impostos.",
+        "B": "O primeiro reino tem mais juízes em atividade.",
+        "C": "O primeiro concentra mais poder nas duas áreas.",
+        "D": "O segundo oferece menos serviços à população."
       },
       "correta": "C",
       "comentario": "Compare apenas as funções descritas. Nomeações e taxas indicam maior centralização no primeiro caso, sem revelar o total arrecadado."

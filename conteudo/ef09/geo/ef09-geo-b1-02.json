@@ -39,7 +39,7 @@
     {
       "id": "t3",
       "titulo": "Desafios desiguais",
-      "html": "<p>Em várias regiões europeias, uma parcela crescente de idosos amplia a demanda por cuidados. Migrações também alteram o perfil da população e a vida cultural.</p><p>Uma cidade industrial pode reunir empregos qualificados e bairros expostos à poluição. Dados médios de renda não mostram quem suporta cada impacto.</p>",
+      "html": "<p>Em várias regiões europeias, uma parcela crescente de idosos amplia a demanda por cuidados. Migrações também alteram o perfil da população e a vida cultural.</p><p>Uma cidade industrial pode reunir empregos qualificados e bairros expostos à poluição. Dados médios de renda não mostram quem suporta cada impacto.</p><p>Em um exemplo fictício de 2024, 12 de cada 100 moradores de um bairro industrial e 4 de cada 100 de outro bairro viviam perto de fontes de poluição. A proporção era três vezes maior no primeiro. Que diferenças uma média da cidade esconderia?</p>",
       "guarde": "Compare condições de trabalho, idade e qualidade ambiental em mais de uma escala."
     }
   ],
@@ -118,11 +118,11 @@
       "id": "q05",
       "nivel": 1,
       "habilidade": "EF09GE10",
-      "enunciado": "Qual via permitiu transportar grandes cargas por trens entre fábricas e portos?",
+      "enunciado": "Uma siderúrgica usa vagões para enviar aço ao porto. De qual via de transporte ela depende?",
       "alternativas": {
         "A": "Rodovia",
         "B": "Hidrovia",
-        "C": "Ciclovia",
+        "C": "Dutovia",
         "D": "Ferrovia"
       },
       "correta": "D",
@@ -148,10 +148,10 @@
       "habilidade": "EF09GE10",
       "enunciado": "Uma mina desativada vira museu. O que isso revela?",
       "alternativas": {
-        "A": "Retomada da extração no mesmo local",
-        "B": "Novo uso de patrimônio industrial",
-        "C": "Ausência de história industrial na área",
-        "D": "Eliminação da memória do trabalho"
+        "A": "Retomada da atividade de extração",
+        "B": "Novo uso do patrimônio industrial",
+        "C": "Ampliação do setor de mineração",
+        "D": "Expansão da área de exploração"
       },
       "correta": "B",
       "comentario": "A estrutura antiga permanece, mas sua função muda. O museu pode preservar experiências do trabalho."
@@ -162,10 +162,10 @@
       "habilidade": "EF09GE09",
       "enunciado": "Qual serviço tende a ganhar demanda quando aumenta o número de idosos que precisam de apoio diário?",
       "alternativas": {
-        "A": "Creches para recém-nascidos",
-        "B": "Matrículas no ensino infantil",
+        "A": "Formação profissional inicial",
+        "B": "Transporte de alunos",
         "C": "Cuidados de longa duração",
-        "D": "Berçários em empresas"
+        "D": "Orientação para o primeiro emprego"
       },
       "correta": "C",
       "comentario": "Observe a necessidade descrita. A assistência continuada atende pessoas com dependência em tarefas diárias."
@@ -190,10 +190,10 @@
       "habilidade": "EF09GE09",
       "enunciado": "Uma cidade rica tem bairros junto a áreas poluídas. Que indicador esclarece a desigualdade ambiental?",
       "alternativas": {
-        "A": "Renda média de todo o continente",
+        "A": "Renda média do município",
         "B": "Exposição a poluentes por bairro",
-        "C": "Quantidade total de países na UE",
-        "D": "Cotação anual do euro"
+        "C": "Produção industrial por cidade",
+        "D": "Número de fábricas no país"
       },
       "correta": "B",
       "comentario": "A média geral esconde a distribuição. Compare a exposição nos lugares onde as pessoas vivem."
@@ -204,10 +204,10 @@
       "habilidade": "EF09GE10",
       "enunciado": "Por que uma fábrica buscaria proximidade de porto e ferrovia?",
       "alternativas": {
-        "A": "Para dispensar a entrada de matérias-primas",
-        "B": "Para impedir vendas em outras regiões",
-        "C": "Para evitar qualquer circulação de pessoas",
-        "D": "Para integrar transporte terrestre e marítimo"
+        "A": "Para reduzir o número de mercados atendidos",
+        "B": "Para concentrar entregas no transporte aéreo",
+        "C": "Para manter os estoques longe dos terminais",
+        "D": "Para conectar transporte terrestre e marítimo"
       },
       "correta": "D",
       "comentario": "Duas modalidades conectadas facilitam a chegada de insumos e a saída de produtos."
@@ -232,10 +232,10 @@
       "habilidade": "EF09GE10",
       "enunciado": "Uma região fecha minas e abre centros tecnológicos. Por que o desemprego pode persistir mesmo com vagas novas?",
       "alternativas": {
-        "A": "Cada vaga nova atende qualquer trabalhador.",
-        "B": "Minas fechadas continuam contratando o mesmo pessoal.",
-        "C": "As funções podem exigir formação diferente.",
-        "D": "O setor tecnológico dispensa qualquer qualificação."
+        "A": "Os salários dos dois setores são iguais.",
+        "B": "As minas mantêm as contratações anteriores.",
+        "C": "As vagas podem exigir outra formação.",
+        "D": "Os novos empregos têm a mesma função."
       },
       "correta": "C",
       "comentario": "Compare habilidades exigidas e experiência anterior. A transição pode requerer formação e apoio à recolocação."
@@ -260,10 +260,10 @@
       "habilidade": "EF09GE10",
       "enunciado": "Qual estudo avalia benefícios e custos de ampliar um porto industrial?",
       "alternativas": {
-        "A": "Somar só as receitas das empresas exportadoras",
-        "B": "Registrar apenas os nomes das embarcações",
-        "C": "Cruzar empregos gerados, tráfego e qualidade do ar",
-        "D": "Comparar só a área construída dos depósitos"
+        "A": "Comparar o volume exportado com o faturamento",
+        "B": "Medir os salários e o número de vagas abertas",
+        "C": "Cruzar empregos, tráfego e qualidade do ar",
+        "D": "Calcular a capacidade de carga antes e depois"
       },
       "correta": "C",
       "comentario": "Empregos mostram parte dos benefícios. Tráfego e ar ajudam a avaliar impactos sobre os moradores."

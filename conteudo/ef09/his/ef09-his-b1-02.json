@@ -28,7 +28,7 @@
       "titulo": "Tensões antes da guerra",
       "html": "<p>Disputas imperialistas, nacionalismos e corrida armamentista aumentaram as tensões. A Tríplice Entente reunia França, Reino Unido e Rússia. Alemanha, Áustria-Hungria e Itália integravam a Tríplice Aliança.</p><p>Em 1914, o assassinato do herdeiro austro-húngaro Francisco Ferdinando em Sarajevo desencadeou uma crise. Declarações de guerra ampliaram o conflito.</p>",
       "guarde": "Diferencie as rivalidades anteriores do acontecimento que precipitou a guerra.",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Alianças antes da guerra e mudança de posição da Itália\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Antes de 1914 • Entente</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">França • Reino Unido • Rússia</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Aliança • Alemanha e Áustria-Hungria</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">+ Itália (muda de lado em 1915)</text></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Alianças antes da guerra e neutralidade italiana em 1914\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Antes de 1914 • Entente</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">França • Reino Unido • Rússia</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Aliança • Alemanha e Áustria-Hungria</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">+ Itália, neutra em 1914</text></svg>"
     },
     {
       "id": "t2",
@@ -118,12 +118,12 @@
       "id": "q05",
       "nivel": 1,
       "habilidade": "EF09HI12",
-      "enunciado": "Que produto tinha grande peso nas exportações brasileiras atingidas pela crise?",
+      "enunciado": "Qual produto de exportação citado na teoria teve papel central na economia brasileira atingida pela crise de 1929?",
       "alternativas": {
-        "A": "Petróleo refinado",
-        "B": "Automóvel",
+        "A": "Algodão",
+        "B": "Cacau",
         "C": "Café",
-        "D": "Computador"
+        "D": "Borracha"
       },
       "correta": "C",
       "comentario": "A economia brasileira dependia fortemente da venda externa de café. Menos compras afetavam a receita."
@@ -134,10 +134,10 @@
       "habilidade": "EF09HI10",
       "enunciado": "Por que o atentado é chamado de estopim da guerra?",
       "alternativas": {
-        "A": "Criou sozinho todas as disputas coloniais europeias.",
+        "A": "Iniciou a disputa por colônias entre os impérios.",
         "B": "Precipitou uma crise em meio a tensões anteriores.",
-        "C": "Encerrou a corrida armamentista antes das alianças.",
-        "D": "Foi a última ação depois do tratado de paz."
+        "C": "Levou à formação inicial da Tríplice Aliança.",
+        "D": "Deu início à corrida por armamentos na Europa."
       },
       "correta": "B",
       "comentario": "Separe o acontecimento imediato das rivalidades que já existiam. O atentado acelerou a escalada."
@@ -190,10 +190,10 @@
       "habilidade": "EF09HI12",
       "enunciado": "Como o desemprego pode aprofundar uma crise de vendas?",
       "alternativas": {
-        "A": "Menor renda garante maior consumo.",
-        "B": "Menor renda reduz a capacidade de compra.",
-        "C": "Demissões eliminam todos os estoques.",
-        "D": "Demissões ampliam os salários de todos."
+        "A": "A queda das vendas eleva a renda das famílias.",
+        "B": "A perda de renda reduz a capacidade de compra.",
+        "C": "A queda do emprego amplia o crédito às famílias.",
+        "D": "A redução dos salários aumenta a procura por bens."
       },
       "correta": "B",
       "comentario": "A perda de renda limita compras. Com demanda menor, empresas podem cortar ainda mais a produção."
@@ -218,10 +218,10 @@
       "habilidade": "EF09HI10",
       "enunciado": "Um mapa de 1913 prevê a Itália combatendo ao lado da Alemanha em 1915. Qual falha há nessa previsão?",
       "alternativas": {
-        "A": "Ignora a neutralidade inicial e a mudança de lado.",
-        "B": "Supõe que a Itália fazia parte da Europa.",
-        "C": "Desconsidera que a guerra terminou em 1914.",
-        "D": "Esquece que a Entente foi criada em 1929."
+        "A": "Confunde o acordo anterior com a participação militar.",
+        "B": "Antecipa o armistício para o início das hostilidades.",
+        "C": "Troca a data da formação da Aliança pela da Entente.",
+        "D": "Confunde a posição da Rússia com a da França."
       },
       "correta": "A",
       "comentario": "O mapa registra alianças anteriores. A Itália ficou neutra em 1914 e em 1915 entrou contra a Áustria-Hungria."
@@ -246,10 +246,10 @@
       "habilidade": "EF09HI12",
       "enunciado": "Como uma crise bancária externa pode afetar uma empresa brasileira sem ações em Nova York?",
       "alternativas": {
-        "A": "Crédito mais escasso dificulta financiar a produção.",
-        "B": "A empresa passa a pertencer à bolsa estrangeira.",
-        "C": "Todos os contratos internacionais perdem validade.",
-        "D": "A fábrica precisa mudar de país para continuar ativa."
+        "A": "A restrição de crédito dificulta financiar a produção.",
+        "B": "A queda das ações reduz diretamente o número de sócios.",
+        "C": "O recuo de empréstimos diminui o custo dos financiamentos.",
+        "D": "A queda na bolsa impede a cobrança de vendas já realizadas."
       },
       "correta": "A",
       "comentario": "Rastreie o financiamento. Bancos em dificuldade podem reduzir empréstimos mesmo para quem não negocia ações."

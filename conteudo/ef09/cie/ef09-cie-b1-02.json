@@ -34,12 +34,12 @@
       "titulo": "Ler uma transformação",
       "html": "<p>Na formação de água, H₂ e O₂ são reagentes e H₂O é produto. O índice pequeno conta átomos daquele elemento em cada molécula.</p><p>Em 2H₂O, o coeficiente 2 multiplica toda a fórmula. Há quatro átomos de hidrogênio e dois de oxigênio.</p>",
       "guarde": "Para balancear, ajuste coeficientes. Trocar índices pode mudar a substância.",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Carbono doze e contagem de hidrogênio e oxigênio em uma reação balanceada\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Carbono-12 • Z = 6 • A = 12</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">6 prótons + 6 nêutrons</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">2H₂ + O₂ → 2H₂O</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Antes e depois → 4 H e 2 O</text></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Carbono doze e contagem de hidrogênio e oxigênio em uma reação balanceada\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Carbono-12 • Z = 6 • A = 12</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">6 prótons + 6 nêutrons</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">2H<tspan dy=\"4\" font-size=\"13\">2</tspan><tspan dy=\"-4\"> + O</tspan><tspan dy=\"4\" font-size=\"13\">2</tspan><tspan dy=\"-4\"> → 2H</tspan><tspan dy=\"4\" font-size=\"13\">2</tspan><tspan dy=\"-4\">O</tspan></text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Antes e depois → 4 H e 2 O</text></svg>"
     },
     {
       "id": "t3",
       "titulo": "Conferir os dois lados",
-      "html": "<p>Em 2H₂ + O₂ → 2H₂O há quatro átomos de H e dois de O de cada lado. Os átomos se reorganizam e a massa total se conserva em sistema fechado.</p><p>Em um modelo com massas arredondadas, 2 g de hidrogênio reagem com 16 g de oxigênio formando 18 g de água. Dobrando as duas massas, formam-se 36 g.</p>",
+      "html": "<p>Em 2H₂ + O₂ → 2H₂O há quatro átomos de H e dois de O de cada lado. Os átomos se reorganizam e a massa total se conserva em sistema fechado.</p><p>Em um modelo com massas arredondadas, 2 g de hidrogênio reagem com 16 g de oxigênio formando 18 g de água. Dobrando as duas massas, formam-se 36 g.</p><p>Para balancear N₂ + H₂ → NH₃, coloque 2 diante de NH₃ para igualar os nitrogênios. Agora há seis hidrogênios no produto. Use 3 diante de H₂. Confira a contagem em N₂ + 3H₂ → 2NH₃.</p>",
       "guarde": "Mantenha a proporção e conte também o reagente que sobrar."
     }
   ],
@@ -235,7 +235,7 @@
         "A": "36 g de água e 1 g de hidrogênio",
         "B": "37 g de água e nenhuma sobra",
         "C": "34 g de água e 3 g de oxigênio",
-        "D": "18 g de água e 19 g de hidrogênio"
+        "D": "32 g de água e 5 g de hidrogênio"
       },
       "correta": "A",
       "comentario": "Os 32 g de oxigênio consomem 4 g de hidrogênio. Formam-se 36 g de água e resta 1 g de hidrogênio."

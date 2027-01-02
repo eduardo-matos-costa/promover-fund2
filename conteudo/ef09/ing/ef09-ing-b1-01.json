@@ -33,7 +33,7 @@
     {
       "id": "t3",
       "titulo": "Mais uma razão",
-      "html": "<p>“The library is free. Moreover, it is near our school.” A biblioteca é gratuita e, além disso, fica perto da escola.</p><p>Moreover e in addition acrescentam argumentos. Para encerrar um texto, in conclusion pode sinalizar uma síntese.</p>",
+      "html": "<p>“The library is free. Moreover, it is near our school.” A biblioteca é gratuita e, além disso, fica perto da escola.</p><p>Moreover e in addition acrescentam argumentos. Para encerrar um texto, in conclusion pode sinalizar uma síntese.</p><p>Para indicar condição, use if em “If we repair the bikes, more students can ride”. Para resumir a proposta, use “In short, repairs can help students”.</p>",
       "guarde": "Antes de revisar a pontuação, identifique se o próximo trecho reforça ou contrasta com o anterior.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Funções de conectores ingleses com equivalentes em português\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Contraste → although / however</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Adição → moreover</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Causa → because</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Conclusão → therefore</text></svg>"
     }
@@ -225,15 +225,15 @@
       "id": "q13",
       "nivel": 3,
       "habilidade": "EF09LI14",
-      "enunciado": "Reescreva “We canceled the picnic because it rained” começando pela causa e mantendo a lógica.",
+      "enunciado": "“___ we repair the bikes, more students can ride. ___, repairs can improve access.” Que par apresenta uma condição e depois uma síntese?",
       "alternativas": {
-        "A": "We canceled the picnic. Therefore, it rained.",
-        "B": "It rained. Therefore, we canceled the picnic.",
-        "C": "It rained. However, we had the picnic.",
-        "D": "Although it rained, we had the picnic."
+        "A": "Because / In short",
+        "B": "If / In short",
+        "C": "Although / However",
+        "D": "If / Moreover"
       },
       "correta": "B",
-      "comentario": "Comece pela chuva. Apresente o cancelamento como resultado com therefore."
+      "comentario": "If introduz a condição para ampliar o uso das bicicletas. In short retoma a ideia de modo resumido."
     },
     {
       "id": "q14",

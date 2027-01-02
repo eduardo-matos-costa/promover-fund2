@@ -32,7 +32,7 @@
     {
       "id": "t2",
       "titulo": "Quem organiza as trocas?",
-      "html": "<p>Empresas transnacionais coordenam atividades em vários países. Uma pode projetar um produto em um país, comprar peças em outro e montar em um terceiro.</p><p>Organizações como a OMC participam da definição de regras comerciais entre governos. Já plataformas digitais podem selecionar ofertas e influenciar hábitos de consumo.</p>",
+      "html": "<p>Empresas transnacionais coordenam atividades em vários países. Uma pode projetar um produto em um país, comprar peças em outro e montar em um terceiro.</p><p>Organizações como a OMC participam da definição de regras comerciais entre governos. Já plataformas digitais podem selecionar ofertas e influenciar hábitos de consumo.</p><p>Imagine que uma peça custa 10 dólares. Com o dólar a R$ 5, o preço equivale a R$ 50. Com o dólar a R$ 6, equivale a R$ 60. O preço em dólares não mudou, mas o custo em reais aumentou.</p>",
       "guarde": "Diferencie quem produz, quem intermedeia e quem negocia as regras.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Pedido digital e deslocamento de mercadoria conectam loja, depósito e residência\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">Compra em uma plataforma</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">Pedido → internet → loja</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">Loja → depósito → transporte</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">Mercadoria → endereço de entrega</text></svg>"
     },
@@ -107,12 +107,12 @@
       "enunciado": "Qual organização reúne governos para tratar de regras do comércio mundial?",
       "alternativas": {
         "A": "OMC",
-        "B": "Uma rede de supermercados",
-        "C": "Uma transportadora",
-        "D": "Um aplicativo de vendas"
+        "B": "UNESCO",
+        "C": "Banco Mundial",
+        "D": "Fundo Monetário Internacional"
       },
       "correta": "A",
-      "comentario": "A OMC atua nas relações comerciais entre países. Os outros agentes oferecem bens ou serviços."
+      "comentario": "A Organização Mundial do Comércio é o fórum de negociação de regras comerciais entre seus membros. Os demais organismos têm outras atribuições."
     },
     {
       "id": "q05",
@@ -132,12 +132,12 @@
       "id": "q06",
       "nivel": 2,
       "habilidade": "EF09GE02",
-      "enunciado": "Um aplicativo destaca certas lojas na primeira tela. Que efeito pode haver?",
+      "enunciado": "Um aplicativo muda a ordem das lojas na primeira tela sem alterar preços nem estoques. Qual é o efeito direto desse destaque?",
       "alternativas": {
-        "A": "Igual exposição de todas as lojas",
-        "B": "Maior visibilidade para algumas ofertas",
-        "C": "Eliminação das escolhas de compra",
-        "D": "Redução obrigatória de todos os preços"
+        "A": "Distribuição uniforme de acessos",
+        "B": "Mais exposição de certas ofertas",
+        "C": "Redução do preço cobrado pelos lojistas",
+        "D": "Aumento da variedade de produtos em estoque"
       },
       "correta": "B",
       "comentario": "Posições de destaque recebem mais atenção. Isso pode influenciar quais produtos serão considerados."
@@ -148,10 +148,10 @@
       "habilidade": "EF09GE05",
       "enunciado": "Um pedido é confirmado na hora, mas o livro leva cinco dias. Por quê?",
       "alternativas": {
-        "A": "A confirmação digital já entrega o livro físico.",
-        "B": "O transporte de dados exige o mesmo caminhão.",
-        "C": "A distância física deixa de existir na venda.",
-        "D": "Dados e cargas usam redes e tempos distintos."
+        "A": "A compra depende de uma rede local e a entrega, de outra moeda.",
+        "B": "O estoque fica reservado só quando o livro chega ao comprador.",
+        "C": "A mensagem digital percorre uma distância sempre menor.",
+        "D": "A confirmação usa dados e a entrega exige transporte físico."
       },
       "correta": "D",
       "comentario": "O sinal percorre a rede digital. Separação e deslocamento do livro exigem outros recursos e tempo."
@@ -176,9 +176,9 @@
       "habilidade": "EF09GE05",
       "enunciado": "Uma série estrangeira inspira uma peça com expressões cearenses. Qual leitura cabe?",
       "alternativas": {
-        "A": "Desaparecimento da cultura regional",
-        "B": "Ausência de contato entre culturas",
-        "C": "Reprodução sem qualquer adaptação",
+        "A": "Substituição da cultura regional",
+        "B": "Produção sem influência externa",
+        "C": "Cópia fiel da obra estrangeira",
         "D": "Recriação local de referências globais"
       },
       "correta": "D",
@@ -190,10 +190,10 @@
       "habilidade": "EF09GE02",
       "enunciado": "Como um aplicativo de transporte pode mudar a mobilidade no bairro?",
       "alternativas": {
-        "A": "Alterando o encontro entre motoristas e passageiros",
-        "B": "Eliminando a necessidade de veículos nas viagens",
-        "C": "Substituindo a rede de ruas por sinais de internet",
-        "D": "Garantindo acesso igual mesmo sem conexão"
+        "A": "Conectando passageiros a motoristas disponíveis",
+        "B": "Ampliando a extensão das ruas do bairro",
+        "C": "Criando corredores exclusivos para os carros",
+        "D": "Redefinindo os itinerários das linhas de ônibus"
       },
       "correta": "A",
       "comentario": "A plataforma combina solicitações e veículos disponíveis. A viagem ainda depende da infraestrutura local."
@@ -219,9 +219,9 @@
       "enunciado": "Um porto fecha e fábricas distantes ficam sem peças. Qual medida reduz a vulnerabilidade sem encerrar o comércio?",
       "alternativas": {
         "A": "Diversificar fornecedores e rotas de entrega",
-        "B": "Concentrar compras no mesmo porto fechado",
-        "C": "Eliminar estoques e depender de uma rota",
-        "D": "Aumentar anúncios sem mudar o abastecimento"
+        "B": "Ampliar as encomendas pela mesma rota",
+        "C": "Reduzir o estoque de peças mais difíceis de obter",
+        "D": "Concentrar as compras no fornecedor do porto afetado"
       },
       "correta": "A",
       "comentario": "O problema é a dependência de um ponto. Rotas e fontes alternativas reduzem o impacto de uma interrupção."
@@ -232,10 +232,10 @@
       "habilidade": "EF09GE02",
       "enunciado": "Uma empresa anuncia geração de empregos ao abrir um centro logístico. Como avaliar o efeito sobre o trabalho local?",
       "alternativas": {
-        "A": "Contar somente os anúncios de inauguração",
-        "B": "Usar a receita mundial da empresa como salário local",
-        "C": "Comparar contratações, perdas de postos e condições",
-        "D": "Medir apenas a distância da sede ao depósito"
+        "A": "Contar as vagas previstas no anúncio de abertura",
+        "B": "Comparar salários da empresa em outras regiões",
+        "C": "Avaliar vagas criadas, perdidas e condições de trabalho",
+        "D": "Somar vagas oferecidas no primeiro dia de seleção"
       },
       "correta": "C",
       "comentario": "Novos empregos podem vir com mudanças em outras atividades. Compare o saldo de postos e a qualidade do trabalho."
@@ -246,10 +246,10 @@
       "habilidade": "EF09GE05",
       "enunciado": "Um estudo acompanha capitais entre bancos e outro acompanha adaptações de filmes entre países. Que leitura usa os enfoques apresentados?",
       "alternativas": {
-        "A": "O primeiro trata de cultura e o segundo de clima.",
-        "B": "Os dois analisam apenas circulação de mercadorias.",
-        "C": "Os dois descartam conexões internacionais.",
-        "D": "O primeiro enfatiza finanças e o segundo cultura."
+        "A": "O primeiro estuda mercadorias e o segundo, capitais.",
+        "B": "Ambos tratam da circulação física de produtos.",
+        "C": "O primeiro enfatiza cultura e o segundo, finanças.",
+        "D": "O primeiro enfatiza finanças e o segundo, cultura."
       },
       "correta": "D",
       "comentario": "Identifique o que circula. Capitais destacam relações financeiras e adaptações mostram trocas culturais."
@@ -260,10 +260,10 @@
       "habilidade": "EF09GE02",
       "enunciado": "Uma plataforma alcança muitos países, mas recomenda sobretudo produções de três deles. Como testar se há concentração de visibilidade?",
       "alternativas": {
-        "A": "Considerar apenas quantos países acessam a plataforma",
-        "B": "Comparar a origem do catálogo com a das recomendações",
-        "C": "Medir somente o tempo de duração das produções",
-        "D": "Usar o preço mensal como medida de diversidade"
+        "A": "Comparar o número de assinantes por país e idade",
+        "B": "Comparar as origens no catálogo e nas recomendações",
+        "C": "Medir o tempo médio de exibição nos países atendidos",
+        "D": "Comparar os custos de produção dos títulos disponíveis"
       },
       "correta": "B",
       "comentario": "Compare a participação de cada origem nas obras disponíveis e nas exibidas em destaque. A diferença revela seleção desigual."

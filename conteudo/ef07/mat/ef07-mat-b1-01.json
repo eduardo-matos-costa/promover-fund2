@@ -28,7 +28,7 @@
       "titulo": "O que são números inteiros?",
       "html": "<p>No dia a dia, nem sempre o zero é o menor número possível. Quando a temperatura cai abaixo de 0 °C, quando um elevador desce para o subsolo (-1, -2) ou quando alguém fica devendo no banco, entram em cena os <strong>números inteiros negativos</strong>.</p><p>O conjunto dos números inteiros (representado por <strong>ℤ</strong>) junta os números negativos, o zero e os positivos: <strong>…, -3, -2, -1, 0, +1, +2, +3, …</strong></p>",
       "guarde": "Quanto mais para a DIREITA na reta numérica, MAIOR é o número. Por isso, -2 é maior que -7!",
-      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 120'><rect width='600' height='120' rx='14' fill='#FBF7EF' stroke='#1D2A44' stroke-width='2'/><line x1='40' y1='64' x2='560' y2='64' stroke='#1D2A44' stroke-width='3'/><polygon points='560,57 574,64 560,71' fill='#1D2A44'/><polygon points='40,57 26,64 40,71' fill='#1D2A44'/><g font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle'><line x1='90' y1='56' x2='90' y2='72' stroke='#D64545' stroke-width='3'/><text x='90' y='96' fill='#D64545'>-3</text><line x1='160' y1='56' x2='160' y2='72' stroke='#D64545' stroke-width='3'/><text x='160' y='96' fill='#D64545'>-2</text><line x1='230' y1='56' x2='230' y2='72' stroke='#D64545' stroke-width='3'/><text x='230' y='96' fill='#D64545'>-1</text><line x1='300' y1='52' x2='300' y2='76' stroke='#1D2A44' stroke-width='4'/><text x='300' y='96' fill='#1D2A44'>0</text><line x1='370' y1='56' x2='370' y2='72' stroke='#2BA36B' stroke-width='3'/><text x='370' y='96' fill='#2BA36B'>+1</text><line x1='440' y1='56' x2='440' y2='72' stroke='#2BA36B' stroke-width='3'/><text x='440' y='96' fill='#2BA36B'>+2</text><line x1='510' y1='56' x2='510' y2='72' stroke='#2BA36B' stroke-width='3'/><text x='510' y='96' fill='#2BA36B'>+3</text><text x='160' y='32' fill='#D64545' font-size='13'>menores (negativos)</text><text x='440' y='32' fill='#2BA36B' font-size='13'>maiores (positivos)</text></g></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 105\" role=\"img\" aria-label=\"Reta crescente de menos três a mais três, com zero no centro\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#18344a\"><text x=\"79\" y=\"23\">Negativos</text><text x=\"261\" y=\"23\">Positivos</text><path d=\"M9 50H331m-9-6 9 6-9 6M18 44l-9 6 9 6\" fill=\"none\" stroke=\"#18344a\" stroke-width=\"2\"/><g transform=\"translate(35 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">-3</text></g><g transform=\"translate(80 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">-2</text></g><g transform=\"translate(125 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">-1</text></g><g transform=\"translate(170 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">0</text></g><g transform=\"translate(215 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">+1</text></g><g transform=\"translate(260 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">+2</text></g><g transform=\"translate(305 0)\"><path d=\"M0 42v16\" stroke=\"#18344a\" stroke-width=\"2\"/><text y=\"82\">+3</text></g></svg>"
     },
     {
       "id": "t2",
@@ -39,7 +39,7 @@
     {
       "id": "t3",
       "titulo": "Operações e regra dos sinais sem decorar no susto",
-      "html": "<p><strong>Soma e subtração (pense em dinheiro!):</strong> positivo = tenho/ganhei; negativo = devo/gastei. Assim, <strong>(-8) + 13</strong> é dever 8 e pagar 13 → sobram <strong>+5</strong>. Já <strong>(-6) + (-9)</strong> é dever 6 e dever mais 9 → dívida total de <strong>-15</strong>.</p><p><strong>Multiplicação e divisão:</strong> sinais <strong>iguais</strong> dão resultado <strong>positivo (+)</strong>; sinais <strong>diferentes</strong> dão resultado <strong>negativo (-)</strong>. Ex.: (-4) × (-5) = +20 e (-24) ÷ 6 = -4.</p>",
+      "html": "<p><strong>Soma e subtração (pense em dinheiro!):</strong> positivo = tenho/ganhei; negativo = devo/gastei. Assim, <strong>(-8) + 13</strong> é começar com saldo de −8 e receber 13 → sobram <strong>+5</strong>. Já <strong>(-6) + (-9)</strong> é dever 6 e dever mais 9 → dívida total de <strong>-15</strong>.</p><p><strong>Multiplicação e divisão:</strong> sinais <strong>iguais</strong> dão resultado <strong>positivo (+)</strong>; sinais <strong>diferentes</strong> dão resultado <strong>negativo (-)</strong>. Ex.: (-4) × (-5) = +20 e (-24) ÷ 6 = -4.</p><p>Resolva primeiro as potências, depois as multiplicações e divisões e, por fim, as somas e subtrações. Em (−2)² − 3 × (−1), temos 4 − (−3) = 7.</p>",
       "guarde": "Não confunda: (-6) + (-9) = -15 (soma de dívidas), mas (-6) × (-9) = +54 (multiplicação com sinais iguais)."
     }
   ],
@@ -132,29 +132,29 @@
       "id": "q06",
       "nivel": 2,
       "habilidade": "EF07MA03",
-      "enunciado": "Qual é o resultado de (-8) + 13?",
+      "enunciado": "Um saldo de −R$ 11 recebe R$ 18. Qual é o resultado de (−11) + 18, em reais?",
       "alternativas": {
-        "A": "-21",
-        "B": "-5",
-        "C": "5",
-        "D": "21"
+        "A": "−29",
+        "B": "−7",
+        "C": "7",
+        "D": "29"
       },
       "correta": "C",
-      "comentario": "Pensando em dinheiro: devo 8 e pago 13, então sobram +5."
+      "comentario": "Dos 18 reais recebidos, 11 cobrem o saldo negativo. Restam 7 reais."
     },
     {
       "id": "q07",
       "nivel": 2,
       "habilidade": "EF07MA03",
-      "enunciado": "Calcule o valor da expressão (-6) + (-9):",
+      "enunciado": "Uma equipe perde 12 pontos e depois perde mais 7. Qual é a variação total da pontuação?",
       "alternativas": {
-        "A": "-15",
-        "B": "-3",
-        "C": "3",
-        "D": "15"
+        "A": "−19",
+        "B": "−5",
+        "C": "5",
+        "D": "19"
       },
       "correta": "A",
-      "comentario": "São duas dívidas (sinais iguais na soma): 6 + 9 = 15, mantendo o sinal negativo → -15."
+      "comentario": "As duas mudanças diminuem a pontuação. Somando −12 e −7, obtemos −19."
     },
     {
       "id": "q08",
@@ -188,29 +188,29 @@
       "id": "q10",
       "nivel": 2,
       "habilidade": "EF07MA04",
-      "enunciado": "Na multiplicação (-4) × (-5), o resultado correto é:",
+      "enunciado": "Foram canceladas seis penalidades de −7 pontos cada. Quanto muda o saldo ao calcular (−6) × (−7)?",
       "alternativas": {
-        "A": "-20",
-        "B": "-9",
-        "C": "+20",
-        "D": "+9"
+        "A": "−42",
+        "B": "−13",
+        "C": "42",
+        "D": "13"
       },
       "correta": "C",
-      "comentario": "Multiplicando 4 × 5 = 20. Como os dois sinais são iguais (negativos), o resultado é positivo: +20."
+      "comentario": "Retirar penalidades aumenta a pontuação. O produto de dois negativos é positivo e 6 × 7 = 42."
     },
     {
       "id": "q11",
       "nivel": 2,
       "habilidade": "EF07MA04",
-      "enunciado": "Quanto é (-24) ÷ 6?",
+      "enunciado": "Em quatro horas, a temperatura variou −28 °C de maneira uniforme. Qual foi a variação por hora, em °C?",
       "alternativas": {
-        "A": "-4",
-        "B": "+4",
-        "C": "-18",
-        "D": "+18"
+        "A": "−7",
+        "B": "7",
+        "C": "−4",
+        "D": "4"
       },
       "correta": "A",
-      "comentario": "Dividindo 24 ÷ 6 = 4. Como os sinais são diferentes (negativo dividido por positivo), o resultado é -4."
+      "comentario": "Divida −28 por 4. A queda de 7 °C por hora corresponde à variação −7 °C."
     },
     {
       "id": "q12",

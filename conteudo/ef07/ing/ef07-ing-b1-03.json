@@ -14,9 +14,9 @@
       "descricao_aluno": "Relacionar partes do texto para identificar a sequência e o sentido da história."
     },
     {
-      "codigo": "EF07LI18",
+      "codigo": "EF07LI19",
       "titulo_aluno": "Pronomes em contexto",
-      "descricao_aluno": "Distinguir quem pratica uma ação de quem ou do que é retomado como objeto."
+      "descricao_aluno": "Distinguir quem pratica a ação de quem a recebe."
     }
   ],
   "prereqs": [
@@ -103,7 +103,7 @@
     {
       "id": "q04",
       "nivel": 1,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“Bia found a coin. She kept it.” O que it retoma?",
       "alternativas": {
         "A": "Bia",
@@ -117,7 +117,7 @@
     {
       "id": "q05",
       "nivel": 1,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“Tom saw Lia. He waved.” Quem acenou?",
       "alternativas": {
         "A": "Lia",
@@ -145,7 +145,7 @@
     {
       "id": "q07",
       "nivel": 2,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“My friends arrived. I greeted ___.” Qual pronome retoma os amigos?",
       "alternativas": {
         "A": "them",
@@ -173,7 +173,7 @@
     {
       "id": "q09",
       "nivel": 2,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“Rui called me. Then I called him.” Quem recebeu a segunda ligação?",
       "alternativas": {
         "A": "Rui",
@@ -201,7 +201,7 @@
     {
       "id": "q11",
       "nivel": 2,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“Ana and I waited outside. The teacher saw ___.” Qual pronome inclui Ana e quem narra?",
       "alternativas": {
         "A": "we",
@@ -229,7 +229,7 @@
     {
       "id": "q13",
       "nivel": 3,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“Leo gave Bia a map. She showed it to us.” Quem mostrou o quê e a quem?",
       "alternativas": {
         "A": "Leo mostrou o mapa apenas a Bia.",
@@ -257,7 +257,7 @@
     {
       "id": "q15",
       "nivel": 3,
-      "habilidade": "EF07LI18",
+      "habilidade": "EF07LI19",
       "enunciado": "“The girls saw Ben and called him. He helped them.” Qual versão troca os pronomes por nomes sem alterar os papéis?",
       "alternativas": {
         "A": "Ben called the girls. The girls helped Ben.",

@@ -14,9 +14,9 @@
       "descricao_aluno": "Reconhecer o tema e as posições em discussão num texto jornalístico."
     },
     {
-      "codigo": "EF08LP03",
-      "titulo_aluno": "Avaliação de argumentos",
-      "descricao_aluno": "Identificar a tese e avaliar as razões apresentadas para defendê-la."
+      "codigo": "EF89LP04",
+      "titulo_aluno": "Teses e argumentos",
+      "descricao_aluno": "Avaliar razões, exemplos, objeções e respostas em textos de opinião."
     }
   ],
   "prereqs": [
@@ -38,7 +38,7 @@
     {
       "id": "t3",
       "titulo": "E quem discorda?",
-      "html": "<p>“Mas quem vai atender os leitores durante o intervalo?” A objeção aponta um problema real. O autor pode propor uma escala negociada com a equipe.</p><p>A conclusão pode reunir as razões e sugerir um teste. “Por isso, vale abrir a biblioteca em dois recreios por semana e avaliar a procura.”</p>",
+      "html": "<p>“Mas quem vai atender os leitores durante o intervalo?” A objeção aponta um problema real. O autor pode propor uma escala negociada com a equipe.</p><p>A conclusão pode reunir as razões e sugerir um teste. “Por isso, vale abrir a biblioteca em dois recreios por semana e avaliar a procura.”</p><p>Escreva um artigo para o jornal da escola. Apresente uma melhoria que você defende, duas razões e uma objeção. Responda à objeção com uma proposta viável. Troque o texto com um colega e revise os argumentos antes de entregar ao professor.</p>",
       "guarde": "Responder à objeção exige enfrentar a dificuldade apresentada.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Uma proposta de abertura da biblioteca, uma razão, um exemplo e uma conclusão\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Tese</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">Abrir no recreio</text></g><g transform=\"translate(0 42)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Razão</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">Pouco tempo após a aula</text></g><g transform=\"translate(0 84)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Exemplo</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">Ônibus sai logo após a aula</text></g><g transform=\"translate(0 126)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"47\" y=\"25\" text-anchor=\"middle\">Conclusão</text><text x=\"218\" y=\"25\" text-anchor=\"middle\">Testar em dois intervalos</text></g></svg>"
     }
@@ -62,26 +62,26 @@
       "id": "q01",
       "nivel": 1,
       "habilidade": "EF69LP03",
-      "enunciado": "“O jornal discute o uso da quadra no recreio.” Qual é o tema?",
+      "enunciado": "Uma reportagem reúne depoimentos sobre quem pode jogar na quadra durante o recreio. Qual é o tema central?",
       "alternativas": {
-        "A": "Preço dos uniformes",
-        "B": "Uso da quadra no intervalo",
-        "C": "Reforma das salas",
-        "D": "Horário de entrada"
+        "A": "A data do campeonato",
+        "B": "O uso da quadra no intervalo",
+        "C": "As regras do torneio escolar",
+        "D": "A reforma do piso da quadra"
       },
       "correta": "B",
-      "comentario": "Procure o assunto em discussão. A frase anuncia a utilização da quadra durante o recreio."
+      "comentario": "Os depoimentos tratam de quem usa a quadra no intervalo. Nada indica uma competição ou uma reforma."
     },
     {
       "id": "q02",
       "nivel": 1,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "Qual frase defende uma proposta?",
       "alternativas": {
-        "A": "A escola deveria plantar árvores no pátio.",
-        "B": "O pátio tem duas árvores.",
-        "C": "A aula começou às sete.",
-        "D": "O portão fica perto do pátio."
+        "A": "A escola deveria arborizar o pátio.",
+        "B": "A escola já plantou árvores no pátio.",
+        "C": "O pátio tem pouca sombra à tarde.",
+        "D": "A turma contou as árvores do pátio."
       },
       "correta": "A",
       "comentario": "Deveria indica uma ação que o autor considera desejável. As demais frases descrevem situações."
@@ -89,7 +89,7 @@
     {
       "id": "q03",
       "nivel": 1,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Precisamos de bancos, pois muitos alunos comem em pé.” Qual é a razão apresentada?",
       "alternativas": {
         "A": "Precisamos de bancos.",
@@ -103,7 +103,7 @@
     {
       "id": "q04",
       "nivel": 1,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "Que expressão costuma introduzir uma ilustração concreta de uma ideia?",
       "alternativas": {
         "A": "No entanto",
@@ -117,13 +117,13 @@
     {
       "id": "q05",
       "nivel": 1,
-      "habilidade": "EF69LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Uma turma quer música no recreio. Outra prefere silêncio.” Em que ponto elas divergem?",
       "alternativas": {
-        "A": "Na duração das férias",
-        "B": "Na escolha da alimentação",
-        "C": "No ambiente sonoro do intervalo",
-        "D": "No local das aulas"
+        "A": "No horário do recreio",
+        "B": "Na duração do intervalo",
+        "C": "No som durante o recreio",
+        "D": "No local do intervalo"
       },
       "correta": "C",
       "comentario": "Compare música e silêncio. As duas propostas tratam do som durante o mesmo período."
@@ -131,13 +131,13 @@
     {
       "id": "q06",
       "nivel": 2,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Defendo bebedouros extras para reduzir filas.” Qual dado é mais relevante?",
       "alternativas": {
-        "A": "Número de janelas da biblioteca",
-        "B": "Preço da tinta do ginásio",
-        "C": "Quantidade de aulas de História",
-        "D": "Tempo de espera nos bebedouros atuais"
+        "A": "Volume de água nos reservatórios",
+        "B": "Consumo de água por estudante",
+        "C": "Custo mensal das contas de água",
+        "D": "Tempo nas filas dos bebedouros"
       },
       "correta": "D",
       "comentario": "A proposta busca reduzir espera. Medir as filas atuais ajuda a verificar a dimensão do problema."
@@ -145,7 +145,7 @@
     {
       "id": "q07",
       "nivel": 2,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Todos amam xadrez. Perguntei aos quatro colegas do clube de xadrez.” Qual é a fragilidade?",
       "alternativas": {
         "A": "O grupo ouvido já tem interesse no jogo.",
@@ -159,7 +159,7 @@
     {
       "id": "q08",
       "nivel": 2,
-      "habilidade": "EF69LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Leitores defendem a feira no sábado. Feirantes preferem sexta por causa do transporte.” Qual aspecto divide os grupos?",
       "alternativas": {
         "A": "O preço dos livros",
@@ -173,7 +173,7 @@
     {
       "id": "q09",
       "nivel": 2,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Uma horta ajuda nas aulas. Em Ciências, medimos o crescimento do feijão.” Qual é a função da segunda frase?",
       "alternativas": {
         "A": "Contestar a utilidade da horta",
@@ -187,12 +187,12 @@
     {
       "id": "q10",
       "nivel": 2,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Os livros estão guardados em caixas e quase ninguém os encontra. Portanto, ___.” Qual conclusão resolve o problema descrito?",
       "alternativas": {
-        "A": "devemos mudar o sinal do recreio",
-        "B": "as caixas foram compradas ontem",
-        "C": "a leitura agrada a todos os jovens",
+        "A": "vale encomendar novas caixas de papelão",
+        "B": "devemos ampliar o prazo dos empréstimos",
+        "C": "vale comprar mais exemplares para o acervo",
         "D": "vale organizar estantes identificadas"
       },
       "correta": "D",
@@ -201,7 +201,7 @@
     {
       "id": "q11",
       "nivel": 2,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Uma oficina seria útil, mas faltam computadores.” Qual resposta enfrenta a objeção?",
       "alternativas": {
         "A": "Organizar rodízio de duplas nos aparelhos disponíveis.",
@@ -215,7 +215,7 @@
     {
       "id": "q12",
       "nivel": 3,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Após pintar a biblioteca, os empréstimos cresceram. Logo, a pintura foi a única causa.” No mesmo mês chegaram livros novos. Como avaliar o argumento?",
       "alternativas": {
         "A": "A sequência de datas comprova uma causa exclusiva.",
@@ -229,7 +229,7 @@
     {
       "id": "q13",
       "nivel": 3,
-      "habilidade": "EF69LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Um editorial defende proibir celulares no recreio. Uma carta propõe permitir o uso em espaços definidos.” Qual síntese respeita as duas posições?",
       "alternativas": {
         "A": "Um texto defende proibição e o outro, uso com limites.",
@@ -243,7 +243,7 @@
     {
       "id": "q14",
       "nivel": 3,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“De 120 estudantes ouvidos, 78 apoiaram a feira.” Sem saber como foram escolhidos, qual conclusão é segura?",
       "alternativas": {
         "A": "A maioria da cidade apoiou a feira.",
@@ -257,7 +257,7 @@
     {
       "id": "q15",
       "nivel": 3,
-      "habilidade": "EF08LP03",
+      "habilidade": "EF89LP04",
       "enunciado": "“Devemos criar uma rádio porque criar uma rádio é necessário.” Qual revisão supera a repetição da tese?",
       "alternativas": {
         "A": "Devemos criar uma rádio porque precisamos dela.",

@@ -452,7 +452,8 @@
       "titulo": "Vocabulário escolar, números e dias da semana",
       "habilidades_bncc": [
         "EF06LI07",
-        "EF06LI16"
+        "EF06LI16",
+        "EF06LI17"
       ],
       "temas_aluno": [
         "Materiais escolares",
@@ -500,7 +501,8 @@
       "titulo": "Sujeito, predicado e concordância verbal básica",
       "habilidades_bncc": [
         "EF07LP04",
-        "EF07LP06"
+        "EF07LP06",
+        "EF07LP07"
       ],
       "temas_aluno": [
         "Sujeito",
@@ -842,8 +844,8 @@
       "ordem": 2,
       "titulo": "Simple Past: verbos irregulares e biografias curtas",
       "habilidades_bncc": [
-        "EF07LI04",
-        "EF07LI16"
+        "EF07LI15",
+        "EF07LI07"
       ],
       "temas_aluno": [
         "Biografias",
@@ -868,7 +870,7 @@
       "titulo": "Conectores temporais e compreensão de textos narrativos",
       "habilidades_bncc": [
         "EF07LI07",
-        "EF07LI18"
+        "EF07LI19"
       ],
       "temas_aluno": [
         "Sequência narrativa",
@@ -893,7 +895,7 @@
       "titulo": "Texto de opinião, tese e argumentos",
       "habilidades_bncc": [
         "EF69LP03",
-        "EF08LP03"
+        "EF89LP04"
       ],
       "temas_aluno": [
         "Tese",
@@ -1148,7 +1150,9 @@
       "titulo": "Independência dos Estados Unidos e Revolução Francesa",
       "habilidades_bncc": [
         "EF08HI02",
-        "EF08HI04"
+        "EF08HI04",
+        "EF08HI07",
+        "EF08HI10"
       ],
       "temas_aluno": [
         "Independência",

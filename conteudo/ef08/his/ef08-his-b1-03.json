@@ -17,6 +17,16 @@
       "codigo": "EF08HI04",
       "titulo_aluno": "Revoluções e direitos",
       "descricao_aluno": "Investigue as mudanças de 1789 e seus efeitos dentro e fora da França."
+    },
+    {
+      "codigo": "EF08HI07",
+      "titulo_aluno": "Independência das Treze Colônias",
+      "descricao_aluno": "Distinguir ruptura política, reconhecimento e permanência da escravidão."
+    },
+    {
+      "codigo": "EF08HI10",
+      "titulo_aluno": "Revolução no Haiti",
+      "descricao_aluno": "Relacionar a luta em São Domingos aos debates de liberdade na França."
     }
   ],
   "prereqs": [
@@ -117,7 +127,7 @@
     {
       "id": "q05",
       "nivel": 1,
-      "habilidade": "EF08HI04",
+      "habilidade": "EF08HI10",
       "enunciado": "Qual país surgiu da revolução em São Domingos em 1804?",
       "alternativas": {
         "A": "México",
@@ -148,10 +158,10 @@
       "habilidade": "EF08HI02",
       "enunciado": "Qual semelhança aproxima as disputas inglesas e os protestos tributários das Treze Colônias?",
       "alternativas": {
-        "A": "Debate sobre quem autoriza impostos",
-        "B": "Defesa da mesma república federal",
-        "C": "Rejeição de qualquer assembleia",
-        "D": "Apoio à livre cobrança pela Coroa"
+        "A": "Debate sobre quem autoriza tributos",
+        "B": "Defesa da independência colonial",
+        "C": "Disputa pela sucessão ao trono inglês",
+        "D": "Controle dos impostos pelo monarca"
       },
       "correta": "A",
       "comentario": "Nos dois contextos a autorização para tributar era central. Os grupos representados e os resultados diferiam."
@@ -159,7 +169,7 @@
     {
       "id": "q08",
       "nivel": 2,
-      "habilidade": "EF08HI04",
+      "habilidade": "EF08HI07",
       "enunciado": "Que fato diferencia a declaração americana de 1776 do início da revolução na França?",
       "alternativas": {
         "A": "Proclamava a república em Paris.",
@@ -201,13 +211,13 @@
     {
       "id": "q11",
       "nivel": 2,
-      "habilidade": "EF08HI04",
+      "habilidade": "EF08HI10",
       "enunciado": "Por que a experiência haitiana desafia a ideia de participação apenas europeia nas revoluções?",
       "alternativas": {
-        "A": "O Parlamento inglês governava diretamente Paris.",
-        "B": "A metrópole organizou a revolta contra si mesma.",
-        "C": "A revolta começou após a independência haitiana.",
-        "D": "Pessoas escravizadas lideraram lutas locais."
+        "A": "A revolta nasceu de uma eleição parlamentar.",
+        "B": "A independência foi concedida antes da revolta.",
+        "C": "A luta foi liderada pelos donos das plantações.",
+        "D": "Pessoas escravizadas lideraram a luta local."
       },
       "correta": "D",
       "comentario": "Em São Domingos, os próprios sujeitos escravizados se mobilizaram e transformaram a ordem colonial."
@@ -229,7 +239,7 @@
     {
       "id": "q13",
       "nivel": 3,
-      "habilidade": "EF08HI04",
+      "habilidade": "EF08HI10",
       "enunciado": "Uma legenda diz que a França aboliu a monarquia antes da revolta de São Domingos. Como corrigi-la?",
       "alternativas": {
         "A": "A revolta começou em 1804 e a monarquia caiu em 1789.",
@@ -243,7 +253,7 @@
     {
       "id": "q14",
       "nivel": 3,
-      "habilidade": "EF08HI04",
+      "habilidade": "EF08HI07",
       "enunciado": "Uma exposição associa 1776 à liberdade de todas as pessoas nos EUA. Qual ressalva é essencial?",
       "alternativas": {
         "A": "O reconhecimento britânico encerrou a escravidão.",
@@ -257,7 +267,7 @@
     {
       "id": "q15",
       "nivel": 3,
-      "habilidade": "EF08HI04",
+      "habilidade": "EF08HI10",
       "enunciado": "Ao comparar 1789 na França com 1804 no Haiti, qual pergunta permite investigar diferenças no alcance da liberdade?",
       "alternativas": {
         "A": "Quem obteve direitos e contra quais poderes lutou?",

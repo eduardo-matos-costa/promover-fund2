@@ -104,15 +104,15 @@
       "id": "q04",
       "nivel": 1,
       "habilidade": "EF07LP12",
-      "enunciado": "Em “Fui para a biblioteca”, que palavra liga fui ao destino?",
+      "enunciado": "“Uma estudante levou um livro da escritora à bibliotecária. A funcionária registrou a devolução.” Quem é retomada por “a funcionária”?",
       "alternativas": {
-        "A": "a",
-        "B": "para",
-        "C": "biblioteca",
-        "D": "Fui"
+        "A": "A estudante",
+        "B": "A bibliotecária",
+        "C": "A escritora",
+        "D": "A coordenadora"
       },
       "correta": "B",
-      "comentario": "A biblioteca é o destino. A preposição para introduz esse destino depois do verbo fui."
+      "comentario": "Quem recebeu o livro e registrou sua devolução foi a bibliotecária. A expressão a funcionária evita repetir o cargo."
     },
     {
       "id": "q05",
@@ -146,15 +146,15 @@
       "id": "q07",
       "nivel": 2,
       "habilidade": "EF07LP12",
-      "enunciado": "“A equipe saiu do ginásio.” Que palavras formam do e qual relação aparece na frase?",
+      "enunciado": "“A equipe saiu da escola, passou pela praça e chegou ao ginásio. De lá, partiu para o museu.” De onde a equipe partiu para o museu?",
       "alternativas": {
-        "A": "De e o, indicando origem",
-        "B": "De e o, indicando destino",
-        "C": "Em e o, indicando lugar",
-        "D": "Por e o, indicando passagem"
+        "A": "Do ginásio",
+        "B": "Do museu",
+        "C": "Da escola",
+        "D": "Da praça"
       },
       "correta": "A",
-      "comentario": "Separe do em de e o. Como a equipe saiu, o ginásio é o ponto de partida."
+      "comentario": "De lá retoma o último lugar a que a equipe chegou antes de seguir para o museu, o ginásio."
     },
     {
       "id": "q08",

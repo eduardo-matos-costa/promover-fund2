@@ -33,7 +33,7 @@
     {
       "id": "t3",
       "titulo": "Luz ao longo do ano",
-      "html": "<p>A translação é a volta da Terra ao redor do Sol, que leva cerca de 365 dias e 6 horas. Durante a volta, o eixo inclinado mantém quase a mesma direção no espaço.</p><p>Quando o Hemisfério Sul se inclina para o Sol, recebe luz mais direta e tem dias mais longos. É verão no Sul e inverno no Norte.</p>",
+      "html": "<p>A translação é a volta da Terra ao redor do Sol, que leva cerca de 365 dias e 6 horas. Durante a volta, o eixo inclinado mantém quase a mesma direção no espaço.</p><p>Quando o Hemisfério Sul se inclina para o Sol, recebe luz mais direta e tem dias mais longos. É verão no Sul e inverno no Norte.</p><p>O Sol aquece a superfície de forma desigual. Diferenças de temperatura e pressão ajudam a movimentar o ar, e a rotação da Terra desvia os ventos em grandes trajetos. Esses movimentos redistribuem calor e umidade e influenciam os climas.</p>",
       "guarde": "Perto do Equador, a duração do dia varia pouco. Em boa parte do Ceará, a diferença entre épocas mais secas e chuvosas chama mais atenção.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Terra em duas posições, eixo inclinado na mesma direção, com o Sul voltado para o Sol em dezembro e o Norte em junho\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><circle cx=\"170\" cy=\"83\" r=\"29\" fill=\"#ffcc56\"/><text x=\"170\" y=\"89\" text-anchor=\"middle\">Sol</text><g transform=\"translate(58 83)\"><circle r=\"33\" fill=\"#7ad5db\"/><path d=\"M0 -33A33 33 0 0 0 0 33Z\" fill=\"#345070\"/><path d=\"M-19 -46L19 46\" stroke=\"#ad3524\" stroke-width=\"3\"/><text x=\"-30\" y=\"-39\" text-anchor=\"middle\">N</text><text x=\"31\" y=\"49\" text-anchor=\"middle\">S</text></g><text x=\"58\" y=\"20\" text-anchor=\"middle\">Dezembro</text><text x=\"58\" y=\"159\" text-anchor=\"middle\">Verão no Sul</text><g transform=\"translate(282 83)\"><circle r=\"33\" fill=\"#7ad5db\"/><path d=\"M0 -33A33 33 0 0 1 0 33Z\" fill=\"#345070\"/><path d=\"M-19 -46L19 46\" stroke=\"#ad3524\" stroke-width=\"3\"/><text x=\"-30\" y=\"-39\" text-anchor=\"middle\">N</text><text x=\"31\" y=\"49\" text-anchor=\"middle\">S</text></g><text x=\"282\" y=\"20\" text-anchor=\"middle\">Junho</text><text x=\"282\" y=\"159\" text-anchor=\"middle\">Verão no Norte</text><path d=\"M134 83H99l8-6m-8 6 8 6M206 83H241l-8-6m8 6-8 6\" stroke=\"#b26700\" stroke-width=\"2\" fill=\"none\"/></svg>"
     }
@@ -113,15 +113,15 @@
       "id": "q05",
       "nivel": 1,
       "habilidade": "EF06GE03",
-      "enunciado": "Em UTC são 14h. Que horas marca um relógio em UTC−3?",
+      "enunciado": "Que diferença entre áreas vizinhas ajuda a colocar o ar em movimento?",
       "alternativas": {
-        "A": "17h",
-        "B": "14h",
-        "C": "10h",
-        "D": "11h"
+        "A": "A distância até a Lua",
+        "B": "A mudança de fuso",
+        "C": "A duração do ano",
+        "D": "A diferença de pressão"
       },
       "correta": "D",
-      "comentario": "O sinal negativo indica que o relógio está atrás da referência. Subtraia três horas de 14h."
+      "comentario": "O ar tende a se deslocar das áreas de maior pressão para as de menor pressão."
     },
     {
       "id": "q06",
@@ -143,10 +143,10 @@
       "habilidade": "EF06GE03",
       "enunciado": "Por que o Sol parece se deslocar de leste para oeste ao longo do dia?",
       "alternativas": {
-        "A": "A Terra gira de norte para sul.",
+        "A": "A Terra gira de leste para oeste.",
         "B": "A Terra gira de oeste para leste.",
-        "C": "A Lua empurra a sombra da Terra.",
-        "D": "O Sol completa uma órbita diária da Terra."
+        "C": "O movimento anual produz a passagem diária.",
+        "D": "O Sol completa uma volta diária em torno da Terra."
       },
       "correta": "B",
       "comentario": "Imagine observar a paisagem enquanto você gira. O movimento aparente ocorre no sentido oposto ao giro da Terra."
@@ -155,15 +155,15 @@
       "id": "q08",
       "nivel": 2,
       "habilidade": "EF06GE03",
-      "enunciado": "No modelo ideal, quantos graus de longitude correspondem a três horas de diferença?",
+      "enunciado": "Qual movimento ajuda a explicar o desvio dos ventos que percorrem grandes distâncias na atmosfera?",
       "alternativas": {
-        "A": "15°",
-        "B": "30°",
-        "C": "45°",
-        "D": "60°"
+        "A": "A duração do ano",
+        "B": "A fase da Lua",
+        "C": "A rotação da Terra",
+        "D": "A altitude do Sol"
       },
       "correta": "C",
-      "comentario": "Divida 360° por 24 horas para obter 15° por hora. Em três horas, são 3 vezes 15°, ou 45°."
+      "comentario": "O ar se desloca sobre um planeta em rotação. Visto da superfície, seu percurso sofre um desvio."
     },
     {
       "id": "q09",
@@ -199,10 +199,10 @@
       "habilidade": "EF06GE03",
       "enunciado": "Por que as estações podem ser percebidas de modo diferente no litoral cearense e no extremo sul do Brasil?",
       "alternativas": {
-        "A": "A variação anual da duração do dia depende da latitude.",
-        "B": "Cada região completa a translação em um tempo diferente.",
-        "C": "A rotação para durante parte do inverno no sul do Brasil.",
-        "D": "Os fusos determinam a quantidade de chuva de cada região."
+        "A": "A latitude afeta a variação anual das horas de luz.",
+        "B": "A longitude determina a inclinação do eixo local.",
+        "C": "O litoral fica mais perto do Sol no inverno.",
+        "D": "Os fusos alteram a duração do dia solar."
       },
       "correta": "A",
       "comentario": "O Ceará fica mais perto do Equador. Ali a duração do dia varia menos ao longo do ano do que em latitudes mais altas do Sul."

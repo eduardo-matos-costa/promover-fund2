@@ -38,7 +38,7 @@
     {
       "id": "t3",
       "titulo": "Dois complementos na mesma oração",
-      "html": "<p>“Rui entregou o livro à colega.” O que ele entregou? O livro, objeto direto. A quem? À colega, objeto indireto. À reúne a preposição a e o artigo a.</p><p>Observe o uso na frase. Em “O menino correu”, correr aparece sem objeto. Em “O menino correu a maratona”, a maratona é objeto direto.</p>",
+      "html": "<p>“Rui entregou o livro à colega.” O que ele entregou? O livro, objeto direto. A quem? À colega, objeto indireto. À reúne a preposição a e o artigo a.</p><p>Observe o uso na frase. Em “O menino correu”, correr aparece sem objeto. Em “O menino correu a maratona”, a maratona é objeto direto.</p><p>Na escrita formal tradicional, assistir no sentido de ver pede a, como em “assisti ao filme”. Obedecer também pede a. Em “obedeci à professora”, a preposição se une ao artigo feminino.</p>",
       "guarde": "Analise a relação do verbo com os outros termos no contexto.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Rui entregou o livro à colega, com sujeito, verbo e dois objetos\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Sujeito</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">Rui</text></g><g transform=\"translate(0 42)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Verbo</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">entregou</text></g><g transform=\"translate(0 84)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#d7eeeb\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Objeto direto</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">o livro</text></g><g transform=\"translate(0 126)\"><rect width=\"340\" height=\"39\" rx=\"7\" fill=\"#ffedca\"/><text x=\"65\" y=\"25\" text-anchor=\"middle\">Objeto indireto</text><text x=\"230\" y=\"25\" text-anchor=\"middle\">à colega</text></g></svg>"
     }
@@ -162,10 +162,10 @@
       "habilidade": "EF08LP09",
       "enunciado": "Compare “Recebi cartas” e “Recebi duas cartas antigas”. Que informações foram acrescentadas?",
       "alternativas": {
-        "A": "Lugar e horário",
-        "B": "Quantidade e característica",
-        "C": "Destinatário e origem",
-        "D": "Causa e consequência"
+        "A": "Lugar e momento",
+        "B": "Quantidade e idade",
+        "C": "Origem e destino",
+        "D": "Motivo e finalidade"
       },
       "correta": "B",
       "comentario": "Duas quantifica cartas e antigas caracteriza essas cartas. Ambas as palavras integram o grupo nominal."
@@ -218,10 +218,10 @@
       "habilidade": "EF08LP07",
       "enunciado": "Em “A equipe entregou os novos uniformes aos jogadores ontem”, quais são os objetos completos, na ordem direta e indireta?",
       "alternativas": {
-        "A": "os uniformes e ontem",
+        "A": "os uniformes e aos novos jogadores",
         "B": "os novos uniformes e aos jogadores",
-        "C": "A equipe e os novos uniformes",
-        "D": "aos jogadores e ontem"
+        "C": "a equipe e os novos uniformes",
+        "D": "aos jogadores e os novos uniformes"
       },
       "correta": "B",
       "comentario": "Identifique o que foi entregue, incluindo novos. Depois encontre os destinatários. Ontem indica tempo e fica fora dos objetos."

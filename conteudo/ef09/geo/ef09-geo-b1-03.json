@@ -148,10 +148,10 @@
       "habilidade": "EF09GE09",
       "enunciado": "Por que a densidade média australiana não descreve bem cada cidade do litoral?",
       "alternativas": {
-        "A": "A área do país exclui todas as cidades.",
-        "B": "A população se distribui igualmente no interior.",
+        "A": "O cálculo nacional considera só as áreas rurais.",
+        "B": "Cada cidade costeira tem a mesma densidade.",
         "C": "A população se concentra em partes do território.",
-        "D": "A densidade conta apenas as pessoas que trabalham."
+        "D": "A média divide a população pelo número de cidades."
       },
       "correta": "C",
       "comentario": "A média usa a área inteira. A concentração próxima à costa permite densidades locais muito maiores."
@@ -174,12 +174,12 @@
       "id": "q09",
       "nivel": 2,
       "habilidade": "EF09GE11",
-      "enunciado": "Uma fábrica automatiza parte da montagem. Qual demanda pode crescer?",
+      "enunciado": "Uma fábrica automatiza a soldagem de uma peça. Qual tarefa ganha importância para manter as máquinas em funcionamento?",
       "alternativas": {
         "A": "Manutenção de sensores e robôs",
-        "B": "Abandono de todo controle de qualidade",
-        "C": "Retirada dos sistemas de programação",
-        "D": "Eliminação de treinamentos técnicos"
+        "B": "Soldagem manual das peças automatizadas",
+        "C": "Registro em papel de cada movimento",
+        "D": "Montagem manual dos mesmos componentes"
       },
       "correta": "A",
       "comentario": "Os novos equipamentos precisam ser inspecionados e reparados. Isso cria demanda por formação técnica."
@@ -190,10 +190,10 @@
       "habilidade": "EF09GE09",
       "enunciado": "Por que uma ilha baixa pode perder água potável com a elevação do mar?",
       "alternativas": {
-        "A": "Água salgada pode atingir reservas doces.",
-        "B": "O sal se transforma imediatamente em água doce.",
-        "C": "O mar impede qualquer chuva na ilha.",
-        "D": "As reservas ficam isoladas de toda inundação."
+        "A": "A água do mar pode se misturar à água dos poços.",
+        "B": "A maré alta pode aumentar a profundidade dos poços.",
+        "C": "A entrada de água salgada pode diluir os sais do solo.",
+        "D": "A elevação do mar pode afastar o sal dos aquíferos."
       },
       "correta": "A",
       "comentario": "A entrada de água do mar pode elevar a salinidade de reservas subterrâneas usadas para abastecimento."
@@ -202,12 +202,12 @@
       "id": "q11",
       "nivel": 2,
       "habilidade": "EF09GE11",
-      "enunciado": "O que uma fábrica brasileira pode fazer ao importar equipamentos automatizados?",
+      "enunciado": "Uma fábrica brasileira importou robôs para a montagem. Que ação prepara os funcionários para as novas tarefas?",
       "alternativas": {
-        "A": "Supor que toda tarefa antiga continuará idêntica",
-        "B": "Dispensar qualquer adaptação dos procedimentos",
-        "C": "Preparar equipes para operar e revisar as máquinas",
-        "D": "Medir efeitos apenas pelo país de origem do robô"
+        "A": "Manter os treinamentos voltados às máquinas antigas",
+        "B": "Avaliar o custo de compra sem prever manutenção",
+        "C": "Treinar equipes para operar e revisar as máquinas",
+        "D": "Reduzir o prazo de adaptação sem testar a linha"
       },
       "correta": "C",
       "comentario": "A tecnologia altera tarefas. Formação e revisão de processos ajudam a equipe a acompanhar a mudança."
@@ -260,10 +260,10 @@
       "habilidade": "EF09GE11",
       "enunciado": "Uma montadora automatiza a solda, amplia vendas e contrata técnicos. Que dados permitem medir o efeito líquido no emprego da empresa?",
       "alternativas": {
-        "A": "Quantidade de robôs e tamanho da fábrica",
-        "B": "Postos eliminados e criados em todos os setores",
-        "C": "Somente o total de vendas após a mudança",
-        "D": "Apenas o número de técnicos contratados"
+        "A": "Produção mensal e número de máquinas instaladas",
+        "B": "Vagas eliminadas e criadas em todos os setores",
+        "C": "Receita das vendas e quantidade de pedidos",
+        "D": "Novas contratações nas equipes de manutenção"
       },
       "correta": "B",
       "comentario": "Some as vagas abertas e desconte as extintas. Contar só uma categoria pode ocultar perdas em outras."

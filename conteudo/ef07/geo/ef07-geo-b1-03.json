@@ -129,9 +129,9 @@
       "habilidade": "EF07GE11",
       "enunciado": "Como perder folhas pode ajudar uma árvore durante a seca?",
       "alternativas": {
-        "A": "Aumenta a chuva disponível ao redor das raízes.",
-        "B": "Impede a chegada de luz ao solo durante a seca.",
-        "C": "Transforma as raízes em reservas de água da chuva.",
+        "A": "Amplia a captação de água pelas folhas restantes.",
+        "B": "Aumenta a área de sombra sobre o solo ao redor.",
+        "C": "Eleva a quantidade de água que sai pelas raízes.",
         "D": "Reduz a superfície que perde água por transpiração."
       },
       "correta": "D",
@@ -241,10 +241,10 @@
       "habilidade": "EF07GE11",
       "enunciado": "Uma área combina características de dois domínios vizinhos. Como representá-la sem sugerir uma mudança brusca?",
       "alternativas": {
-        "A": "Usar uma faixa de transição explicada na legenda",
-        "B": "Traçar uma divisa municipal como barreira natural",
-        "C": "Apagar da representação toda a vegetação mista",
-        "D": "Escolher apenas a característica mais fotografada"
+        "A": "Usar uma faixa de transição na legenda",
+        "B": "Usar uma linha sobre a divisa mais próxima",
+        "C": "Estender o domínio maior até a outra margem",
+        "D": "Classificar a região pela espécie mais abundante"
       },
       "correta": "A",
       "comentario": "A combinação de características indica mudança gradual. Uma faixa na legenda permite mostrar essa passagem no mapa."
@@ -255,10 +255,10 @@
       "habilidade": "EF07GE11",
       "enunciado": "Um mapa de biomas e outro de domínios apresentam linhas diferentes na mesma região. Qual deve ser o primeiro passo antes de apontar erro?",
       "alternativas": {
-        "A": "Escolher o mapa que tenha maior número de cores",
-        "B": "Exigir que todos os limites sigam os estados",
-        "C": "Substituir os dois mapas por uma única fotografia",
-        "D": "Comparar critérios, escalas e legendas dos mapas"
+        "A": "Usar o mapa com o maior número de regiões",
+        "B": "Preferir os limites mais próximos das divisas",
+        "C": "Adotar o mapa mais recente como padrão",
+        "D": "Comparar critérios, escalas e legendas"
       },
       "correta": "D",
       "comentario": "Cada classificação enfatiza aspectos próprios. Confira também a escala, que afeta o grau de detalhe das linhas."

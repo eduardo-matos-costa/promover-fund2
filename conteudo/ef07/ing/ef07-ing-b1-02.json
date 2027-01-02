@@ -9,14 +9,14 @@
   "minutos": 25,
   "habilidades_bncc": [
     {
-      "codigo": "EF07LI04",
-      "titulo_aluno": "Histórias de vida",
-      "descricao_aluno": "Identificar contexto e acontecimentos em relatos biográficos e falas transcritas."
+      "codigo": "EF07LI15",
+      "titulo_aluno": "Passado irregular",
+      "descricao_aluno": "Relacionar verbos irregulares no passado às formas básicas."
     },
     {
-      "codigo": "EF07LI16",
-      "titulo_aluno": "Passado irregular",
-      "descricao_aluno": "Relacionar formas irregulares do passado a seus verbos de origem."
+      "codigo": "EF07LI07",
+      "titulo_aluno": "Leitura de biografias",
+      "descricao_aluno": "Localizar acontecimentos importantes e suas datas em relatos escritos."
     }
   ],
   "prereqs": [
@@ -61,7 +61,7 @@
     {
       "id": "q01",
       "nivel": 1,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Qual é o passado de go?",
       "alternativas": {
         "A": "won",
@@ -75,7 +75,7 @@
     {
       "id": "q02",
       "nivel": 1,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“Eva was born in 2011.” Que fato é apresentado?",
       "alternativas": {
         "A": "Nascimento",
@@ -89,7 +89,7 @@
     {
       "id": "q03",
       "nivel": 1,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Em “He wrote a book”, qual verbo está na forma básica correspondente a wrote?",
       "alternativas": {
         "A": "read",
@@ -103,7 +103,7 @@
     {
       "id": "q04",
       "nivel": 1,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“Ben won a prize.” Qual foi a conquista de Ben?",
       "alternativas": {
         "A": "Comprou um livro",
@@ -117,7 +117,7 @@
     {
       "id": "q05",
       "nivel": 1,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Complete “The twins ___ born in May”.",
       "alternativas": {
         "A": "was",
@@ -131,7 +131,7 @@
     {
       "id": "q06",
       "nivel": 2,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“In 2018, I met my coach in Sobral.” Na transcrição, o que Sobral indica?",
       "alternativas": {
         "A": "Onde ocorreu o encontro",
@@ -145,7 +145,7 @@
     {
       "id": "q07",
       "nivel": 2,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Como perguntar no passado se Nina escreveu uma canção?",
       "alternativas": {
         "A": "Did Nina wrote a song?",
@@ -159,7 +159,7 @@
     {
       "id": "q08",
       "nivel": 2,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“Leo began dance lessons in 2015. He won a contest in 2019.” Quanto tempo separa os anos citados?",
       "alternativas": {
         "A": "Três anos",
@@ -173,7 +173,7 @@
     {
       "id": "q09",
       "nivel": 2,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Qual frase diz que a personagem não foi à capital ontem?",
       "alternativas": {
         "A": "She didn’t go to the capital yesterday.",
@@ -187,13 +187,13 @@
     {
       "id": "q10",
       "nivel": 2,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“Interviewer: Where did you grow up? Iara: In a small town near Fortaleza.” O que se sabe sobre Iara?",
       "alternativas": {
-        "A": "Nasceu no centro de Fortaleza.",
-        "B": "Mudou-se ontem para outra capital.",
-        "C": "Trabalhou numa escola em Fortaleza.",
-        "D": "Cresceu numa cidade pequena perto de Fortaleza."
+        "A": "Nasceu em uma cidade perto de Fortaleza.",
+        "B": "Cresceu no centro da cidade de Fortaleza.",
+        "C": "Estudou em uma escola de Fortaleza.",
+        "D": "Cresceu em uma cidade perto de Fortaleza."
       },
       "correta": "D",
       "comentario": "Grow up significa crescer. A resposta situa a infância perto de Fortaleza, sem especificar o local de nascimento."
@@ -201,7 +201,7 @@
     {
       "id": "q11",
       "nivel": 2,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "“Léo had a bike and took it to school.” Quais formas básicas correspondem a had e took, nessa ordem?",
       "alternativas": {
         "A": "take e have",
@@ -215,7 +215,7 @@
     {
       "id": "q12",
       "nivel": 3,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“Before she won the prize in 2021, Isa wrote her first book in 2018. She began writing in 2012.” Qual sequência vai do fato mais antigo ao mais recente?",
       "alternativas": {
         "A": "Ganhou o prêmio, escreveu o livro, começou a escrever",
@@ -229,7 +229,7 @@
     {
       "id": "q13",
       "nivel": 3,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "Lia disse “I made my first film in 2020”. Como um colega relata o mesmo fato em terceira pessoa?",
       "alternativas": {
         "A": "She made my first film in 2020.",
@@ -243,7 +243,7 @@
     {
       "id": "q14",
       "nivel": 3,
-      "habilidade": "EF07LI04",
+      "habilidade": "EF07LI07",
       "enunciado": "“Ravi was born in 2008. He gave his first concert in 2020.” Sem mês nem dia, o que se pode afirmar sobre a idade no concerto?",
       "alternativas": {
         "A": "Tinha 11 ou 12 anos.",
@@ -257,7 +257,7 @@
     {
       "id": "q15",
       "nivel": 3,
-      "habilidade": "EF07LI16",
+      "habilidade": "EF07LI15",
       "enunciado": "“Did Jo see the show?” A biografia diz “Jo went to the theater but left before the show began”. Qual resposta combina com o texto?",
       "alternativas": {
         "A": "Yes, Jo saw the whole show.",

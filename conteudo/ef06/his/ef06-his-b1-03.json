@@ -28,7 +28,7 @@
     {
       "id": "t2",
       "titulo": "Marcas que guardam contas",
-      "html": "<p>Na Mesopotâmia, escribas pressionavam uma ponta na argila úmida. As marcas em forma de cunha deram nome à escrita cuneiforme.</p><p>No Egito, hieróglifos aparecem em monumentos. Também havia escritas cursivas, como a hierática, usada em documentos sobre papiro, material feito de uma planta.</p>",
+      "html": "<p>Na Mesopotâmia, escribas pressionavam uma ponta na argila úmida. As marcas em forma de cunha deram nome à escrita cuneiforme.</p><p>No Egito, hieróglifos aparecem em monumentos. Também havia escritas cursivas, como a hierática, usada em documentos sobre papiro, material feito de uma planta.</p><p>Escribas eram pessoas que dominavam a escrita. Uma estela é uma placa ou monumento vertical, muitas vezes de pedra, com inscrições ou imagens. Uma cena de ceifa mostra o corte de plantas na colheita.</p>",
       "guarde": "Diferencie a escrita, feita de sinais, do suporte que recebe os sinais."
     },
     {
@@ -99,12 +99,12 @@
       "id": "q04",
       "nivel": 1,
       "habilidade": "EF06HI07",
-      "enunciado": "Qual é um sistema de escrita usado em monumentos do Egito antigo?",
+      "enunciado": "Que escrita do Egito antigo usava sinais como figuras de aves e de pessoas em inscrições de templos?",
       "alternativas": {
         "A": "Hieróglifos egípcios",
-        "B": "Alfabeto latino",
-        "C": "Escrita chinesa",
-        "D": "Alfabeto cirílico"
+        "B": "Sinais cuneiformes",
+        "C": "Caracteres fenícios",
+        "D": "Letras do alfabeto grego"
       },
       "correta": "A",
       "comentario": "Observe a referência ao Egito. Os hieróglifos aparecem em inscrições de templos e túmulos."
@@ -157,10 +157,10 @@
       "habilidade": "EF06HI07",
       "enunciado": "Uma pintura mostra a ceifa com foices. Que descoberta ajudaria a estudar o uso real dessas ferramentas?",
       "alternativas": {
-        "A": "Amuletos com nomes de governantes",
-        "B": "Fragmentos de jarros de perfume",
-        "C": "Lâminas com marcas de corte vegetal",
-        "D": "Pedras usadas na base de um templo"
+        "A": "Contas com preços de cereais",
+        "B": "Registros de produção de foices",
+        "C": "Lâminas com sinais de corte vegetal",
+        "D": "Desenhos de ferramentas em túmulos"
       },
       "correta": "C",
       "comentario": "A pintura representa uma prática. As marcas nas lâminas oferecem evidência material para comparar com essa representação."
@@ -171,10 +171,10 @@
       "habilidade": "EF06HI07",
       "enunciado": "Uma estela afirma que o rei garantiu fartura. Por que investigar quem encomendou a inscrição?",
       "alternativas": {
-        "A": "A pedra impede qualquer tipo de exagero.",
-        "B": "O texto pode buscar prestigiar o rei.",
-        "C": "A encomenda determina o volume da safra.",
-        "D": "O nome do rei indica a dieta de cada família."
+        "A": "A pedra permite calcular a safra daquele ano.",
+        "B": "O patrocinador pode ter buscado exaltar o rei.",
+        "C": "A data da obra revela a renda de cada família.",
+        "D": "O nome do rei identifica quem recebeu o cereal."
       },
       "correta": "B",
       "comentario": "Identifique o interesse de quem financiou a obra. Um elogio público pode favorecer a imagem do governante."
@@ -185,9 +185,9 @@
       "habilidade": "EF06HI07",
       "enunciado": "Como as cheias do Nilo podiam favorecer a agricultura?",
       "alternativas": {
-        "A": "Retirando toda a umidade do solo",
-        "B": "Evitando toda variação nas safras",
-        "C": "Eliminando o trabalho de plantio",
+        "A": "Reduzindo a quantidade de nutrientes",
+        "B": "Mantendo o rio dentro das margens",
+        "C": "Removendo a camada fértil dos campos",
         "D": "Depositando sedimentos férteis"
       },
       "correta": "D",
@@ -241,10 +241,10 @@
       "habilidade": "EF06HI07",
       "enunciado": "Uma inscrição atribui um canal ao rei. Uma lista menciona trabalhadores pagos para escavá-lo. Como conciliar as fontes?",
       "alternativas": {
-        "A": "Concluir que o rei realizou sozinho toda a escavação do canal.",
-        "B": "Excluir a lista porque o monumento foi feito para durar.",
-        "C": "Distinguir a iniciativa atribuída ao rei do trabalho das equipes.",
-        "D": "Supor que a existência de trabalhadores elimina qualquer governo."
+        "A": "Atribuir ao rei a escavação descrita na lista de pagamentos.",
+        "B": "Tratar os registros como provas de dois canais diferentes.",
+        "C": "Separar a iniciativa do rei da execução pelos trabalhadores.",
+        "D": "Atribuir a ordem da construção às equipes que receberam salários."
       },
       "correta": "C",
       "comentario": "Observe o papel destacado em cada fonte. Uma celebra a iniciativa do governante e a outra documenta a execução coletiva."

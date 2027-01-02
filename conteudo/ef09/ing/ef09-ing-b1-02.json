@@ -113,10 +113,10 @@
       "habilidade": "EF09LI16",
       "enunciado": "“It might rain.” Como entender a previsão?",
       "alternativas": {
-        "A": "Choveu ontem.",
+        "A": "Choveu recentemente.",
         "B": "Talvez chova.",
         "C": "Vai chover com certeza.",
-        "D": "É proibido chover."
+        "D": "Está chovendo agora."
       },
       "correta": "B",
       "comentario": "Might apresenta uma possibilidade, deixando em aberto se a chuva ocorrerá."
@@ -141,13 +141,13 @@
       "habilidade": "EF09LI16",
       "enunciado": "O passeio é opcional. Qual frase comunica isso sem proibir?",
       "alternativas": {
-        "A": "You mustn't go.",
-        "B": "You have to go.",
-        "C": "You don't have to go.",
-        "D": "You must go."
+        "A": "You mustn't go on the trip.",
+        "B": "You have to go on the trip.",
+        "C": "You don't have to go on the trip.",
+        "D": "You must go on the trip."
       },
       "correta": "C",
-      "comentario": "Don't have to indica ausência de obrigação. A pessoa pode decidir se vai."
+      "comentario": "Don't have to retira a obrigação. Mustn't proíbe a ida, enquanto must e have to a tornam obrigatória."
     },
     {
       "id": "q08",
@@ -225,10 +225,10 @@
       "habilidade": "EF09LI16",
       "enunciado": "Como pedir licença formalmente e depois indicar que talvez volte cedo?",
       "alternativas": {
-        "A": "Must I leave? I will come back early.",
-        "B": "Should I leave? I must come back early.",
-        "C": "May I leave? I might come back early.",
-        "D": "Can you leave? I have to come back early."
+        "A": "Must I leave? I will be back early.",
+        "B": "Should I leave? I must be back early.",
+        "C": "May I leave? I might be back early.",
+        "D": "May I leave? I have to be back early."
       },
       "correta": "C",
       "comentario": "May I pede autorização para sair. Might deixa incerta a volta antecipada."

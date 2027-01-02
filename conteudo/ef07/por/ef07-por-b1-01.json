@@ -38,7 +38,7 @@
     {
       "id": "t3",
       "titulo": "O que o título promete?",
-      "html": "<p>“Feira troca 80 livros” destaca a quantidade. “Feira salva a leitura no bairro” sugere um resultado que a contagem sozinha não demonstra.</p><p>Busque o registro original, confira a data e compare com uma fonte independente. Se dois sites copiaram a mesma nota, você ainda tem uma só origem para o dado.</p>",
+      "html": "<p>“Feira troca 80 livros” destaca a quantidade. “Feira salva a leitura no bairro” sugere um resultado que a contagem sozinha não demonstra.</p><p>Busque o registro original, confira a data e compare com uma fonte independente. Se dois sites copiaram a mesma nota, você ainda tem uma só origem para o dado.</p><p>Uma manchete sensacionalista pode exagerar para provocar medo ou espanto. O jornalismo investigativo confronta fontes e documentos para esclarecer o que aconteceu. Compare a promessa do título com as provas apresentadas.</p>",
       "guarde": "Antes de compartilhar, confira se o texto sustenta o título.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Notícia destaca um fato, reportagem investiga um tema e ambas exigem checagem\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect x=\"2\" width=\"336\" height=\"52\" rx=\"10\" fill=\"#d2ece8\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\">Notícia</text><text x=\"170\" y=\"41\" text-anchor=\"middle\">O que aconteceu?</text></g><g transform=\"translate(0 56)\"><rect x=\"2\" width=\"336\" height=\"52\" rx=\"10\" fill=\"#fce7bb\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\">Reportagem</text><text x=\"170\" y=\"41\" text-anchor=\"middle\">Como e por quê?</text></g><g transform=\"translate(0 112)\"><rect x=\"2\" width=\"336\" height=\"52\" rx=\"10\" fill=\"#d9e8ff\"/><text x=\"170\" y=\"20\" text-anchor=\"middle\">Checagem</text><text x=\"170\" y=\"41\" text-anchor=\"middle\">Fonte → data → comparação</text></g></svg>"
     }
@@ -160,12 +160,12 @@
       "id": "q08",
       "nivel": 2,
       "habilidade": "EF07LP01",
-      "enunciado": "Dois portais reproduzem a mesma nota da organização de um festival. Quantas origens independentes há para o público informado na nota?",
+      "enunciado": "Dois portais reproduzem a mesma nota dos organizadores sobre o público de um festival. Quantas fontes originais de informação há?",
       "alternativas": {
-        "A": "Duas",
-        "B": "Três",
-        "C": "Uma",
-        "D": "Quatro"
+        "A": "Duas, pois há dois endereços de publicação.",
+        "B": "Três, contando a organização e os dois sites.",
+        "C": "Uma, pois os dois sites usam a mesma nota.",
+        "D": "Quatro, somando as notas e as publicações."
       },
       "correta": "C",
       "comentario": "Siga o dado até quem o produziu. Os dois portais usaram a mesma contagem da organização."
@@ -205,9 +205,9 @@
       "enunciado": "Uma reportagem sobre o novo horário de ônibus ouviu apenas a empresa. Qual fonte acrescenta experiência direta dos efeitos da mudança?",
       "alternativas": {
         "A": "Estudantes que usam a linha diariamente",
-        "B": "A equipe que redigiu a nota da empresa",
-        "C": "O perfil que republicou o anúncio",
-        "D": "A gráfica que imprimiu os horários"
+        "B": "Gestores que planejaram o novo horário",
+        "C": "Assessores que divulgaram o comunicado",
+        "D": "Técnicos que aprovaram a nova tabela"
       },
       "correta": "A",
       "comentario": "A empresa apresenta sua decisão. Os passageiros podem descrever como a mudança afetou o percurso até a escola."

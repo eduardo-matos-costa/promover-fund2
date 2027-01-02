@@ -33,7 +33,7 @@
     {
       "id": "t2",
       "titulo": "Desconto ou aumento?",
-      "html": "<p>Se uma mochila de R$ 60 tem desconto de 25%, subtraia R$ 15 e pague R$ 45. Num aumento de 25%, some R$ 15 e chegue a R$ 75.</p><p>Se o preço mudar outra vez, confira a nova base. Um desconto de 10% sobre R$ 75 vale R$ 7,50.</p>",
+      "html": "<p>Se uma mochila de R$ 60 tem desconto de 25%, subtraia R$ 15 e pague R$ 45. Num aumento de 25%, some R$ 15 e chegue a R$ 75.</p><p>Se o preço mudar outra vez, confira a nova base. Um desconto de 10% sobre R$ 75 vale R$ 7,50.</p><p>Se uma mochila custa R$ 64 depois de um desconto de 20%, os R$ 64 correspondem a 80% do preço original. Para recuperá-lo, divida 64 por 0,80 e obtenha R$ 80.</p>",
       "guarde": "Separe o valor da mudança do preço final."
     },
     {
@@ -104,7 +104,7 @@
       "id": "q04",
       "nivel": 1,
       "habilidade": "EF07MA02",
-      "enunciado": "Um livro de R$ 40 teve desconto de R$ 6. Qual é o preço final?",
+      "enunciado": "Um livro de R$ 40 teve desconto de 15%. Qual é o preço final?",
       "alternativas": {
         "A": "R$ 46",
         "B": "R$ 36",
@@ -112,7 +112,7 @@
         "D": "R$ 24"
       },
       "correta": "C",
-      "comentario": "O desconto reduz o preço inicial. Calcule 40 menos 6 para chegar a 34 reais."
+      "comentario": "Dez por cento de 40 são 4 e cinco por cento são 2. Retire 6 de 40 para obter 34 reais."
     },
     {
       "id": "q05",

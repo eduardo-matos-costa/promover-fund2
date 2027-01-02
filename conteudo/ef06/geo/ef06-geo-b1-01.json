@@ -36,7 +36,7 @@
     {
       "id": "t3",
       "titulo": "Como o bairro se transforma?",
-      "html": "<p>Quando uma estrada liga plantações à feira, muda o caminho dos produtos. O espaço geográfico se forma nas relações entre as sociedades e a natureza.</p><p>Uma comunidade indígena pode manejar a mata e cultivar alimentos sem construir grandes edifícios. Muitas marcas do trabalho só aparecem quando investigamos a história local.</p>",
+      "html": "<p>Quando uma estrada liga plantações à feira, muda o caminho dos produtos. O espaço geográfico se forma nas relações entre as sociedades e a natureza.</p><p>Uma comunidade indígena pode manejar a mata e cultivar alimentos sem construir grandes edifícios. Muitas marcas do trabalho só aparecem quando investigamos a história local.</p><p>Na terra descoberta, parte da chuva penetra no solo. Isso é infiltração. Um piso impermeável dificulta essa entrada e pode aumentar o volume de água que escorre pela superfície.</p>",
       "guarde": "Compare imagens de épocas distintas e escute quem conhece o lugar.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Mesma margem antes e depois da construção de uma casa e de uma estrada, com o rio preservado no desenho\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><g transform=\"translate(0 0)\"><rect y=\"34\" width=\"166\" height=\"127\" fill=\"#ddf3fb\"/><path d=\"M0 95Q75 30 166 95V161H0\" fill=\"#a4d69c\"/><path d=\"M0 114Q58 131 92 111T166 103\" fill=\"none\" stroke=\"#2883b1\" stroke-width=\"14\"/><path d=\"M30 92V65\" stroke=\"#874c28\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"63\" r=\"17\" fill=\"#267450\"/><text x=\"83\" y=\"24\" text-anchor=\"middle\">Antes</text><text x=\"83\" y=\"151\" text-anchor=\"middle\">Margem do rio</text></g><g transform=\"translate(172 0)\"><rect y=\"34\" width=\"166\" height=\"127\" fill=\"#ddf3fb\"/><path d=\"M0 95Q75 30 166 95V161H0\" fill=\"#a4d69c\"/><path d=\"M0 114Q58 131 92 111T166 103\" fill=\"none\" stroke=\"#2883b1\" stroke-width=\"14\"/><path d=\"M30 92V65\" stroke=\"#874c28\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"63\" r=\"17\" fill=\"#267450\"/><path d=\"M90 93H166\" stroke=\"#605f60\" stroke-width=\"8\"/><rect x=\"94\" y=\"61\" width=\"43\" height=\"30\" fill=\"#ffedcb\"/><path d=\"M86 62l30-23 30 23\" fill=\"#ab482a\"/><rect x=\"109\" y=\"74\" width=\"11\" height=\"17\" fill=\"#713d25\"/><text x=\"83\" y=\"24\" text-anchor=\"middle\">Depois</text><text x=\"83\" y=\"151\" text-anchor=\"middle\">Casa e estrada</text></g></svg>"
     }
@@ -146,10 +146,10 @@
       "habilidade": "EF06GE02",
       "enunciado": "Como uma estrada entre sítios e uma feira ajuda a explicar o espaço geográfico?",
       "alternativas": {
-        "A": "Liga produção, circulação e comércio.",
-        "B": "Define a época das chuvas locais.",
-        "C": "Determina a fertilidade dos sítios.",
-        "D": "Elimina a distância entre os lugares."
+        "A": "Liga áreas de produção e venda.",
+        "B": "Transfere o cultivo para a área da feira.",
+        "C": "Concentra as compras nas próprias fazendas.",
+        "D": "Substitui a venda na feira pela venda na estrada."
       },
       "correta": "A",
       "comentario": "A estrada é uma obra que conecta o cultivo ao transporte e à venda. Essas relações organizam o espaço."
@@ -160,10 +160,10 @@
       "habilidade": "EF06GE02",
       "enunciado": "Uma comunidade mantém árvores frutíferas em meio à mata há gerações. Que evidência de ação humana aparece no relato?",
       "alternativas": {
-        "A": "A presença de nuvens sobre a mata",
-        "B": "O movimento do vento entre folhas",
-        "C": "A formação natural do relevo",
-        "D": "O cuidado continuado com as árvores"
+        "A": "O crescimento espontâneo de árvores",
+        "B": "A dispersão das sementes pelo vento",
+        "C": "A variação das chuvas no local",
+        "D": "O manejo das árvores por gerações"
       },
       "correta": "D",
       "comentario": "Observe o verbo manter. O manejo das árvores pode modificar a composição da mata mesmo sem grandes obras."
@@ -202,10 +202,10 @@
       "habilidade": "EF06GE01",
       "enunciado": "Uma foto mostra barracas na rua e outra, a rua vazia no dia seguinte. O que verificar antes de concluir que a feira acabou?",
       "alternativas": {
-        "A": "Qual a cor preferida dos clientes",
+        "A": "Se o número de bancas mudou",
         "B": "Em quais dias a feira funciona",
-        "C": "Quantas janelas há nas fachadas",
-        "D": "Qual o preço do material das bancas"
+        "C": "Se os preços da feira subiram",
+        "D": "Se a rua mudou de nome"
       },
       "correta": "B",
       "comentario": "A feira pode ocorrer apenas em certos dias. Compare o calendário com as datas das fotos."
@@ -230,10 +230,10 @@
       "habilidade": "EF06GE02",
       "enunciado": "Um mapa identifica uma área como mata. Moradores indígenas relatam trilhas e coleta de frutos ali. Como combinar as informações?",
       "alternativas": {
-        "A": "Apagar a mata do mapa porque existem trilhas.",
-        "B": "Ignorar os relatos porque não há ruas desenhadas.",
-        "C": "Registrar a cobertura vegetal e os usos comunitários.",
-        "D": "Classificar toda a área como lavoura de uma só espécie."
+        "A": "Trocar a classe mata por área residencial.",
+        "B": "Manter a vegetação e marcar a mata como sem uso.",
+        "C": "Representar a mata e os usos comunitários.",
+        "D": "Marcar cultivo contínuo em toda a área de coleta."
       },
       "correta": "C",
       "comentario": "O mapa registra a vegetação. Os relatos acrescentam práticas que podem ocorrer sob as árvores e ficar invisíveis nessa escala."
@@ -245,9 +245,9 @@
       "enunciado": "Após a construção de uma avenida, lojas se instalaram perto dela. Que dado ajuda a investigar se o acesso atraiu os comerciantes?",
       "alternativas": {
         "A": "Datas de abertura e motivos da escolha do ponto",
-        "B": "Cores usadas nas fachadas das lojas vizinhas",
-        "C": "Número de postes em outra região da cidade",
-        "D": "Altura dos prédios antes da pintura das lojas"
+        "B": "Preços e variedade de produtos após a inauguração",
+        "C": "Horários das lojas e turnos dos funcionários",
+        "D": "Área dos imóveis e número de vagas no comércio"
       },
       "correta": "A",
       "comentario": "Primeiro confira se as lojas vieram depois da obra. Pergunte então por que os comerciantes escolheram aquele local."
@@ -258,10 +258,10 @@
       "habilidade": "EF06GE01",
       "enunciado": "Um antigo mercado virou biblioteca sem perder a fachada. Como demonstrar mudança e permanência na mesma pesquisa?",
       "alternativas": {
-        "A": "Usar duas fotos atuais da fachada em horários diferentes.",
-        "B": "Consultar apenas a lista de livros recebidos neste mês.",
-        "C": "Entrevistar somente visitantes sobre a cor atual da entrada.",
-        "D": "Comparar fotos externas e registros de atividades das duas épocas."
+        "A": "Comparar duas fotos recentes da fachada e os horários atuais.",
+        "B": "Cruzar o catálogo de livros com o número de leitores do mês.",
+        "C": "Reunir a planta antiga e os registros de vendas do mercado.",
+        "D": "Confrontar fotos e registros de uso das duas épocas."
       },
       "correta": "D",
       "comentario": "As fotos mostram o que permaneceu na fachada. Os registros revelam a passagem do comércio para a leitura."

@@ -31,7 +31,7 @@
     {
       "id": "t2",
       "titulo": "Uma família de radiações",
-      "html": "<p>Ondas eletromagnéticas podem atravessar o vácuo. Em ordem crescente de frequência vêm rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e gama.</p><p>No vácuo, todas têm a mesma velocidade. A velocidade é frequência vezes comprimento de onda. Quanto maior a frequência, menor o comprimento de onda. A luz violeta tem frequência maior que a vermelha.</p>",
+      "html": "<p>Ondas eletromagnéticas podem atravessar o vácuo. Em ordem crescente de frequência vêm rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e gama.</p><p>No vácuo, todas têm a mesma velocidade. A velocidade é frequência vezes comprimento de onda. Quanto maior a frequência, menor o comprimento de onda. A luz violeta tem frequência maior que a vermelha.</p><p>Muitos controles remotos enviam comandos por infravermelho. Em um forno de micro-ondas, a radiação transfere energia ao alimento. Raios X atravessam materiais de modos diferentes, o que permite formar imagens. Compare a finalidade e a frequência em cada uso.</p>",
       "guarde": "A luz visível ocupa apenas uma faixa do espectro eletromagnético."
     },
     {
@@ -230,10 +230,10 @@
       "habilidade": "EF09CI05",
       "enunciado": "Como uma mensagem de voz pode vir de uma nave pelo espaço vazio?",
       "alternativas": {
-        "A": "O som viaja sem matéria se o volume for alto.",
-        "B": "O microfone fornece ar ao espaço entre os astros.",
-        "C": "O áudio vira dados levados por ondas de rádio.",
-        "D": "A fala se propaga no vácuo se for muito aguda."
+        "A": "O som é ampliado para atravessar o vácuo.",
+        "B": "O ar da cabine leva a fala até a antena terrestre.",
+        "C": "A voz vira um sinal transmitido por ondas de rádio.",
+        "D": "A frequência da voz sobe até ela se tornar luz."
       },
       "correta": "C",
       "comentario": "O som é convertido em sinal. A onda eletromagnética atravessa o vácuo e o som é recriado no destino."

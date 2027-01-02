@@ -118,10 +118,10 @@
       "habilidade": "EF07CI02",
       "enunciado": "Dois blocos a 40 °C e 25 °C entram em contato. Qual é o sentido inicial da transferência líquida de calor?",
       "alternativas": {
-        "A": "Do bloco a 40 °C para o de 25 °C",
-        "B": "Do bloco a 25 °C para o de 40 °C",
-        "C": "Do bloco menor para o maior, sempre",
-        "D": "Do bloco mais pesado para o mais leve, sempre"
+        "A": "Do mais quente para o mais frio",
+        "B": "Do mais frio para o mais quente",
+        "C": "Do bloco de menor massa para o de maior massa",
+        "D": "Do bloco de maior volume para o de menor volume"
       },
       "correta": "A",
       "comentario": "Compare as temperaturas iniciais. A energia passa espontaneamente, em termos líquidos, do mais quente para o mais frio."
@@ -160,10 +160,10 @@
       "habilidade": "EF07CI03",
       "enunciado": "Por que usar um cabo de madeira em vez de metal numa panela?",
       "alternativas": {
-        "A": "A madeira impede toda troca de energia.",
-        "B": "A madeira conduz calor mais lentamente.",
-        "C": "A madeira reduz a temperatura da chama.",
-        "D": "A madeira aumenta a circulação no metal."
+        "A": "A madeira guarda o calor na superfície.",
+        "B": "A madeira conduz calor mais devagar.",
+        "C": "A madeira esfria a panela por convecção.",
+        "D": "A madeira reflete o calor ao longo do cabo."
       },
       "correta": "B",
       "comentario": "Compare a condução ao longo do cabo. A madeira dificulta a passagem de energia, embora também possa aquecer."
@@ -174,10 +174,10 @@
       "habilidade": "EF07CI03",
       "enunciado": "Uma caixa de espuma ajuda a conservar gelo em uma sala quente. Qual é a explicação?",
       "alternativas": {
-        "A": "A espuma produz frio continuamente.",
-        "B": "O gelo deixa de absorver energia.",
-        "C": "A caixa mantém o ambiente mais frio.",
-        "D": "A espuma reduz a entrada de energia."
+        "A": "A espuma reduz o ponto de fusão do gelo.",
+        "B": "A caixa eleva o ponto de fusão da água.",
+        "C": "A espuma absorve a água e impede a fusão.",
+        "D": "A espuma diminui a entrada de energia."
       },
       "correta": "D",
       "comentario": "O ambiente está mais quente que o gelo. O ar preso na espuma dificulta a transferência de energia para dentro."
@@ -216,10 +216,10 @@
       "habilidade": "EF07CI03",
       "enunciado": "Se o ar entrar no espaço antes evacuado entre as paredes de uma garrafa, o que pode aumentar ali?",
       "alternativas": {
-        "A": "Somente a reflexão da luz externa",
-        "B": "Condução pelo gás e circulação de ar",
-        "C": "A produção de energia pelo vácuo",
-        "D": "A massa de líquido dentro da garrafa"
+        "A": "A reflexão da radiação térmica",
+        "B": "A condução e a convecção pelo ar",
+        "C": "A capacidade de isolamento do vácuo",
+        "D": "A resistência à passagem de calor"
       },
       "correta": "B",
       "comentario": "O gás oferece partículas para a condução. Se houver espaço e condições adequadas, também pode circular e transportar energia."

@@ -33,7 +33,7 @@
     {
       "id": "t3",
       "titulo": "Uma horta retangular",
-      "html": "<p>Com largura x, comprimento x + 1 e área 12 m², temos x² + x − 12 = 0. O delta é 1 + 48 = 49.</p><p>As raízes são (−1 + 7)/2 = 3 e (−1 − 7)/2 = −4. Só 3 m serve como largura. Confira 3 × 4 = 12.</p>",
+      "html": "<p>Com largura x, comprimento x + 1 e área 12 m², temos x² + x − 12 = 0. O delta é 1 + 48 = 49.</p><p>As raízes são (−1 + 7)/2 = 3 e (−1 − 7)/2 = −4. Só 3 m serve como largura. Confira 3 × 4 = 12.</p><p>Outra opção é procurar dois números cuja soma seja 1 e cujo produto seja −12. Como 4 e −3 atendem às duas condições, x² + x − 12 = (x + 4)(x − 3). Cada fator pode ser zero.</p>",
       "guarde": "Teste na equação e veja se a solução faz sentido na situação.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Etapas para resolver a equação da horta e selecionar a medida positiva\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><rect x=\"4\" y=\"3\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">a = 1     b = 1     c = −12</text><rect x=\"4\" y=\"43\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"68\" text-anchor=\"middle\">↓ Δ = 1 − 4 × 1 × (−12) = 49</text><rect x=\"4\" y=\"83\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ceeee6\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">↓ x = (−1 ± 7) ÷ 2</text><rect x=\"4\" y=\"123\" width=\"332\" height=\"37\" rx=\"3\" fill=\"#ffedcf\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\">3 ou −4 → largura de 3 m</text></svg>"
     }

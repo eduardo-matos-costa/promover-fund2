@@ -28,7 +28,7 @@
     {
       "id": "t2",
       "titulo": "Força para mover os fios",
-      "html": "<p>Rodas movidas pela água e máquinas a vapor acionaram equipamentos. A queima de carvão mineral fornecia calor para gerar vapor.</p><p>Algodão de áreas escravistas das Américas abasteceu fábricas britânicas. Transportes e comércio ligavam locais de produção e consumo.</p>",
+      "html": "<p>Rodas movidas pela água e máquinas a vapor acionaram equipamentos. A queima de carvão mineral fornecia calor para gerar vapor.</p><p>Algodão de áreas escravistas das Américas abasteceu fábricas britânicas. Transportes e comércio ligavam locais de produção e consumo.</p><p>A procura por trabalho atraiu famílias do campo às cidades industriais. Nas novas vizinhanças, pessoas de origens diferentes compartilharam receitas, músicas e formas de organização dos trabalhadores.</p>",
       "guarde": "Siga a matéria-prima até o produto para descobrir relações de trabalho diferentes."
     },
     {
@@ -102,9 +102,9 @@
       "enunciado": "Na manufatura descrita, como se organiza o trabalho?",
       "alternativas": {
         "A": "Divisão de tarefas manuais",
-        "B": "Produção doméstica individual integral",
-        "C": "Automação de todas as etapas",
-        "D": "Operação remota das máquinas"
+        "B": "Execução de todas as etapas por um artesão",
+        "C": "Fiação por máquinas a vapor",
+        "D": "Uso de teares movidos a água"
       },
       "correta": "A",
       "comentario": "Na manufatura descrita, o grupo reparte as etapas e ainda emprega ferramentas manuais."
@@ -155,12 +155,12 @@
       "id": "q08",
       "nivel": 2,
       "habilidade": "EF08HI03",
-      "enunciado": "Por que muitas fábricas com rodas hidráulicas ficavam perto de rios?",
+      "enunciado": "Qual vantagem de estar junto ao rio permitia acionar as máquinas de uma fábrica com rodas hidráulicas?",
       "alternativas": {
-        "A": "O rio produzia o algodão.",
-        "B": "A umidade substituía os fios.",
-        "C": "A margem dispensava ferramentas.",
-        "D": "A corrente fornecia movimento."
+        "A": "A água servia para resfriar caldeiras a vapor.",
+        "B": "O rio facilitava o embarque dos tecidos acabados.",
+        "C": "A água era usada para lavar e tingir as fibras.",
+        "D": "A corrente do rio fornecia movimento às rodas."
       },
       "correta": "D",
       "comentario": "A força da água girava a roda. Eixos transmitiam esse movimento às máquinas."
@@ -214,9 +214,9 @@
       "enunciado": "Uma fábrica paga salários e compra fibra de plantação escravista. Que conclusão vale para a cadeia?",
       "alternativas": {
         "A": "Combina trabalho assalariado e escravizado.",
-        "B": "Transforma todo trabalhador rural em operário livre.",
-        "C": "Usa uma única relação de trabalho nas etapas.",
-        "D": "Exclui a agricultura da economia industrial."
+        "B": "Remunera os trabalhadores das duas etapas por salário.",
+        "C": "Emprega trabalho escravizado na etapa fabril.",
+        "D": "Usa trabalho assalariado no cultivo e servil na fábrica."
       },
       "correta": "A",
       "comentario": "Distinga o cultivo da transformação. Os dois regimes de trabalho se conectam pelo comércio da fibra."
@@ -227,9 +227,9 @@
       "habilidade": "EF08HI03",
       "enunciado": "A produção dobra e as horas totais trabalhadas também. O que acontece com as peças por hora de trabalho?",
       "alternativas": {
-        "A": "Dobram",
+        "A": "Dobram de valor",
         "B": "Caem à metade",
-        "C": "Permanecem iguais",
+        "C": "Ficam iguais",
         "D": "Quadruplicam"
       },
       "correta": "C",

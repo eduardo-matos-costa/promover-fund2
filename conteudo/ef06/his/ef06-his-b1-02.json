@@ -32,7 +32,7 @@
     {
       "id": "t2",
       "titulo": "O que uma ferramenta conta?",
-      "html": "<p>Pré-História é um termo usado para períodos anteriores à escrita em certas sociedades. Objetos, pinturas e restos de alimentos ajudam a conhecer essas experiências.</p><p>Paleolítico é associado à pedra lascada. No Neolítico de várias regiões, houve cultivo de plantas e uso de pedra polida. Essas mudanças ocorreram em épocas diferentes.</p>",
+      "html": "<p>Pré-História é um termo usado para períodos anteriores à escrita em certas sociedades. Objetos, pinturas e restos de alimentos ajudam a conhecer essas experiências.</p><p>Paleolítico é associado à pedra lascada. No Neolítico de várias regiões, houve cultivo de plantas e uso de pedra polida. Essas mudanças ocorreram em épocas diferentes.</p><p>Na escavação, a equipe registra a posição e a camada de terra de cada achado. Se uma peça foi deslocada por uma enxurrada, ela pode estar ao lado de objetos de outra época.</p>",
       "guarde": "Esses nomes ajudam a organizar o estudo. Cada região teve sua própria trajetória."
     },
     {
@@ -134,10 +134,10 @@
       "habilidade": "EF06HI03",
       "enunciado": "Por que estudar pinturas de um povo que não usava escrita?",
       "alternativas": {
-        "A": "Informam a data exata de cada cena.",
-        "B": "Registram formas de expressão.",
-        "C": "Traduzem todas as falas do grupo.",
-        "D": "Revelam o nome de cada artista."
+        "A": "Permitem datar as cenas sem outras fontes.",
+        "B": "Registram formas de expressão do grupo.",
+        "C": "Funcionam como transcrição das conversas.",
+        "D": "Identificam os autores pelos temas pintados."
       },
       "correta": "B",
       "comentario": "As imagens são vestígios de escolhas e práticas culturais. Identificar nomes ou datas exige outras pistas."
@@ -148,10 +148,10 @@
       "habilidade": "EF06HI03",
       "enunciado": "Uma comunidade cultivava plantas e também pescava. Qual conclusão respeita os vestígios?",
       "alternativas": {
-        "A": "Práticas diferentes podiam coexistir.",
-        "B": "O cultivo encerrou a pesca de imediato.",
-        "C": "A pesca impedia o cultivo de alimentos.",
-        "D": "Cada atividade exigia um povo distinto."
+        "A": "O cultivo e a pesca podiam coexistir.",
+        "B": "A pesca foi abandonada antes do cultivo.",
+        "C": "Os pescadores chegaram após os agricultores.",
+        "D": "O cultivo dependia de uma estação de pesca."
       },
       "correta": "A",
       "comentario": "Considere as duas atividades no mesmo grupo. Produzir alimentos pelo cultivo era compatível com pescar."
@@ -162,10 +162,10 @@
       "habilidade": "EF06HI04",
       "enunciado": "Por que o nível mais baixo do mar favoreceu deslocamentos na Beríngia?",
       "alternativas": {
-        "A": "Criou continentes inteiramente novos.",
-        "B": "Derreteu todas as geleiras do interior.",
-        "C": "Expôs áreas antes cobertas por água.",
-        "D": "Eliminou as montanhas da região."
+        "A": "Abriu canais mais fundos entre as ilhas.",
+        "B": "Aumentou a área navegável do estreito.",
+        "C": "Expôs terras antes cobertas por água.",
+        "D": "Deslocou a costa em direção ao interior."
       },
       "correta": "C",
       "comentario": "Com o recuo do mar, parte do fundo raso ficou exposta. Isso ampliou as terras disponíveis para circulação."
@@ -176,10 +176,10 @@
       "habilidade": "EF06HI03",
       "enunciado": "Qual pergunta ajuda a compreender uma narrativa de origem em seu contexto cultural?",
       "alternativas": {
-        "A": "Quando e por quem ela é contada?",
-        "B": "Qual fóssil substitui essa narrativa?",
-        "C": "Qual aparelho mede seu valor cultural?",
-        "D": "Que cálculo determina sua versão correta?"
+        "A": "Quem a conta e em quais ocasiões?",
+        "B": "Qual é a idade das rochas da região?",
+        "C": "Que mudança ocorreu no nível do mar?",
+        "D": "Quantas ferramentas foram escavadas?"
       },
       "correta": "A",
       "comentario": "Observe as pessoas e as ocasiões de transmissão. Essas pistas ajudam a entender o lugar da narrativa na comunidade."
@@ -219,9 +219,9 @@
       "enunciado": "Num cenário hipotético, um sítio ao sul tem 14 mil anos. Um corredor só abriu há 12 mil anos. O que se pode concluir sobre a chegada a esse sítio?",
       "alternativas": {
         "A": "O corredor abriu dois mil anos antes da ocupação.",
-        "B": "O sítio comprova que o grupo usou o corredor.",
-        "C": "O corredor abriu tarde demais para essa chegada.",
-        "D": "O sítio elimina qualquer migração pelo litoral."
+        "B": "A abertura coincide com os vestígios do sítio.",
+        "C": "O corredor abriu tarde para essa chegada.",
+        "D": "A data confirma a passagem pela costa."
       },
       "correta": "C",
       "comentario": "Quanto maior o número de anos atrás, mais antigo o evento. O sítio já existia dois mil anos antes da abertura proposta."
@@ -232,10 +232,10 @@
       "habilidade": "EF06HI04",
       "enunciado": "Parte de uma antiga costa está hoje submersa. Como isso afeta a investigação de uma rota costeira?",
       "alternativas": {
-        "A": "Todos os sítios se deslocaram para o interior.",
-        "B": "A rota costeira fica comprovada pela inundação.",
-        "C": "A falta de sítios em terra elimina essa hipótese.",
-        "D": "Alguns sítios podem estar sob a água."
+        "A": "Os achados do interior passam a datar a costa.",
+        "B": "O avanço do mar confirma a rota pelo litoral.",
+        "C": "A falta de sítios em terra descarta essa rota.",
+        "D": "Parte dos vestígios pode estar sob a água."
       },
       "correta": "D",
       "comentario": "Reconstrua a linha antiga da costa. A subida do mar pode ter coberto vestígios e dificultado sua localização."
@@ -260,10 +260,10 @@
       "habilidade": "EF06HI04",
       "enunciado": "Um novo sítio tem datação confiável mais antiga que a de todos os sítios conhecidos na região. O que muda com segurança?",
       "alternativas": {
-        "A": "A data da primeira chegada fica definida para sempre.",
-        "B": "A presença humana documentada recua no tempo.",
-        "C": "A descoberta confirma um único caminho de entrada.",
-        "D": "A origem de todos os grupos locais fica esclarecida."
+        "A": "A data do sítio indica a primeira chegada à região.",
+        "B": "A presença documentada recua no tempo.",
+        "C": "A nova data identifica a direção da migração.",
+        "D": "A ocupação foi contínua desde a nova data."
       },
       "correta": "B",
       "comentario": "O sítio mostra que já havia pessoas ali naquela época. A chegada pode ser anterior e o caminho exige outras evidências."

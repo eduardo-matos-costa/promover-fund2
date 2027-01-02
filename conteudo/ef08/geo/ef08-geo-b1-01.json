@@ -24,7 +24,7 @@
     {
       "id": "t1",
       "titulo": "Caminhos pelo mundo",
-      "html": "<p>Grupos humanos saíram da África em diferentes épocas e alcançaram outros continentes. Água, relevo e clima influenciaram rotas e ocupações.</p><p>Em períodos mais recentes, guerras, redes familiares e empregos motivaram deslocamentos. O tráfico atlântico forçou milhões de africanos a cruzar o oceano.</p>",
+      "html": "<p>Grupos humanos saíram da África em diferentes épocas e alcançaram outros continentes. Água, relevo e clima influenciaram rotas e ocupações.</p><p>Em períodos mais recentes, guerras, redes familiares e empregos motivaram deslocamentos. O tráfico atlântico forçou milhões de africanos a cruzar o oceano.</p><p>Trace em um mapa dois deslocamentos de épocas diferentes. Marque uma rota de dispersão da África para a Ásia e uma rota do tráfico atlântico da África para a América. Identifique o oceano atravessado no segundo caso e discuta o papel da violência nesse deslocamento.</p>",
       "guarde": "Investigue as condições da viagem antes de supor que houve escolha."
     },
     {
@@ -258,9 +258,9 @@
       "habilidade": "EF08GE03",
       "enunciado": "A faixa de 20 a 29 anos aumentou perto de uma universidade nova. Como testar a hipótese de atração de estudantes?",
       "alternativas": {
-        "A": "Contar nascimentos apenas no ano atual",
-        "B": "Somar moradores sem separar idades",
-        "C": "Comparar apenas o tamanho dos prédios",
+        "A": "Levantar a evolução dos nascimentos desde a abertura",
+        "B": "Comparar os totais de moradores de cidades vizinhas",
+        "C": "Medir a expansão das moradias perto do campus",
         "D": "Cruzar origem, idade e motivo da mudança"
       },
       "correta": "D",

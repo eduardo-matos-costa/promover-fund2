@@ -34,7 +34,7 @@
     {
       "id": "t3",
       "titulo": "Trabalhismo e comunicação",
-      "html": "<p>O trabalhismo associou a defesa de direitos sociais à relação política entre Estado e trabalhadores. O governo regulou sindicatos e limitou sua autonomia.</p><p>Discursos pelo rádio apresentavam Vargas como protetor dos trabalhadores. Para entender como essa mensagem foi recebida, compare a propaganda com cartas e relatos de trabalhadores.</p>",
+      "html": "<p>O trabalhismo associou a defesa de direitos sociais à relação política entre Estado e trabalhadores. O governo regulou sindicatos e limitou sua autonomia.</p><p>Discursos pelo rádio apresentavam Vargas como protetor dos trabalhadores. Para entender como essa mensagem foi recebida, compare a propaganda com cartas e relatos de trabalhadores.</p><p>Imagine pesquisar o trabalhismo em Fortaleza. Compare uma notícia local sobre a legislação com uma carta de um operário e um relato de uma trabalhadora doméstica da mesma época. Que direitos cada pessoa conseguia exercer?</p>",
       "guarde": "Direitos sociais, propaganda e restrições políticas coexistiram."
     }
   ],
@@ -101,10 +101,10 @@
       "habilidade": "EF09HI06",
       "enunciado": "Que meio levava discursos de Vargas a ouvintes distantes?",
       "alternativas": {
-        "A": "Televisão digital",
+        "A": "Jornal impresso",
         "B": "Rádio",
-        "C": "Cinema sem som",
-        "D": "Correio eletrônico"
+        "C": "Cartaz político",
+        "D": "Boletim sindical"
       },
       "correta": "B",
       "comentario": "A fala podia ser transmitida pelo rádio e ouvida em várias localidades ao mesmo tempo."
@@ -157,10 +157,10 @@
       "habilidade": "EF09HI06",
       "enunciado": "Por que a produção de aço é chamada de indústria de base?",
       "alternativas": {
-        "A": "Depende apenas de oficinas domésticas.",
-        "B": "Atende apenas ao consumo de alimentos.",
-        "C": "Substitui todas as atividades agrícolas.",
-        "D": "Fornece material para outros setores."
+        "A": "Produz bens prontos para o consumidor.",
+        "B": "Concentra a venda em lojas de varejo.",
+        "C": "Depende da origem nacional do minério.",
+        "D": "Fornece materiais a outros setores."
       },
       "correta": "D",
       "comentario": "O aço pode entrar em máquinas e construções. Sua produção sustenta várias cadeias industriais."
@@ -199,9 +199,9 @@
       "habilidade": "EF09HI06",
       "enunciado": "Um sindicato precisa de reconhecimento oficial para atuar no modelo do governo. O que isso sugere?",
       "alternativas": {
-        "A": "Independência total diante do Estado",
-        "B": "Extinção de toda legislação social",
-        "C": "Fim de qualquer relação com o governo",
+        "A": "Gestão do governo pelos sindicatos",
+        "B": "Livre organização das entidades",
+        "C": "Controle sindical das contas públicas",
         "D": "Limites à autonomia sindical"
       },
       "correta": "D",
@@ -227,10 +227,10 @@
       "habilidade": "EF09HI06",
       "enunciado": "Um cartaz atribui todos os direitos a Vargas. Qual fonte ajuda a investigar a participação dos trabalhadores antes de 1930?",
       "alternativas": {
-        "A": "Pautas de greves anteriores ao governo Vargas",
-        "B": "Discursos oficiais de aniversário da CLT",
-        "C": "Balanço de produção de aço da década de 1940",
-        "D": "Cartazes da mesma campanha oficial"
+        "A": "Pautas de greves da década de 1910",
+        "B": "Discursos de aniversário da CLT",
+        "C": "Cartas de operários enviadas em 1943",
+        "D": "Entrevistas com ministros do Estado Novo"
       },
       "correta": "A",
       "comentario": "Procure demandas documentadas antes do governo. Elas podem mostrar reivindicações que antecederam as leis."
@@ -255,10 +255,10 @@
       "habilidade": "EF09HI06",
       "enunciado": "Como investigar se trabalhadores de uma cidade aceitaram a imagem de Vargas divulgada pelo rádio?",
       "alternativas": {
-        "A": "Comparar discursos com cartas e relatos locais diversos",
-        "B": "Contar discursos e supor aceitação de toda a cidade",
-        "C": "Examinar apenas a potência das antenas de rádio",
-        "D": "Repetir a mensagem oficial como opinião dos ouvintes"
+        "A": "Comparar discursos com cartas e depoimentos locais",
+        "B": "Consultar o número de transmissões e sua duração",
+        "C": "Medir o alcance da rádio nos bairros operários",
+        "D": "Analisar os temas das campanhas oficiais de rádio"
       },
       "correta": "A",
       "comentario": "A emissão mostra o que o governo queria comunicar. Cartas e relatos ajudam a investigar interpretações dos ouvintes."

@@ -39,7 +39,7 @@
     {
       "id": "t3",
       "titulo": "O que move uma máquina?",
-      "html": "<p>Nas antigas locomotivas a vapor, a queima de carvão aquecia água. O vapor em expansão movia peças. Parte da energia era transferida ao ambiente.</p><p>Gasolina vem do petróleo, um recurso fóssil. Etanol pode vir da cana, que pode ser replantada. Para comparar impactos, considere também cultivo, transporte e emissões.</p>",
+      "html": "<p>Nas antigas locomotivas a vapor, a queima de carvão aquecia água. O vapor em expansão movia peças. Parte da energia era transferida ao ambiente.</p><p>Gasolina vem do petróleo, um recurso fóssil. Etanol pode vir da cana, que pode ser replantada. Para comparar impactos, considere também cultivo, transporte e emissões.</p><p>A energia útil é a parte que realiza a tarefa desejada. Se um motor recebe 500 joules e usa 200 para mover uma carga, o rendimento é 200 ÷ 500 × 100 = 40%. Os outros 300 joules vão para outras transformações.</p>",
       "guarde": "Avalie o caminho do combustível, desde a obtenção até o uso."
     }
   ],
@@ -79,9 +79,9 @@
       "enunciado": "Uma colher a 20 °C entra em água a 50 °C. O que acontece inicialmente?",
       "alternativas": {
         "A": "A colher transfere calor para a água.",
-        "B": "A água e a colher congelam juntas.",
-        "C": "A colher recebe energia da água.",
-        "D": "A temperatura da colher cai abaixo de 20 °C."
+        "B": "A água e a colher mantêm as temperaturas iniciais.",
+        "C": "A colher recebe energia térmica da água.",
+        "D": "A colher atinge imediatamente os 50 °C da água."
       },
       "correta": "C",
       "comentario": "Compare 50 °C com 20 °C. A água mais quente transfere energia à colher mais fria."
@@ -162,10 +162,10 @@
       "habilidade": "EF07CI05",
       "enunciado": "Por que o etanol de cana é chamado de renovável?",
       "alternativas": {
-        "A": "Sua queima não libera nenhum gás.",
-        "B": "Seu transporte dispensa energia.",
-        "C": "Sua produção não ocupa terras.",
-        "D": "A matéria-prima pode ser reposta por cultivo."
+        "A": "O motor reutiliza o combustível queimado.",
+        "B": "A fermentação pode ocorrer sem luz solar.",
+        "C": "A queima libera energia em pouco tempo.",
+        "D": "A cana pode ser reposta por novo cultivo."
       },
       "correta": "D",
       "comentario": "Renovável se refere à reposição da fonte em escala humana. A cana pode ser replantada, embora o cultivo tenha impactos."
@@ -190,9 +190,9 @@
       "habilidade": "EF07CI05",
       "enunciado": "Uma ferrovia a vapor passou a levar a produção de uma região até o porto. Qual mudança no trabalho está diretamente ligada à nova tecnologia?",
       "alternativas": {
-        "A": "Desaparecimento imediato de todo trabalho agrícola",
-        "B": "Fim da necessidade de transportar mercadorias",
-        "C": "Substituição das estações por áreas de plantio",
+        "A": "Crescimento do trabalho sazonal na colheita",
+        "B": "Aumento da procura por condutores de carroças",
+        "C": "Mais vagas para marinheiros nos navios de carga",
         "D": "Demanda por manutenção de caldeiras e trilhos"
       },
       "correta": "D",
@@ -246,10 +246,10 @@
       "habilidade": "EF07CI05",
       "enunciado": "Uma cooperativa compara diesel e um biocombustível para o mesmo trajeto e carga. Que estudo permite comparar melhor os impactos ambientais?",
       "alternativas": {
-        "A": "Comparar somente o preço por litro na semana da compra",
-        "B": "Medir apenas o tamanho dos tanques dos veículos",
-        "C": "Medir consumo e emissões na produção, no transporte e no uso",
-        "D": "Contar apenas quantos postos oferecem cada opção"
+        "A": "Comparar o preço e a autonomia por litro de cada combustível",
+        "B": "Medir o consumo e o custo de manutenção dos veículos",
+        "C": "Estudar consumo e emissões da produção ao uso",
+        "D": "Comparar a emissão no escapamento em uma viagem"
       },
       "correta": "C",
       "comentario": "Fixar trajeto e carga torna o serviço comparável. Avaliar as etapas anteriores ao uso inclui impactos que o escapamento não mostra."

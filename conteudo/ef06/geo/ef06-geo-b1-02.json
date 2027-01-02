@@ -55,57 +55,57 @@
       "id": "q01",
       "nivel": 1,
       "habilidade": "EF06GE08",
-      "enunciado": "Com o norte para cima, qual direção fica à direita no mapa?",
+      "enunciado": "Com o norte para cima, a escola fica 2 cm à direita da praça. Cada centímetro vale 100 m. Onde está a escola em relação à praça?",
       "alternativas": {
-        "A": "Leste",
-        "B": "Oeste",
-        "C": "Sul",
-        "D": "Norte"
+        "A": "200 m a leste",
+        "B": "200 m a oeste",
+        "C": "100 m a leste",
+        "D": "100 m a oeste"
       },
       "correta": "A",
-      "comentario": "Localize o norte no alto. Um quarto de volta no sentido horário leva ao leste."
+      "comentario": "Direita indica leste. Dois centímetros representam 2 × 100 = 200 m."
     },
     {
       "id": "q02",
       "nivel": 1,
       "habilidade": "EF06GE08",
-      "enunciado": "Qual ponto colateral fica entre o sul e o oeste?",
+      "enunciado": "Uma trilha reta segue entre o sul e o oeste por 3 cm no mapa. A barra de 1 cm vale 100 m. Qual o deslocamento?",
       "alternativas": {
-        "A": "Sudeste",
-        "B": "Noroeste",
-        "C": "Nordeste",
-        "D": "Sudoeste"
+        "A": "300 m a sudeste",
+        "B": "600 m a sudoeste",
+        "C": "600 m a sudeste",
+        "D": "300 m a sudoeste"
       },
       "correta": "D",
-      "comentario": "Combine as duas direções vizinhas. Entre sul e oeste fica o sudoeste."
+      "comentario": "Entre sul e oeste fica o sudoeste. Três barras representam 300 m."
     },
     {
       "id": "q03",
       "nivel": 1,
       "habilidade": "EF06GE08",
-      "enunciado": "Qual linha corresponde à latitude de 0°?",
+      "enunciado": "Uma estrada sobre a linha do Equador mede 2 cm no mapa. A barra de 1 cm indica 2 km. Quanto mede a estrada?",
       "alternativas": {
-        "A": "Meridiano de Greenwich",
-        "B": "Equador",
-        "C": "Trópico de Capricórnio",
-        "D": "Círculo Polar Ártico"
+        "A": "2 km",
+        "B": "4 km",
+        "C": "6 km",
+        "D": "8 km"
       },
       "correta": "B",
-      "comentario": "A latitude começa no Equador. Ele separa os hemisférios Norte e Sul."
+      "comentario": "O traçado mede duas barras. Cada uma representa 2 km, num total de 4 km."
     },
     {
       "id": "q04",
       "nivel": 1,
       "habilidade": "EF06GE08",
-      "enunciado": "Em 6° S, 40° O, qual é a longitude?",
+      "enunciado": "Em um mapa na escala 1:50.000, uma trilha sobre o meridiano de 40° O mede 2 cm. Qual a extensão real?",
       "alternativas": {
-        "A": "6° S",
-        "B": "40° L",
-        "C": "40° O",
-        "D": "6° N"
+        "A": "500 m",
+        "B": "5 km",
+        "C": "1 km",
+        "D": "10 km"
       },
       "correta": "C",
-      "comentario": "Procure a medida para leste ou oeste. A letra O acompanha os 40 graus a oeste de Greenwich."
+      "comentario": "Dois centímetros representam 100.000 cm, ou 1.000 m. Isso equivale a 1 km."
     },
     {
       "id": "q05",
@@ -125,15 +125,15 @@
       "id": "q06",
       "nivel": 2,
       "habilidade": "EF06GE08",
-      "enunciado": "A praça está a nordeste da escola. Em que direção fica a escola vista da praça?",
+      "enunciado": "A praça fica 3 cm a nordeste da escola em um mapa de escala 1:20.000. Qual a direção e a distância em linha reta da praça até a escola?",
       "alternativas": {
-        "A": "Sudeste",
-        "B": "Noroeste",
-        "C": "Nordeste",
-        "D": "Sudoeste"
+        "A": "Nordeste, 600 m",
+        "B": "Sudeste, 300 m",
+        "C": "Nordeste, 300 m",
+        "D": "Sudoeste, 600 m"
       },
       "correta": "D",
-      "comentario": "Inverta os dois sentidos para fazer a volta. Norte vira sul e leste vira oeste."
+      "comentario": "A volta segue para sudoeste. Cada centímetro vale 200 m. Em 3 cm são 600 m."
     },
     {
       "id": "q07",
@@ -167,15 +167,15 @@
       "id": "q09",
       "nivel": 2,
       "habilidade": "EF06GE08",
-      "enunciado": "Do ponto 5° S, 39° O, uma equipe segue pelo mesmo meridiano até 2° S, 39° O. Que direção tomou?",
+      "enunciado": "Uma rota vai de 5° S até um ponto mais perto do Equador, ainda ao sul e no mesmo meridiano. Ela mede 6 cm. A barra de 2 cm vale 100 km. Qual o percurso?",
       "alternativas": {
-        "A": "Norte",
-        "B": "Sul",
-        "C": "Leste",
-        "D": "Oeste"
+        "A": "Norte, 300 km",
+        "B": "Sul, 300 km",
+        "C": "Norte, 150 km",
+        "D": "Sul, 150 km"
       },
       "correta": "A",
-      "comentario": "A longitude ficou igual. A latitude sul diminuiu porque a equipe se aproximou do Equador pelo sul."
+      "comentario": "A latitude sul diminui quando seguimos para norte. Cabem três barras de 100 km em 6 cm."
     },
     {
       "id": "q10",
@@ -195,15 +195,15 @@
       "id": "q11",
       "nivel": 2,
       "habilidade": "EF06GE08",
-      "enunciado": "Num mapa girado, a seta norte aponta para a direita da folha. Para onde aponta o leste?",
+      "enunciado": "Em um mapa girado, o norte aponta para a direita. A trilha segue 4 cm a leste na escala 1:10.000. Para onde segue na folha e quanto mede?",
       "alternativas": {
-        "A": "Para cima",
-        "B": "Para a esquerda",
-        "C": "Para a direita",
-        "D": "Para baixo"
+        "A": "Para cima, 400 m",
+        "B": "Para baixo, 200 m",
+        "C": "Para cima, 200 m",
+        "D": "Para baixo, 400 m"
       },
       "correta": "D",
-      "comentario": "Parta da direita, onde está o norte. Gire um quarto de volta no sentido horário e chegará à parte inferior da folha."
+      "comentario": "Do norte, gire um quarto de volta no sentido horário para achar o leste, embaixo. Quatro centímetros representam 400 m."
     },
     {
       "id": "q12",

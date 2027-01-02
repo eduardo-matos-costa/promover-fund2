@@ -34,7 +34,7 @@
     {
       "id": "t3",
       "titulo": "A vez dos números",
-      "html": "<p>Para calcular x² − 2x com x = −3, substitua cada x por (−3). Fica (−3)² − 2 × (−3).</p><p>Resolva a potência e o produto antes da subtração. Temos 9 − (−6) = 15.</p>",
+      "html": "<p>Para calcular x² − 2x com x = −3, substitua cada x por (−3). Fica (−3)² − 2 × (−3).</p><p>Resolva a potência e o produto antes da subtração. Temos 9 − (−6) = 15.</p><p>Em 2(3x − 4), o 2 multiplica tanto 3x quanto −4. O resultado é 6x − 8. Confira com x = 2. As duas formas dão 4.</p>",
       "guarde": "Ao distribuir um fator, multiplique cada termo dentro dos parênteses."
     }
   ],

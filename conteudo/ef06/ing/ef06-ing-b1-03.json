@@ -17,6 +17,11 @@
       "codigo": "EF06LI16",
       "titulo_aluno": "Rotina escolar",
       "descricao_aluno": "Reconhecer materiais, quantidades e dias da semana em inglês."
+    },
+    {
+      "codigo": "EF06LI17",
+      "titulo_aluno": "Materiais e dias da semana",
+      "descricao_aluno": "Usar palavras da rotina escolar, números e dias da semana."
     }
   ],
   "prereqs": [],
@@ -59,7 +64,7 @@
     {
       "id": "q01",
       "nivel": 1,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "Qual objeto é um notebook em uma lista de materiais de papelaria em inglês?",
       "alternativas": {
         "A": "Estojo",
@@ -73,7 +78,7 @@
     {
       "id": "q02",
       "nivel": 1,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "Qual dia corresponde a Friday?",
       "alternativas": {
         "A": "Quinta-feira",
@@ -87,7 +92,7 @@
     {
       "id": "q03",
       "nivel": 1,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "Quantos lápis há em “three pencils”?",
       "alternativas": {
         "A": "3",
@@ -101,7 +106,7 @@
     {
       "id": "q04",
       "nivel": 1,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "Qual palavra indica uma régua?",
       "alternativas": {
         "A": "Eraser",
@@ -143,7 +148,7 @@
     {
       "id": "q07",
       "nivel": 2,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "A lista pede “fourteen rulers”. Quantas réguas são necessárias?",
       "alternativas": {
         "A": "40",
@@ -171,7 +176,7 @@
     {
       "id": "q09",
       "nivel": 2,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "O clube se reúne no dia seguinte a Wednesday. Qual é esse dia?",
       "alternativas": {
         "A": "Tuesday",
@@ -186,12 +191,12 @@
       "id": "q10",
       "nivel": 2,
       "habilidade": "EF06LI07",
-      "enunciado": "“Art class • Tuesday • Bring two pencils.” Uma colega quer saber o que pôr na mochila. Que trecho responde à dúvida?",
+      "enunciado": "“Art class this week • Tuesday morning • Room sixteen • Bring two pencils.” Qual trecho informa o que levar?",
       "alternativas": {
-        "A": "Art class",
+        "A": "Art class this week",
         "B": "Bring two pencils",
-        "C": "Tuesday",
-        "D": "Art class • Tuesday"
+        "C": "Tuesday morning",
+        "D": "Room sixteen"
       },
       "correta": "B",
       "comentario": "Procure o pedido iniciado por Bring, que significa leve ou traga. O restante indica dois lápis."
@@ -199,7 +204,7 @@
     {
       "id": "q11",
       "nivel": 2,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "Uma caixa contém “twenty-one erasers”. Depois de retirar uma borracha, quantas restam em inglês?",
       "alternativas": {
         "A": "Twelve",
@@ -227,7 +232,7 @@
     {
       "id": "q13",
       "nivel": 3,
-      "habilidade": "EF06LI16",
+      "habilidade": "EF06LI17",
       "enunciado": "Cada uma de seis equipes recebe “two books and three pencils”. Qual lista atende às seis equipes sem sobras?",
       "alternativas": {
         "A": "Eighteen books and twelve pencils",

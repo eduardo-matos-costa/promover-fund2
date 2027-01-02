@@ -116,12 +116,12 @@
       "id": "q05",
       "nivel": 1,
       "habilidade": "EF07HI04",
-      "enunciado": "Que efeito a perspectiva linear ajuda a construir numa pintura?",
+      "enunciado": "Na pintura de uma rua, que efeito se busca ao desenhar as calçadas convergindo para um ponto de fuga?",
       "alternativas": {
-        "A": "Perfume",
-        "B": "Textura em relevo real",
-        "C": "Movimento mecânico",
-        "D": "Profundidade"
+        "A": "Contraste entre tons",
+        "B": "Equilíbrio das cores",
+        "C": "Textura da superfície",
+        "D": "Sensação de profundidade"
       },
       "correta": "D",
       "comentario": "Linhas que parecem se aproximar sugerem distância. A superfície continua plana."

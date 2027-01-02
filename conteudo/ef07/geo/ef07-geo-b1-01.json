@@ -90,12 +90,12 @@
       "id": "q03",
       "nivel": 1,
       "habilidade": "EF07GE01",
-      "enunciado": "O que informa a legenda de um mapa histórico?",
+      "enunciado": "Em uma carta histórica, para que serve a legenda de símbolos?",
       "alternativas": {
-        "A": "A opinião de todos os habitantes",
-        "B": "O sentido dos símbolos usados",
-        "C": "A duração de todas as viagens",
-        "D": "A idade de cada povo do mapa"
+        "A": "A proporção entre mapa e terreno",
+        "B": "O significado dos sinais no mapa",
+        "C": "A direção do norte geográfico",
+        "D": "O ano de elaboração da carta"
       },
       "correta": "B",
       "comentario": "Procure a chave de leitura. A legenda associa símbolos, linhas e cores ao que representam."
@@ -132,15 +132,15 @@
       "id": "q06",
       "nivel": 2,
       "habilidade": "EF07GE02",
-      "enunciado": "Quantos anos separam Tordesilhas, em 1494, de Madri, em 1750?",
+      "enunciado": "Entre 1494 e 1750 surgiram vilas a oeste da linha de Tordesilhas. Que mudança na negociação dos limites ajuda a explicar a importância dessas vilas?",
       "alternativas": {
-        "A": "246",
-        "B": "266",
-        "C": "356",
-        "D": "256"
+        "A": "A linha foi mantida e as vilas foram removidas.",
+        "B": "A ocupação perdeu importância nas negociações.",
+        "C": "A fronteira atual ficou pronta logo em 1494.",
+        "D": "A ocupação ganhou peso em negociações posteriores."
       },
       "correta": "D",
-      "comentario": "Subtraia 1494 de 1750. São 6 anos até 1500 e mais 250 até 1750."
+      "comentario": "O Tratado de Madri considerou a ocupação efetiva de diversas áreas. As vilas eram evidências dessa presença."
     },
     {
       "id": "q07",
@@ -176,10 +176,10 @@
       "habilidade": "EF07GE02",
       "enunciado": "O que distingue o Tratado de Madri da divisão de Tordesilhas?",
       "alternativas": {
-        "A": "Manteve apenas a linha original de 1494.",
-        "B": "Considerou a ocupação efetiva de muitas áreas.",
-        "C": "Criou os estados brasileiros de hoje.",
-        "D": "Transferiu todas as terras para Portugal."
+        "A": "Reafirmou o meridiano como único critério.",
+        "B": "Levou em conta a ocupação efetiva das áreas.",
+        "C": "Adotou as divisas dos estados brasileiros atuais.",
+        "D": "Substituiu o meridiano por uma linha do Equador."
       },
       "correta": "B",
       "comentario": "Em 1750, a presença efetiva nos territórios pesou nas negociações. Uma linha abstrata já não explicava a ocupação."
@@ -204,10 +204,10 @@
       "habilidade": "EF07GE01",
       "enunciado": "Uma gravura chama a mata de intocada, mas moradores relatam manejo antigo de árvores. O que investigar?",
       "alternativas": {
-        "A": "Marcas de cultivo e conhecimentos locais",
-        "B": "Apenas o tamanho da moldura original",
-        "C": "Somente o preço de venda da gravura",
-        "D": "A cor da roupa usada pelo gravador"
+        "A": "Sinais de cultivo e relatos de práticas locais",
+        "B": "Datas de impressão e número de cópias da obra",
+        "C": "Altura das árvores e profundidade dos rios",
+        "D": "Tamanho da mata e distância da capital"
       },
       "correta": "A",
       "comentario": "O manejo pode preservar cobertura vegetal. Compare o que a imagem sugere com práticas relatadas pelos moradores."
@@ -218,10 +218,10 @@
       "habilidade": "EF07GE02",
       "enunciado": "Um livro diz que Tordesilhas definiu o Brasil atual. Que comparação testa diretamente essa afirmação?",
       "alternativas": {
-        "A": "Comparar dois mapas atuais de bairros de uma mesma cidade",
-        "B": "Contar cidades de hoje sem localizar o antigo meridiano",
-        "C": "Sobrepor a linha de 1494 aos limites atuais na mesma escala e projeção",
-        "D": "Medir o tamanho de dois mapas impressos em escalas distintas"
+        "A": "Comparar mapas atuais de relevo e de divisão política",
+        "B": "Levantar o número de estados criados após o tratado",
+        "C": "Sobrepor a linha de 1494 aos limites atuais na mesma base",
+        "D": "Marcar as capitais de hoje numa carta de navegação antiga"
       },
       "correta": "C",
       "comentario": "Use uma base cartográfica comum. A presença de terras brasileiras a oeste da linha ajuda a mostrar as mudanças posteriores."
@@ -232,10 +232,10 @@
       "habilidade": "EF07GE01",
       "enunciado": "Uma rota aparece como “nova” num mapa colonial, mas narrativas indígenas descrevem trajetos anteriores no mesmo vale. Qual hipótese concilia as fontes?",
       "alternativas": {
-        "A": "O registro europeu determina quando ocorreu a primeira caminhada.",
-        "B": "O caminho podia ser novo para o cartógrafo e antigo para os moradores.",
-        "C": "A existência do mapa torna desnecessário investigar os relatos locais.",
-        "D": "A palavra nova garante que nenhuma trilha existia naquele vale."
+        "A": "A data do desenho indica a abertura física do caminho.",
+        "B": "A rota já usada pelos moradores era nova para o cartógrafo.",
+        "C": "A palavra nova identifica uma mudança no traçado do vale.",
+        "D": "A rota foi criada por europeus e depois adotada pelos moradores."
       },
       "correta": "B",
       "comentario": "Pergunte para quem a rota era nova. O primeiro registro de um grupo pode documentar um caminho já conhecido por outro."

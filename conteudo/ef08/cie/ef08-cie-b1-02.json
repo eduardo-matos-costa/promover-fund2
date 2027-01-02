@@ -30,14 +30,14 @@
     {
       "id": "t2",
       "titulo": "Uma trilha ou várias?",
-      "html": "<p>Em série, a corrente passa por uma lâmpada e depois pela outra. Uma interrupção corta o único percurso.</p><p>Em paralelo, cada ramo liga os mesmos dois pontos. Abrir apenas um ramo pode deixar o outro funcionando.</p>",
+      "html": "<p>Em série, a corrente passa por uma lâmpada e depois pela outra. Uma interrupção corta o único percurso.</p><p>Em paralelo, cada ramo liga os mesmos dois pontos. Abrir apenas um ramo pode deixar o outro funcionando.</p><p>Em um simulador, monte um circuito com uma pilha e duas lâmpadas em série. Depois ligue as lâmpadas em paralelo. Retire uma em cada montagem. Qual delas permite apagar uma luz e manter outra acesa, como em cômodos de uma casa? Faça a comparação apenas na simulação.</p>",
       "guarde": "Nos desenhos, siga cada caminho completo entre os polos.",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Pilha representada por barras desiguais e duas lâmpadas em série ou em ramos paralelos\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><text x=\"81\" y=\"23\" text-anchor=\"middle\">Série</text><text x=\"252\" y=\"23\" text-anchor=\"middle\">Paralelo</text><g stroke=\"#135c61\" stroke-width=\"3\" fill=\"none\"><path d=\"M73 45H16V139H146V45H89M73 31V59M89 37V53M244 45H188V139H318V45H260M244 31V59M260 37V53M188 89H318\"/><g transform=\"translate(48 139)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g><g transform=\"translate(112 139)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g><g transform=\"translate(253 89)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g><g transform=\"translate(253 139)\"><circle r=\"15\" fill=\"#ffe697\"/><path d=\"M-10-10L10 10M-10 10L10-10\"/></g></g></svg>"
     },
     {
       "id": "t3",
       "titulo": "Para onde vai a energia?",
-      "html": "<p>O ventilador movimenta o ar, a lâmpada ilumina e o ferro aquece. Parte da energia também pode se transformar em som ou calor indesejado.</p><p>A potência mede a energia transformada por tempo. Um watt corresponde a um joule por segundo. A 5 W constantes, em 3 s são 15 J.</p>",
+      "html": "<p>O ventilador movimenta o ar, a lâmpada ilumina e o ferro aquece. Parte da energia também pode se transformar em som ou calor indesejado.</p><p>A potência mede a energia transformada por tempo. Um watt corresponde a um joule por segundo. A 5 W constantes, em 3 s são 15 J.</p><p>Para achar a potência média, divida a energia pelo tempo. Um aparelho que recebe 48 J em 6 s recebe, em média, 8 J por segundo, ou 8 W.</p>",
       "guarde": "Para potência constante em watts, multiplique pelos segundos para obter joules."
     }
   ],
@@ -116,15 +116,15 @@
       "id": "q05",
       "nivel": 1,
       "habilidade": "EF08CI03",
-      "enunciado": "Que grandeza é indicada por 40 W?",
+      "enunciado": "Um aquecedor elétrico de 40 W aquece a água de um aquário. Qual é a principal forma de energia transferida à água?",
       "alternativas": {
-        "A": "Tempo",
-        "B": "Potência",
-        "C": "Corrente",
-        "D": "Distância"
+        "A": "Som",
+        "B": "Calor",
+        "C": "Movimento",
+        "D": "Luz"
       },
       "correta": "B",
-      "comentario": "O símbolo W representa watt. Ele informa quantos joules são transformados por segundo."
+      "comentario": "O aquecedor transforma energia elétrica em térmica e transfere calor à água. A potência informa a rapidez dessa transformação."
     },
     {
       "id": "q06",
@@ -158,15 +158,15 @@
       "id": "q08",
       "nivel": 2,
       "habilidade": "EF08CI03",
-      "enunciado": "Quantos joules um motor de 12 W constantes recebe em 5 segundos?",
+      "enunciado": "Um liquidificador gira as lâminas e faz barulho. Que forma de energia corresponde ao movimento das lâminas?",
       "alternativas": {
-        "A": "17 J",
-        "B": "60 J",
-        "C": "7 J",
-        "D": "2,4 J"
+        "A": "Luminosa",
+        "B": "Mecânica",
+        "C": "Sonora",
+        "D": "Térmica"
       },
       "correta": "B",
-      "comentario": "São 12 joules a cada segundo. Em cinco segundos, multiplique 12 por 5."
+      "comentario": "A rotação das lâminas é um movimento e corresponde à energia mecânica. O som também é produzido, mas não é o movimento pedido."
     },
     {
       "id": "q09",
@@ -174,10 +174,10 @@
       "habilidade": "EF08CI03",
       "enunciado": "Um ventilador ligado esquenta um pouco. Qual explicação combina com sua função?",
       "alternativas": {
-        "A": "Converte calor apenas em luz.",
-        "B": "Transforma som em eletricidade.",
-        "C": "Produz movimento e também calor.",
-        "D": "Usa o vento para recarregar a rede."
+        "A": "O motor usa eletricidade apenas para aquecer.",
+        "B": "O ar quente fornece a energia que gira as pás.",
+        "C": "O motor produz movimento e também calor.",
+        "D": "O calor do fio é a fonte do giro do motor."
       },
       "correta": "C",
       "comentario": "O motor gira as pás. Parte da energia elétrica também aquece os componentes."
@@ -188,10 +188,10 @@
       "habilidade": "EF08CI02",
       "enunciado": "Uma lâmpada adequada tem seus dois contatos ligados ao mesmo polo da única pilha. Por que não acende?",
       "alternativas": {
-        "A": "O fio precisa emitir luz.",
-        "B": "Falta ligação com o outro polo.",
-        "C": "Os dois fios devem ser mais longos.",
-        "D": "A pilha precisa de outro interruptor."
+        "A": "O fio tem de ligar os polos sem a lâmpada.",
+        "B": "Falta ligar um dos contatos ao outro polo.",
+        "C": "Os dois fios precisam ter o mesmo tamanho.",
+        "D": "É preciso inverter os fios no mesmo polo."
       },
       "correta": "B",
       "comentario": "Os contatos estão no mesmo potencial. Falta um percurso pela lâmpada entre polos diferentes."
@@ -202,9 +202,9 @@
       "habilidade": "EF08CI03",
       "enunciado": "Qual aparelho prioriza a mesma transformação de uma torradeira elétrica?",
       "alternativas": {
-        "A": "Caixa de som",
-        "B": "Ventilador",
-        "C": "Luminária",
+        "A": "Caixa de som portátil",
+        "B": "Ventilador de mesa",
+        "C": "Luminária de leitura",
         "D": "Chaleira elétrica"
       },
       "correta": "D",
@@ -228,15 +228,15 @@
       "id": "q13",
       "nivel": 3,
       "habilidade": "EF08CI03",
-      "enunciado": "Uma lâmpada de 8 W fica ligada por 9 s e outra de 12 W por 6 s. Compare a energia recebida.",
+      "enunciado": "Uma secadora aquece o ar com uma resistência e gira o tambor com um motor. Quais são as transformações úteis da energia elétrica, na ordem citada?",
       "alternativas": {
-        "A": "A primeira recebe 24 J a mais.",
-        "B": "A segunda recebe 36 J a mais.",
-        "C": "Ambas recebem 72 J.",
-        "D": "Ambas recebem 96 J."
+        "A": "Luz e movimento",
+        "B": "Calor e emissão de som",
+        "C": "Calor e movimento",
+        "D": "Movimento e calor"
       },
       "correta": "C",
-      "comentario": "Calcule separadamente 8 × 9 e 12 × 6. A maior potência é compensada pelo menor tempo."
+      "comentario": "A resistência aquece o ar e o motor movimenta o tambor. O ruído é um efeito secundário."
     },
     {
       "id": "q14",
@@ -256,15 +256,15 @@
       "id": "q15",
       "nivel": 3,
       "habilidade": "EF08CI03",
-      "enunciado": "Um motor recebe 100 J em 4 s. Desses, 80 J viram movimento. Qual é a potência média associada às demais transformações?",
+      "enunciado": "Em 4 s, um motor recebe 100 J de energia elétrica. Nesse modelo, 80 J viram movimento e o restante vira energia térmica. Quais são as potências médias associadas ao aquecimento e ao movimento?",
       "alternativas": {
-        "A": "20 W",
-        "B": "25 W",
-        "C": "45 W",
-        "D": "5 W"
+        "A": "20 W de calor e 5 W de movimento",
+        "B": "25 W de calor e 20 W de movimento",
+        "C": "5 W de calor e 25 W de movimento",
+        "D": "5 W de calor e 20 W de movimento"
       },
       "correta": "D",
-      "comentario": "Restam 100 − 80 = 20 J. Divida pelos quatro segundos para obter 5 W."
+      "comentario": "A parcela térmica é de 100 − 80 = 20 J. Em 4 s, isso corresponde a 5 W. A potência do movimento é 80 ÷ 4 = 20 W."
     }
   ]
 }

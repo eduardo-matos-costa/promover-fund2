@@ -28,7 +28,7 @@
       "titulo": "Duas maneiras de dividir",
       "html": "<p>México, Brasil e Argentina integram a América Latina, região ligada à história da colonização e ao predomínio de línguas de origem latina, como espanhol e português.</p><p>O México também fica na América do Norte. Povos indígenas e comunidades afrodescendentes mostram a diversidade que uma divisão por línguas não resume.</p>",
       "guarde": "Combine critérios de localização, história e cultura.",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Esquema de localização do norte ao sul com exemplos de países e Caribe em destaque\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M5 12L40 5L65 14L119 7L138 27L107 38L98 53L76 55L74 70L59 63L42 37L15 31Z\" fill=\"#a5ddd3\"/><path d=\"M74 69L90 75L98 87L89 91L81 82L62 73L59 63Z\" fill=\"#eeb45d\"/><path d=\"M89 91L109 82L130 93L152 101L139 122L122 129L106 160L96 151L100 124L81 104Z\" fill=\"#a8c3ea\"/><path d=\"M103 65L119 66M126 70L134 70M139 75L145 75\" stroke=\"#874f35\" stroke-width=\"4\"/><path d=\"M85 28H178M137 70H178M87 80L157 92H178M124 113L157 134H178\" stroke=\"#35495a\" fill=\"none\"/><text x=\"185\" y=\"33\">Norte • México</text><text x=\"185\" y=\"74\">Caribe • Haiti</text><text x=\"185\" y=\"99\">Central • Panamá</text><text x=\"185\" y=\"139\">Sul • Brasil</text><text x=\"4\" y=\"159\" font-size=\"14\">Sem escala</text></svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 168\" role=\"img\" aria-label=\"Esquema de localização do norte ao sul com exemplos de países e Caribe em destaque\" font-family=\"Arial\" font-size=\"16\" fill=\"#133744\"><path d=\"M5 12L40 5L65 14L119 7L138 27L107 38L98 53L76 55L74 70L59 63L42 37L15 31Z\" fill=\"#a5ddd3\"/><path d=\"M74 69L90 75L98 87L89 91L81 82L62 73L59 63Z\" fill=\"#eeb45d\"/><path d=\"M89 91L109 82L130 93L152 101L139 122L122 129L106 160L96 151L100 124L81 104Z\" fill=\"#a8c3ea\"/><path d=\"M103 65L119 66M126 70L134 70M139 75L145 75\" stroke=\"#874f35\" stroke-width=\"4\"/><path d=\"M64 59L148 28H171M129 70H171M90 85L157 95H171M124 113L157 134H171\" stroke=\"#35495a\" fill=\"none\"/><text x=\"176\" font-size=\"14\" y=\"33\">Am. do Norte • México</text><text x=\"176\" font-size=\"14\" y=\"74\">Caribe • Haiti</text><text x=\"176\" font-size=\"14\" y=\"99\">Am. Central • Panamá</text><text x=\"176\" font-size=\"14\" y=\"139\">Am. do Sul • Brasil</text><text x=\"4\" y=\"159\" font-size=\"14\">Sem escala</text></svg>"
     },
     {
       "id": "t2",
@@ -134,10 +134,10 @@
       "habilidade": "EF08GE09",
       "enunciado": "Como o México pode ser latino-americano e norte-americano ao mesmo tempo?",
       "alternativas": {
-        "A": "Os continentes mudam conforme a estação.",
-        "B": "A língua determina a posição no mapa.",
-        "C": "As divisões usam critérios diferentes.",
-        "D": "A América Latina é um único Estado."
+        "A": "O México mudou de região após a independência.",
+        "B": "O idioma é usado para traçar as duas regiões.",
+        "C": "Uma divisão é cultural e a outra é geográfica.",
+        "D": "Os dois nomes indicam o mesmo grupo de países."
       },
       "correta": "C",
       "comentario": "Uma divisão usa história e cultura. A outra situa o país na parte norte da América."
@@ -160,11 +160,11 @@
       "id": "q08",
       "nivel": 2,
       "habilidade": "EF08GE09",
-      "enunciado": "Se Brasil e EUA oferecem soja ao mesmo comprador externo, que relação pode surgir?",
+      "enunciado": "Brasil e EUA disputam o mesmo contrato de fornecimento de soja. Que relação comercial existe entre os dois vendedores nessa disputa?",
       "alternativas": {
-        "A": "Fusão dos territórios",
-        "B": "Eliminação do comércio",
-        "C": "Unificação das moedas",
+        "A": "Integração das empresas",
+        "B": "Divisão das receitas",
+        "C": "Acordo de exclusividade",
         "D": "Concorrência por mercado"
       },
       "correta": "D",
@@ -176,10 +176,10 @@
       "habilidade": "EF08GE10",
       "enunciado": "Que pauta aproxima o MST e comunidades zapatistas citadas?",
       "alternativas": {
-        "A": "Criação de um governo continental",
+        "A": "Gestão de moradias urbanas",
         "B": "Acesso à terra",
-        "C": "Redução de tarifas portuárias",
-        "D": "Expansão do mercado de motores"
+        "C": "Crédito para exportação",
+        "D": "Administração dos portos"
       },
       "correta": "B",
       "comentario": "Compare as reivindicações. A terra é um ponto comum, embora os projetos políticos sejam distintos."
@@ -218,10 +218,10 @@
       "habilidade": "EF08GE09",
       "enunciado": "Uma cooperativa exportava cacau e agora processa chocolate antes da venda. O que investigar para saber se ganhou mais por quilo de cacau?",
       "alternativas": {
-        "A": "Somente o preço final de uma barra no exterior",
-        "B": "Apenas o número de países compradores",
-        "C": "Receita e custos por quilo nas duas situações",
-        "D": "Somente a distância da fábrica até o porto"
+        "A": "Preço de venda por barra e volume exportado",
+        "B": "Total de contratos e destinos das vendas",
+        "C": "Receitas e custos por quilo antes e depois",
+        "D": "Custo de embalagem e valor do frete por lote"
       },
       "correta": "C",
       "comentario": "O processamento pode elevar a receita e também os custos. Compare o resultado líquido para a mesma quantidade de cacau."
@@ -260,10 +260,10 @@
       "habilidade": "EF08GE10",
       "enunciado": "Uma reportagem chama toda luta por terra na América Latina de idêntica. Qual comparação questiona essa ideia?",
       "alternativas": {
-        "A": "Duas cotações da mesma mercadoria no mesmo porto",
-        "B": "Dois mapas com a mesma divisão de continentes",
-        "C": "Duas listas de máquinas de uma única fábrica",
-        "D": "Autonomia indígena em Chiapas e reforma agrária no Brasil"
+        "A": "Duas séries de preços agrícolas em Chiapas",
+        "B": "Mapas de produção de milho nos dois países",
+        "C": "Taxas de crescimento das cidades mexicanas",
+        "D": "Autonomia em Chiapas e reforma agrária no Brasil"
       },
       "correta": "D",
       "comentario": "A terra aproxima os grupos. A pauta de autonomia indígena evidencia uma dimensão específica do caso mexicano."

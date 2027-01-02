@@ -34,7 +34,7 @@
     {
       "id": "t3",
       "titulo": "Liberdade para quem?",
-      "html": "<p>Ideias liberais defendiam direitos individuais e limites ao governo. Na economia, críticos de monopólios defendiam maior liberdade de comércio.</p><p>Mulheres, pessoas escravizadas e outros grupos enfrentavam exclusões. Eles também mobilizaram a linguagem dos direitos para contestá-las.</p>",
+      "html": "<p>Ideias liberais defendiam direitos individuais e limites ao governo. Na economia, críticos de monopólios defendiam maior liberdade de comércio.</p><p>Mulheres, pessoas escravizadas e outros grupos enfrentavam exclusões. Eles também mobilizaram a linguagem dos direitos para contestá-las.</p><p>Hoje, ao discutir a liberdade de publicar uma crítica ou a fiscalização de um governo, retomamos questões debatidas no século XVIII. Compare quem tinha acesso a esses direitos naquela época e quem pode reivindicá-los hoje.</p>",
       "guarde": "Compare o direito anunciado com quem podia exercê-lo."
     }
   ],
@@ -213,10 +213,10 @@
       "habilidade": "EF08HI01",
       "enunciado": "Uma carta proclama liberdade de opinião e exige licença real para criticar ministros. Qual tensão aparece?",
       "alternativas": {
-        "A": "A licença garante independência da crítica.",
-        "B": "O texto elimina o controle do governo.",
-        "C": "A liberdade torna a licença desnecessária na prática.",
-        "D": "O governo controla críticas a seus ministros."
+        "A": "A licença protege o direito de criticar sem autorização.",
+        "B": "A carta entrega aos ministros o poder de criar novas leis.",
+        "C": "A licença transfere aos leitores o controle da publicação.",
+        "D": "O governo mantém controle sobre críticas aos ministros."
       },
       "correta": "D",
       "comentario": "A exigência dá ao governo poder de bloquear críticas dirigidas a ele. Isso limita a liberdade anunciada."
